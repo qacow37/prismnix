@@ -381,6 +381,16 @@ let
             "file" = "Shadow.UI.v5.52-Modernity.version.zip";
             "hash" = "sha512-0w9n1sResxVAjfMRk6UEgTbZN4tEjJjnF+SZhO/AfuE/AJIyoQstiBQqvuluGgF5dz5qAZ2+1jUdNBnt+iV/OA==";
         };
+        _jechjIH8 = {
+            "id" = "jechjIH8";
+            "file" = "Shadow.UI.v5.53.zip";
+            "hash" = "sha512-iexwnYr4HAiS0Gsb+66W0UGGmgiGmr0Lm7ckG0tNqGqaxtTEC8JpI2gqwmBhTq9RlkT4Mm6zE6/kR7E9WusFVg==";
+        };
+        _8OuMGJXs = {
+            "id" = "8OuMGJXs";
+            "file" = "Shadow.UI.v5.53-Modernity.version.zip";
+            "hash" = "sha512-b76j8yiipp+KxcJvEz0tbVFMTPXClxdN+B63J0hUJBqkQqqMjC3FiThLBC22DClcjHhUnQmxizr8Y9mThJbTEQ==";
+        };
     in {
         "hqgJnKzm" = _hqgJnKzm;
         "QS90dOIF" = _QS90dOIF;
@@ -458,7 +468,9 @@ let
         "xGqPhWrg" = _xGqPhWrg;
         "EkDrP8vs" = _EkDrP8vs;
         "UzCcmxE2" = _UzCcmxE2;
-        "minecraft-1.7.10" = _UzCcmxE2;
+        "jechjIH8" = _jechjIH8;
+        "8OuMGJXs" = _8OuMGJXs;
+        "minecraft-1.7.10" = _8OuMGJXs;
         "pkg-v3.9" = _QS90dOIF;
         "pkg-v4.18" = _R2grWe1r;
         "pkg-v3.10" = _5DE4gKdv;
@@ -510,7 +522,9 @@ let
         "pkg-v5.51-M" = _xGqPhWrg;
         "pkg-v5.52" = _EkDrP8vs;
         "pkg-v5.52-M" = _UzCcmxE2;
-        "default" = _UzCcmxE2;
+        "pkg-v5.53" = _jechjIH8;
+        "pkg-v5.53-M" = _8OuMGJXs;
+        "default" = _8OuMGJXs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gtnh-shadow-ui";

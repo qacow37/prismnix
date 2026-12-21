@@ -36,6 +36,11 @@ let
             "file" = "johns-tweaks-1.5.0+mc1.21.11.jar";
             "hash" = "sha512-7Ik9h8uI2TAZCfkameWXTT4MbX208tOqFHU4gQkOb/T94a3sP5po4rFwc4yciOT8ywHmQbD93onsrEZNf58lGA==";
         };
+        _SyCnCrYZ = {
+            "id" = "SyCnCrYZ";
+            "file" = "johns-tweaks-1.6.0+mc1.21.11.jar";
+            "hash" = "sha512-fBhfHkJxcjdsNzfmiIUbUo00tEqiRXwW/z7U4XA9PMKvNt9mQdAuE36jPJeyOXUVGB9UaWn3Pl/P8NFm+Yn3hw==";
+        };
     in {
         "rfYBIRaw" = _rfYBIRaw;
         "CYn7qBdN" = _CYn7qBdN;
@@ -44,7 +49,8 @@ let
         "IfChH94j" = _IfChH94j;
         "lUAmy7Fs" = _lUAmy7Fs;
         "5XAqgwY3" = _5XAqgwY3;
-        "fabric-1.21.11" = _5XAqgwY3;
+        "SyCnCrYZ" = _SyCnCrYZ;
+        "fabric-1.21.11" = _SyCnCrYZ;
         "pkg-1.0.0" = _rfYBIRaw;
         "pkg-1.1.0" = _CYn7qBdN;
         "pkg-1.2.0" = _9QCM1qQT;
@@ -52,7 +58,8 @@ let
         "pkg-1.4.0" = _IfChH94j;
         "pkg-1.5.0" = _lUAmy7Fs;
         "pkg-1.6.0" = _5XAqgwY3;
-        "default" = _5XAqgwY3;
+        "pkg-1.7.0" = _SyCnCrYZ;
+        "default" = _SyCnCrYZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "johnsdroptweaks";

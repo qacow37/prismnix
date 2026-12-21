@@ -1101,6 +1101,26 @@ let
             "file" = "insanesurvivaloverhaul-5.18.1.1.jar";
             "hash" = "sha512-/42AdizSzl6Sa+x0LnsKPz+AVzAuTukTBhKCsBOLqJBV90MGE52GkxNVO20QADJciG8SvCZDqEw7y7GlsT6kqg==";
         };
+        _HhktdxAL = {
+            "id" = "HhktdxAL";
+            "file" = "insanesurvivaloverhaul-5.18.2.0.jar";
+            "hash" = "sha512-XNDK+1ZKGtFIxPp8MfyosoMiYhS3CzIN4z2z0EcV9GwJMtlrdlbUG/YWqK/cz96hUC3M56NTTm5siHA20eVFYA==";
+        };
+        _w9VxsZt9 = {
+            "id" = "w9VxsZt9";
+            "file" = "insanesurvivaloverhaul-5.18.3.0.jar";
+            "hash" = "sha512-mz6FscGL7Y3Ar2opgYAFeMyW2viHgtwgcx061wmMsf50a9HnTfG4bUX/ZCXjz8yYijxfdyo2nLFpZ7senGST3w==";
+        };
+        _PzMxGIkG = {
+            "id" = "PzMxGIkG";
+            "file" = "insanesurvivaloverhaul-5.18.4.0.jar";
+            "hash" = "sha512-0pFa9zuavnk5wbbMSmtf0zbqK2pkX6xEU4SLr2Y7UpZ7OUM3660bd0WNdoKa1C8S+PgHumXLRY5gz6RT6ZK2YQ==";
+        };
+        _pwtpnpj1 = {
+            "id" = "pwtpnpj1";
+            "file" = "insanesurvivaloverhaul-5.18.4.1.jar";
+            "hash" = "sha512-5j0PI58KYoBYkfn3VzkoHWRH3m/p81Wh4gHRBg1mp5AbNWlU5ByyI64KICY4FAkLKLY9U/Cel8UIYZd+9/gzCQ==";
+        };
     in {
         "SzffhwC1" = _SzffhwC1;
         "pfzWiFvb" = _pfzWiFvb;
@@ -1322,13 +1342,17 @@ let
         "mdrfRZKx" = _mdrfRZKx;
         "lZ2GNlrP" = _lZ2GNlrP;
         "R2WTp5qj" = _R2WTp5qj;
+        "HhktdxAL" = _HhktdxAL;
+        "w9VxsZt9" = _w9VxsZt9;
+        "PzMxGIkG" = _PzMxGIkG;
+        "pwtpnpj1" = _pwtpnpj1;
         "forge-1.18.2" = _SzffhwC1;
         "forge-1.19.4" = _pfzWiFvb;
         "forge-1.20.1" = _EOsoy020;
         "forge-1.19.2" = _kpc80kKK;
         "forge-1.12.2" = _MCHmu8jt;
         "neoforge-1.20.1" = _WelTMcOS;
-        "neoforge-1.21.1" = _R2WTp5qj;
+        "neoforge-1.21.1" = _pwtpnpj1;
         "pkg-2.12.12" = _SzffhwC1;
         "pkg-2.15.0" = _pfzWiFvb;
         "pkg-3.7.1" = _PPvtsUVs;
@@ -1542,7 +1566,11 @@ let
         "pkg-5.17.4.0" = _mdrfRZKx;
         "pkg-5.18.1.0" = _lZ2GNlrP;
         "pkg-5.18.1.1" = _R2WTp5qj;
-        "default" = _R2WTp5qj;
+        "pkg-5.18.2.0" = _HhktdxAL;
+        "pkg-5.18.3.0" = _w9VxsZt9;
+        "pkg-5.18.4.0" = _PzMxGIkG;
+        "pkg-5.18.4.1" = _pwtpnpj1;
+        "default" = _pwtpnpj1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iguanatweaks-reborn";

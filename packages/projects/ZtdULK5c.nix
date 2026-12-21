@@ -226,6 +226,26 @@ let
             "file" = "eccentrictome-1.2.1.jar";
             "hash" = "sha512-aTz2AjNRP3Wgn/9BQPs31gOk9arOTT3chzyK32lUdKkk3Kwyb3QY/8wPWK0zJEk4YAFSA4FRnb49U/AWE9b1pQ==";
         };
+        _SBzllnt1 = {
+            "id" = "SBzllnt1";
+            "file" = "eccentrictome-1.21.1-Fabric-2.0.0.jar";
+            "hash" = "sha512-vKyBUaXghLvWNYSosMVCNTAjJtRuCWgY0XC2COg1f+QnuaRCAuzL8Oy1RniFvil0U0puA4+dJVBy7kifyMZ2Yw==";
+        };
+        _ltm3Sl0j = {
+            "id" = "ltm3Sl0j";
+            "file" = "eccentrictome-1.21.1-NeoForge-2.0.0.jar";
+            "hash" = "sha512-ow/1aZu4aA7hOZm1GTjXy+vFUiZ0FN6cInoTSM4blBL8loQPZ8VZlTAGWYgSIWmRwankW9xvuM/JL7l/q6wlbg==";
+        };
+        _gAyj7oh7 = {
+            "id" = "gAyj7oh7";
+            "file" = "eccentrictome-26.1.2-Fabric-2.0.0.jar";
+            "hash" = "sha512-fGi72Hs4N9W+lZZj0FmYslLVineLDsR9BfAEbfxdwG0uv8pXSd1Drao5ELQ66ajffkjMsHV5NoLOf0jibfGcMw==";
+        };
+        _csIO6JJ5 = {
+            "id" = "csIO6JJ5";
+            "file" = "eccentrictome-26.1.2-NeoForge-2.0.0.jar";
+            "hash" = "sha512-LCq1WO0D0NN//bU82iehj9JhVb7iakKLidrIGwNRNuWgXQqleSZ3UBt07wx+fErXM5jDMjDddYOsKMyGCvn3SQ==";
+        };
     in {
         "lYhOmiHH" = _lYhOmiHH;
         "FpdloVlX" = _FpdloVlX;
@@ -272,6 +292,10 @@ let
         "2MZNRPks" = _2MZNRPks;
         "vyQbqB03" = _vyQbqB03;
         "gzOtvyGP" = _gzOtvyGP;
+        "SBzllnt1" = _SBzllnt1;
+        "ltm3Sl0j" = _ltm3Sl0j;
+        "gAyj7oh7" = _gAyj7oh7;
+        "csIO6JJ5" = _csIO6JJ5;
         "forge-1.18.2" = _Aw03vtFo;
         "forge-1.19" = _CzBWPNGu;
         "forge-1.16.5" = _sSSDe2Yb;
@@ -284,6 +308,10 @@ let
         "forge-1.21.1" = _Zk30hv74;
         "neoforge-26.1" = _gzOtvyGP;
         "neoforge-26.1.1" = _gzOtvyGP;
+        "neoforge-1.21.1" = _ltm3Sl0j;
+        "neoforge-26.1.2" = _csIO6JJ5;
+        "fabric-1.21.1" = _SBzllnt1;
+        "fabric-26.1.2" = _gAyj7oh7;
         "pkg-1.3.1" = _lYhOmiHH;
         "pkg-1.19-1.7.0-beta" = _FpdloVlX;
         "pkg-1.16.5-1.7.0-beta" = _tal8fS0g;
@@ -329,7 +357,8 @@ let
         "pkg-1.20.1" = _2MZNRPks;
         "pkg-26.1-1.2.0" = _vyQbqB03;
         "pkg-26.1-1.2.1" = _gzOtvyGP;
-        "default" = _gzOtvyGP;
+        "pkg-2.0.0" = _csIO6JJ5;
+        "default" = _csIO6JJ5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "eccentric-tome";

@@ -141,6 +141,16 @@ let
             "file" = "hoveringhotbar-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-N4xkp4Q5v+oHIQ0/7wosM01f822cpDwkMPREetiEVw+8SMk9r8xULWxDqopeT/xfMw0lkW8it98F7+AzkyZ4cg==";
         };
+        _qLT26blO = {
+            "id" = "qLT26blO";
+            "file" = "hoveringhotbar-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-/1clfPEGqcNoK/xTIaFDcXJ/JyapIrZ+/vwscPZGUenrrtcQBm7HKnxh+RSQvMhBU3jQv15yAwLcEAG3RUMskQ==";
+        };
+        _hQ8N0Q5C = {
+            "id" = "hQ8N0Q5C";
+            "file" = "hoveringhotbar-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-Sa8ZS+9LByqbjwr/sLJeipRUvdrA0Sor9qYENLOhUgkCSXjXEm+Bslx3NZL70ODRZUnL2n+z005cR9uPh/foUA==";
+        };
     in {
         "EYawEbyj" = _EYawEbyj;
         "gQHcRQ8l" = _gQHcRQ8l;
@@ -170,6 +180,8 @@ let
         "FU0AqhCQ" = _FU0AqhCQ;
         "4fSHIzSX" = _4fSHIzSX;
         "2QadNGpg" = _2QadNGpg;
+        "qLT26blO" = _qLT26blO;
+        "hQ8N0Q5C" = _hQ8N0Q5C;
         "fabric-26.1" = _oGSqB8XJ;
         "fabric-26.1.1" = _oGSqB8XJ;
         "fabric-26.1.2" = _oGSqB8XJ;
@@ -182,7 +194,8 @@ let
         "fabric-1.21.11" = _zotNQM7m;
         "fabric-1.21.10" = _8Dg7rf96;
         "fabric-26.3" = _FU0AqhCQ;
-        "fabric-26.4" = _4fSHIzSX;
+        "fabric-26.4" = _hQ8N0Q5C;
+        "fabric-26.4.1" = _hQ8N0Q5C;
         "neoforge-26.1" = _xufK5iVM;
         "neoforge-26.1.1" = _xufK5iVM;
         "neoforge-26.1.2" = _xufK5iVM;
@@ -195,7 +208,8 @@ let
         "neoforge-1.21.11" = _8g3BjTi5;
         "neoforge-1.21.10" = _r43GV44q;
         "neoforge-26.3" = _khZtdI8K;
-        "neoforge-26.4" = _2QadNGpg;
+        "neoforge-26.4" = _qLT26blO;
+        "neoforge-26.4.1" = _qLT26blO;
         "pkg-26.1.0" = _gQHcRQ8l;
         "pkg-26.2.0" = _t6hs7CXz;
         "pkg-26.1.1" = _oGSqB8XJ;
@@ -210,7 +224,8 @@ let
         "pkg-21.1.1" = _8Hi3T9t9;
         "pkg-26.3.0" = _FU0AqhCQ;
         "pkg-26.4.0" = _2QadNGpg;
-        "default" = _2QadNGpg;
+        "pkg-26.4.1" = _hQ8N0Q5C;
+        "default" = _hQ8N0Q5C;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hovering-hotbar";

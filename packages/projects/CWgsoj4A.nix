@@ -321,6 +321,11 @@ let
             "file" = "AntiDrop-26.4-1.2.1.jar";
             "hash" = "sha512-exExGrm5RaHXtiKQM8mpU82xQX62y9dDFzKnn9Tce1B92I6cc3TbJT/V5sSBUfl/CJvQu6I5pHaNNCYZ2e+mrQ==";
         };
+        _lRvcSyR4 = {
+            "id" = "lRvcSyR4";
+            "file" = "AntiDrop-26.4.1-1.2.1.jar";
+            "hash" = "sha512-b0D+CRUmDRJJ51oS74FYtA63kyjlJNW/dy0b3PY44wMFoP7vZUyKhNcWmG/J1G6IxytaXP+4nNh+XidHOadQwA==";
+        };
     in {
         "H5SUGNJD" = _H5SUGNJD;
         "UC0gA8pE" = _UC0gA8pE;
@@ -386,6 +391,7 @@ let
         "UM1LmmLA" = _UM1LmmLA;
         "YuvvaaR2" = _YuvvaaR2;
         "5l3pC9D3" = _5l3pC9D3;
+        "lRvcSyR4" = _lRvcSyR4;
         "fabric-1.18" = _cBHXnGrl;
         "fabric-1.18.1" = _cBHXnGrl;
         "fabric-1.18.2" = _AMjDv6l3;
@@ -433,6 +439,7 @@ let
         "fabric-26.3" = _1otSv1Gz;
         "fabric-26.1.2" = _lLcmEdDa;
         "fabric-26.4" = _5l3pC9D3;
+        "fabric-26.4.1" = _lRvcSyR4;
         "pkg-1.18-1.0.0" = _H5SUGNJD;
         "pkg-1.18.2-1.0.1" = _UC0gA8pE;
         "pkg-1.19.3-1.0.1" = _DpjwnsnA;
@@ -489,7 +496,8 @@ let
         "pkg-26.3-1.2.1" = _1otSv1Gz;
         "pkg-26.2-1.2.1" = _UM1LmmLA;
         "pkg-26.4-1.2.1" = _5l3pC9D3;
-        "default" = _5l3pC9D3;
+        "pkg-26.4.1-1.2.1" = _lRvcSyR4;
+        "default" = _lRvcSyR4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "antidrop";

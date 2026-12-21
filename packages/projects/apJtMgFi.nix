@@ -91,6 +91,16 @@ let
             "file" = "doctor-doom-1.1.3.jar";
             "hash" = "sha512-R3/WpVJGHHsWnis51Q0X0QqhkR17SkwFabEFZRxgfDpmKSNn0S9zZfLG0YXolFGSHiFkha/iZTg5TZ1++TTFYg==";
         };
+        _pV5RQNVc = {
+            "id" = "pV5RQNVc";
+            "file" = "DoctorDoomDatapack-26.1-26.4.1-v1.1.4.zip";
+            "hash" = "sha512-ypPIQ+dOtYQSYaXgCGb4ZNqfta6EHzBkO/Bsxg3LERziiB7mfG6iX9hBNnojV0TORTTVhBOd3GVAtYulhECUhg==";
+        };
+        _x9T5FMWk = {
+            "id" = "x9T5FMWk";
+            "file" = "doctor-doom-1.1.4.jar";
+            "hash" = "sha512-ic8uCo09GpAcNecKChXj3C51RtF5Jr5cxajReQuyuhda/IaOhRBtqLgv7aKOauGHZxXCKj5t+GP5NwwFtPexLQ==";
+        };
     in {
         "2FVQWtA6" = _2FVQWtA6;
         "Q31zVl0l" = _Q31zVl0l;
@@ -110,6 +120,8 @@ let
         "i9K4BH5Y" = _i9K4BH5Y;
         "BzUafBcp" = _BzUafBcp;
         "YpCMAQVm" = _YpCMAQVm;
+        "pV5RQNVc" = _pV5RQNVc;
+        "x9T5FMWk" = _x9T5FMWk;
         "datapack-1.21.2-pre1" = _IwiXvmK2;
         "datapack-1.21.2-pre2" = _IwiXvmK2;
         "datapack-1.21.2-pre3" = _IwiXvmK2;
@@ -125,6 +137,13 @@ let
         "datapack-1.21.9" = _BzUafBcp;
         "datapack-1.21.10" = _BzUafBcp;
         "datapack-1.21.11" = _BzUafBcp;
+        "datapack-26.4.1" = _pV5RQNVc;
+        "datapack-26.4" = _pV5RQNVc;
+        "datapack-26.3" = _pV5RQNVc;
+        "datapack-26.2" = _pV5RQNVc;
+        "datapack-26.1.2" = _pV5RQNVc;
+        "datapack-26.1.1" = _pV5RQNVc;
+        "datapack-26.1" = _pV5RQNVc;
         "fabric-1.21.2-pre1" = _gYez7diJ;
         "fabric-1.21.2-pre2" = _gYez7diJ;
         "fabric-1.21.2-pre3" = _gYez7diJ;
@@ -140,6 +159,13 @@ let
         "fabric-1.21.9" = _YpCMAQVm;
         "fabric-1.21.10" = _YpCMAQVm;
         "fabric-1.21.11" = _YpCMAQVm;
+        "fabric-26.4.1" = _x9T5FMWk;
+        "fabric-26.4" = _x9T5FMWk;
+        "fabric-26.3" = _x9T5FMWk;
+        "fabric-26.2" = _x9T5FMWk;
+        "fabric-26.1.2" = _x9T5FMWk;
+        "fabric-26.1.1" = _x9T5FMWk;
+        "fabric-26.1" = _x9T5FMWk;
         "forge-1.21.2-pre1" = _gYez7diJ;
         "forge-1.21.2-pre2" = _gYez7diJ;
         "forge-1.21.2-pre3" = _gYez7diJ;
@@ -155,6 +181,13 @@ let
         "forge-1.21.9" = _YpCMAQVm;
         "forge-1.21.10" = _YpCMAQVm;
         "forge-1.21.11" = _YpCMAQVm;
+        "forge-26.4.1" = _x9T5FMWk;
+        "forge-26.4" = _x9T5FMWk;
+        "forge-26.3" = _x9T5FMWk;
+        "forge-26.2" = _x9T5FMWk;
+        "forge-26.1.2" = _x9T5FMWk;
+        "forge-26.1.1" = _x9T5FMWk;
+        "forge-26.1" = _x9T5FMWk;
         "neoforge-1.21.2-pre1" = _gYez7diJ;
         "neoforge-1.21.2-pre2" = _gYez7diJ;
         "neoforge-1.21.2-pre3" = _gYez7diJ;
@@ -170,6 +203,13 @@ let
         "neoforge-1.21.9" = _YpCMAQVm;
         "neoforge-1.21.10" = _YpCMAQVm;
         "neoforge-1.21.11" = _YpCMAQVm;
+        "neoforge-26.4.1" = _x9T5FMWk;
+        "neoforge-26.4" = _x9T5FMWk;
+        "neoforge-26.3" = _x9T5FMWk;
+        "neoforge-26.2" = _x9T5FMWk;
+        "neoforge-26.1.2" = _x9T5FMWk;
+        "neoforge-26.1.1" = _x9T5FMWk;
+        "neoforge-26.1" = _x9T5FMWk;
         "quilt-1.21.2-pre1" = _gYez7diJ;
         "quilt-1.21.2-pre2" = _gYez7diJ;
         "quilt-1.21.2-pre3" = _gYez7diJ;
@@ -185,6 +225,13 @@ let
         "quilt-1.21.9" = _YpCMAQVm;
         "quilt-1.21.10" = _YpCMAQVm;
         "quilt-1.21.11" = _YpCMAQVm;
+        "quilt-26.4.1" = _x9T5FMWk;
+        "quilt-26.4" = _x9T5FMWk;
+        "quilt-26.3" = _x9T5FMWk;
+        "quilt-26.2" = _x9T5FMWk;
+        "quilt-26.1.2" = _x9T5FMWk;
+        "quilt-26.1.1" = _x9T5FMWk;
+        "quilt-26.1" = _x9T5FMWk;
         "pkg-0.9" = _2FVQWtA6;
         "pkg-0.9+mod" = _Q31zVl0l;
         "pkg-0.95" = _IwiXvmK2;
@@ -203,7 +250,9 @@ let
         "pkg-1.1.2+mod" = _i9K4BH5Y;
         "pkg-1.1.3" = _BzUafBcp;
         "pkg-1.1.3+mod" = _YpCMAQVm;
-        "default" = _YpCMAQVm;
+        "pkg-1.1.4" = _pV5RQNVc;
+        "pkg-1.1.4+mod" = _x9T5FMWk;
+        "default" = _x9T5FMWk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "doctor-doom";

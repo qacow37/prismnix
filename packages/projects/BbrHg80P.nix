@@ -401,6 +401,11 @@ let
             "file" = "EnderStorage-1.21.1-2.13.0.191.jar";
             "hash" = "sha512-SmXWwtCY5NthI3/4O2j30D1dzRZXLGwS0VnJwfL0nHq8wXkkMrC9iFiVSc7IpHBbKSSS++GRO2JFN8Lk+8lo8g==";
         };
+        _GC7IZJPJ = {
+            "id" = "GC7IZJPJ";
+            "file" = "EnderStorage-1.21.11-2.14.0.194.jar";
+            "hash" = "sha512-egArdLZVqH+QXYV8XIjEp04Z0e/WlDOrQyGlcWwtFw+LFdV8Su+ljpNyp3GGiMtFJqinR6dNNSK5u3LzaNu5xQ==";
+        };
     in {
         "gLlv1GPr" = _gLlv1GPr;
         "zlj8heOg" = _zlj8heOg;
@@ -482,6 +487,7 @@ let
         "DCf9s8BM" = _DCf9s8BM;
         "uVepU3An" = _uVepU3An;
         "iDxzdaLT" = _iDxzdaLT;
+        "GC7IZJPJ" = _GC7IZJPJ;
         "forge-1.2.5" = _gLlv1GPr;
         "forge-1.3.2" = _zlj8heOg;
         "forge-1.4.2" = _hFTRFl4H;
@@ -511,6 +517,7 @@ let
         "neoforge-1.20.1" = _pTEnM5jC;
         "neoforge-1.20.4" = _DCf9s8BM;
         "neoforge-1.21.1" = _iDxzdaLT;
+        "neoforge-1.21.11" = _GC7IZJPJ;
         "pkg-1.1.5" = _gLlv1GPr;
         "pkg-1.2.0.1" = _zlj8heOg;
         "pkg-1.2.1.5" = _hFTRFl4H;
@@ -591,7 +598,8 @@ let
         "pkg-2.12.0.189" = _DCf9s8BM;
         "pkg-2.13.0.190" = _uVepU3An;
         "pkg-2.13.0.191" = _iDxzdaLT;
-        "default" = _iDxzdaLT;
+        "pkg-2.14.0.194" = _GC7IZJPJ;
+        "default" = _GC7IZJPJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ender-storage";

@@ -26,18 +26,25 @@ let
             "file" = "pym-0.8.5.jar";
             "hash" = "sha512-X7MSOWAKQa3vdvJh+AjO6ZLRZzlF+sk7322p19AwwYxJJKopMMKfdcr2QoC4RI3sJRc68r47/31rpfdbESQdeA==";
         };
+        _vjBJqDoE = {
+            "id" = "vjBJqDoE";
+            "file" = "pym-0.8.6.jar";
+            "hash" = "sha512-STEG0Yyirx5iA2iKAVb13RjcByGgYwCl3gxq2BpLKL5jgqUS3QO3Gmp8nd5qXh38Vz3P+ROUP6kDB37QxpveKA==";
+        };
     in {
         "3TiRj7TU" = _3TiRj7TU;
         "U4hbojOM" = _U4hbojOM;
         "KdQxdrpd" = _KdQxdrpd;
         "TSTQQVIV" = _TSTQQVIV;
         "72NTARKO" = _72NTARKO;
-        "neoforge-1.21.1" = _72NTARKO;
+        "vjBJqDoE" = _vjBJqDoE;
+        "neoforge-1.21.1" = _vjBJqDoE;
         "pkg-0.4.0" = _3TiRj7TU;
         "pkg-0.7.1" = _U4hbojOM;
         "pkg-0.8.0" = _TSTQQVIV;
         "pkg-0.8.5" = _72NTARKO;
-        "default" = _72NTARKO;
+        "pkg-0.8.6" = _vjBJqDoE;
+        "default" = _vjBJqDoE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pym";

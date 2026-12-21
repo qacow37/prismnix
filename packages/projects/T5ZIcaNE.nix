@@ -21,11 +21,23 @@ let
             "file" = "TLOZ - Builders of the Realm BETA3.2.zip";
             "hash" = "sha512-pd4O35C1S2zZcowZT66CGkvWQyK4ZJbWm+sbPj5J0r7M9jR8An7Lm2uJj2kKdAdBpNRvUDm7CbJW2NFhbUqxMA==";
         };
+        _C2r1mcVx = {
+            "id" = "C2r1mcVx";
+            "file" = "§oThe Legend of§6§o Zelda.zip";
+            "hash" = "sha512-m9mBX0i/TOx85O4KrZWaF2U92mPFhN6VI75jjb7U0RoJXtKWhTd8FgrRly6ZPOtGrm27oWEwb70leZlLRl1Djw==";
+        };
+        _MJqtnLqh = {
+            "id" = "MJqtnLqh";
+            "file" = "§oThe Legend of§6§o Zelda.zip";
+            "hash" = "sha512-vfnxjKdGrJEhqva8DyJmqHdXzLhJLZ9+WU8VEiYUrQPVkCEQgMBROf5lIV8tbmhOeTR0wY5DIPyR5jGRDQ7OBg==";
+        };
     in {
         "AbW5yVXw" = _AbW5yVXw;
         "fru8cmR8" = _fru8cmR8;
         "LisQKKEP" = _LisQKKEP;
         "RgxfWDdn" = _RgxfWDdn;
+        "C2r1mcVx" = _C2r1mcVx;
+        "MJqtnLqh" = _MJqtnLqh;
         "minecraft-1.19" = _RgxfWDdn;
         "minecraft-1.19.1" = _RgxfWDdn;
         "minecraft-1.19.2" = _RgxfWDdn;
@@ -44,11 +56,27 @@ let
         "minecraft-1.19.4" = _RgxfWDdn;
         "minecraft-1.20" = _RgxfWDdn;
         "minecraft-1.20.1" = _RgxfWDdn;
+        "minecraft-1.21.5" = _MJqtnLqh;
+        "minecraft-1.21.6" = _MJqtnLqh;
+        "minecraft-1.21.7" = _MJqtnLqh;
+        "minecraft-1.21.8" = _MJqtnLqh;
+        "minecraft-1.21.9" = _MJqtnLqh;
+        "minecraft-1.21.10" = _MJqtnLqh;
+        "minecraft-1.21.11" = _MJqtnLqh;
+        "minecraft-26.1" = _C2r1mcVx;
+        "minecraft-26.1.1" = _C2r1mcVx;
+        "minecraft-26.1.2" = _C2r1mcVx;
+        "minecraft-26.2" = _C2r1mcVx;
+        "minecraft-26.3" = _C2r1mcVx;
+        "minecraft-26.4" = _C2r1mcVx;
+        "minecraft-26.4.1" = _C2r1mcVx;
         "pkg-0.1" = _AbW5yVXw;
         "pkg-0.2" = _fru8cmR8;
         "pkg-0.21" = _LisQKKEP;
         "pkg-3.2" = _RgxfWDdn;
-        "default" = _RgxfWDdn;
+        "pkg-1.0.0" = _C2r1mcVx;
+        "pkg-1.0.1" = _MJqtnLqh;
+        "default" = _MJqtnLqh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zelda";

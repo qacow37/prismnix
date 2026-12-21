@@ -16,18 +16,27 @@ let
             "file" = "NoTradeCooldown-1.0.1+26.3.jar";
             "hash" = "sha512-IK9yLeRGqW8rYUi5uj+WTJpR4aRsOhXZcvBpjvOcG8KC/+ZtYa9x90j02joWHHJ5Pqq7jXcrnTaVCWUoOoeQoA==";
         };
+        _G5I9lMXM = {
+            "id" = "G5I9lMXM";
+            "file" = "NoTradeCooldown-1.0.1+26.4.jar";
+            "hash" = "sha512-xs7q66lvz0iVUGPXH++1LogFZJaBgERFkQZGfSvZerHb8Kv8JMWdW3u+6GxOJO19fkdVERze+dP5M6hkTduhTA==";
+        };
     in {
         "GHODLkrQ" = _GHODLkrQ;
         "ntzDsDFG" = _ntzDsDFG;
         "5TUQv5Ri" = _5TUQv5Ri;
+        "G5I9lMXM" = _G5I9lMXM;
         "fabric-26.1" = _GHODLkrQ;
         "fabric-26.1.1" = _GHODLkrQ;
         "fabric-26.1.2" = _GHODLkrQ;
         "fabric-1.21.11" = _ntzDsDFG;
         "fabric-26.3" = _5TUQv5Ri;
+        "fabric-26.4.1" = _G5I9lMXM;
+        "fabric-26.4" = _G5I9lMXM;
         "pkg-1.0.0" = _ntzDsDFG;
         "pkg-1.0.2" = _5TUQv5Ri;
-        "default" = _5TUQv5Ri;
+        "pkg-1.0.3" = _G5I9lMXM;
+        "default" = _G5I9lMXM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "no-trade-cooldown";

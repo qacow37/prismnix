@@ -66,6 +66,11 @@ let
             "file" = "web-chat-1.10.0.jar";
             "hash" = "sha512-yVuWpYDbvO5cSG1l7wEimo3nnsUGmHD5ye982lblPkNDNiB5ZaE0mkZpdxI5D08JMFtX0yjw2v9ufjwMK21YAQ==";
         };
+        _ILb4WyJ9 = {
+            "id" = "ILb4WyJ9";
+            "file" = "web-chat-1.11.0.jar";
+            "hash" = "sha512-yCigBGyhxAAfDQ6huH054KHZD4Dfc8inxQ470QD3utx249aaHviqA9AvV9b9cxTFETHcgFdW5r25rp9bulPOZw==";
+        };
     in {
         "bUU62O6f" = _bUU62O6f;
         "6Xv77fGT" = _6Xv77fGT;
@@ -80,6 +85,7 @@ let
         "HmJHPlZ6" = _HmJHPlZ6;
         "hTLPqzBt" = _hTLPqzBt;
         "cwPxftEY" = _cwPxftEY;
+        "ILb4WyJ9" = _ILb4WyJ9;
         "fabric-1.21.1" = _WQnj4prm;
         "fabric-1.21.2" = _WQnj4prm;
         "fabric-1.21.3" = _WQnj4prm;
@@ -91,6 +97,8 @@ let
         "fabric-26.1.2" = _MVrqmHII;
         "fabric-26.2" = _hTLPqzBt;
         "fabric-26.3" = _cwPxftEY;
+        "fabric-26.4.1" = _ILb4WyJ9;
+        "fabric-26.4" = _ILb4WyJ9;
         "pkg-0.0.4" = _bUU62O6f;
         "pkg-1.0.0" = _6Xv77fGT;
         "pkg-1.1.0" = _v6GvayMZ;
@@ -104,7 +112,8 @@ let
         "pkg-1.9.0" = _HmJHPlZ6;
         "pkg-1.9.1" = _hTLPqzBt;
         "pkg-1.10.0" = _cwPxftEY;
-        "default" = _cwPxftEY;
+        "pkg-1.11.0" = _ILb4WyJ9;
+        "default" = _ILb4WyJ9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "web-chat";

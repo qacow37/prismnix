@@ -321,6 +321,16 @@ let
             "file" = "lostcities-modern-tweaks-v6.0.0.zip";
             "hash" = "sha512-roGgTnhQDcwB0sbP3ZjhIdiQVMChusY/7XcxqYPiOibgjWvdUw2c4hD/pLbih0jQ4VydAHRxteCcwdwMgWVwUw==";
         };
+        _yEW07Lwy = {
+            "id" = "yEW07Lwy";
+            "file" = "lostcities-modern-tweaks-v7.0.0.jar";
+            "hash" = "sha512-f116VAtYdhLxqSbYP6/0V17NmwsK7mk209+ZdoPNpYx7nBrjakWc/pvp0vxqjOw77gEe6syiPwS9F879nv2goA==";
+        };
+        _PG0phvE2 = {
+            "id" = "PG0phvE2";
+            "file" = "lostcities-modern-tweaks-v7.0.0.zip";
+            "hash" = "sha512-TywkQbc9zHzhYCbKmjpijN66EW74Q31zGaSJOlTvVslQKOsZ0eCedDHolNuFxMGMMWj6oCvQi5l8VnlPzGhBBQ==";
+        };
     in {
         "gF8LFEbW" = _gF8LFEbW;
         "wpcpGIfr" = _wpcpGIfr;
@@ -386,6 +396,8 @@ let
         "NW7Gkjh1" = _NW7Gkjh1;
         "DyFEv6Vt" = _DyFEv6Vt;
         "mPYVp9v6" = _mPYVp9v6;
+        "yEW07Lwy" = _yEW07Lwy;
+        "PG0phvE2" = _PG0phvE2;
         "forge-1.20.1" = _BWJEXXxe;
         "datapack-1.20.1" = _QMeF5oDr;
         "datapack-1.21.1" = _3WAjLeV6;
@@ -393,13 +405,19 @@ let
         "datapack-26.1.2" = _V9IgZv70;
         "datapack-26.2" = _NW7Gkjh1;
         "datapack-26.3" = _mPYVp9v6;
+        "datapack-26.4.1" = _PG0phvE2;
+        "datapack-26.4" = _PG0phvE2;
         "neoforge-1.21.1" = _xGbh2WVe;
         "neoforge-1.21.11" = _MOcgySHw;
         "neoforge-26.1.2" = _VWk6D1qI;
         "neoforge-26.2" = _i6sYdEVj;
         "neoforge-26.3" = _DyFEv6Vt;
+        "neoforge-26.4.1" = _yEW07Lwy;
+        "neoforge-26.4" = _yEW07Lwy;
         "fabric-26.2" = _i6sYdEVj;
         "fabric-26.3" = _DyFEv6Vt;
+        "fabric-26.4.1" = _yEW07Lwy;
+        "fabric-26.4" = _yEW07Lwy;
         "pkg-1.0.0" = _wpcpGIfr;
         "pkg-1.0.1" = _eCl8mKyz;
         "pkg-1.0.2" = _DOpoOFpP;
@@ -432,7 +450,8 @@ let
         "pkg-4.0.1" = _V9IgZv70;
         "pkg-5.0.1" = _NW7Gkjh1;
         "pkg-6.0.0" = _mPYVp9v6;
-        "default" = _mPYVp9v6;
+        "pkg-7.0.0" = _PG0phvE2;
+        "default" = _PG0phvE2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lost-cities-modern-tweaks";

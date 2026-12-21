@@ -331,6 +331,16 @@ let
             "file" = "paperdoll-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-CQ4IBRhOaHX9gKyi4cfADlOCz3E52JnYUTGDo57FUAoQ7XVseFn7G4q2RlgItgJJ3/3OumRBkuywGlo5jsQDBA==";
         };
+        _Nk8VRANt = {
+            "id" = "Nk8VRANt";
+            "file" = "paperdoll-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-SXhjnnR05Awic/crlDpfTIyKd5N1wkKklgqZfKXzaZbeklZLM+cDvy3puYRWut73kFadVqloUCDTdJVUakHnWw==";
+        };
+        _JXj9WkjC = {
+            "id" = "JXj9WkjC";
+            "file" = "paperdoll-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-x5Ll1MbZ4/k6EoBgxs4FTR0AEsHLEculCRdzkFRvt83KSkUebQXjX5fHVPSUY/ru6RHxSd9/QQk2MotKDJ2WkQ==";
+        };
     in {
         "Z1FHYb5j" = _Z1FHYb5j;
         "fP6Y3u25" = _fP6Y3u25;
@@ -398,6 +408,8 @@ let
         "jcoGD3zy" = _jcoGD3zy;
         "H3qLKeLr" = _H3qLKeLr;
         "N92hJgAo" = _N92hJgAo;
+        "Nk8VRANt" = _Nk8VRANt;
+        "JXj9WkjC" = _JXj9WkjC;
         "forge-1.19.2" = _Z1FHYb5j;
         "forge-1.19.3" = _Aq2ZAW0Y;
         "forge-1.19.4" = _yKaSv01a;
@@ -424,7 +436,8 @@ let
         "fabric-26.1.2" = _rPWUWLph;
         "fabric-26.2" = _pyQ1p3iZ;
         "fabric-26.3" = _GdHKQeAi;
-        "fabric-26.4" = _H3qLKeLr;
+        "fabric-26.4" = _JXj9WkjC;
+        "fabric-26.4.1" = _JXj9WkjC;
         "neoforge-1.20.4" = _eU67vlr0;
         "neoforge-1.21.1" = _cCfXqOtQ;
         "neoforge-1.21.3" = _O9nE3jDm;
@@ -440,7 +453,8 @@ let
         "neoforge-26.1.2" = _DNKmln1s;
         "neoforge-26.2" = _30yVAyi7;
         "neoforge-26.3" = _jcoGD3zy;
-        "neoforge-26.4" = _N92hJgAo;
+        "neoforge-26.4" = _Nk8VRANt;
+        "neoforge-26.4.1" = _Nk8VRANt;
         "pkg-v4.0.0-1.19.2-Forge" = _Z1FHYb5j;
         "pkg-v4.0.0-1.19.2-Fabric" = _fP6Y3u25;
         "pkg-v5.0.0-1.19.3-Fabric" = _5eQ8PCYF;
@@ -492,7 +506,8 @@ let
         "pkg-26.2.3" = _pyQ1p3iZ;
         "pkg-26.3.0" = _jcoGD3zy;
         "pkg-26.4.0" = _N92hJgAo;
-        "default" = _N92hJgAo;
+        "pkg-26.4.1" = _JXj9WkjC;
+        "default" = _JXj9WkjC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "paper-doll";

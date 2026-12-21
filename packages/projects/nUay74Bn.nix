@@ -2046,6 +2046,381 @@ let
             "file" = "All-in-One-VeinMiner-TreeFelle-1.1.9.jar";
             "hash" = "sha512-0G4IZpCCavKmNjuc65TTqUkaaQmCH5IIfE8NwcI/1dZUTISfx27YdWFaDh6myM0H7BGZ8WaRTU1RCVyWVrhfpg==";
         };
+        _8Fe1i5zn = {
+            "id" = "8Fe1i5zn";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-76VoKUJqPWRNLxUd/pQtiSKNGvLNJMvCjpnFmhOPCNbUb7tr6fXUuepotIn+TdrNE/EhZTxfjOTrYD3m5LG/4A==";
+        };
+        _YPM2UdsW = {
+            "id" = "YPM2UdsW";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-jjYEaqnoB+540u6E7rr1RPYuhTqt9GDpHj1oFTOl5Y2WYEzxNH+zOqdy9kyD6Hg7/069Vk9rr8C/WpESb2HtMg==";
+        };
+        _3iKtCWAN = {
+            "id" = "3iKtCWAN";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-25tz1Do9cxyAoq8m8aWsT9B9tDPjV+x+yhPls3WCu9MDP1yBJDameOjLq5IcMBhLiSQSuKRuSLUqCzdpulfu0A==";
+        };
+        _rqmgGNpL = {
+            "id" = "rqmgGNpL";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-X229L9GcaBr/+RJQ3axwfwEI3QftWvM24cbFMqImdmk9F4G2Hdu+kU+CGRIWpSsuinHXgPOeFkQ3aiWr44nWnA==";
+        };
+        _yotCCfA7 = {
+            "id" = "yotCCfA7";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-i17ybX7whh65ce8KBNINfi63Nm11mJAuXhO/aPKMdy0F7TzHTRtBQt9dBmeroQTU3yAILncLuTSEAISmoN3fcQ==";
+        };
+        _JpvTLVF0 = {
+            "id" = "JpvTLVF0";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-4HDeWqaXcZ0H6/cLPXyT0xUs2C2nk1MUBw+40tTgRJHEw1GtWNpgnBshfmt+kiqVH8/H/NsDzpUUFFKAzXYz5g==";
+        };
+        _ViAdJiXB = {
+            "id" = "ViAdJiXB";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-H1ryJtlK00/wqwU4MgUfX1bF7UHY0Nmyj1Cl1Edi0iCvIE9jmEY/pM2nbPipqHAcxhpy0PEPE2CM8tH9X9chhQ==";
+        };
+        _wTVBopCo = {
+            "id" = "wTVBopCo";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-dBfcG5OEF4nnhAhPLC+2xODZT/fwLXSRrNte/zYcx9dOJvvkjZ2bBhSnZS0PZu+EA3Xdd/ssxDhM2xok2cNQtw==";
+        };
+        _YrCU59tX = {
+            "id" = "YrCU59tX";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-VK+hbaZCUUvt09kqvsBlzLjpPPbamwkSXmjwxjDl0yiR+TZpcrsgwknuKAKk79gsud0y4V4nHTCiah8+5f9yOQ==";
+        };
+        _fYtRsc4E = {
+            "id" = "fYtRsc4E";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-tHjEmci51zUOo+atfkiE2ZiGxgZEHJfCjEOu4rPWL9bKtmrysK8X0NyDl+owxYHQPOA2cB4zjMy5Fd69lcNY2A==";
+        };
+        _M7SRPb8q = {
+            "id" = "M7SRPb8q";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-h3k4nmwEasEOz30CrI19//qDbr4lfrJlpjd/zh+vLJqR5Bbdf1cMfjIFOiFXu+sKOzlRbqv5vmyhtPBGMV1hMg==";
+        };
+        _WZHzxKuP = {
+            "id" = "WZHzxKuP";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-2sTRGgxCcwEMLQ0klw/EthiL4/xpaCC0vrb+am1mrkSoYM4ARKjdHjEaEdm1fijgGWRA/9NEXUVJUx4RXPVcQg==";
+        };
+        _9EkPZF1j = {
+            "id" = "9EkPZF1j";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-GJAwN8NhPeSuiO+NePG4bnXvtSKDNq6PMidTJrtIkMFCel/ZCFwlqCwrAwfWKzVi1swh63rxWeLN7YQ16cDkWw==";
+        };
+        _3aG3uh5j = {
+            "id" = "3aG3uh5j";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-J3mdsFdEJTEexCC2iqaDF41//gd+DQeB3/AJuTHKfZc5hZ4ZFqiGUqlzX4z8L1RNqbkZEcicIR31g74b+uAhRw==";
+        };
+        _DZCj23Nh = {
+            "id" = "DZCj23Nh";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-Zdl4XfNpaNv+dvCYZYu7ooKBzwNJeDj3NxBsFI5qFL1fPHTS82G+OAdF4jPTIF4du1+WvWqZWl/ZUYBac8Uj4g==";
+        };
+        _VsDfUEx2 = {
+            "id" = "VsDfUEx2";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-6+/7UJz3WnqFRiRBLKVbmW/y85X5CpTnuha9Wnch3KAmn76j87FfXmpPQ52FpGAmBMotXhITf3W3k9trgEsEZg==";
+        };
+        _Ux2mxgpx = {
+            "id" = "Ux2mxgpx";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-4JU/rQugvjQhnc4qKPTyCtUMjSF2gE5gfYFaA1/m4b4e1uo0YS0Ep0ZlIqmVyD1F+A+XGfZ9udSy2tcYSTOA1Q==";
+        };
+        _POaRWO9T = {
+            "id" = "POaRWO9T";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-IX5gA2eHCknxwenqM+zE+E7a1HzHtOVazoHLMvuhDwXcRFyQW81kjZ0VqpvJQJdyTXWrrcFx4xm5svMHXG7Dsg==";
+        };
+        _qsOLM0zl = {
+            "id" = "qsOLM0zl";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-flkdzCOP/eatihxRqvwk8C1W7q8KZJ1wPeun7MyjZWJ8BjNysP0XgSUPNuFgPvv6nWZWYhKrCaMxPKPPPRWMaA==";
+        };
+        _EvT4nSZi = {
+            "id" = "EvT4nSZi";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-oXuRkiYwTWG+AquakcspRrTi6Sd17y2iUAnoUfc5VVfFv+hKWgQ8QRx3pHgB+eeOM1JhIPmkWbi/s84SdSfXkA==";
+        };
+        _iBO3iRGe = {
+            "id" = "iBO3iRGe";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-lRzjIurNOGerJ34qad53vahpscNn9Kf0/7Ta0i/64XdeXafyUWMC71lswwWg3VXhOx9eQa6IHxT6hEaczoALWg==";
+        };
+        _mk4PVSDm = {
+            "id" = "mk4PVSDm";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-7iqqA1hDUswAs1pe+kzbXhlAH/EZ+RS3xbg/LomEKs8f+4Q534yrUWdkHtsmTgWkfD3eIdck8gdSFlNmRoRxOQ==";
+        };
+        _Ho9BdGEw = {
+            "id" = "Ho9BdGEw";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-ctsHMEVSgODsdqtbFUSrhNRhDHq3bRfQH831RqDQhiVP8LF53SO7JWiKyyKdGwHASKY4+h++q62RZBxmHsfTUg==";
+        };
+        _JX1w1TO9 = {
+            "id" = "JX1w1TO9";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-LN88XCk140mIkB8hnbLMnqR6SeOE16dbSRTg4cl5b1U4hXzQ82f7lujC5lkW9KiTqz6Q7qezsgh8hD+OJTIzqA==";
+        };
+        _Smbifuap = {
+            "id" = "Smbifuap";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-kngpoKp6a3jxjk/VKCEqw7oldh0VBWxKUsx0KQN0KsBHJuT+PAQe/EGis+TiO10NtkuujxPCVEQA8DIg1q5ZIQ==";
+        };
+        _vOl0yicu = {
+            "id" = "vOl0yicu";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-o5UxkhBiGt8gQnWch074MJQrQspGcBLx0NfIoy7IPG6obpMVFhutkjDeK1BcY8MoyWH7UVB6KVBWaQURkZuSSA==";
+        };
+        _HPiOFOek = {
+            "id" = "HPiOFOek";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-CMosCpOWP4p+fNZsg7XxEuX62iyPJJpYOLDit9vGHy1wXXTqlJxl7etdqXhpEnch7/7DyZYNRAi8K14DwX1VOQ==";
+        };
+        _NFWtcLkf = {
+            "id" = "NFWtcLkf";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-Xm2E4gPxsDJ142qE0mElFzReEZ9e3AFZw/jfrT1gu8jS7hil07iCdDuGF9S8NZNLS1RVHiTyL7j0mHKLRv+7+A==";
+        };
+        _5tTVhfwi = {
+            "id" = "5tTVhfwi";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-2CaGpk9AFgEEY1qSPwkh9J/vxGPaqp9eR7JihiG+Ql8IqIsuY1UyzLVQ0+7Pa+Be3lQnj9T7vgaAPaNbcQrUWQ==";
+        };
+        _NijzRgOU = {
+            "id" = "NijzRgOU";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-qO+YA9oQ9kM3RKg9mmn3eUMsgtkhGQ2L0byb+K85vFgf+R0QfExmfrq/gqpoV2ISr99osfilpkP214cGSCiUlA==";
+        };
+        _98blmJWi = {
+            "id" = "98blmJWi";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-m52eJmlUfcrx6RocqaOHPJf9Y3n1Ag7Kpyj+XiFzJoh3EmCk08dqCY1VhFq1ZKZlSHEcMWA2JLXatvrWKxYyug==";
+        };
+        _W76v5csx = {
+            "id" = "W76v5csx";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-re9PHqhepV2kYfTIEW8xFID17yCoTAIhKaRXPhGcuj4Xpmb0Io1886m3RTuT0E2BLwf1Ejfaf27DsOdboZWdIg==";
+        };
+        _9SCHt5g3 = {
+            "id" = "9SCHt5g3";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-BKBB83Af+U4BeVlXj5a5fiwiKc814hdD+akCmwH8tMm6SibS1dHzb42nUE/uBPxwsr/5837mGzYuhTYQ/d81zQ==";
+        };
+        _e2eN3XkZ = {
+            "id" = "e2eN3XkZ";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-MDIANI1Hq7yALRZ5j8qCp/lkMwKZ9qN0hCcwfM784CbtwDLcLiZT6/XV7AyG80hWlUiCvHR34Am7hLYrYrNqRw==";
+        };
+        _KTu2KuZM = {
+            "id" = "KTu2KuZM";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-2R97UKyQ2TnXxOOkk4woroGXU3obll6I9LZsbHcxiITHaLUSHHxKlNZNS1pi7tSvqT9qMSzJiIuwyNcadBOXGw==";
+        };
+        _QSNP37Hy = {
+            "id" = "QSNP37Hy";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-pSwgugUyarrw9prpp6o0WY6l2q8gbZazftejl4wWVkGrLgEJd4S9vVrWyuH+OrfHfoEmNeP1iDQr543TAmquzQ==";
+        };
+        _eDpIgLhg = {
+            "id" = "eDpIgLhg";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-Uym5lO7CCCerYiwJVs/5WyfcygfjDqJ4m2JeZp4aM1wOzgYyVGOKz5znNpVdRgsa7dxChJrX94PMO+mW2OU0HA==";
+        };
+        _43uYckzu = {
+            "id" = "43uYckzu";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-wunPMSiMjAa6NVZ7jdyXq6/XaNwUBHCvXg+lGiWDtTjcYffPvx0Zj+jnsAQGIHQwBtGT7IBPza2XctNlVL4f5g==";
+        };
+        _vMOwhaDn = {
+            "id" = "vMOwhaDn";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-Tm/mpxUNZQSM6WbrU0SQRZg+3EqeYVMYfdIOO7JS7MzYrbHoXmTcildRn1IlLtAa+QPtCjgyNvNaepmqhzIVhQ==";
+        };
+        _kqod5Gtq = {
+            "id" = "kqod5Gtq";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-eLCakiVUVPgI8QIDWcZiWKkxk5zajPG0Pb7inj1gT3d1i9l6kPtt0eCF97BS6rU9Y2h6sDcxoqZW9RhFGZGJ8g==";
+        };
+        _yfTJWhpY = {
+            "id" = "yfTJWhpY";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-xx1igkNajScV2uNimAC8W7Vm82zjJfOCflRPbm6StE+6if0xbH1AbBcH5hfCMFIK1o8jyluuqTVwklqBmRe+/Q==";
+        };
+        _sMMNrffs = {
+            "id" = "sMMNrffs";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-0e4qmM0QSkpowwnCmzYfKrjnwmaToTqhj7oCzDdu01VTMXcdbEonRlqwVbzdoSu99gHvgF4rrfSP2blvgRNztA==";
+        };
+        _LZSF26ky = {
+            "id" = "LZSF26ky";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-rWLul9ol+wink7N5rtSIhEb0zvxODQT5vu71djLFTleHPQr8F87VIASRAxJ149/UJA+eP2rIpKqGzaO57TyjlA==";
+        };
+        _NML9wDx9 = {
+            "id" = "NML9wDx9";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-33dbuI0EQtOnzISyR1B4t5StIXx1VA+wxQU06D80NaOvrRj+OSctzLT7U8MtE/UnJMnaAh+cuuGaq3Kis4ZrTQ==";
+        };
+        _aMGf6SzM = {
+            "id" = "aMGf6SzM";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-M1OQP4ByDi42ArVQO0mMBW1wRHhD2ANDSgUe0EeCt9Evtjj92RF0M/hgbMmXn3c71qjxQ4igM6QfQR7hMvghoQ==";
+        };
+        _6n9rwsjm = {
+            "id" = "6n9rwsjm";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-6R2LadxLiXoLfAoRvJv1TstyKKA9ZxG/Lys4Erz+T0yKM0yz8LKIYXMxgEgClkiAET+wz9ut/sDszM41jXm39g==";
+        };
+        _2zrM5s0m = {
+            "id" = "2zrM5s0m";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-e4juc/wN9LJJlzTn1YvLh6kn0UvVzB7lNjkP8gAPep/UHHfAlnIUhr5bISVkVUdPmo7J7rizPU+yBC61CCsyIg==";
+        };
+        _bHK9jD6i = {
+            "id" = "bHK9jD6i";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-CIpE3qpdUoiMCqP+c+Ww5Nawg083UfWXPjyO9soPCh4Zvit20jgsjEBkdEHY9teEfHmrUJLeQ7D3XL3y4QYbqw==";
+        };
+        _GwYzfni6 = {
+            "id" = "GwYzfni6";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-zeBh0AYPZlJGyDJbiqq4+7+890xGbZJngW1VzX5C+S0qPObOCU73ZzHMA37ErqhpUT85W8TT3LjsOaqXo9Y37g==";
+        };
+        _eWUDlhwk = {
+            "id" = "eWUDlhwk";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-etw07M0zqjJkaSeZBlDaL+rJNeepsygKKihy53cNbGRxjOZtcuEuUV6i9RVBP3ZJqdDjDAx0pFWhEoroIgVKWA==";
+        };
+        _v3SsVm8Z = {
+            "id" = "v3SsVm8Z";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-AWPM5eIkyfBTndbyPAXpKzmC1QKcp/KvV+paLK/a1TVQBEp2AMqAMz/RceXBiCTfxW9P3SrX2yOxJ/n5FSRHkg==";
+        };
+        _XxJ8emNE = {
+            "id" = "XxJ8emNE";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-hjUAINhvi6eqbxERm7QresbxHdBDZArG0piOCs4rRPSzq96VyGetVR7YGdgwCkAlozv4REoKpYUNX7L80UxH4w==";
+        };
+        _A5MgcHPl = {
+            "id" = "A5MgcHPl";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-st3yZ6CY6N4H8YCEDHH/0fTaksUW0wMot9d5+vUeFMoJuKH58jV/mvxOqb+A4U/xsn6sbJJsRD8CPSUCgXujOg==";
+        };
+        _Arr1VmzG = {
+            "id" = "Arr1VmzG";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-Za0nXsLFbAa3YymUm3Ilhlg8dW37aDnQWFoTL3kciIqccJpaGSxTSb8qy7/Inm6bzqB+qIa6SY85UHzXy3xX7g==";
+        };
+        _WVR4hTcJ = {
+            "id" = "WVR4hTcJ";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-V+nIA5zTN0r0zr5QVuZhmTLmn+JsZ8e8PODYb4WssDuRoaoB6gAtODEGDSNuGnnKCKrIZ4FhWcZeICK7/YoNDw==";
+        };
+        _XecG4cUd = {
+            "id" = "XecG4cUd";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-7ehxppBGtpc82wRhkrtv3Dsj+PjhxtArKU/yXdaGu7l3+DuXuqQ09eS3z1F0Gfp1rHNx5odncLjO0akkwgK/ig==";
+        };
+        _mKF0hNKn = {
+            "id" = "mKF0hNKn";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-zbJGLLA/8fpsf9DlBb+rMk5bIrgEApP94eFMC7jPefhb0jXvbPiZWEhelnBdsbLQln8ppaKJyfzTH5pr+ogUJA==";
+        };
+        _mbznC592 = {
+            "id" = "mbznC592";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-Q1+N0LMF2TcODXM1Kt/hWUo0nuzOJQCbj0yslzPBk6HeHrklNlHo71LNFi9YiiVHiuI4h9rw5Ul23Xk1ClGaaw==";
+        };
+        _8Ncw4zhX = {
+            "id" = "8Ncw4zhX";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-kCt9APO++Wy33w6TzbwiWigE118D89lYEAxrOIZyaeNGN6TOtJj7ofw0Wo/uYnXm8x2EthfaxAsRvCL4AiiH2Q==";
+        };
+        _Czf3VHIR = {
+            "id" = "Czf3VHIR";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-N89HI2amniVEkTGv3IGQzSrfyvxyiyQQQSsBJZ25apfprXA/aTB/MSOrPW5lvO0Skm98LtBhAugQ4JF3FIItJw==";
+        };
+        _qgeKrmPO = {
+            "id" = "qgeKrmPO";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-DWjX5D27nu9kxe/wIDwmeQXlPoG0cTxJAszON9XZOJNt+A0Q2cep9XZY+90+1Bl4PTNhtjSb3+lfqRqP/VONbA==";
+        };
+        _djJI8qTv = {
+            "id" = "djJI8qTv";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-qdn9hPNqnW1sJ2uqCQguaW/T8rHjzkmFq39h039/ylDoI3QNLrN3lP4HXCBwUcHIETaH3Q4BInIuYw4dwM1pqw==";
+        };
+        _g2HEWp9p = {
+            "id" = "g2HEWp9p";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-FDRTnGEKwgzPz2X8HuA5F6Txt3fb3rL97ALELnYdFiruCX4M+duQ6IsiXvtW8OTYE5GHGDtvnRdR7OXreNHWIA==";
+        };
+        _qZeguLeI = {
+            "id" = "qZeguLeI";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-7vrNRqG3izXLAHRoo7IMZIkUj09Er+IPc09k9FGSAf15ZNmSkqRBlipmuQydGs1sUZqQzIVtb/JGpTgq4+fGiA==";
+        };
+        _LiYZyukg = {
+            "id" = "LiYZyukg";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-o2rrQkHkXVwUKh1KB41yz1ZczCs99lyo5CUI9iWDK4qbKuN/n3ZPGWj8Tg2XipQuv8AguYY6hnX2cUnFCBQszw==";
+        };
+        _naKFfDXC = {
+            "id" = "naKFfDXC";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-OyEad+K9GwtNZqsFw01m4h5+1uegQfk/R/Ns+9bO3mxr73whtI0bQmlAsmgmI4fieH/9kDZfCypxVwXgiSTnNA==";
+        };
+        _TiiR8l4b = {
+            "id" = "TiiR8l4b";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-v95j+a1ij18o6wfDDGT6KSVtxAo6vyRUNk4ihb2LbPDpvquPSK+QIVmaOASBlJUKK1SALJe2M+ZwdIi+yEBtvQ==";
+        };
+        _p6Sw8TiN = {
+            "id" = "p6Sw8TiN";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-0nDoKIJ+cjGOlweVf8YDvSxgVSt1pElHjs8SKpRypN6jukebTuiq5gcrUCJi+lX7bPFjBV2jqNYsGcP/8N6SuA==";
+        };
+        _WnG07lO3 = {
+            "id" = "WnG07lO3";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-6sWBPo8zyL7oTT8r013ZiKrHdmxA4zbJUlhQT7FwwhncyQg4do4UzeXhfSbxTf0qz6Y0QvDluL2gZcnjvLiOxg==";
+        };
+        _jkrLoEsz = {
+            "id" = "jkrLoEsz";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-37vVYV5wgyA6/ORCXr3R9l7c0lh6hDahfvZlTKLUlDRCU5EWGl09ExCqXG1xRSmfIDNq3Nz8SKvB2vbZnYlcXg==";
+        };
+        _jflttLUl = {
+            "id" = "jflttLUl";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-LeBultwHvMALT3Wp80+MiNh5c/V+dNDQk4goIZcjbjn3NxrNMRMymAvXDy1KTK2mEZlZWPDmz2398aQxtWfYAQ==";
+        };
+        _DtvKXM6z = {
+            "id" = "DtvKXM6z";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-giwVumXrgua5hy4F8aU13is+6iPv04IaPw7qjn55DViWBSMB5zbsAVrSNHrVaI0LNdTrJbKTvUENX2IGHPK3Ug==";
+        };
+        _fYh6NUPm = {
+            "id" = "fYh6NUPm";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-XVTLBcqjQbgMkAOnKO2pPpxR9gDhqwca0ygty3QiGslMme+N2RSlbeRdY3EftAunB/W1QHGA+xsWOD02hJQfcw==";
+        };
+        _Tuzww4jB = {
+            "id" = "Tuzww4jB";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-DoILt80SXDrrM1538mrxFBr8VZOOlyK0haAKy5UAi1YJ9LGu/elA4e7GdksK8m6WOE3/xtSIY7NxSM81AvyMJA==";
+        };
+        _tF4i82fv = {
+            "id" = "tF4i82fv";
+            "file" = "All-in-One-VeinMiner-TreeFelle-1.2.0.jar";
+            "hash" = "sha512-/0T1dBpm2gFGHgsgHQi7uVLUiHYcEgewwKKddvpOLt3HknzxeDaKyCnwl5dX0jcKx+VMSnTDpJsHbSOWJGgGYA==";
+        };
     in {
         "FRmZT7lN" = _FRmZT7lN;
         "P17qcn18" = _P17qcn18;
@@ -2456,79 +2831,157 @@ let
         "Sn2wcy86" = _Sn2wcy86;
         "bPFHIcDk" = _bPFHIcDk;
         "tK5XywcK" = _tK5XywcK;
-        "fabric-1.21" = _2XhitMaC;
-        "fabric-1.21.1" = _jQ0sjL4z;
-        "fabric-1.21.2" = _4jfuBlbx;
-        "fabric-1.21.3" = _8yL03DuS;
-        "fabric-1.21.4" = _DiZjIHnh;
-        "fabric-1.21.5" = _LG2Tfsjm;
-        "fabric-1.21.6" = _4KTLAkd7;
-        "fabric-1.21.7" = _y39F1r62;
-        "fabric-1.21.8" = _LuSiezH3;
-        "fabric-1.21.9" = _nPg7CF2A;
-        "fabric-1.21.10" = _7lf957bv;
-        "fabric-1.21.11" = _eqyPoYDA;
-        "fabric-26.1" = _smq2H4Nk;
-        "fabric-26.1.1" = _uBdAAMkP;
-        "fabric-26.1.2" = _B8CtDLcD;
-        "fabric-26.2" = _l3buAynF;
-        "fabric-1.20" = _a9ev2i13;
-        "fabric-1.20.1" = _6gv936SR;
-        "fabric-1.20.2" = _SdY3xNLD;
-        "fabric-1.20.3" = _J3YOYTzi;
-        "fabric-1.20.4" = _6yfu2oCU;
-        "fabric-1.20.5" = _NaUTdbbF;
-        "fabric-1.20.6" = _l3gaQ0oB;
+        "8Fe1i5zn" = _8Fe1i5zn;
+        "YPM2UdsW" = _YPM2UdsW;
+        "3iKtCWAN" = _3iKtCWAN;
+        "rqmgGNpL" = _rqmgGNpL;
+        "yotCCfA7" = _yotCCfA7;
+        "JpvTLVF0" = _JpvTLVF0;
+        "ViAdJiXB" = _ViAdJiXB;
+        "wTVBopCo" = _wTVBopCo;
+        "YrCU59tX" = _YrCU59tX;
+        "fYtRsc4E" = _fYtRsc4E;
+        "M7SRPb8q" = _M7SRPb8q;
+        "WZHzxKuP" = _WZHzxKuP;
+        "9EkPZF1j" = _9EkPZF1j;
+        "3aG3uh5j" = _3aG3uh5j;
+        "DZCj23Nh" = _DZCj23Nh;
+        "VsDfUEx2" = _VsDfUEx2;
+        "Ux2mxgpx" = _Ux2mxgpx;
+        "POaRWO9T" = _POaRWO9T;
+        "qsOLM0zl" = _qsOLM0zl;
+        "EvT4nSZi" = _EvT4nSZi;
+        "iBO3iRGe" = _iBO3iRGe;
+        "mk4PVSDm" = _mk4PVSDm;
+        "Ho9BdGEw" = _Ho9BdGEw;
+        "JX1w1TO9" = _JX1w1TO9;
+        "Smbifuap" = _Smbifuap;
+        "vOl0yicu" = _vOl0yicu;
+        "HPiOFOek" = _HPiOFOek;
+        "NFWtcLkf" = _NFWtcLkf;
+        "5tTVhfwi" = _5tTVhfwi;
+        "NijzRgOU" = _NijzRgOU;
+        "98blmJWi" = _98blmJWi;
+        "W76v5csx" = _W76v5csx;
+        "9SCHt5g3" = _9SCHt5g3;
+        "e2eN3XkZ" = _e2eN3XkZ;
+        "KTu2KuZM" = _KTu2KuZM;
+        "QSNP37Hy" = _QSNP37Hy;
+        "eDpIgLhg" = _eDpIgLhg;
+        "43uYckzu" = _43uYckzu;
+        "vMOwhaDn" = _vMOwhaDn;
+        "kqod5Gtq" = _kqod5Gtq;
+        "yfTJWhpY" = _yfTJWhpY;
+        "sMMNrffs" = _sMMNrffs;
+        "LZSF26ky" = _LZSF26ky;
+        "NML9wDx9" = _NML9wDx9;
+        "aMGf6SzM" = _aMGf6SzM;
+        "6n9rwsjm" = _6n9rwsjm;
+        "2zrM5s0m" = _2zrM5s0m;
+        "bHK9jD6i" = _bHK9jD6i;
+        "GwYzfni6" = _GwYzfni6;
+        "eWUDlhwk" = _eWUDlhwk;
+        "v3SsVm8Z" = _v3SsVm8Z;
+        "XxJ8emNE" = _XxJ8emNE;
+        "A5MgcHPl" = _A5MgcHPl;
+        "Arr1VmzG" = _Arr1VmzG;
+        "WVR4hTcJ" = _WVR4hTcJ;
+        "XecG4cUd" = _XecG4cUd;
+        "mKF0hNKn" = _mKF0hNKn;
+        "mbznC592" = _mbznC592;
+        "8Ncw4zhX" = _8Ncw4zhX;
+        "Czf3VHIR" = _Czf3VHIR;
+        "qgeKrmPO" = _qgeKrmPO;
+        "djJI8qTv" = _djJI8qTv;
+        "g2HEWp9p" = _g2HEWp9p;
+        "qZeguLeI" = _qZeguLeI;
+        "LiYZyukg" = _LiYZyukg;
+        "naKFfDXC" = _naKFfDXC;
+        "TiiR8l4b" = _TiiR8l4b;
+        "p6Sw8TiN" = _p6Sw8TiN;
+        "WnG07lO3" = _WnG07lO3;
+        "jkrLoEsz" = _jkrLoEsz;
+        "jflttLUl" = _jflttLUl;
+        "DtvKXM6z" = _DtvKXM6z;
+        "fYh6NUPm" = _fYh6NUPm;
+        "Tuzww4jB" = _Tuzww4jB;
+        "tF4i82fv" = _tF4i82fv;
+        "fabric-1.21" = _LZSF26ky;
+        "fabric-1.21.1" = _NML9wDx9;
+        "fabric-1.21.2" = _aMGf6SzM;
+        "fabric-1.21.3" = _6n9rwsjm;
+        "fabric-1.21.4" = _2zrM5s0m;
+        "fabric-1.21.5" = _bHK9jD6i;
+        "fabric-1.21.6" = _GwYzfni6;
+        "fabric-1.21.7" = _eWUDlhwk;
+        "fabric-1.21.8" = _v3SsVm8Z;
+        "fabric-1.21.9" = _XxJ8emNE;
+        "fabric-1.21.10" = _A5MgcHPl;
+        "fabric-1.21.11" = _Arr1VmzG;
+        "fabric-26.1" = _p6Sw8TiN;
+        "fabric-26.1.1" = _WnG07lO3;
+        "fabric-26.1.2" = _jkrLoEsz;
+        "fabric-26.2" = _jflttLUl;
+        "fabric-1.20" = _9EkPZF1j;
+        "fabric-1.20.1" = _3aG3uh5j;
+        "fabric-1.20.2" = _DZCj23Nh;
+        "fabric-1.20.3" = _VsDfUEx2;
+        "fabric-1.20.4" = _Ux2mxgpx;
+        "fabric-1.20.5" = _POaRWO9T;
+        "fabric-1.20.6" = _qsOLM0zl;
         "fabric-26.3-rc-2" = _YPmh5I78;
-        "fabric-26.3" = _dusdi6U3;
-        "fabric-26.4" = _Sn2wcy86;
-        "neoforge-1.21.9" = _UbrU5PB6;
-        "neoforge-1.21.10" = _OHhDQWJ3;
-        "neoforge-1.21.11" = _HWRnkDyJ;
-        "neoforge-26.1" = _lhHisC58;
-        "neoforge-26.1.1" = _6cWQj8A2;
-        "neoforge-26.1.2" = _tVfqfY6t;
-        "neoforge-1.21" = _ducXEKG7;
-        "neoforge-1.21.1" = _AvOhP0C2;
-        "neoforge-1.21.2" = _6f9DLeCP;
-        "neoforge-1.21.3" = _MJ6tugJQ;
-        "neoforge-1.21.4" = _xzzF9Qfe;
-        "neoforge-1.21.5" = _M7iHjnXg;
-        "neoforge-1.21.6" = _15lkngb2;
-        "neoforge-1.21.7" = _6tFj4sDP;
-        "neoforge-1.21.8" = _1nmqBwxk;
-        "neoforge-26.2" = _BuxS3wS3;
-        "neoforge-1.20.4" = _PWgBF4yL;
-        "neoforge-1.20.5" = _UIULkZgl;
-        "neoforge-1.20.6" = _vreWJGCO;
-        "neoforge-26.3" = _T8ICFDuS;
-        "neoforge-1.20.1" = _suMMxbSb;
-        "neoforge-1.20.2" = _zYyGJND9;
-        "neoforge-1.20.3" = _ZXItiB3H;
-        "neoforge-26.4" = _bPFHIcDk;
-        "forge-1.21.9" = _vLHDtYuf;
-        "forge-1.21.10" = _ufO2ek41;
-        "forge-1.21.11" = _JolHTyfJ;
-        "forge-26.1" = _dk4UfFe6;
-        "forge-26.1.1" = _uZt3hepq;
-        "forge-26.1.2" = _o57YVuIX;
-        "forge-1.21" = _DHAxnPxC;
-        "forge-1.21.1" = _3jdV8sjx;
-        "forge-1.21.3" = _c7wjoRfB;
-        "forge-1.21.4" = _juSWvAYZ;
-        "forge-1.21.5" = _X516m7xH;
-        "forge-1.21.6" = _S1FRHTxd;
-        "forge-1.21.7" = _cACHPCYB;
-        "forge-1.21.8" = _jVAmwJxu;
-        "forge-26.2" = _XjbLuQrp;
-        "forge-1.20" = _uWBeIgXb;
-        "forge-1.20.1" = _3DwBkJhe;
-        "forge-1.20.2" = _vpKYtcCJ;
-        "forge-1.20.3" = _Kt79AF9D;
-        "forge-1.20.4" = _AEU0lBDW;
-        "forge-1.20.6" = _2CvytDfi;
-        "forge-26.3" = _4jHKCj6a;
-        "forge-26.4" = _tK5XywcK;
+        "fabric-26.3" = _DtvKXM6z;
+        "fabric-26.4" = _fYh6NUPm;
+        "fabric-26.4.1" = _Tuzww4jB;
+        "neoforge-1.21.9" = _5tTVhfwi;
+        "neoforge-1.21.10" = _NijzRgOU;
+        "neoforge-1.21.11" = _98blmJWi;
+        "neoforge-26.1" = _WVR4hTcJ;
+        "neoforge-26.1.1" = _XecG4cUd;
+        "neoforge-26.1.2" = _mKF0hNKn;
+        "neoforge-1.21" = _EvT4nSZi;
+        "neoforge-1.21.1" = _iBO3iRGe;
+        "neoforge-1.21.2" = _mk4PVSDm;
+        "neoforge-1.21.3" = _Ho9BdGEw;
+        "neoforge-1.21.4" = _JX1w1TO9;
+        "neoforge-1.21.5" = _Smbifuap;
+        "neoforge-1.21.6" = _vOl0yicu;
+        "neoforge-1.21.7" = _HPiOFOek;
+        "neoforge-1.21.8" = _NFWtcLkf;
+        "neoforge-26.2" = _mbznC592;
+        "neoforge-1.20.4" = _rqmgGNpL;
+        "neoforge-1.20.5" = _yotCCfA7;
+        "neoforge-1.20.6" = _JpvTLVF0;
+        "neoforge-26.3" = _8Ncw4zhX;
+        "neoforge-1.20.1" = _8Fe1i5zn;
+        "neoforge-1.20.2" = _YPM2UdsW;
+        "neoforge-1.20.3" = _3iKtCWAN;
+        "neoforge-26.4" = _Czf3VHIR;
+        "neoforge-26.4.1" = _tF4i82fv;
+        "forge-1.21.9" = _kqod5Gtq;
+        "forge-1.21.10" = _yfTJWhpY;
+        "forge-1.21.11" = _sMMNrffs;
+        "forge-26.1" = _qgeKrmPO;
+        "forge-26.1.1" = _djJI8qTv;
+        "forge-26.1.2" = _g2HEWp9p;
+        "forge-1.21" = _W76v5csx;
+        "forge-1.21.1" = _9SCHt5g3;
+        "forge-1.21.3" = _e2eN3XkZ;
+        "forge-1.21.4" = _KTu2KuZM;
+        "forge-1.21.5" = _QSNP37Hy;
+        "forge-1.21.6" = _eDpIgLhg;
+        "forge-1.21.7" = _43uYckzu;
+        "forge-1.21.8" = _vMOwhaDn;
+        "forge-26.2" = _qZeguLeI;
+        "forge-1.20" = _ViAdJiXB;
+        "forge-1.20.1" = _wTVBopCo;
+        "forge-1.20.2" = _YrCU59tX;
+        "forge-1.20.3" = _fYtRsc4E;
+        "forge-1.20.4" = _M7SRPb8q;
+        "forge-1.20.6" = _WZHzxKuP;
+        "forge-26.3" = _LiYZyukg;
+        "forge-26.4" = _naKFfDXC;
+        "forge-26.4.1" = _TiiR8l4b;
         "quilt-1.21.9" = _lWWDnhoC;
         "quilt-1.21.10" = _lWWDnhoC;
         "quilt-1.21.11" = _lWWDnhoC;
@@ -2712,7 +3165,8 @@ let
         "pkg-1.1.8" = _J2YSWPGB;
         "pkg-1.1.8.1" = _uGMbXWPd;
         "pkg-1.1.9" = _tK5XywcK;
-        "default" = _tK5XywcK;
+        "pkg-1.2.0" = _tF4i82fv;
+        "default" = _tF4i82fv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "all-in-one-veinminer";

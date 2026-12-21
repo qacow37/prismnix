@@ -191,6 +191,21 @@ let
             "file" = "MoreButtons-fabric-26.4-2.10.1.jar";
             "hash" = "sha512-1pN2qYGS7HxprONn1eanLE196+ry7BVNpHbiNsyosgov6r0SWHTk7rowDZbv9Osy2thfGg7wITXkRKli9U4HOA==";
         };
+        _JtgxH85p = {
+            "id" = "JtgxH85p";
+            "file" = "MoreButtons-forge-26.4.1-2.10.2.jar";
+            "hash" = "sha512-919/XFX8+UViHoZEvFT9O2Mq+7uvmsre6GJfL1JYW09RX1GLKRQQ/jEbUxRo3iQFmncxYViEGyKx7hirX1jQ3Q==";
+        };
+        _iXyWmtTH = {
+            "id" = "iXyWmtTH";
+            "file" = "MoreButtons-neoforge-26.4.1-2.10.2.jar";
+            "hash" = "sha512-v4lNUcQ7fDIuPbKG7KQIeEusvvh5hENGHz+LQ2iwS2W9eHOtW+eNPGqGKmmJErkO/jykKGnSmi6kewyVJgzbXw==";
+        };
+        _4iWDSRMQ = {
+            "id" = "4iWDSRMQ";
+            "file" = "MoreButtons-fabric-26.4.1-2.10.2.jar";
+            "hash" = "sha512-cMHq/Ex2K5xNHlrGwGMEdwfm+nXJj40JfaFOmydYiLNHFUGwC8i0K+NqBhyb3c+pe6JGmHhdu6962UNyzX+jCg==";
+        };
     in {
         "WefJqnau" = _WefJqnau;
         "OaI6k3zO" = _OaI6k3zO;
@@ -230,6 +245,9 @@ let
         "TpXRyg4N" = _TpXRyg4N;
         "jI22e9x9" = _jI22e9x9;
         "5CMIwvjS" = _5CMIwvjS;
+        "JtgxH85p" = _JtgxH85p;
+        "iXyWmtTH" = _iXyWmtTH;
+        "4iWDSRMQ" = _4iWDSRMQ;
         "fabric-1.20.1" = _WefJqnau;
         "fabric-1.20.2" = _A8WdjmXj;
         "fabric-1.20.4" = _plDrmbLb;
@@ -242,6 +260,7 @@ let
         "fabric-26.1.2" = _4CO95pTs;
         "fabric-26.3" = _QdFBDXev;
         "fabric-26.4" = _5CMIwvjS;
+        "fabric-26.4.1" = _4iWDSRMQ;
         "forge-1.20.1" = _OaI6k3zO;
         "forge-1.20.2" = _HaSw6D4v;
         "forge-1.20.4" = _MDcGGYSh;
@@ -254,6 +273,7 @@ let
         "forge-26.1.2" = _wYVXr1Ml;
         "forge-26.3" = _XMLgKm66;
         "forge-26.4" = _TpXRyg4N;
+        "forge-26.4.1" = _JtgxH85p;
         "neoforge-1.20.4" = _W231Dl1Z;
         "neoforge-1.21" = _QS8oNM1X;
         "neoforge-1.21.1" = _XNBOcDpf;
@@ -263,6 +283,7 @@ let
         "neoforge-26.1.2" = _owx5bMH0;
         "neoforge-26.3" = _7foA89qP;
         "neoforge-26.4" = _jI22e9x9;
+        "neoforge-26.4.1" = _iXyWmtTH;
         "pkg-1.0.3" = _WefJqnau;
         "pkg-2.7.1" = _OaI6k3zO;
         "pkg-2.7.2" = _FZ4DKgtD;
@@ -288,7 +309,8 @@ let
         "pkg-2.9.0" = _owx5bMH0;
         "pkg-2.10.0" = _QdFBDXev;
         "pkg-2.10.1" = _5CMIwvjS;
-        "default" = _5CMIwvjS;
+        "pkg-2.10.2" = _4iWDSRMQ;
+        "default" = _4iWDSRMQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-buttons";

@@ -116,6 +116,11 @@ let
             "file" = "McOverTor-1.9.2.jar";
             "hash" = "sha512-bZHGq8U1/SLKUGsw7zR8yvHKAbSanb6bna3ngAf/zWw0r7vuHaanPhepsKhYWsj1tCKHe7D7qhaGz/QYVlImEw==";
         };
+        _W7206SF5 = {
+            "id" = "W7206SF5";
+            "file" = "McOverTor-1.10.jar";
+            "hash" = "sha512-LL+k+mFHpF/zqbgwZ/DY9X8hWnravsQyELGYzYlka1VOSoQejSrqCwUQEnQiecDcbaXtVeTlJY8vGoPDZ9Semg==";
+        };
     in {
         "4hID2h0j" = _4hID2h0j;
         "TC7Uo7nY" = _TC7Uo7nY;
@@ -140,6 +145,7 @@ let
         "gjpA1Svz" = _gjpA1Svz;
         "l1urUO2c" = _l1urUO2c;
         "yFgeHmVA" = _yFgeHmVA;
+        "W7206SF5" = _W7206SF5;
         "fabric-1.20.2" = _jJiNdtb7;
         "fabric-1.20.3" = _jJiNdtb7;
         "fabric-1.20.4" = _jJiNdtb7;
@@ -162,6 +168,8 @@ let
         "fabric-26.1.2" = _gjpA1Svz;
         "fabric-26.2" = _KQG36MhL;
         "fabric-26.3" = _yFgeHmVA;
+        "fabric-26.4.1" = _W7206SF5;
+        "fabric-26.4" = _W7206SF5;
         "pkg-1.0" = _4hID2h0j;
         "pkg-1.3.0" = _TC7Uo7nY;
         "pkg-1.3.5-LINUX" = _hKmBvADl;
@@ -180,7 +188,8 @@ let
         "pkg-1.9" = _Zhxv3vxU;
         "pkg-1.9.1" = _l1urUO2c;
         "pkg-1.9.2" = _yFgeHmVA;
-        "default" = _yFgeHmVA;
+        "pkg-1.10" = _W7206SF5;
+        "default" = _W7206SF5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mcovertor";

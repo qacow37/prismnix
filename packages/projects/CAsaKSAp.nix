@@ -211,6 +211,16 @@ let
             "file" = "dragon-egg-recipe-1.0.jar";
             "hash" = "sha512-EiF0NpTBrFoVcyiWVMJMZy07yc2hIEIZObPMTYnMm1Y05ICdAakuxSecbh96L7WdDtPAZnvOz81SB5iAv9pivw==";
         };
+        _3UX8I128 = {
+            "id" = "3UX8I128";
+            "file" = "dragon_egg-26.4.zip";
+            "hash" = "sha512-VUL6I2oUMnkftQT+1ct+W6Y4uuZshPScHG663SUULGr7LjG6eP9RV70ClRZPk88xIBsT/aODeKGPlEM+1LOcqA==";
+        };
+        _NgSdbx8J = {
+            "id" = "NgSdbx8J";
+            "file" = "dragon-egg-recipe-1.0.jar";
+            "hash" = "sha512-gReWsnyvjg++kKt3OzzN9dKKPIFBxto6Nsf3EFVcRLlJfbsCXhM4eSmXj8N0l+vwR4+RqUy4PlGS5Ah/WeeutQ==";
+        };
     in {
         "eLoeq5QI" = _eLoeq5QI;
         "XLJfnSbA" = _XLJfnSbA;
@@ -254,6 +264,8 @@ let
         "EjachivM" = _EjachivM;
         "qVjUu41X" = _qVjUu41X;
         "WfnLxC9i" = _WfnLxC9i;
+        "3UX8I128" = _3UX8I128;
+        "NgSdbx8J" = _NgSdbx8J;
         "datapack-1.16" = _eLoeq5QI;
         "datapack-1.16.1" = _eLoeq5QI;
         "datapack-1.16.2" = _eLoeq5QI;
@@ -312,7 +324,9 @@ let
         "datapack-26.2" = _qVjUu41X;
         "datapack-26.3-snapshot-1" = _NEI9PTh8;
         "datapack-1.20.6" = _qVjUu41X;
-        "datapack-26.3" = _qVjUu41X;
+        "datapack-26.3" = _3UX8I128;
+        "datapack-26.4.1" = _3UX8I128;
+        "datapack-26.4" = _3UX8I128;
         "fabric-1.16" = _XLJfnSbA;
         "fabric-1.16.1" = _XLJfnSbA;
         "fabric-1.16.2" = _XLJfnSbA;
@@ -371,7 +385,9 @@ let
         "fabric-26.2" = _WfnLxC9i;
         "fabric-26.3-snapshot-1" = _EjachivM;
         "fabric-1.20.6" = _WfnLxC9i;
-        "fabric-26.3" = _WfnLxC9i;
+        "fabric-26.3" = _NgSdbx8J;
+        "fabric-26.4.1" = _NgSdbx8J;
+        "fabric-26.4" = _NgSdbx8J;
         "forge-1.16" = _XLJfnSbA;
         "forge-1.16.1" = _XLJfnSbA;
         "forge-1.16.2" = _XLJfnSbA;
@@ -430,7 +446,9 @@ let
         "forge-26.2" = _WfnLxC9i;
         "forge-26.3-snapshot-1" = _EjachivM;
         "forge-1.20.6" = _WfnLxC9i;
-        "forge-26.3" = _WfnLxC9i;
+        "forge-26.3" = _NgSdbx8J;
+        "forge-26.4.1" = _NgSdbx8J;
+        "forge-26.4" = _NgSdbx8J;
         "neoforge-1.16" = _XLJfnSbA;
         "neoforge-1.16.1" = _XLJfnSbA;
         "neoforge-1.16.2" = _XLJfnSbA;
@@ -489,7 +507,9 @@ let
         "neoforge-26.2" = _WfnLxC9i;
         "neoforge-26.3-snapshot-1" = _EjachivM;
         "neoforge-1.20.6" = _WfnLxC9i;
-        "neoforge-26.3" = _WfnLxC9i;
+        "neoforge-26.3" = _NgSdbx8J;
+        "neoforge-26.4.1" = _NgSdbx8J;
+        "neoforge-26.4" = _NgSdbx8J;
         "quilt-1.16" = _XLJfnSbA;
         "quilt-1.16.1" = _XLJfnSbA;
         "quilt-1.16.2" = _XLJfnSbA;
@@ -548,12 +568,14 @@ let
         "quilt-26.2" = _WfnLxC9i;
         "quilt-26.3-snapshot-1" = _EjachivM;
         "quilt-1.20.6" = _WfnLxC9i;
-        "quilt-26.3" = _WfnLxC9i;
-        "pkg-1.0" = _qVjUu41X;
-        "pkg-1.0+mod" = _WfnLxC9i;
+        "quilt-26.3" = _NgSdbx8J;
+        "quilt-26.4.1" = _NgSdbx8J;
+        "quilt-26.4" = _NgSdbx8J;
+        "pkg-1.0" = _3UX8I128;
+        "pkg-1.0+mod" = _NgSdbx8J;
         "pkg-1.1" = _MF5j8JRH;
         "pkg-1.1+mod" = _HmBGG9US;
-        "default" = _WfnLxC9i;
+        "default" = _NgSdbx8J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dragon-egg-recipe";

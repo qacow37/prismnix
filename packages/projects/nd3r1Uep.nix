@@ -211,6 +211,21 @@ let
             "file" = "TimberReplant-5.5.0.jar";
             "hash" = "sha512-7PeeRfVDjrpHxgETzr0Lr51PsjSKXj7f663AcBIl1NJ1E8rtibmx+5tH2CZkm4sVHCFQv3SIKRdwsE36Yzhdaw==";
         };
+        _aeWorjnv = {
+            "id" = "aeWorjnv";
+            "file" = "TimberReplant-5.6.0.jar";
+            "hash" = "sha512-DyFxQFvLNxR6xAlYlQvB6YmuKG0xwwkt5OCEA67L3yBaSn1fDTy/u/Gz17JGEJlqgkOelx2amTAjEOMWYkGxIw==";
+        };
+        _Ir8Qfi6D = {
+            "id" = "Ir8Qfi6D";
+            "file" = "TimberReplant-5.7.0.jar";
+            "hash" = "sha512-KR+g0IrcL4WYrdPGrTw7tjuFOOkdOcX6S3Ym/1qIP3PUFBwN8e793Ovase3trJRAdz6g2K+KXWw76UBZj6eayQ==";
+        };
+        _ZwhpCqm9 = {
+            "id" = "ZwhpCqm9";
+            "file" = "TimberReplant-5.8.0.jar";
+            "hash" = "sha512-jSWSxL13sFQfxldQ2I9WISegR/MBhlUYlInMKzFdAip0ZTXlVGyI2sNkq5ti0NVG+sRpqHrXG9sGgg45dhc+TQ==";
+        };
     in {
         "mKL4HPe3" = _mKL4HPe3;
         "8vHOCu9W" = _8vHOCu9W;
@@ -254,6 +269,9 @@ let
         "7NtLRLnD" = _7NtLRLnD;
         "BdGQOdXZ" = _BdGQOdXZ;
         "kYmdlWxv" = _kYmdlWxv;
+        "aeWorjnv" = _aeWorjnv;
+        "Ir8Qfi6D" = _Ir8Qfi6D;
+        "ZwhpCqm9" = _ZwhpCqm9;
         "forge-1.21" = _mKL4HPe3;
         "forge-1.20.1" = _87vcwepU;
         "forge-1.20.2" = _8vHOCu9W;
@@ -272,6 +290,8 @@ let
         "forge-1.16.5" = _LPEzKIfk;
         "forge-1.12.2" = _xnG307Fk;
         "forge-26.3" = _UkpGQ7yh;
+        "forge-26.4.1" = _aeWorjnv;
+        "forge-26.4" = _aeWorjnv;
         "fabric-1.21" = _khZPNRxt;
         "fabric-1.21.1" = _93RSoe3a;
         "fabric-1.21.2" = _93RSoe3a;
@@ -411,6 +431,8 @@ let
         "neoforge-26.1.2" = _MKI8r0sp;
         "neoforge-26.2" = _ZCOL2JMO;
         "neoforge-26.3" = _7NtLRLnD;
+        "neoforge-26.4" = _Ir8Qfi6D;
+        "neoforge-26.4.1" = _ZwhpCqm9;
         "pkg-1.7.0" = _mKL4HPe3;
         "pkg-1.8.0" = _8vHOCu9W;
         "pkg-1.9.0" = _khZPNRxt;
@@ -453,7 +475,10 @@ let
         "pkg-5.3.0" = _7NtLRLnD;
         "pkg-5.4.0" = _BdGQOdXZ;
         "pkg-5.5.0" = _kYmdlWxv;
-        "default" = _kYmdlWxv;
+        "pkg-5.6.0" = _aeWorjnv;
+        "pkg-5.7.0" = _Ir8Qfi6D;
+        "pkg-5.8.0" = _ZwhpCqm9;
+        "default" = _ZwhpCqm9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "timberreplant";

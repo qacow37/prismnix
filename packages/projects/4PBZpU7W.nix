@@ -171,6 +171,21 @@ let
             "file" = "CraftableTotemOfUndying-fabric-26.4-3.4.2.jar";
             "hash" = "sha512-EXp+Fzh1PTs4zdsWDHPtjKkd+b8hMq8q4b6XOwZ3NRPKfipLeF6FRlK5p1kcSZu6YPVzNwrEsFEzZ4Hc9K0hWA==";
         };
+        _REcgfGSu = {
+            "id" = "REcgfGSu";
+            "file" = "CraftableTotemOfUndying-neoforge-26.4.1-3.4.3.jar";
+            "hash" = "sha512-rRUCeLTxNMRheiTI+BvYV3x7Oy8UOerzR69nu2TAICA7ZQRlDZy84P+3o5yUJWArd296O2ZoAdp6zBMkbc82Wg==";
+        };
+        _DMA1R96u = {
+            "id" = "DMA1R96u";
+            "file" = "CraftableTotemOfUndying-forge-26.4.1-3.4.3.jar";
+            "hash" = "sha512-8FLVYNseDbQbydCu1IbPjtUAFQpJu5sU/vqO156WMG3K2suQ6SmzyAqvDckGLRDVh2y8k6e1eZvuoelGnq/VQA==";
+        };
+        _vmyKIicG = {
+            "id" = "vmyKIicG";
+            "file" = "CraftableTotemOfUndying-fabric-26.4.1-3.4.3.jar";
+            "hash" = "sha512-0MAyb988lnOoFdRkBnldhLWOnZOth7ji0HYBNRXAy0BXkoGtS7+KY/MqQ9rUQ8LUEAB78FmI9P1FbGvswpKx/A==";
+        };
     in {
         "vSTjbhNv" = _vSTjbhNv;
         "no5YUqo3" = _no5YUqo3;
@@ -206,6 +221,9 @@ let
         "hudtFqC2" = _hudtFqC2;
         "qOPobEps" = _qOPobEps;
         "VPRs0nuq" = _VPRs0nuq;
+        "REcgfGSu" = _REcgfGSu;
+        "DMA1R96u" = _DMA1R96u;
+        "vmyKIicG" = _vmyKIicG;
         "forge-1.20.1" = _vSTjbhNv;
         "forge-1.20.2" = _i5s0dM8C;
         "forge-1.20.4" = _shThiQju;
@@ -218,6 +236,7 @@ let
         "forge-26.1.2" = _4i0V73Ly;
         "forge-26.3" = _Ad0z7sER;
         "forge-26.4" = _qOPobEps;
+        "forge-26.4.1" = _DMA1R96u;
         "fabric-1.20.1" = _no5YUqo3;
         "fabric-1.20.2" = _zswkh56d;
         "fabric-1.20.4" = _DxRjXDaK;
@@ -230,6 +249,7 @@ let
         "fabric-26.1.2" = _X5djMyUM;
         "fabric-26.3" = _52P9bOeQ;
         "fabric-26.4" = _VPRs0nuq;
+        "fabric-26.4.1" = _vmyKIicG;
         "neoforge-1.20.4" = _H6OwV1nD;
         "neoforge-1.21" = _TqyUOB44;
         "neoforge-1.21.1" = _wqNGGheh;
@@ -239,10 +259,11 @@ let
         "neoforge-26.1.2" = _E2NCLvvf;
         "neoforge-26.3" = _hSpuPWd7;
         "neoforge-26.4" = _hudtFqC2;
+        "neoforge-26.4.1" = _REcgfGSu;
         "pkg-3.2.1" = _vSTjbhNv;
         "pkg-1.6.4" = _no5YUqo3;
         "pkg-3.2.2" = _Kv0iZiLh;
-        "pkg-3.4.3" = _i5s0dM8C;
+        "pkg-3.4.3" = _vmyKIicG;
         "pkg-1.6.5" = _zswkh56d;
         "pkg-3.2.3" = _shThiQju;
         "pkg-1.6.6" = _DxRjXDaK;
@@ -263,7 +284,7 @@ let
         "pkg-3.4.0" = _X5djMyUM;
         "pkg-3.4.1" = _52P9bOeQ;
         "pkg-3.4.2" = _VPRs0nuq;
-        "default" = _VPRs0nuq;
+        "default" = _vmyKIicG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craft-the-totem-of-undying";

@@ -6176,6 +6176,16 @@ let
             "file" = "moonlight-26.1.2-4.4.7-fabric.jar";
             "hash" = "sha512-WmW8jPwDbR7qU8dOJrbvTG4TvhFMsSzg+zosGj+cR3HB5LoJwG+EbA7IVKYL7n4WysbC0PlYHOWVA/MDznCzLg==";
         };
+        _sMXZLkvQ = {
+            "id" = "sMXZLkvQ";
+            "file" = "moonlight-1.20-2.16.40-fabric.jar";
+            "hash" = "sha512-Px/vqrTIRpYL6cO8fpKKkUieaSILYtQlnklGrVzP3i49n0uRRg7s5wG4Dx7UYKVc/flSzMSPCFXInosbSSHkrg==";
+        };
+        _1564o9VP = {
+            "id" = "1564o9VP";
+            "file" = "moonlight-1.20-2.16.40-forge.jar";
+            "hash" = "sha512-Rn7zG9Q82MSXxapsICm0qMZf7o7WpHbBwTT7d8QWMjsA7KoWtzoXi7aArSfLZjfShL0MtTfKXumxNis2mBNj9w==";
+        };
     in {
         "2vA7za0R" = _2vA7za0R;
         "HnzRVHve" = _HnzRVHve;
@@ -7412,12 +7422,14 @@ let
         "RPo9xKin" = _RPo9xKin;
         "4g3zwMbd" = _4g3zwMbd;
         "BdcxYFB7" = _BdcxYFB7;
+        "sMXZLkvQ" = _sMXZLkvQ;
+        "1564o9VP" = _1564o9VP;
         "forge-1.16.5" = _2vA7za0R;
         "forge-1.19.2" = _4R7I44b3;
         "forge-1.19.1" = _TdrX8qHu;
         "forge-1.19.4" = _G82otMKn;
         "forge-1.20" = _AWhKa778;
-        "forge-1.20.1" = _rF6052yd;
+        "forge-1.20.1" = _1564o9VP;
         "forge-1.20.4" = _s2SeQuIY;
         "forge-1.18" = _HlpH0kx5;
         "forge-1.18.1" = _HlpH0kx5;
@@ -7428,13 +7440,13 @@ let
         "fabric-1.19.3" = _wMvYwhzf;
         "fabric-1.19.4" = _gmoV0tyd;
         "fabric-1.20" = _uiUPREjo;
-        "fabric-1.20.1" = _AHGZEddk;
+        "fabric-1.20.1" = _sMXZLkvQ;
         "fabric-1.20.4" = _aeiy0BML;
         "fabric-1.21" = _Oseln6Nb;
         "fabric-1.21.1" = _4g3zwMbd;
         "fabric-26.1.2" = _BdcxYFB7;
         "neoforge-1.20.4" = _UnP0v4AC;
-        "neoforge-1.20.1" = _rF6052yd;
+        "neoforge-1.20.1" = _1564o9VP;
         "neoforge-1.21" = _MLQQJoXC;
         "neoforge-1.21.1" = _RPo9xKin;
         "neoforge-26.1.2" = _kqcyhFbH;
@@ -8455,7 +8467,9 @@ let
         "pkg-26.1.2-4.4.5" = _kqcyhFbH;
         "pkg-1.21.1-3.9.6" = _4g3zwMbd;
         "pkg-26.1.2-4.4.7" = _BdcxYFB7;
-        "default" = _BdcxYFB7;
+        "pkg-1.20-2.16.40-fabric" = _sMXZLkvQ;
+        "pkg-1.20-2.16.40-forge" = _1564o9VP;
+        "default" = _1564o9VP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moonlight";

@@ -756,6 +756,26 @@ let
             "file" = "JustEnoughResources-NeoForge-1.21.1-1.6.0.66.jar";
             "hash" = "sha512-rDKfwdHmN5zVGefj/9Cy0Mg7LYxuH0As1M/4N/efkMayZHXqKkuEZH8asrl32xpYZ+QcVNFMcLdLG7xi4wn7xg==";
         };
+        _OIbpyYqO = {
+            "id" = "OIbpyYqO";
+            "file" = "JustEnoughResources-NeoForge-26.1.2-1.10.1.67.jar";
+            "hash" = "sha512-PsVQlbxmOJ3pnWsv4ndvHC50hZLEWzlyg5CWRuQWCkxTzHaEVLVty5tMeuKzSxm6JNBuxEY97PbOWAQalgPPxg==";
+        };
+        _ETA4VLuH = {
+            "id" = "ETA4VLuH";
+            "file" = "JustEnoughResources-Fabric-26.1.2-1.10.1.67.jar";
+            "hash" = "sha512-QBDnm4f7cI/kNGmeVAzhjmVNetlPtesVQ2BTk87//NkXuJKGr/KiO6DbzK2lHAno5UANTuXDJc3Djk7/UnWZ4g==";
+        };
+        _ucJwB2lA = {
+            "id" = "ucJwB2lA";
+            "file" = "JustEnoughResources-NeoForge-26.4-1.11.0.68.jar";
+            "hash" = "sha512-RxOh195ruFXgEyrdBc0ciDr0eLkQuEBHrpiaTtHGSpT8FWUcrN8H6IerXDRWhTvcSmO5JB/3CjRJjjKm+oAhhw==";
+        };
+        _e1p6ENSC = {
+            "id" = "e1p6ENSC";
+            "file" = "JustEnoughResources-Fabric-26.4-1.11.0.68.jar";
+            "hash" = "sha512-F+B6vkvrxzl+ZUUy/frtp19OfqWJe2kWQ8dp0X5tCD41fN4tqjI75TUfJaUaFPGdyfBhIn1abaMlJiipxS5D0g==";
+        };
     in {
         "1oiTtRvR" = _1oiTtRvR;
         "YpCqI9J2" = _YpCqI9J2;
@@ -908,6 +928,10 @@ let
         "UVP2aDOK" = _UVP2aDOK;
         "fFxA88gM" = _fFxA88gM;
         "pTW8XhMJ" = _pTW8XhMJ;
+        "OIbpyYqO" = _OIbpyYqO;
+        "ETA4VLuH" = _ETA4VLuH;
+        "ucJwB2lA" = _ucJwB2lA;
+        "e1p6ENSC" = _e1p6ENSC;
         "forge-1.18.2" = _1oiTtRvR;
         "forge-1.19.2" = _gYpN3Xsx;
         "forge-1.19.3" = _NEXlKGKc;
@@ -928,9 +952,10 @@ let
         "fabric-1.21.1" = _fFxA88gM;
         "fabric-1.21.10" = _Fh338zyF;
         "fabric-1.21.11" = _wtZJoBTD;
-        "fabric-26.1.2" = _3sUFWagA;
+        "fabric-26.1.2" = _ETA4VLuH;
         "fabric-26.2" = _ll8IqkDa;
         "fabric-26.3" = _UVP2aDOK;
+        "fabric-26.4" = _e1p6ENSC;
         "neoforge-1.20.4" = _obTYX94A;
         "neoforge-1.20.6" = _Q6NTJRvk;
         "neoforge-1.21.1" = _pTW8XhMJ;
@@ -941,9 +966,10 @@ let
         "neoforge-1.21.9" = _iNk5Mti6;
         "neoforge-1.21.10" = _R3HL5C5x;
         "neoforge-1.21.11" = _xZmaYads;
-        "neoforge-26.1.2" = _DwhnXUYf;
+        "neoforge-26.1.2" = _OIbpyYqO;
         "neoforge-26.2" = _EgouA3DZ;
         "neoforge-26.3" = _OdgmEUAL;
+        "neoforge-26.4" = _ucJwB2lA;
         "pkg-0.14.2.206" = _1oiTtRvR;
         "pkg-1.2.2.200" = _hCg1eHjd;
         "pkg-1.3.2.209" = _DTEumDkl;
@@ -1015,7 +1041,9 @@ let
         "pkg-1.10.1.65" = _3sUFWagA;
         "pkg-1.11.0.64" = _UVP2aDOK;
         "pkg-1.6.0.66" = _pTW8XhMJ;
-        "default" = _pTW8XhMJ;
+        "pkg-1.10.1.67" = _ETA4VLuH;
+        "pkg-1.11.0.68" = _e1p6ENSC;
+        "default" = _e1p6ENSC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "just-enough-resources-jer";

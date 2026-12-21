@@ -251,6 +251,21 @@ let
             "file" = "MoreDecorativeBlocks-fabric-26.4-1.3.2.jar";
             "hash" = "sha512-E1IlCsm65mSRguAEYRXBbWS5w9YjqmzY+uygku6E/k/qlalpdnee+WoDX1j2yjbXfHKU0kvZxWitZt98/DvGZw==";
         };
+        _cP0UYVNf = {
+            "id" = "cP0UYVNf";
+            "file" = "MoreDecorativeBlocks-forge-26.4.1-1.3.3.jar";
+            "hash" = "sha512-fpNLArGeWPq+/6+uWTyhhT9xVceLua4DD3jYD3QJFTXhgGr1nMcXCO+V4XPAbohoS0Bi7VJ/IFzTcKilmScF9g==";
+        };
+        _SK5Lhzqp = {
+            "id" = "SK5Lhzqp";
+            "file" = "MoreDecorativeBlocks-neoforge-26.4.1-1.3.3.jar";
+            "hash" = "sha512-U2SDDRywuNHwfeMTnKjYU7Wv7DEMRmxUyL4/BPqlBCSCXooobI1emkfa45v8VFm36FHf4ZEY8yJ1a0TYgU4TYQ==";
+        };
+        _k6ktHvi7 = {
+            "id" = "k6ktHvi7";
+            "file" = "MoreDecorativeBlocks-fabric-26.4.1-1.3.3.jar";
+            "hash" = "sha512-USxRb0TofxfsFs65MXiQlEmqV9pNoH1bHb56x57fOfaIuWtAiT5Pgjyru1Qy5Jp0fCkmv46GNSiz5JrD4dZrrQ==";
+        };
     in {
         "jTeR7o8g" = _jTeR7o8g;
         "tA0kih9x" = _tA0kih9x;
@@ -302,6 +317,9 @@ let
         "DTZv0HHG" = _DTZv0HHG;
         "lF8fEDGZ" = _lF8fEDGZ;
         "NI3Ui2kW" = _NI3Ui2kW;
+        "cP0UYVNf" = _cP0UYVNf;
+        "SK5Lhzqp" = _SK5Lhzqp;
+        "k6ktHvi7" = _k6ktHvi7;
         "fabric-1.20.1" = _jTeR7o8g;
         "fabric-1.20.2" = _EiIYKBB7;
         "fabric-1.20.4" = _nmglHhKF;
@@ -314,6 +332,7 @@ let
         "fabric-26.3" = _kzsm6Mzt;
         "fabric-26.2" = _swhxaNaP;
         "fabric-26.4" = _NI3Ui2kW;
+        "fabric-26.4.1" = _k6ktHvi7;
         "forge-1.20.1" = _tA0kih9x;
         "forge-1.20.2" = _eySXUbZI;
         "forge-1.20.4" = _aTH8BEFS;
@@ -327,6 +346,7 @@ let
         "forge-26.3" = _Ek965c9a;
         "forge-26.2" = _us7ypwI7;
         "forge-26.4" = _DTZv0HHG;
+        "forge-26.4.1" = _cP0UYVNf;
         "neoforge-1.20.4" = _frKPKD4R;
         "neoforge-1.21" = _9LbU6Yjx;
         "neoforge-1.21.1" = _aKokdhDG;
@@ -337,6 +357,7 @@ let
         "neoforge-26.3" = _9AqrCzUM;
         "neoforge-26.2" = _IaRV2ipi;
         "neoforge-26.4" = _lF8fEDGZ;
+        "neoforge-26.4.1" = _SK5Lhzqp;
         "pkg-1.0.4" = _tA0kih9x;
         "pkg-1.0.5" = _BQJLAD8C;
         "pkg-1.0.6" = _EiIYKBB7;
@@ -365,7 +386,8 @@ let
         "pkg-1.3.0" = _Uu34DIBt;
         "pkg-1.3.1" = _kzsm6Mzt;
         "pkg-1.3.2" = _NI3Ui2kW;
-        "default" = _NI3Ui2kW;
+        "pkg-1.3.3" = _k6ktHvi7;
+        "default" = _k6ktHvi7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-decorative-blocks";

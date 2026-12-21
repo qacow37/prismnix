@@ -181,6 +181,11 @@ let
             "file" = "QuintMenu-1.4.2-Fabric-26.4.jar";
             "hash" = "sha512-P0/hYdHC+RFYA+Mw35NSqeBU2truT/n52dgi9vTjXiluAgjKwGKRQSZU0vURSvyPf7NY01V/tXvkf0OQsgY8FA==";
         };
+        _bRGQ7mKX = {
+            "id" = "bRGQ7mKX";
+            "file" = "QuintMenu-1.4.3-Fabric-26.4.1.jar";
+            "hash" = "sha512-epds4LC/nVtNXjSC1Zf2y2sqAER1RpFAbLV6VGMJ58ltCV7omCnaRj13rVLu/C5Dc2Roedhby1lhu/CNOJvHTQ==";
+        };
     in {
         "xD7ydZ3r" = _xD7ydZ3r;
         "Xk7j0ev4" = _Xk7j0ev4;
@@ -218,6 +223,7 @@ let
         "Co9sCCR6" = _Co9sCCR6;
         "xhgvQ3Cq" = _xhgvQ3Cq;
         "w2aA1nO0" = _w2aA1nO0;
+        "bRGQ7mKX" = _bRGQ7mKX;
         "fabric-1.21.11" = _xhgvQ3Cq;
         "fabric-1.21.4" = _CtP9RXOI;
         "fabric-1.21.5" = _CtP9RXOI;
@@ -236,6 +242,7 @@ let
         "fabric-26.2" = _ItijhHAI;
         "fabric-26.3" = _uGo6FP8X;
         "fabric-26.4" = _w2aA1nO0;
+        "fabric-26.4.1" = _bRGQ7mKX;
         "forge-26.1" = _jm7B2n98;
         "forge-26.1.1" = _jm7B2n98;
         "forge-26.1.2" = _jm7B2n98;
@@ -258,7 +265,8 @@ let
         "pkg-1.2.18" = _a8dVkwo9;
         "pkg-1.4.0" = _8ihHkT0v;
         "pkg-1.4.2" = _w2aA1nO0;
-        "default" = _w2aA1nO0;
+        "pkg-1.4.3" = _bRGQ7mKX;
+        "default" = _bRGQ7mKX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "quintessential-quintuplets-theme";

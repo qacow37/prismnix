@@ -301,6 +301,26 @@ let
             "file" = "armorvisibility-0.40.1.jar";
             "hash" = "sha512-j5MMsDSlhdjGsOIYH3/FdqjdAFZMIjNv2X9dBWSkhvtHbpkSFlvQVhf8lnSFq17K1lPAF9J0uRwsm4wQipilpA==";
         };
+        _ZCYgPphc = {
+            "id" = "ZCYgPphc";
+            "file" = "armorvisibility-0.40.1.jar";
+            "hash" = "sha512-D8mLpobNdSvPCe/xnqcr+1VN5ZmZNCJr7fpfo+Oe+PJaoFd87yUZnVzX1yGgy5PIvTdDMTw8MOyrCqdfQAxWpg==";
+        };
+        _GObUEeeT = {
+            "id" = "GObUEeeT";
+            "file" = "armorvisibility-0.40.1.jar";
+            "hash" = "sha512-JoJfVNE2SFGaFBJL4j5UQNI9lRM9mi+9NGK3d+KaKGXdD7Z3jNndbSx0FoDJPyQCQ8uKA2AVQfNm9td3Wqoivg==";
+        };
+        _Yci4isSG = {
+            "id" = "Yci4isSG";
+            "file" = "armorvisibility-0.40.1.jar";
+            "hash" = "sha512-vCIkPh/HbsX5EgoRztjbqu7WQKpnJwe1MLqrvIY3rds1tIbmP3soDeQfovST/HZCb8a6NLEqqHRct07RFhYoUg==";
+        };
+        _W1fed31e = {
+            "id" = "W1fed31e";
+            "file" = "armorvisibility-0.40.1.jar";
+            "hash" = "sha512-VmUZfYB+eDuW6pZKPZ5sZVKCb/XxP1c/GT1ga0PlD7Zs3AC27YSPo3FgJuwFQCexvlA6ocFhLoViDH9PFzuObg==";
+        };
     in {
         "CHXGe2s1" = _CHXGe2s1;
         "GiO3tk6q" = _GiO3tk6q;
@@ -362,6 +382,10 @@ let
         "1S3WOARe" = _1S3WOARe;
         "7PfoH6jw" = _7PfoH6jw;
         "DFrkZqup" = _DFrkZqup;
+        "ZCYgPphc" = _ZCYgPphc;
+        "GObUEeeT" = _GObUEeeT;
+        "Yci4isSG" = _Yci4isSG;
+        "W1fed31e" = _W1fed31e;
         "fabric-1.21.1" = _ZOHx4CHY;
         "fabric-1.21.10" = _ZOHx4CHY;
         "fabric-1.21.11" = _ZOHx4CHY;
@@ -378,6 +402,8 @@ let
         "fabric-26.1.2" = _9hGU7CMs;
         "fabric-26.2" = _9hGU7CMs;
         "fabric-26.3" = _9hGU7CMs;
+        "fabric-26.4.1" = _ZCYgPphc;
+        "fabric-26.4" = _ZCYgPphc;
         "neoforge-1.21.11" = _5xGCnzLI;
         "neoforge-26.3" = _ja1OUi0E;
         "neoforge-1.21.1" = _855Fc9Jw;
@@ -390,6 +416,8 @@ let
         "neoforge-1.21.8" = _rGPRvgG6;
         "neoforge-1.21.9" = _jNBvhkEj;
         "neoforge-1.21.10" = _MI9kyopD;
+        "neoforge-26.4" = _GObUEeeT;
+        "neoforge-26.4.1" = _Yci4isSG;
         "quilt-1.21.1" = _iim2pE3v;
         "quilt-1.21.10" = _iim2pE3v;
         "quilt-1.21.11" = _iim2pE3v;
@@ -406,6 +434,8 @@ let
         "quilt-26.1.2" = _S8EvcK6w;
         "quilt-26.2" = _S8EvcK6w;
         "quilt-26.3" = _S8EvcK6w;
+        "quilt-26.4.1" = _W1fed31e;
+        "quilt-26.4" = _W1fed31e;
         "forge-1.21.1" = _TiBZPGNR;
         "forge-1.21.3" = _O1y0OZir;
         "forge-1.21.4" = _ptcWLHZU;
@@ -429,8 +459,8 @@ let
         "pkg-2.7.3" = _JfbbsRHL;
         "pkg-2.7.9" = _XNEgwzJx;
         "pkg-2.8.0" = _Ac7Gks98;
-        "pkg-0.40.1" = _DFrkZqup;
-        "default" = _DFrkZqup;
+        "pkg-0.40.1" = _W1fed31e;
+        "default" = _W1fed31e;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armorvisibility";

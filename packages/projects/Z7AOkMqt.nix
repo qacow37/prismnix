@@ -96,6 +96,61 @@ let
             "file" = "crustaceans-neoforge-26.4-1.1.0.jar";
             "hash" = "sha512-nVP+Di7EobEwWasMdon+uYhS2lueRp7kzQBjz25L4BRRPeQLODwAcgadZa2LcNDzAIU/m9nq8EgjeiK3WWbihg==";
         };
+        _Aqi9Hzpj = {
+            "id" = "Aqi9Hzpj";
+            "file" = "crustaceans-forge-26.4-1.1.1.jar";
+            "hash" = "sha512-gLS4t9h8lb/AiTFVqkn7t3NJXnzc53oPOLboBTjrcDXSX/aUthzVe+lWzl+ks/lJlSmZEJ8O34C/QPYleh70vA==";
+        };
+        _VrExD2Ci = {
+            "id" = "VrExD2Ci";
+            "file" = "crustaceans-fabric-26.4-1.1.1.jar";
+            "hash" = "sha512-uiahq2NiF60+NVlSbCo1DZsum1nwROxGiOhX4Zyp1LjXpyTcv2njXZGuujhxcJ9ocyZPM+PVC/iYRy1Wn8qfRQ==";
+        };
+        _CHOxj79h = {
+            "id" = "CHOxj79h";
+            "file" = "crustaceans-neoforge-26.4-1.1.1.jar";
+            "hash" = "sha512-I9F1y5h9JobI6Si93zfe/NFZbuZFJZ/BQ2I0quMMGh24gPmInensSwPsJlLLrY42xLEnIALOfpszqGvEwiPsvA==";
+        };
+        _rXP8D04v = {
+            "id" = "rXP8D04v";
+            "file" = "crustaceans-forge-1.21.1-1.1.1.jar";
+            "hash" = "sha512-fAYoFJ+jh9sbvLnjzR5qSf+xwxkzKWmT7HCpat1Hpioeb0iONLTSIzKPNUnpziZGb5tEXgUtbw0mDql6wa46Cw==";
+        };
+        _YnsvNNP1 = {
+            "id" = "YnsvNNP1";
+            "file" = "crustaceans-fabric-1.21.1-1.1.1.jar";
+            "hash" = "sha512-CT+O+6j4FQFncDee3kQLJnst1EBKbBR2k/lbaHYKWlYuSBoSFoVjfB7wfIut4FO0oAsj5DQPvYDBleezQszxKA==";
+        };
+        _1Dkpc09U = {
+            "id" = "1Dkpc09U";
+            "file" = "crustaceans-neoforge-1.21.1-1.1.1.jar";
+            "hash" = "sha512-4ZvOgNXQt/b7OkR4zk5gsLDqvLdGo5JqeinbOsWpDV56SBe334iHNjT7jg6Hx2RsZsGqmu+FQsJAuK9PIKNGHA==";
+        };
+        _6EYwcqDy = {
+            "id" = "6EYwcqDy";
+            "file" = "crustaceans-forge-1.20.1-1.1.1.jar";
+            "hash" = "sha512-4EJAmUS6/cnAKpYkibQdi0YgfPuxIZhU99yj1UJe+CvoqaGP6YmTUOv5Su4/uGPIaB0tnOtlJeYlYi9knLy9Sg==";
+        };
+        _eXAvv5ae = {
+            "id" = "eXAvv5ae";
+            "file" = "crustaceans-fabric-1.20.1-1.1.1.jar";
+            "hash" = "sha512-VOPUWr/MRHZz+RzpPmoRa6hqMZRjBsmiP9semaxdPH4MMLkkmtAM2pu7ccIz2hdOo7VgEgKICZsnT3mKnIXoyA==";
+        };
+        _X3uihT4g = {
+            "id" = "X3uihT4g";
+            "file" = "crustaceans-forge-26.1-1.1.1.jar";
+            "hash" = "sha512-xd7VeeVUJcSwQ6QVCZqT1qi8gdbmnf4kbsziCUvJ8JLITnw8Nuc4RaMpLHCsyKDLblNuXsm6moBgQGEjViK8vA==";
+        };
+        _mac1fTYQ = {
+            "id" = "mac1fTYQ";
+            "file" = "crustaceans-fabric-26.1-1.1.1.jar";
+            "hash" = "sha512-P/LFPVdrhOetu/Wqayjg4r7Hf8H0uP0kApWG+bOuqdxvsvuokjcr+YgUe0vb7qLmLy8Nf+3RRaukmOTFyn/Cog==";
+        };
+        _oXtXAktS = {
+            "id" = "oXtXAktS";
+            "file" = "crustaceans-neoforge-26.1-1.1.1.jar";
+            "hash" = "sha512-78OudEQLciSPAKC1EYKMnkASMXHapt8crz6ZcrfS//vu+9gTfxGFzZqE+qBQB84ZcjkuVarofCpnW+EMKxsG2A==";
+        };
     in {
         "cpcFRKik" = _cpcFRKik;
         "NRPFZqrL" = _NRPFZqrL;
@@ -116,30 +171,44 @@ let
         "ldVUnzcU" = _ldVUnzcU;
         "zW688jrd" = _zW688jrd;
         "USYWQ2IW" = _USYWQ2IW;
+        "Aqi9Hzpj" = _Aqi9Hzpj;
+        "VrExD2Ci" = _VrExD2Ci;
+        "CHOxj79h" = _CHOxj79h;
+        "rXP8D04v" = _rXP8D04v;
+        "YnsvNNP1" = _YnsvNNP1;
+        "1Dkpc09U" = _1Dkpc09U;
+        "6EYwcqDy" = _6EYwcqDy;
+        "eXAvv5ae" = _eXAvv5ae;
+        "X3uihT4g" = _X3uihT4g;
+        "mac1fTYQ" = _mac1fTYQ;
+        "oXtXAktS" = _oXtXAktS;
         "forge-1.18.2" = _cpcFRKik;
         "forge-1.19" = _NRPFZqrL;
         "forge-1.19.2" = _nA2FLGyj;
-        "forge-1.20.1" = _wL48kVjf;
-        "forge-1.21.1" = _1rXf5LaV;
-        "forge-26.1.1" = _Yl6MI4AV;
-        "forge-26.1.2" = _Yl6MI4AV;
+        "forge-1.20.1" = _6EYwcqDy;
+        "forge-1.21.1" = _rXP8D04v;
+        "forge-26.1.1" = _X3uihT4g;
+        "forge-26.1.2" = _X3uihT4g;
         "forge-26.3" = _4RvD8uxq;
-        "forge-26.4" = _ldVUnzcU;
-        "fabric-1.20.1" = _wI0G7qY9;
-        "fabric-1.21.1" = _JylfFTQc;
+        "forge-26.4" = _Aqi9Hzpj;
+        "forge-26.4.1" = _Aqi9Hzpj;
+        "fabric-1.20.1" = _eXAvv5ae;
+        "fabric-1.21.1" = _YnsvNNP1;
         "fabric-26.2" = _md2ke2CY;
-        "fabric-26.1" = _Y6C02C4r;
-        "fabric-26.1.1" = _Y6C02C4r;
-        "fabric-26.1.2" = _Y6C02C4r;
+        "fabric-26.1" = _mac1fTYQ;
+        "fabric-26.1.1" = _mac1fTYQ;
+        "fabric-26.1.2" = _mac1fTYQ;
         "fabric-26.3" = _pWfMW1UQ;
-        "fabric-26.4" = _zW688jrd;
-        "neoforge-1.21.1" = _fsBHA9Bv;
+        "fabric-26.4" = _VrExD2Ci;
+        "fabric-26.4.1" = _VrExD2Ci;
+        "neoforge-1.21.1" = _1Dkpc09U;
         "neoforge-26.2" = _KxeNSsVF;
-        "neoforge-26.1" = _PbHObbtq;
-        "neoforge-26.1.1" = _PbHObbtq;
-        "neoforge-26.1.2" = _PbHObbtq;
+        "neoforge-26.1" = _oXtXAktS;
+        "neoforge-26.1.1" = _oXtXAktS;
+        "neoforge-26.1.2" = _oXtXAktS;
         "neoforge-26.3" = _RNuhW22p;
-        "neoforge-26.4" = _USYWQ2IW;
+        "neoforge-26.4" = _CHOxj79h;
+        "neoforge-26.4.1" = _CHOxj79h;
         "pkg-1.18.2-1.0.0" = _cpcFRKik;
         "pkg-1.19-1.0.1" = _NRPFZqrL;
         "pkg-1.19.2-1.0.1" = _nA2FLGyj;
@@ -159,7 +228,18 @@ let
         "pkg-1.1.0+26.4-forge" = _ldVUnzcU;
         "pkg-1.1.0+26.4-fabric" = _zW688jrd;
         "pkg-1.1.0+26.4-neoforge" = _USYWQ2IW;
-        "default" = _USYWQ2IW;
+        "pkg-1.1.1+26.4-forge" = _Aqi9Hzpj;
+        "pkg-1.1.1+26.4-fabric" = _VrExD2Ci;
+        "pkg-1.1.1+26.4-neoforge" = _CHOxj79h;
+        "pkg-1.1.1+1.21.1-forge" = _rXP8D04v;
+        "pkg-1.1.1+1.21.1-fabric" = _YnsvNNP1;
+        "pkg-1.1.1+1.21.1-neoforge" = _1Dkpc09U;
+        "pkg-1.1.1+1.20.1-forge" = _6EYwcqDy;
+        "pkg-1.1.1+1.20.1-fabric" = _eXAvv5ae;
+        "pkg-1.1.1+26.1-forge" = _X3uihT4g;
+        "pkg-1.1.1+26.1-fabric" = _mac1fTYQ;
+        "pkg-1.1.1+26.1-neoforge" = _oXtXAktS;
+        "default" = _oXtXAktS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crustaceans";

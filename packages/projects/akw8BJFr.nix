@@ -406,6 +406,16 @@ let
             "file" = "handson_delight-fabric-26.3-1.9.1.jar";
             "hash" = "sha512-7ZixscXxzozYymVS0OtfsJPKXSE7sLwrkBSTTb+SONl0eRVTwPPrDZlrnaOjyghVERIAVyDpoIHxEt1A5aUnEg==";
         };
+        _tGeuJI4G = {
+            "id" = "tGeuJI4G";
+            "file" = "handson_delight-fabric-26.4.1-1.9.1.jar";
+            "hash" = "sha512-P/YTH08teHwfy1ktpFi2jIKbgahoASTQO3KQOJOlohQ1ZGYj5jJrAqtXh56ffW0EV3rf+nd5JNXlqkz7MDmXlg==";
+        };
+        _oCPIXFfk = {
+            "id" = "oCPIXFfk";
+            "file" = "handson_delight-fabric-26.4.1-1.9.2.jar";
+            "hash" = "sha512-9+3zSvWq5RUq8r9O1RYBUalmzG9SxlIF0arsNlEK19qsaHL6ysgpX66tAZvPzKl26fAlyHAE+mw6Ch4rlKJuzg==";
+        };
     in {
         "sewgt6QD" = _sewgt6QD;
         "UqRnCacs" = _UqRnCacs;
@@ -488,12 +498,16 @@ let
         "OevaIdqG" = _OevaIdqG;
         "FYzDIRf4" = _FYzDIRf4;
         "wO50S32m" = _wO50S32m;
+        "tGeuJI4G" = _tGeuJI4G;
+        "oCPIXFfk" = _oCPIXFfk;
         "fabric-1.20.1" = _NUNaaV7v;
         "fabric-1.21.1" = _LfFEd2b8;
         "fabric-26.3" = _wO50S32m;
         "fabric-26.1.2" = _OevaIdqG;
         "fabric-1.21.11" = _maCl27Q2;
         "fabric-26.2" = _FYzDIRf4;
+        "fabric-26.4.1" = _oCPIXFfk;
+        "fabric-26.4" = _oCPIXFfk;
         "forge-1.20.1" = _aO56WaxY;
         "neoforge-1.21.1" = _Kfwltz8C;
         "pkg-1.4.0-fabric" = _sewgt6QD;
@@ -577,7 +591,9 @@ let
         "pkg-1.9.1+26.1.2-fabric" = _OevaIdqG;
         "pkg-1.9.1+26.2-fabric" = _FYzDIRf4;
         "pkg-1.9.1+26.3-fabric" = _wO50S32m;
-        "default" = _wO50S32m;
+        "pkg-1.9.1+26.4.1-fabric" = _tGeuJI4G;
+        "pkg-1.9.2+26.4.1-fabric" = _oCPIXFfk;
+        "default" = _oCPIXFfk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "handson-delight";

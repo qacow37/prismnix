@@ -861,6 +861,11 @@ let
             "file" = "reobf-kimetsunoyaibamultiplayer-1.6.5712.jar";
             "hash" = "sha512-N9ruNxPtENOiDNQ1lMxghbGpo7CV8qoyoGbQk+flxBWIjP5/R2Ov70tXNJ1NZkz/wD20CX22VnyZt1+n0/jrxQ==";
         };
+        _zkbqDnDo = {
+            "id" = "zkbqDnDo";
+            "file" = "reobf-kimetsunoyaibamultiplayer-1.6.5713.jar";
+            "hash" = "sha512-j9V8iRMGjVFqEaU2s/Z7ieUPB7dItw8lacrUva8aXv4a/G0O+vxNKPk0eYpJoSsSVwdXFQoC3e3s79JF4JgTOg==";
+        };
     in {
         "miPGd38F" = _miPGd38F;
         "jki9W4EP" = _jki9W4EP;
@@ -1034,12 +1039,13 @@ let
         "2BsCjBCH" = _2BsCjBCH;
         "bolktXre" = _bolktXre;
         "ixmwwmIj" = _ixmwwmIj;
-        "forge-1.20.1" = _ixmwwmIj;
-        "forge-1.20.2" = _ixmwwmIj;
-        "forge-1.20.3" = _ixmwwmIj;
-        "forge-1.20.4" = _ixmwwmIj;
-        "forge-1.20.5" = _ixmwwmIj;
-        "forge-1.20.6" = _ixmwwmIj;
+        "zkbqDnDo" = _zkbqDnDo;
+        "forge-1.20.1" = _zkbqDnDo;
+        "forge-1.20.2" = _zkbqDnDo;
+        "forge-1.20.3" = _zkbqDnDo;
+        "forge-1.20.4" = _zkbqDnDo;
+        "forge-1.20.5" = _zkbqDnDo;
+        "forge-1.20.6" = _zkbqDnDo;
         "pkg-1.0.0" = _miPGd38F;
         "pkg-1.1.0" = _jki9W4EP;
         "pkg-1.2.0" = _nmhnwg9M;
@@ -1211,7 +1217,8 @@ let
         "pkg-1.6.5710" = _2BsCjBCH;
         "pkg-1.6.5711" = _bolktXre;
         "pkg-1.6.5712" = _ixmwwmIj;
-        "default" = _ixmwwmIj;
+        "pkg-1.6.5713" = _zkbqDnDo;
+        "default" = _zkbqDnDo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kimetsunoyaiba-tweaks";

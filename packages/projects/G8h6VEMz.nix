@@ -41,6 +41,16 @@ let
             "file" = "cheaper-shulker-boxes-1.0-mc26.4+mod.jar";
             "hash" = "sha512-n5Pok9eaMDdeUwFLwax/zhzGs2a7rnSNT1dpB6ORm5nC6NOOJgW3vEZg42l4qsapvs3IE8xIo6hZP2pgc/Dmrg==";
         };
+        _dbOCk918 = {
+            "id" = "dbOCk918";
+            "file" = "cheaper-shulker-boxes-1.0-mc26.4.1.zip";
+            "hash" = "sha512-0yLwvxMvs6Q6/lCbkLVTWvhcRY7TyL1ZNaeJyW4URCtDSo/T4fVsyNlece/APEVU+kB+2jjiqnunm2HeZvnM6Q==";
+        };
+        _DugOsMto = {
+            "id" = "DugOsMto";
+            "file" = "cheaper-shulker-boxes-1.0-mc26.4.1+mod.jar";
+            "hash" = "sha512-B6P7hepuqaEnwdkNfbFEfZYim730QH2PXp9+jO5JwA0/Zn22YvJtRZ/LUKheU2Jmt0XF6qMstS/WZUrPdWRh7Q==";
+        };
     in {
         "Ur6zam4A" = _Ur6zam4A;
         "oIkx2pe1" = _oIkx2pe1;
@@ -50,6 +60,8 @@ let
         "wTFRFeGh" = _wTFRFeGh;
         "lXzSc2ih" = _lXzSc2ih;
         "qJxJCH92" = _qJxJCH92;
+        "dbOCk918" = _dbOCk918;
+        "DugOsMto" = _DugOsMto;
         "datapack-1.20.3" = _KL972XFc;
         "datapack-1.20.4" = _KL972XFc;
         "datapack-1.20.5" = _KL972XFc;
@@ -72,6 +84,7 @@ let
         "datapack-26.2" = _KL972XFc;
         "datapack-26.3" = _KL972XFc;
         "datapack-26.4" = _lXzSc2ih;
+        "datapack-26.4.1" = _dbOCk918;
         "fabric-1.20.3" = _wTFRFeGh;
         "fabric-1.20.4" = _wTFRFeGh;
         "fabric-1.20.5" = _wTFRFeGh;
@@ -94,6 +107,7 @@ let
         "fabric-26.2" = _wTFRFeGh;
         "fabric-26.3" = _wTFRFeGh;
         "fabric-26.4" = _qJxJCH92;
+        "fabric-26.4.1" = _DugOsMto;
         "forge-1.20.3" = _wTFRFeGh;
         "forge-1.20.4" = _wTFRFeGh;
         "forge-1.20.5" = _wTFRFeGh;
@@ -116,6 +130,7 @@ let
         "forge-26.2" = _wTFRFeGh;
         "forge-26.3" = _wTFRFeGh;
         "forge-26.4" = _qJxJCH92;
+        "forge-26.4.1" = _DugOsMto;
         "neoforge-1.20.3" = _wTFRFeGh;
         "neoforge-1.20.4" = _wTFRFeGh;
         "neoforge-1.20.5" = _wTFRFeGh;
@@ -138,6 +153,7 @@ let
         "neoforge-26.2" = _wTFRFeGh;
         "neoforge-26.3" = _wTFRFeGh;
         "neoforge-26.4" = _qJxJCH92;
+        "neoforge-26.4.1" = _DugOsMto;
         "quilt-1.20.3" = _wTFRFeGh;
         "quilt-1.20.4" = _wTFRFeGh;
         "quilt-1.20.5" = _wTFRFeGh;
@@ -160,6 +176,7 @@ let
         "quilt-26.2" = _wTFRFeGh;
         "quilt-26.3" = _wTFRFeGh;
         "quilt-26.4" = _qJxJCH92;
+        "quilt-26.4.1" = _DugOsMto;
         "pkg-1.0.0" = _Ur6zam4A;
         "pkg-1.0.0+mod" = _oIkx2pe1;
         "pkg-1.1.0" = _jCxkoOsa;
@@ -168,7 +185,9 @@ let
         "pkg-1.2.0+mod" = _wTFRFeGh;
         "pkg-1.0-mc26.4" = _lXzSc2ih;
         "pkg-1.0-mc26.4+mod" = _qJxJCH92;
-        "default" = _qJxJCH92;
+        "pkg-1.0-mc26.4.1" = _dbOCk918;
+        "pkg-1.0-mc26.4.1+mod" = _DugOsMto;
+        "default" = _DugOsMto;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cheaper-shulker-boxes";

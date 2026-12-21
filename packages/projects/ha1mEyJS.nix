@@ -546,6 +546,16 @@ let
             "file" = "PlayerAnimationLibMerged-1.3.1+mc.26.x.jar";
             "hash" = "sha512-7weiIwh8LCZpqYVEQUcAs7bxPMgIUg3aUYqybtx4vceIdMvt+r2DguPlHqPg3K0lGDrZtGpPz10NenjQiiy6Yg==";
         };
+        _J4pRCc2n = {
+            "id" = "J4pRCc2n";
+            "file" = "PlayerAnimationLibFabric-1.1.7+mc.1.21.1.jar";
+            "hash" = "sha512-5B5s66kRZfLvqAkIq2Wef12z0hs0KWvBZbyffOjeP2D6c7Oo+DRc1dlZs0wxIO3kfG7wEb6dBVaKx3YLGlwLnQ==";
+        };
+        _ohz9nn2P = {
+            "id" = "ohz9nn2P";
+            "file" = "PlayerAnimationLibNeoforge-1.1.7+mc.1.21.1.jar";
+            "hash" = "sha512-p90PxAQnmaPlxTfCG9MvyL1LdCEt9kx0cS/gqlQYvvJyV5AN16oSl8byi0XzanfH5xGORwTXrcA9ibeJPbdDtA==";
+        };
     in {
         "fGS0ECPY" = _fGS0ECPY;
         "9bojLvzT" = _9bojLvzT;
@@ -656,9 +666,11 @@ let
         "edC6tpuF" = _edC6tpuF;
         "fN0Xg4Uq" = _fN0Xg4Uq;
         "akwsPdPB" = _akwsPdPB;
+        "J4pRCc2n" = _J4pRCc2n;
+        "ohz9nn2P" = _ohz9nn2P;
         "fabric-1.21.7" = _mwkEvRa1;
         "fabric-1.21.8" = _dIf3Q9r1;
-        "fabric-1.21.1" = _tDcfU8FO;
+        "fabric-1.21.1" = _J4pRCc2n;
         "fabric-1.21.9" = _p8nawkdm;
         "fabric-1.21.10" = _p8nawkdm;
         "fabric-1.21.11" = _u2wJ7Ums;
@@ -670,7 +682,7 @@ let
         "fabric-26.4" = _akwsPdPB;
         "neoforge-1.21.7" = _74vWa88e;
         "neoforge-1.21.8" = _QTilrphh;
-        "neoforge-1.21.1" = _yjxtkvnD;
+        "neoforge-1.21.1" = _ohz9nn2P;
         "neoforge-1.21.9" = _Ciw2S8Ez;
         "neoforge-1.21.10" = _Ciw2S8Ez;
         "neoforge-1.21.11" = _v94kxJJD;
@@ -706,7 +718,7 @@ let
         "pkg-1.2.0" = _39urhbX5;
         "pkg-1.2.1" = _6F4jCTUD;
         "pkg-1.2.2" = _XVZlFrOK;
-        "pkg-1.1.7" = _BSOaw43N;
+        "pkg-1.1.7" = _ohz9nn2P;
         "pkg-1.2.3" = _Cqy4sfYU;
         "pkg-1.2.4" = _g8XDqDTi;
         "pkg-1.2.5" = _OQqtEQC6;
@@ -723,7 +735,7 @@ let
         "pkg-1.2.10" = _edC6tpuF;
         "pkg-1.3.0+mc.26.x" = _fN0Xg4Uq;
         "pkg-1.3.1+mc.26.x" = _akwsPdPB;
-        "default" = _akwsPdPB;
+        "default" = _ohz9nn2P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "player-animation-library";

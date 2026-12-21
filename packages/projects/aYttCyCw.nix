@@ -121,6 +121,16 @@ let
             "file" = "naturalwaters-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-E2sOnByx0ySVogJUm7N30ry0jqif+ZU4MlodC6KkqWuifjgsq8uJ4/FxPce44gf9EWnriFhdiLpO+aV/p+3z/w==";
         };
+        _beR1lRWX = {
+            "id" = "beR1lRWX";
+            "file" = "naturalwaters-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-1U0TOyAOkJlFqX5Dx7A/7oK5FPqzDAF7ZMMClilmbOSmilPZTlyaEUDmeF100Up/4TnJrFtSMMLfFlUlyNOG+A==";
+        };
+        _rNiuaXfM = {
+            "id" = "rNiuaXfM";
+            "file" = "naturalwaters-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-z8Yy3QDgXGIZ6mIdZ8X0/YBkr38iRIumEJJhTNpB91MhwKpaUhALcOsv/F1mi1LAJX6lfmXqQANwFam0SJObXA==";
+        };
     in {
         "pcCNbNEL" = _pcCNbNEL;
         "L7TFsqGZ" = _L7TFsqGZ;
@@ -146,6 +156,8 @@ let
         "Ez9af2GX" = _Ez9af2GX;
         "6Jq9NIOj" = _6Jq9NIOj;
         "h89LgsHt" = _h89LgsHt;
+        "beR1lRWX" = _beR1lRWX;
+        "rNiuaXfM" = _rNiuaXfM;
         "fabric-1.21.10" = _pcCNbNEL;
         "fabric-1.21.4" = _e4WkJxy6;
         "fabric-1.21.5" = _IpTT1Jtl;
@@ -157,7 +169,8 @@ let
         "fabric-1.21.1" = _Hk5hE60E;
         "fabric-26.2" = _PueB0trs;
         "fabric-26.3" = _Ez9af2GX;
-        "fabric-26.4" = _6Jq9NIOj;
+        "fabric-26.4" = _rNiuaXfM;
+        "fabric-26.4.1" = _rNiuaXfM;
         "neoforge-1.21.10" = _L7TFsqGZ;
         "neoforge-1.21.4" = _S5xmO2ki;
         "neoforge-1.21.5" = _MTEHeKt5;
@@ -169,7 +182,8 @@ let
         "neoforge-1.21.1" = _eb49d6pu;
         "neoforge-26.2" = _mDtpnvtF;
         "neoforge-26.3" = _eqT9QPPu;
-        "neoforge-26.4" = _h89LgsHt;
+        "neoforge-26.4" = _beR1lRWX;
+        "neoforge-26.4.1" = _beR1lRWX;
         "pkg-21.10.0" = _L7TFsqGZ;
         "pkg-v21.4.0-1.21.4-Fabric" = _e4WkJxy6;
         "pkg-v21.4.0-1.21.4-NeoForge" = _S5xmO2ki;
@@ -185,7 +199,8 @@ let
         "pkg-26.2.1" = _mDtpnvtF;
         "pkg-26.3.0" = _Ez9af2GX;
         "pkg-26.4.0" = _h89LgsHt;
-        "default" = _h89LgsHt;
+        "pkg-26.4.1" = _rNiuaXfM;
+        "default" = _rNiuaXfM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "natural-waters";

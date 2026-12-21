@@ -406,6 +406,16 @@ let
             "file" = "easymagic-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-fg436ys8KH9n1hY3rN73425IZBQac7et8gj8JoeegqFEW4tXWBw2KgRKF96JnLkDNK0Z4XpVdwgMJnGWjvy14g==";
         };
+        _DTLuGMfq = {
+            "id" = "DTLuGMfq";
+            "file" = "easymagic-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-dbxUgfd14qulNepPw5A3TeTes0vOXrkxvzZiXH5L5rO7zby3QYwi5iL+zCguJHX7rYMLAcoKrmXQ6nxxjjqCmA==";
+        };
+        _pJOLoIYV = {
+            "id" = "pJOLoIYV";
+            "file" = "easymagic-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-QiirpS/2/BJ/TPTH2qc0kbO8hKMWS4zLf5rBOlM1UwSG2wk/me1JK+endKjqj1WjDaYf68yQu9w1dVySzIKMlg==";
+        };
     in {
         "TN6I1kVF" = _TN6I1kVF;
         "s3rosB9u" = _s3rosB9u;
@@ -488,6 +498,8 @@ let
         "74oaolkD" = _74oaolkD;
         "qhPblKIq" = _qhPblKIq;
         "S7qgSwVS" = _S7qgSwVS;
+        "DTLuGMfq" = _DTLuGMfq;
+        "pJOLoIYV" = _pJOLoIYV;
         "fabric-1.19" = _TN6I1kVF;
         "fabric-1.19.1" = _8aLDK0o2;
         "fabric-1.19.2" = _GjLNFYQU;
@@ -512,7 +524,8 @@ let
         "fabric-26.1.2" = _QQ5bzpqG;
         "fabric-26.2" = _5CL4B48Y;
         "fabric-26.3" = _74oaolkD;
-        "fabric-26.4" = _qhPblKIq;
+        "fabric-26.4" = _pJOLoIYV;
+        "fabric-26.4.1" = _pJOLoIYV;
         "forge-1.19" = _s3rosB9u;
         "forge-1.19.1" = _1MXiOPNu;
         "forge-1.19.2" = _yYI8kLD9;
@@ -538,7 +551,8 @@ let
         "neoforge-26.1.2" = _1tUK8U3Z;
         "neoforge-26.2" = _53T0C4GG;
         "neoforge-26.3" = _yR6ULA9W;
-        "neoforge-26.4" = _S7qgSwVS;
+        "neoforge-26.4" = _DTLuGMfq;
+        "neoforge-26.4.1" = _DTLuGMfq;
         "pkg-v4.0.0-1.19-Fabric" = _TN6I1kVF;
         "pkg-v4.0.0-1.19-Forge" = _s3rosB9u;
         "pkg-v4.1.0-1.19.1-Forge" = _2FEEjEIT;
@@ -612,7 +626,8 @@ let
         "pkg-26.3.0" = _OrKzwK6v;
         "pkg-26.3.1" = _74oaolkD;
         "pkg-26.4.0" = _S7qgSwVS;
-        "default" = _S7qgSwVS;
+        "pkg-26.4.1" = _pJOLoIYV;
+        "default" = _pJOLoIYV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-magic";

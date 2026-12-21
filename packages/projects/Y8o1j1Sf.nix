@@ -111,6 +111,11 @@ let
             "file" = "better-fabric-console-mc26.1.2-2.0.1.jar";
             "hash" = "sha512-+HC7PMX991xoxNrvHO9AJA15Pn1ZQAlWzG/TMR+uFMpcAxAj92Dmug3i5OepbcHZ2xXoiVcxhH2Y2tXfQf1R1A==";
         };
+        _tc2yoG7a = {
+            "id" = "tc2yoG7a";
+            "file" = "better-fabric-console-2.2.0.jar";
+            "hash" = "sha512-9CIfJbwLij+qpEwi66lXtrXfYcMYHFUkRWc8tVItfCOk1IROnEFWE31UszoeEqmsmAzFYKPutU1zr62zm3uhbA==";
+        };
     in {
         "7Sf4VX7X" = _7Sf4VX7X;
         "y8TuAUjP" = _y8TuAUjP;
@@ -134,6 +139,7 @@ let
         "hZr3IiF0" = _hZr3IiF0;
         "XmBLuWSg" = _XmBLuWSg;
         "Yn9f9f9K" = _Yn9f9f9K;
+        "tc2yoG7a" = _tc2yoG7a;
         "fabric-1.19.3" = _7Sf4VX7X;
         "fabric-1.19.4" = _y8TuAUjP;
         "fabric-1.20.1" = _8YUqYot0;
@@ -151,6 +157,8 @@ let
         "fabric-26.1.2" = _Yn9f9f9K;
         "fabric-26.2" = _Yn9f9f9K;
         "fabric-26.3" = _XmBLuWSg;
+        "fabric-26.4" = _tc2yoG7a;
+        "fabric-26.4.1" = _tc2yoG7a;
         "pkg-1.1.3" = _7Sf4VX7X;
         "pkg-1.1.4" = _y8TuAUjP;
         "pkg-1.1.5" = _6BihHVPz;
@@ -173,7 +181,8 @@ let
         "pkg-2.1.0" = _hZr3IiF0;
         "pkg-2.1.1" = _XmBLuWSg;
         "pkg-2.0.1" = _Yn9f9f9K;
-        "default" = _Yn9f9f9K;
+        "pkg-2.2.0" = _tc2yoG7a;
+        "default" = _tc2yoG7a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-fabric-console";

@@ -51,6 +51,56 @@ let
             "file" = "giantbamboo-1.0.0 Neoforge 1.21.11.jar";
             "hash" = "sha512-L7zz3JCsRD5S9Fhrw1BAIcvXUCycVjCzJEZ7n3r3EPNUpSfZTmJzpq92b6w43Jrnm5GGbgEERrAB0OZ/ZKgKyA==";
         };
+        _SHGenJpd = {
+            "id" = "SHGenJpd";
+            "file" = "giantbamboo-1.0.0-fabric-1.20.1.jar";
+            "hash" = "sha512-U3WMSvh3EIqr45WHYP0UW2zoZWdLmX47YAhgGEZE3oYPG5nCUqVXXW87dLiP6q57IA75RPdePBobsxR/lSTGMQ==";
+        };
+        _etsPJG5Y = {
+            "id" = "etsPJG5Y";
+            "file" = "giantbamboo-1.0.0-fabric-1.21.1.jar";
+            "hash" = "sha512-boWyYH8eeDrleTKaLQF7gTL2IqNe4SyohYVYcZNCDTqpqB3vYvswz2KXxFSViTDFCmB33yZR6tm2ljllkB+dsA==";
+        };
+        _zd2S3z7d = {
+            "id" = "zd2S3z7d";
+            "file" = "giantbamboo-1.0.0-fabric-26.1.2.jar";
+            "hash" = "sha512-hdL3w2NY7t32wk93UeGAbwAMtQ4SGdxspDInND8h2CXua6Py9JJk73pSMHIK/EczNVouPQhykB62wUZhmUWA9g==";
+        };
+        _e3S1RNbU = {
+            "id" = "e3S1RNbU";
+            "file" = "giantbamboo-1.0.0-neoforge-26.1.2.jar";
+            "hash" = "sha512-J7nwRvdsPHXG6cFZ3B+zs416diI50GNYdWoDjKoKmtN5tl+2x2Yn0OEjoDFeUR3ijXT9+Gl1BGy8BeF8afbqWA==";
+        };
+        _pLaLHZg6 = {
+            "id" = "pLaLHZg6";
+            "file" = "giantbamboo-1.0.0-fabric-26.2.jar";
+            "hash" = "sha512-P2XJqPCp6SYRYolLb3OBv13FScTI7HctD/ZW5YfNkxmneBl2bAI3Q6WF2HeYMHYa4ymHQT580RP/KeZ9E2lsOg==";
+        };
+        _34YDSFfi = {
+            "id" = "34YDSFfi";
+            "file" = "giantbamboo-1.0.0-neoforge-26.2.jar";
+            "hash" = "sha512-LbzEkWbpVblcES9XMTz7NnuBv2iV9ZcgrnRYUf7KKP1YCDcy/4KD9cE6/nvPPFe9uKRnNO8ZAMdE1DrqUnLtDQ==";
+        };
+        _11IRvx9E = {
+            "id" = "11IRvx9E";
+            "file" = "giantbamboo-1.0.0-fabric-26.3.jar";
+            "hash" = "sha512-kSaoMajvTVTU4ZrYxw0TPmvlfnzC3FZIZsehl3nWI6/MOh/QQBSd3sL1Ohpb/EAp08EO1wQ0WjBLA0yu24Hdiw==";
+        };
+        _Px6q4Cgg = {
+            "id" = "Px6q4Cgg";
+            "file" = "giantbamboo-1.0.0-neoforge-26.3.jar";
+            "hash" = "sha512-MT1OhB+Vmdww4at2fpWjhWhIWLERfRifskhGDG8EDHYwutPDM6N01e9AaEAwsPz/XN9S4+1QoZ3VSEU+zoCl4A==";
+        };
+        _faJSiNsn = {
+            "id" = "faJSiNsn";
+            "file" = "giantbamboo-1.0.0-fabric-26.4.jar";
+            "hash" = "sha512-BMLjOXeWeVwljuZkatlQZ6PUe/fDrsw3VMqkhtHXmHNVobzZCg38zI12X7OhyH34sjYwVFOnH2KsZ+EbuPSfcw==";
+        };
+        _ySZP7MOd = {
+            "id" = "ySZP7MOd";
+            "file" = "giantbamboo-1.0.0-neoforge-26.4.jar";
+            "hash" = "sha512-Yr9TL4XGXS9qwgqUO/jKQuPusmER65ipWgZquEgeDA35LqM2GjZu1gkgZdpHV+/zYzNzYns0MUt+vqZI9xtuWA==";
+        };
     in {
         "SQKjqmxT" = _SQKjqmxT;
         "f1Bs1J1s" = _f1Bs1J1s;
@@ -62,18 +112,44 @@ let
         "C2KVyszY" = _C2KVyszY;
         "MMF74w8t" = _MMF74w8t;
         "tbI3RUAf" = _tbI3RUAf;
-        "fabric-1.20.1" = _SQKjqmxT;
+        "SHGenJpd" = _SHGenJpd;
+        "etsPJG5Y" = _etsPJG5Y;
+        "zd2S3z7d" = _zd2S3z7d;
+        "e3S1RNbU" = _e3S1RNbU;
+        "pLaLHZg6" = _pLaLHZg6;
+        "34YDSFfi" = _34YDSFfi;
+        "11IRvx9E" = _11IRvx9E;
+        "Px6q4Cgg" = _Px6q4Cgg;
+        "faJSiNsn" = _faJSiNsn;
+        "ySZP7MOd" = _ySZP7MOd;
+        "fabric-1.20.1" = _SHGenJpd;
         "fabric-1.21.8" = _zslVlGEZ;
         "fabric-1.21.10" = _3B0JJ5tH;
         "fabric-1.21.11" = _C2KVyszY;
+        "fabric-1.21.1" = _etsPJG5Y;
+        "fabric-1.21" = _etsPJG5Y;
+        "fabric-26.1.2" = _zd2S3z7d;
+        "fabric-26.1.1" = _zd2S3z7d;
+        "fabric-26.1" = _zd2S3z7d;
+        "fabric-26.2" = _pLaLHZg6;
+        "fabric-26.3" = _11IRvx9E;
+        "fabric-26.4.1" = _faJSiNsn;
+        "fabric-26.4" = _faJSiNsn;
         "forge-1.20.1" = _f1Bs1J1s;
         "neoforge-1.21.1" = _de1Axf7a;
         "neoforge-1.21.4" = _I0KkKuOI;
         "neoforge-1.21.8" = _ff80z9Vq;
         "neoforge-1.21.10" = _MMF74w8t;
         "neoforge-1.21.11" = _tbI3RUAf;
-        "pkg-1.0.0" = _tbI3RUAf;
-        "default" = _tbI3RUAf;
+        "neoforge-26.1.2" = _e3S1RNbU;
+        "neoforge-26.1.1" = _e3S1RNbU;
+        "neoforge-26.1" = _e3S1RNbU;
+        "neoforge-26.2" = _34YDSFfi;
+        "neoforge-26.3" = _Px6q4Cgg;
+        "neoforge-26.4.1" = _ySZP7MOd;
+        "neoforge-26.4" = _ySZP7MOd;
+        "pkg-1.0.0" = _ySZP7MOd;
+        "default" = _ySZP7MOd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "giant-bamboo";

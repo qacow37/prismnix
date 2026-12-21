@@ -326,6 +326,11 @@ let
             "file" = "pmweather-1.21.1-0.17.21-alpha.jar";
             "hash" = "sha512-1hY6tH8fE6nJyV9x6xW/J1EdS5iY7yIZe2iOM5AbzlmTGw+nyzoCkQmnGdd6xPwBG4Z2x9K5cEOSR9qoalyBmg==";
         };
+        _bSngIht7 = {
+            "id" = "bSngIht7";
+            "file" = "pmweather-1.21.1-0.17.22-alpha.jar";
+            "hash" = "sha512-ufIgQbZi3/RQ4eCP6BHeU+Nh1wT86FzXCxo8es4vuqvvAGbZaJd3EHdAeEK/2XV0tqIW5d5B+igmLN54C7d78A==";
+        };
     in {
         "7Mo5Hsit" = _7Mo5Hsit;
         "4zPcuWtj" = _4zPcuWtj;
@@ -392,7 +397,8 @@ let
         "4xqckdEV" = _4xqckdEV;
         "Pds3knnW" = _Pds3knnW;
         "puZ3MI03" = _puZ3MI03;
-        "neoforge-1.21.1" = _puZ3MI03;
+        "bSngIht7" = _bSngIht7;
+        "neoforge-1.21.1" = _bSngIht7;
         "pkg-0.12.0-alpha" = _7Mo5Hsit;
         "pkg-0.12.1-alpha" = _4zPcuWtj;
         "pkg-0.12.2-alpha" = _GbrMalwx;
@@ -458,7 +464,8 @@ let
         "pkg-0.17.19-alpha" = _4xqckdEV;
         "pkg-0.17.20-alpha" = _Pds3knnW;
         "pkg-0.17.21-alpha" = _puZ3MI03;
-        "default" = _puZ3MI03;
+        "pkg-0.17.22-alpha" = _bSngIht7;
+        "default" = _bSngIht7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "protomanlys-weather";

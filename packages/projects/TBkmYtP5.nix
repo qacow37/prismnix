@@ -181,6 +181,21 @@ let
             "file" = "MoreStairs-fabric-26.4-3.1.1.jar";
             "hash" = "sha512-YXCMp8CHiER8IA4BmBKrWXrXHwYhBPS/LQnOp5RALIox48SZEmN8VAhpee+6ghFWKuGbQ/fKQrgSfd+ycFBBew==";
         };
+        _360IAxYY = {
+            "id" = "360IAxYY";
+            "file" = "MoreStairs-forge-26.4.1-3.1.2.jar";
+            "hash" = "sha512-HPChhx/HnQBdB39CLFxn7zbgxYBk6+VQ23wpZd3EU3iXF1EnXuik9LPR2T6CUmMJLLNywF2Go8qJDn394bMISA==";
+        };
+        _6PqYjPGS = {
+            "id" = "6PqYjPGS";
+            "file" = "MoreStairs-neoforge-26.4.1-3.1.2.jar";
+            "hash" = "sha512-OhfnxxmscxW1ZV9id7SVhAFZMvqJcbcbp/LjIzv2ERmVxQF5aI7PQwH/3/DZdYMmOShfzTF0z+K0IE0Vx/ZjNw==";
+        };
+        _tu35c7dB = {
+            "id" = "tu35c7dB";
+            "file" = "MoreStairs-fabric-26.4.1-3.1.2.jar";
+            "hash" = "sha512-z9vgwRWs+R0FxnxY2dGxNkyE1E9xjA69eRamX2E9Csydzw9Ibn0JVxtZkbVIPjMiTw0AxLKiauPA6UYZpD8oig==";
+        };
     in {
         "BoZ5gKky" = _BoZ5gKky;
         "2UW2HKOO" = _2UW2HKOO;
@@ -218,6 +233,9 @@ let
         "ZG9wG5tD" = _ZG9wG5tD;
         "Rqyd93qM" = _Rqyd93qM;
         "DKDhzdaF" = _DKDhzdaF;
+        "360IAxYY" = _360IAxYY;
+        "6PqYjPGS" = _6PqYjPGS;
+        "tu35c7dB" = _tu35c7dB;
         "fabric-1.20.1" = _BoZ5gKky;
         "fabric-1.20.2" = _4aPN05F3;
         "fabric-1.20.4" = _2ETp3Akf;
@@ -229,6 +247,7 @@ let
         "fabric-26.1.2" = _VLMUvVUb;
         "fabric-26.3" = _ANS3fVFb;
         "fabric-26.4" = _DKDhzdaF;
+        "fabric-26.4.1" = _tu35c7dB;
         "forge-1.20.1" = _2UW2HKOO;
         "forge-1.20.2" = _421KvG1d;
         "forge-1.20.4" = _iBmGUnId;
@@ -241,6 +260,7 @@ let
         "forge-26.1.2" = _vb4ZIvUu;
         "forge-26.3" = _NVKBBjlO;
         "forge-26.4" = _ZG9wG5tD;
+        "forge-26.4.1" = _360IAxYY;
         "neoforge-1.20.4" = _CpcATg1E;
         "neoforge-1.21" = _a5bf5I0t;
         "neoforge-1.21.1" = _DGTlTBkg;
@@ -250,6 +270,7 @@ let
         "neoforge-26.1.2" = _lxXuKZyP;
         "neoforge-26.3" = _w0lO5K99;
         "neoforge-26.4" = _Rqyd93qM;
+        "neoforge-26.4.1" = _6PqYjPGS;
         "pkg-1.0.3" = _BoZ5gKky;
         "pkg-2.8.2" = _2UW2HKOO;
         "pkg-2.8.3" = _eFC4ObW3;
@@ -277,7 +298,8 @@ let
         "pkg-3.0.0.1" = _lxXuKZyP;
         "pkg-3.1.0" = _ANS3fVFb;
         "pkg-3.1.1" = _DKDhzdaF;
-        "default" = _DKDhzdaF;
+        "pkg-3.1.2" = _tu35c7dB;
+        "default" = _tu35c7dB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-beautiful-stairs";

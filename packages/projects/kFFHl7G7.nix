@@ -86,6 +86,11 @@ let
             "file" = "xaero-custom-waypoint-colors-1.0.7-1.20.1.jar";
             "hash" = "sha512-hxyZ+LNATRk2r+gy0ps/yaBhuAKG+b4bDQXB+kpHXZ5hnTawCa83g1YsYYiuhuLTmzVjkx4ZGZm65zb122L+Ug==";
         };
+        _SqUYXGEH = {
+            "id" = "SqUYXGEH";
+            "file" = "xaero-custom-waypoint-colors-1.0.7-26.4.jar";
+            "hash" = "sha512-CMfnGkyMzSxQwMoQH1zgxA7o/fz7E8WqE/oNTVOFfaXWrXogUBXF8gzwXx/XUL/KQaxqGf0MZbKp8ka/Qj14wg==";
+        };
     in {
         "gSaBEHTz" = _gSaBEHTz;
         "uqdr6aIP" = _uqdr6aIP;
@@ -104,11 +109,14 @@ let
         "oERyK7nh" = _oERyK7nh;
         "X1PehaEJ" = _X1PehaEJ;
         "sBmkSSve" = _sBmkSSve;
+        "SqUYXGEH" = _SqUYXGEH;
         "fabric-1.21.11" = _HjvtoUUi;
         "fabric-26.1.2" = _iEagQp4c;
         "fabric-1.20.1" = _sBmkSSve;
         "fabric-26.2" = _oERyK7nh;
         "fabric-26.3" = _X1PehaEJ;
+        "fabric-26.4.1" = _SqUYXGEH;
+        "fabric-26.4" = _SqUYXGEH;
         "pkg-1.0.0-1.21.11" = _gSaBEHTz;
         "pkg-1.0.1-1.21.11" = _uqdr6aIP;
         "pkg-1.0.2-1.21.11" = _squeL623;
@@ -126,7 +134,8 @@ let
         "pkg-1.0.7-26.2" = _oERyK7nh;
         "pkg-1.0.7-26.3" = _X1PehaEJ;
         "pkg-1.0.7-1.20.1" = _sBmkSSve;
-        "default" = _sBmkSSve;
+        "pkg-1.0.7-26.4" = _SqUYXGEH;
+        "default" = _SqUYXGEH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xaero-custom-waypoint-colors";

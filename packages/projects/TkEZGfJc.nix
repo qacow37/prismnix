@@ -41,6 +41,11 @@ let
             "file" = "noblind-neoforge-1.0.0-mc26.3.jar";
             "hash" = "sha512-uwLKh0BxA5+3POT2+z+tQPD2kKWXdOgNocEuwzVq5+wWJofypIJzASESo3yOW3bSm6I1uTllPoJHn3e4P3zSGA==";
         };
+        _VWTNB3O8 = {
+            "id" = "VWTNB3O8";
+            "file" = "noblind-26.4-1.0.0.jar";
+            "hash" = "sha512-kGMijjS0OCq5xTgmaiAgQGD85jD7fmA3nIyUptMMvYK/n3hHNgX2DVZvQdKQaSh3jcsO5IfKBSwqShEdhWvJkw==";
+        };
     in {
         "7Xwzeq38" = _7Xwzeq38;
         "DhLHVTmN" = _DhLHVTmN;
@@ -50,6 +55,7 @@ let
         "mTBIFh25" = _mTBIFh25;
         "H96z7HlN" = _H96z7HlN;
         "xdd7f16n" = _xdd7f16n;
+        "VWTNB3O8" = _VWTNB3O8;
         "fabric-26.2" = _7Xwzeq38;
         "fabric-26.1" = _DhLHVTmN;
         "fabric-26.1.1" = _DhLHVTmN;
@@ -67,6 +73,8 @@ let
         "fabric-1.21.10" = _t6FTJE9x;
         "fabric-1.21.11" = _t6FTJE9x;
         "fabric-26.3" = _cQIuXpfP;
+        "fabric-26.4.1" = _VWTNB3O8;
+        "fabric-26.4" = _VWTNB3O8;
         "neoforge-1.21" = _iOqjSfXO;
         "neoforge-1.21.1" = _iOqjSfXO;
         "neoforge-1.21.2" = _iOqjSfXO;
@@ -84,8 +92,8 @@ let
         "neoforge-26.1.2" = _mTBIFh25;
         "neoforge-26.2" = _H96z7HlN;
         "neoforge-26.3" = _xdd7f16n;
-        "pkg-1.0.0" = _xdd7f16n;
-        "default" = _xdd7f16n;
+        "pkg-1.0.0" = _VWTNB3O8;
+        "default" = _VWTNB3O8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "noblind";

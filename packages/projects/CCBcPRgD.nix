@@ -66,6 +66,31 @@ let
             "file" = "custom_clear_lag-1.1.0-neoforge-1.21.4.jar";
             "hash" = "sha512-zAEuQm/g4yR3LtxDu4w9NdNHoigvK8BmYJHve8/i69IRzL/oxxNCLdYL0bSajqA3L5+95F1K2GEDarjCQ7eCkA==";
         };
+        _eNP1mej6 = {
+            "id" = "eNP1mej6";
+            "file" = "custom_clear_lag-neoforge-26.4.1-1.2.0.jar";
+            "hash" = "sha512-KAicUFlXcFQ8G4hMO14RrbXe85TmGDTGiIbuSIUSu/2qtRDDPuxqsrbKuQLL4j0edfkfAtmYrmpslxyO85L39A==";
+        };
+        _yaE0PyNH = {
+            "id" = "yaE0PyNH";
+            "file" = "custom_clear_lag-forge-26.4.1-1.2.0.jar";
+            "hash" = "sha512-xaHmD9iSENkOytQfFtHJ8Xi3puIcbllmarXGSr/FfTYf9TMBpSxPsIHUfXLPgbEMgDCPG5+nIG8dZZy9luyibg==";
+        };
+        _CdUvDXm9 = {
+            "id" = "CdUvDXm9";
+            "file" = "custom_clear_lag-neoforge-1.21.1-1.2.0.jar";
+            "hash" = "sha512-tG5tvGumSfxoT5X3BEESXdO7ya0aX5mjT25nXm1aqLQYam5aDolPOoPF78df1wG9U7Z8dpK975vOEbtBDQIeYQ==";
+        };
+        _B1k8IX2I = {
+            "id" = "B1k8IX2I";
+            "file" = "custom_clear_lag-neoforge-1.21.4-1.2.0.jar";
+            "hash" = "sha512-/ETV5AsFAjq4kdx9VjVGZ0+w/YxZLSiqN+BUNd+jl8ccNwihYTUZuFTqAH1V+PCMG6gSi7QFuUQtZzM4W96hLg==";
+        };
+        _20FEsiln = {
+            "id" = "20FEsiln";
+            "file" = "custom_clear_lag-neoforge-26.3-1.2.0.jar";
+            "hash" = "sha512-qzSXPuKY8yqCX0ovJc6y2hx5crX5aUFMw4EJ1Dcj85az/hd3xcMZTqVyGOQVVIsXf6vaX71RgC0p85sF04ZRWg==";
+        };
     in {
         "IitvRnHr" = _IitvRnHr;
         "Ia8UiN8B" = _Ia8UiN8B;
@@ -80,9 +105,17 @@ let
         "UaRVMUI7" = _UaRVMUI7;
         "QOQW8mvY" = _QOQW8mvY;
         "rjavSI4h" = _rjavSI4h;
+        "eNP1mej6" = _eNP1mej6;
+        "yaE0PyNH" = _yaE0PyNH;
+        "CdUvDXm9" = _CdUvDXm9;
+        "B1k8IX2I" = _B1k8IX2I;
+        "20FEsiln" = _20FEsiln;
         "neoforge-1.20.4" = _IitvRnHr;
-        "neoforge-1.21.1" = _Uf7dfYMx;
-        "neoforge-1.21.4" = _rjavSI4h;
+        "neoforge-1.21.1" = _CdUvDXm9;
+        "neoforge-1.21.4" = _B1k8IX2I;
+        "neoforge-26.4.1" = _eNP1mej6;
+        "neoforge-26.3" = _20FEsiln;
+        "forge-26.4.1" = _yaE0PyNH;
         "pkg-0.0.1" = _IitvRnHr;
         "pkg-0.0.2" = _Ia8UiN8B;
         "pkg-0.0.3" = _q8mmMToP;
@@ -96,7 +129,12 @@ let
         "pkg-1.0.8" = _UaRVMUI7;
         "pkg-1.0.9" = _QOQW8mvY;
         "pkg-1.1.0" = _rjavSI4h;
-        "default" = _rjavSI4h;
+        "pkg-1.2.0+neoforge-26.4.1" = _eNP1mej6;
+        "pkg-1.2.0+forge-26.4.1" = _yaE0PyNH;
+        "pkg-1.2.0+neoforge-1.21.1" = _CdUvDXm9;
+        "pkg-1.2.0+neoforge-1.21.4" = _B1k8IX2I;
+        "pkg-1.2.0+neoforge-26.3" = _20FEsiln;
+        "default" = _20FEsiln;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-clear-lag";

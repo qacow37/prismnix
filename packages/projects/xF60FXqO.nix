@@ -171,6 +171,11 @@ let
             "file" = "lost-relics-fabric-26.3-r3.jar";
             "hash" = "sha512-6sgKdT4LFbJNeZqqzL6NaYOmU0MU9Slabij2xMIdHzGKUN0CHqhrfsoh65N6i/8vgng9IeN7T5GNfvWFcXyY2Q==";
         };
+        _7ku0Pkpm = {
+            "id" = "7ku0Pkpm";
+            "file" = "lost-relics-fabric-26.4-r1.jar";
+            "hash" = "sha512-Lyk8uchJirThcjHI7H9kC6P5I8FT3W3siarapZfhsJVucRqgVi183Xuju2tWCT/icuTbkAr65YDHmqsUU2M9cg==";
+        };
     in {
         "5MRIaBFM" = _5MRIaBFM;
         "hMPXY0qL" = _hMPXY0qL;
@@ -206,6 +211,7 @@ let
         "o4UXriH9" = _o4UXriH9;
         "Hfy9alz9" = _Hfy9alz9;
         "OGVlYWBt" = _OGVlYWBt;
+        "7ku0Pkpm" = _7ku0Pkpm;
         "fabric-1.20.1" = _5MRIaBFM;
         "fabric-1.20.6" = _hMPXY0qL;
         "fabric-1.21" = _QwGXrecp;
@@ -216,6 +222,8 @@ let
         "fabric-26.1.2" = _9ETGcM97;
         "fabric-26.2" = _RGCUg7NL;
         "fabric-26.3" = _OGVlYWBt;
+        "fabric-26.4" = _7ku0Pkpm;
+        "fabric-26.4.1" = _7ku0Pkpm;
         "quilt-1.20.1" = _5MRIaBFM;
         "quilt-1.20.6" = _hMPXY0qL;
         "quilt-1.21" = _QwGXrecp;
@@ -256,7 +264,8 @@ let
         "pkg-26.3-r1" = _eFN5w869;
         "pkg-26.3-r2" = _Hfy9alz9;
         "pkg-26.3-r3" = _OGVlYWBt;
-        "default" = _OGVlYWBt;
+        "pkg-26.4-r1" = _7ku0Pkpm;
+        "default" = _7ku0Pkpm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lost-relics";

@@ -196,6 +196,11 @@ let
             "file" = "anthropophagy-neoforge-26.2-r3.jar";
             "hash" = "sha512-N5o7bJf6dKMQtxD+s8Hq7eKAwGaar79orA/gEs4gJSxBOmyx9P8rSDKuH+KIZDHIa7sjxGd43F585C3ZlkY80w==";
         };
+        _cO3AOkmV = {
+            "id" = "cO3AOkmV";
+            "file" = "anthropophagy-fabric-26.4-r1.jar";
+            "hash" = "sha512-0WYlTjjuan2PTi3dPHEBg70GR/fqANZrnHNaTB6LNmzRITHcIVXtRaPOPhAvFgrYlyG7XBllrewqD5cpehCn7g==";
+        };
     in {
         "lrmKH3W6" = _lrmKH3W6;
         "OpHcMMRe" = _OpHcMMRe;
@@ -236,6 +241,7 @@ let
         "38W0zkil" = _38W0zkil;
         "cjW9nX5Y" = _cjW9nX5Y;
         "sSomp9Jw" = _sSomp9Jw;
+        "cO3AOkmV" = _cO3AOkmV;
         "fabric-1.16.5" = _lrmKH3W6;
         "fabric-1.17" = _OpHcMMRe;
         "fabric-1.17.1" = _OpHcMMRe;
@@ -264,6 +270,8 @@ let
         "fabric-26.1.2" = _gDLSSu4I;
         "fabric-26.2" = _e8ZbKeee;
         "fabric-26.3" = _cjW9nX5Y;
+        "fabric-26.4" = _cO3AOkmV;
+        "fabric-26.4.1" = _cO3AOkmV;
         "quilt-1.16.5" = _lrmKH3W6;
         "quilt-1.17" = _OpHcMMRe;
         "quilt-1.17.1" = _OpHcMMRe;
@@ -331,7 +339,8 @@ let
         "pkg-26.2-r3" = _sSomp9Jw;
         "pkg-26.1-r8" = _38W0zkil;
         "pkg-26.3-r1" = _cjW9nX5Y;
-        "default" = _sSomp9Jw;
+        "pkg-26.4-r1" = _cO3AOkmV;
+        "default" = _cO3AOkmV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anthropophagy";

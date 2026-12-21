@@ -191,6 +191,11 @@ let
             "file" = "stackable-items-1.4.0.jar";
             "hash" = "sha512-3oIsgnP3s0+zrAXhN2q8vSVQkyfs+eifXTtjnD+0GgvhPmGcnrWatJUAao8VAWJ5yRpaxx0g+8K2TSEQCbvpnQ==";
         };
+        _yFbZFI0X = {
+            "id" = "yFbZFI0X";
+            "file" = "stackable-items-1.5.0.jar";
+            "hash" = "sha512-iNvyKuF2lgr+ZvK7IKRRyJoiJXh+p2lb7lySvCDtn61KatuASYs6FgmTFjQZkVcWbegTmifrvkBJ8gaJIatnyA==";
+        };
     in {
         "ujtyQzmn" = _ujtyQzmn;
         "G9SCcDay" = _G9SCcDay;
@@ -230,6 +235,7 @@ let
         "q0tDwMkp" = _q0tDwMkp;
         "cbvGH6Zq" = _cbvGH6Zq;
         "bneFcQpM" = _bneFcQpM;
+        "yFbZFI0X" = _yFbZFI0X;
         "fabric-1.21" = _WCqE9ME9;
         "fabric-1.21.1" = _WCqE9ME9;
         "fabric-1.21.2" = _c1lUkhxu;
@@ -247,6 +253,8 @@ let
         "fabric-26.1.2" = _q0tDwMkp;
         "fabric-26.2" = _cbvGH6Zq;
         "fabric-26.3" = _bneFcQpM;
+        "fabric-26.4.1" = _yFbZFI0X;
+        "fabric-26.4" = _yFbZFI0X;
         "forge-1.21" = _MVbJuNQ2;
         "forge-1.21.1" = _MVbJuNQ2;
         "forge-1.21.3" = _H3k08cN3;
@@ -277,7 +285,7 @@ let
         "pkg-1.4.1" = _f7HqVg8J;
         "pkg-0.0.6" = _8zZxinFQ;
         "pkg-0.0.7" = _qriF3FMb;
-        "pkg-1.5.0" = _Ig2IXn9c;
+        "pkg-1.5.0" = _yFbZFI0X;
         "pkg-1.5.1" = _E0xk9cxs;
         "pkg-1.6.0" = _XdX6ihdE;
         "pkg-0.6.2" = _WCqE9ME9;
@@ -285,7 +293,7 @@ let
         "pkg-0.8.2" = _LkY2kwbr;
         "pkg-0.9.2" = _CtRK0tSF;
         "pkg-1.0.2" = _YXovYaFh;
-        "default" = _bneFcQpM;
+        "default" = _yFbZFI0X;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stackable-items-mod";

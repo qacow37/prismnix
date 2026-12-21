@@ -166,6 +166,11 @@ let
             "file" = "create-integrated-farming-1.4.4.jar";
             "hash" = "sha512-DD3C95y2+PEMCy6vjdo4TbSyLXdde9yNmhg5ffpGLzQuAel5ctO6h94Sdxkm8feHCRFtqV1zIclPMhzZiaEFRg==";
         };
+        _uNiiTscR = {
+            "id" = "uNiiTscR";
+            "file" = "create-integrated-farming-1.4.5.jar";
+            "hash" = "sha512-18s1GuR0RPXZZ8y+U3TtUwr8u7UHRvogjvjt8Y4m0vgJ8FYKIKhrr+DUfjhzmqew0/zhJ6yiQmem5J+a5GpWnQ==";
+        };
     in {
         "Vui8keAb" = _Vui8keAb;
         "QfM51xpu" = _QfM51xpu;
@@ -200,7 +205,8 @@ let
         "90PTskVE" = _90PTskVE;
         "EWfVwbHy" = _EWfVwbHy;
         "3WTN4xaW" = _3WTN4xaW;
-        "neoforge-1.21.1" = _3WTN4xaW;
+        "uNiiTscR" = _uNiiTscR;
+        "neoforge-1.21.1" = _uNiiTscR;
         "pkg-0.1.0" = _Vui8keAb;
         "pkg-1.0.0" = _QfM51xpu;
         "pkg-1.0.1" = _2HVghcOo;
@@ -234,7 +240,8 @@ let
         "pkg-1.4.2" = _90PTskVE;
         "pkg-1.4.3" = _EWfVwbHy;
         "pkg-1.4.4" = _3WTN4xaW;
-        "default" = _3WTN4xaW;
+        "pkg-1.4.5" = _uNiiTscR;
+        "default" = _uNiiTscR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-integrated-farming";

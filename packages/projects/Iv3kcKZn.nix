@@ -351,6 +351,16 @@ let
             "file" = "combatnouveau-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-egtrPU1jrGEszcpdAu0VmWqiNvzmEM3MRQpnU6PVMtAaR6IIVuLfeTz73/+qcNTp8655o4GfwgINlpHm2f+uPQ==";
         };
+        _PBN0k1ql = {
+            "id" = "PBN0k1ql";
+            "file" = "combatnouveau-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-gQCb6O1kjPD2JhdUAqpZYCRdOOYugu0VNLrzI0To35oaD5MX92QdBJTDd0TUN6uT8VpcuUvth276Wa6i/SDuDg==";
+        };
+        _FaFy5gfx = {
+            "id" = "FaFy5gfx";
+            "file" = "combatnouveau-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-oen1ra7va1oJv6OmzuQ5xaccTQT7lUmuAUOLjvSLu5JJPnWbKmz9et1yrQwQyKNj6CAmD34iJPYdUaVO2rUD7Q==";
+        };
     in {
         "zXa4O4F9" = _zXa4O4F9;
         "g4RC4XjA" = _g4RC4XjA;
@@ -422,6 +432,8 @@ let
         "UGExk5oM" = _UGExk5oM;
         "xFFmAOKC" = _xFFmAOKC;
         "S6gOZVQN" = _S6gOZVQN;
+        "PBN0k1ql" = _PBN0k1ql;
+        "FaFy5gfx" = _FaFy5gfx;
         "forge-1.20.1" = _rB3qvqaE;
         "forge-1.18.2" = _LmVlhKrr;
         "forge-1.20.4" = _5trhTPe8;
@@ -442,7 +454,8 @@ let
         "fabric-26.1.2" = _aPb3IdRS;
         "fabric-26.2" = _BiEaG0l7;
         "fabric-26.3" = _uHq91lmH;
-        "fabric-26.4" = _S6gOZVQN;
+        "fabric-26.4" = _FaFy5gfx;
+        "fabric-26.4.1" = _FaFy5gfx;
         "neoforge-1.20.4" = _5Kqlocdp;
         "neoforge-1.21.1" = _us081FGF;
         "neoforge-1.21.3" = _WCMaw7th;
@@ -458,7 +471,8 @@ let
         "neoforge-26.1.2" = _uZO74TET;
         "neoforge-26.2" = _MtwRYv8m;
         "neoforge-26.3" = _UGExk5oM;
-        "neoforge-26.4" = _xFFmAOKC;
+        "neoforge-26.4" = _PBN0k1ql;
+        "neoforge-26.4.1" = _PBN0k1ql;
         "pkg-v8.0.1-1.20.1-Forge" = _zXa4O4F9;
         "pkg-v8.0.1-1.20.1-Fabric" = _g4RC4XjA;
         "pkg-v3.0.1-1.18.2-Forge" = _SMJ1cL5O;
@@ -520,7 +534,8 @@ let
         "pkg-26.2.1" = _BiEaG0l7;
         "pkg-26.3.0" = _UGExk5oM;
         "pkg-26.4.0" = _S6gOZVQN;
-        "default" = _S6gOZVQN;
+        "pkg-26.4.1" = _FaFy5gfx;
+        "default" = _FaFy5gfx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "combat-nouveau";

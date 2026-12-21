@@ -541,6 +541,21 @@ let
             "file" = "zombieapocalypseaddon-forge-1.20.1-1.15.1.jar";
             "hash" = "sha512-qitftZhu4B9LEtAR37PyZAzVVjAr7vGZt1QuqS6hdTc7uvQB7aAKnXZSgUBzD6rKU2evae2eBuB5y1/3hcFsCA==";
         };
+        _MiPp82s5 = {
+            "id" = "MiPp82s5";
+            "file" = "zombieapocalypseaddon-2.13.0.jar";
+            "hash" = "sha512-WKs10ZhrErdDIayx5LSHa+zBszmXT7qB59q3Xx1ttS7LXQBaTAlOP+VuJ2nNmVFzYvt/CI26BwYIP7ZcKdPtNQ==";
+        };
+        _lfvunGgb = {
+            "id" = "lfvunGgb";
+            "file" = "zombieapocalypseaddon-neoforge-1.20.1-1.16.0.jar";
+            "hash" = "sha512-Mqctv0qIXIkaaiKDwsN8oQDPZL9CNljt9J4BREeL9NuUyUFIeU31+aWOlrf3azW9wwYwUcZwGOY1bm+4i9MLJg==";
+        };
+        _BAHA4wSs = {
+            "id" = "BAHA4wSs";
+            "file" = "zombieapocalypseaddon-forge-1.20.1-1.16.0.jar";
+            "hash" = "sha512-o2/BjaBLgYbnQUL6zYPI4JOxobWEFWmlhtWXK0o3C8zKE4N92pF1wIXr8itM8VKDVMkoYruj0w0/FAUPAYXsGw==";
+        };
     in {
         "M0hw7KNt" = _M0hw7KNt;
         "rNOXGLwB" = _rNOXGLwB;
@@ -650,10 +665,13 @@ let
         "tJvQFllu" = _tJvQFllu;
         "9pGpyhKB" = _9pGpyhKB;
         "x2G6GSXV" = _x2G6GSXV;
+        "MiPp82s5" = _MiPp82s5;
+        "lfvunGgb" = _lfvunGgb;
+        "BAHA4wSs" = _BAHA4wSs;
         "forge-1.18.2" = _vjdHNEuR;
-        "forge-1.20.1" = _x2G6GSXV;
-        "neoforge-1.21.1" = _tJvQFllu;
-        "neoforge-1.20.1" = _9pGpyhKB;
+        "forge-1.20.1" = _BAHA4wSs;
+        "neoforge-1.21.1" = _MiPp82s5;
+        "neoforge-1.20.1" = _lfvunGgb;
         "pkg-1.0.0" = _vjdHNEuR;
         "pkg-1.0.1" = _rNOXGLwB;
         "pkg-1.0.3" = _86UIykVI;
@@ -735,7 +753,9 @@ let
         "pkg-1.15.0" = _MbfkbJ8C;
         "pkg-2.12.1" = _tJvQFllu;
         "pkg-1.15.1" = _x2G6GSXV;
-        "default" = _x2G6GSXV;
+        "pkg-2.13.0" = _MiPp82s5;
+        "pkg-1.16.0" = _BAHA4wSs;
+        "default" = _BAHA4wSs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "apocolypseaddon";

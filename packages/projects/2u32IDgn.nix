@@ -31,6 +31,21 @@ let
             "file" = "ccliftlink-1.0.5.jar";
             "hash" = "sha512-8ER4n2cnRYDpqTyryZ9D8uhitSwKLMZxXViYhWE/CFMJ4t6kPQakVgM11KY8lIQ62mGj4d7v10hVIqXFeC4LVg==";
         };
+        _VwjBqaLR = {
+            "id" = "VwjBqaLR";
+            "file" = "ccliftlink-1.0.6.jar";
+            "hash" = "sha512-WxPLbkiB+vQl+iDyWuaYtZL7PDsTzlb51jK0MH2tYXul52NcHO875t8+ZC5iIjX5NACzsahFRpBb7pxfp7+Orw==";
+        };
+        _QLng6QQe = {
+            "id" = "QLng6QQe";
+            "file" = "ccliftlink-1.0.7.jar";
+            "hash" = "sha512-3TrPqjb3tjjuwwe9I2Ub1Du7gixJAWRawHJ2gqFBtI7iVugK92VQZUE3nvJPTJDUas8TruzzoAQQVjM2F4SfUg==";
+        };
+        _wrC8SNbr = {
+            "id" = "wrC8SNbr";
+            "file" = "ccliftlink-1.0.7.jar";
+            "hash" = "sha512-5j0n5u619oYGLDJ+e315xRxiZ5Ge77AnnU3k85mYeXGqgKwf548llHVMfeSZPaxqdNNFssG5qLDXGeSKRcE7pQ==";
+        };
     in {
         "dFgeEzsT" = _dFgeEzsT;
         "PdwNXamd" = _PdwNXamd;
@@ -38,15 +53,20 @@ let
         "6rBGiCHM" = _6rBGiCHM;
         "H01CHbyJ" = _H01CHbyJ;
         "HnqUHo8I" = _HnqUHo8I;
-        "forge-1.20.1" = _H01CHbyJ;
-        "neoforge-1.21.1" = _HnqUHo8I;
+        "VwjBqaLR" = _VwjBqaLR;
+        "QLng6QQe" = _QLng6QQe;
+        "wrC8SNbr" = _wrC8SNbr;
+        "forge-1.20.1" = _QLng6QQe;
+        "neoforge-1.21.1" = _wrC8SNbr;
         "pkg-1.0.2" = _dFgeEzsT;
         "pkg-1.0.3" = _PdwNXamd;
         "pkg-1.0.3-neoforge" = _gfqkzaYf;
         "pkg-1.0.4-neoforge" = _6rBGiCHM;
         "pkg-1.0.5-Forge" = _H01CHbyJ;
         "pkg-1.0.5-Neoforge" = _HnqUHo8I;
-        "default" = _HnqUHo8I;
+        "pkg-1.0.6" = _VwjBqaLR;
+        "pkg-1.0.7" = _wrC8SNbr;
+        "default" = _wrC8SNbr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ccliftlink";

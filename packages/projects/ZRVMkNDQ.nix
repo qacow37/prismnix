@@ -26,19 +26,26 @@ let
             "file" = "cbcatfix-1.1.4.jar";
             "hash" = "sha512-4ozh+1BPMt19FB5QcSsQjVhqc1dQVIEZXPaHdD0zy23QzNGDGEvmSx9pXiHao7ZJgG1AZ/2h9ykQRf9CRWRFzQ==";
         };
+        _EluQuNx9 = {
+            "id" = "EluQuNx9";
+            "file" = "cbcatfix-1.2.0.85.jar";
+            "hash" = "sha512-2pN6OXKLJv9/AS9vRzLKopZFRRKUFQsioJ+TqruZgugFErZpx3YXliELd8aC5NMofTj9eM6rzbS6NtbrSO+G5Q==";
+        };
     in {
         "9oAsagYZ" = _9oAsagYZ;
         "FS8fQf9i" = _FS8fQf9i;
         "ItfyyOee" = _ItfyyOee;
         "gJxv6GZM" = _gJxv6GZM;
         "LcgTsZDX" = _LcgTsZDX;
-        "neoforge-1.21.1" = _LcgTsZDX;
+        "EluQuNx9" = _EluQuNx9;
+        "neoforge-1.21.1" = _EluQuNx9;
         "pkg-1.0.1" = _9oAsagYZ;
         "pkg-1.1.0" = _FS8fQf9i;
         "pkg-1.1.1" = _ItfyyOee;
         "pkg-1.1.2" = _gJxv6GZM;
         "pkg-1.1.4" = _LcgTsZDX;
-        "default" = _LcgTsZDX;
+        "pkg-1.2.0.85" = _EluQuNx9;
+        "default" = _EluQuNx9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cbc-advanced-technologies-crash-fix";

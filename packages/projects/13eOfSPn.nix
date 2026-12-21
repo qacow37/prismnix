@@ -101,6 +101,21 @@ let
             "file" = "Steam_Rails-1.7.3.5+fly-mc26.3.jar";
             "hash" = "sha512-rdz7DQcJTMcBMPq2KsMukYdeqDjc+q8KztVI9eayoonzgPlVinMpXMExN5r/QcPdTbDoZDJo9qN52joAAess7w==";
         };
+        _7sYI6QBl = {
+            "id" = "7sYI6QBl";
+            "file" = "Steam_Rails-1.7.4+fly-mc26.2.jar";
+            "hash" = "sha512-XMaZG9V+O+/rXMpI9MgozyDA1f2eTyhCygzWqoWCkt70Ccktyw/rjgki46jzJK0Q/sFdcqKNUqbmogmwFai0Pg==";
+        };
+        _77gYav9o = {
+            "id" = "77gYav9o";
+            "file" = "Steam_Rails-1.7.4+fly-mc26.1.jar";
+            "hash" = "sha512-d7MZvuKblJt6l0lB7Uach/KYGpgyYITnvVjso9I7FAtSBLGcyoLKxkusaysS8YY9EkCCBziGZ4SwnGR9VsNJRA==";
+        };
+        _Btu6tfPC = {
+            "id" = "Btu6tfPC";
+            "file" = "Steam_Rails-1.7.4+fly-mc26.3.jar";
+            "hash" = "sha512-12E6jydKwZrCyGkcYas1Mylyop4G48ah71h16q0/5dB/XgbaNe7+QCe++aPaf2Aho3hy84j65dbeB9SYMKZb/A==";
+        };
     in {
         "vD87T3Tb" = _vD87T3Tb;
         "blWaVzo2" = _blWaVzo2;
@@ -122,11 +137,14 @@ let
         "OPgxZrWp" = _OPgxZrWp;
         "nWEEQDeE" = _nWEEQDeE;
         "6trZxbFM" = _6trZxbFM;
-        "fabric-26.2" = _x8UFdvQW;
-        "fabric-26.1.2" = _OPgxZrWp;
-        "fabric-26.1" = _OPgxZrWp;
-        "fabric-26.1.1" = _OPgxZrWp;
-        "fabric-26.3" = _6trZxbFM;
+        "7sYI6QBl" = _7sYI6QBl;
+        "77gYav9o" = _77gYav9o;
+        "Btu6tfPC" = _Btu6tfPC;
+        "fabric-26.2" = _7sYI6QBl;
+        "fabric-26.1.2" = _77gYav9o;
+        "fabric-26.1" = _77gYav9o;
+        "fabric-26.1.1" = _77gYav9o;
+        "fabric-26.3" = _Btu6tfPC;
         "pkg-1.7.2-fly.26.2-beta.6" = _vD87T3Tb;
         "pkg-1.7.2-fly.26.2-beta.7" = _blWaVzo2;
         "pkg-1.7.2-fly.26.2-beta.8" = _ixIUw8sh;
@@ -147,7 +165,10 @@ let
         "pkg-1.7.3.4+fly-mc26.1" = _OPgxZrWp;
         "pkg-1.7.3.4+fly-mc26.3" = _nWEEQDeE;
         "pkg-1.7.3.5+fly-mc26.3" = _6trZxbFM;
-        "default" = _6trZxbFM;
+        "pkg-1.7.4+fly-mc26.2" = _7sYI6QBl;
+        "pkg-1.7.4+fly-mc26.1" = _77gYav9o;
+        "pkg-1.7.4+fly-mc26.3" = _Btu6tfPC;
+        "default" = _Btu6tfPC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-steam-n-rails-unofficial-port";

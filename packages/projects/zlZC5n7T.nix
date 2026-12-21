@@ -261,6 +261,16 @@ let
             "file" = "antismooth-26.1.2-neoforge-2.1.1.jar";
             "hash" = "sha512-Gcxk433mhd64zSXtiPwNyb6bMr8jRuqA+zXl0E4EeebvO6ZxQgy88aAXzbz57uXtg4Onq8zjFvlZkbsp5rE2mQ==";
         };
+        _xOszhse2 = {
+            "id" = "xOszhse2";
+            "file" = "antismooth-26.3-fabric-2.1.2.jar";
+            "hash" = "sha512-LiCA2Ex6EEtP/gfYgCXXQLGyaRUxP8/ZHNTOM4bCSJ38P8cMVVNm150FHAeWFkKoHahiL30I4x7nxbIWcmSG2w==";
+        };
+        _3jtKuag1 = {
+            "id" = "3jtKuag1";
+            "file" = "antismooth-26.3-neoforge-2.1.2.jar";
+            "hash" = "sha512-PBNwznEUT5cvykivEPwSQHqMOmAwqhUtNjTmnHmBjpADgmCYVhqSIw+UQxwctLk0/a+n00bLQXl3Gr8QDkslgw==";
+        };
     in {
         "ge1M40XG" = _ge1M40XG;
         "MplVY4p2" = _MplVY4p2;
@@ -314,6 +324,8 @@ let
         "uBqdoGqR" = _uBqdoGqR;
         "2s3FjXOO" = _2s3FjXOO;
         "CjPQoghy" = _CjPQoghy;
+        "xOszhse2" = _xOszhse2;
+        "3jtKuag1" = _3jtKuag1;
         "fabric-1.20.1" = _IJsSp0Z0;
         "fabric-1.20.2" = _IJsSp0Z0;
         "fabric-1.20.3" = _IJsSp0Z0;
@@ -337,7 +349,9 @@ let
         "fabric-26.1.2" = _VgGjIXkZ;
         "fabric-1.20" = _IJsSp0Z0;
         "fabric-26.2" = _VgGjIXkZ;
-        "fabric-26.3" = _uBqdoGqR;
+        "fabric-26.3" = _xOszhse2;
+        "fabric-26.4.1" = _xOszhse2;
+        "fabric-26.4" = _xOszhse2;
         "neoforge-1.21.1" = _PFjTdTfQ;
         "neoforge-1.21.2" = _PFjTdTfQ;
         "neoforge-1.21.3" = _PFjTdTfQ;
@@ -354,7 +368,9 @@ let
         "neoforge-26.1.2" = _CjPQoghy;
         "neoforge-1.21" = _PFjTdTfQ;
         "neoforge-26.2" = _CjPQoghy;
-        "neoforge-26.3" = _2s3FjXOO;
+        "neoforge-26.3" = _3jtKuag1;
+        "neoforge-26.4.1" = _3jtKuag1;
+        "neoforge-26.4" = _3jtKuag1;
         "pkg-1.0.0-fabric-1.20.1" = _ge1M40XG;
         "pkg-1.0.0-fabric-1.21.5" = _MplVY4p2;
         "pkg-1.0.0-fabric-26.1" = _iSBW4cFb;
@@ -407,7 +423,9 @@ let
         "pkg-2.1.1-fabric-26.3" = _uBqdoGqR;
         "pkg-2.1.1-neoforge-26.3" = _2s3FjXOO;
         "pkg-2.1.1-neoforge-26.1.2" = _CjPQoghy;
-        "default" = _CjPQoghy;
+        "pkg-2.1.2-fabric-26.3" = _xOszhse2;
+        "pkg-2.1.2-neoforge-26.3" = _3jtKuag1;
+        "default" = _3jtKuag1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anti-smooth";

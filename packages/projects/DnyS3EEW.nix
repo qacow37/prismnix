@@ -296,6 +296,16 @@ let
             "file" = "optionsprofiles-1.21.4-fabric-v1.4.4.jar";
             "hash" = "sha512-+WcupXlPkrgqQsYXaWZ/Dp5+LCD9KOL/ShDlRAQStZDMBfD7ipsR6zu0dEBhDieIa5IGTuGzq9ZjAA/9iyYChQ==";
         };
+        _sdNVfM8O = {
+            "id" = "sdNVfM8O";
+            "file" = "optionsprofiles-neoforge-1.4.4.jar";
+            "hash" = "sha512-S/xRF/5XIjdzwdn49v2F1LaHYCApGWD7KSuTFeQ55uumbrr51Z3AyvsRzhI+/rd3U7ie4RCX1s7VOUhyDOBLOA==";
+        };
+        _Ejsebi6f = {
+            "id" = "Ejsebi6f";
+            "file" = "optionsprofiles-fabric-1.4.4.jar";
+            "hash" = "sha512-f45YaSYaBmfhmDXJ5Y/a4AtXQjX9CeTvFdU+tjJuafl3ODaTvcYupA1wXS7HmPj78xgjg9MKNhyp79yghyVcZA==";
+        };
     in {
         "nB7N4n4l" = _nB7N4n4l;
         "YWm2PKli" = _YWm2PKli;
@@ -356,6 +366,8 @@ let
         "elIHDMG4" = _elIHDMG4;
         "8v1MFv0s" = _8v1MFv0s;
         "sbbG2WQw" = _sbbG2WQw;
+        "sdNVfM8O" = _sdNVfM8O;
+        "Ejsebi6f" = _Ejsebi6f;
         "fabric-1.19" = _nB7N4n4l;
         "fabric-1.19.1" = _nB7N4n4l;
         "fabric-1.19.2" = _3x7czJsI;
@@ -381,6 +393,9 @@ let
         "fabric-1.21.9" = _elIHDMG4;
         "fabric-1.21.10" = _elIHDMG4;
         "fabric-1.21.11" = _elIHDMG4;
+        "fabric-26.1.2" = _Ejsebi6f;
+        "fabric-26.1.1" = _Ejsebi6f;
+        "fabric-26.1" = _Ejsebi6f;
         "quilt-1.19" = _nB7N4n4l;
         "quilt-1.19.1" = _nB7N4n4l;
         "quilt-1.19.2" = _3x7czJsI;
@@ -420,6 +435,9 @@ let
         "neoforge-1.21.9" = _caJKDDpg;
         "neoforge-1.21.10" = _caJKDDpg;
         "neoforge-1.21.11" = _caJKDDpg;
+        "neoforge-26.1.2" = _sdNVfM8O;
+        "neoforge-26.1.1" = _sdNVfM8O;
+        "neoforge-26.1" = _sdNVfM8O;
         "pkg-1.0.0" = _nB7N4n4l;
         "pkg-1.0.1" = _YWm2PKli;
         "pkg-1.0.2" = _PDBfZWFn;
@@ -437,8 +455,8 @@ let
         "pkg-1.4.1" = _p6vXikzH;
         "pkg-1.4.2" = _prIAnAS3;
         "pkg-1.4.3" = _IyVcILWy;
-        "pkg-1.4.4" = _sbbG2WQw;
-        "default" = _sbbG2WQw;
+        "pkg-1.4.4" = _Ejsebi6f;
+        "default" = _Ejsebi6f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "options-profiles";

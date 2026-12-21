@@ -36,6 +36,26 @@ let
             "file" = "volume-gamma-lite-1.0.1-lite.jar";
             "hash" = "sha512-XTUHV0J5NeY54xLty1Egv/zXFuFnoWlfut2KxWsILWz0lv6AaxrPz+L+Z4FUvaDEo0duqNmocASNYO+e0B9lAQ==";
         };
+        _4UjRy5uT = {
+            "id" = "4UjRy5uT";
+            "file" = "volume-gamma-lite-1.0.2-lite-26-1.jar";
+            "hash" = "sha512-8GarOLHIsOcXtlTvdw37mldORBGZyniHw/FaSXUwwFpEHOGhXF41wX+ct6dDFpNtyktAQQKAQgUi6MGWMxcqTQ==";
+        };
+        _TFZ54Hyl = {
+            "id" = "TFZ54Hyl";
+            "file" = "volume-gamma-lite-1.0.2-lite-26-2.jar";
+            "hash" = "sha512-ibFtuIDdZYn+rjYLKJJWbLAGbe/fiKe8TCxhMuuu12lgiKP9G+2eIb53SG5skJB3eT7GYmO0+PPOcO509OhYAQ==";
+        };
+        _bhhBlC1Q = {
+            "id" = "bhhBlC1Q";
+            "file" = "volume-gamma-lite-1.0.2-lite-26-3.jar";
+            "hash" = "sha512-EpYCsL478KxNbnF5Fh1wxAmMy/KyqWzMt3rh3xKBCIYu8+EcQF4+gBxK6INhoLzdapk4j23tEDwN1wh0AtOeYg==";
+        };
+        _QJTvbRwp = {
+            "id" = "QJTvbRwp";
+            "file" = "volume-gamma-lite-1.0.2-lite-26-4.jar";
+            "hash" = "sha512-MWJpyeCl2/42oElT2zGdadPcAGG2O8wqwL7OoGkf20NwdCOwgMzVRn0E373GumFTlgNbNGidywNHlwGZgq7JlQ==";
+        };
     in {
         "Yqsl5Ejr" = _Yqsl5Ejr;
         "xr566o0H" = _xr566o0H;
@@ -44,6 +64,10 @@ let
         "dW3DMWBf" = _dW3DMWBf;
         "4YeuOuH5" = _4YeuOuH5;
         "x1NmDEoH" = _x1NmDEoH;
+        "4UjRy5uT" = _4UjRy5uT;
+        "TFZ54Hyl" = _TFZ54Hyl;
+        "bhhBlC1Q" = _bhhBlC1Q;
+        "QJTvbRwp" = _QJTvbRwp;
         "fabric-1.21.10" = _wyowTeAJ;
         "fabric-1.21" = _x1NmDEoH;
         "fabric-1.21.1" = _x1NmDEoH;
@@ -53,12 +77,20 @@ let
         "fabric-1.20.3" = _4YeuOuH5;
         "fabric-1.20.4" = _4YeuOuH5;
         "fabric-1.21.11" = _dW3DMWBf;
+        "fabric-26.1.2" = _4UjRy5uT;
+        "fabric-26.1.1" = _4UjRy5uT;
+        "fabric-26.1" = _4UjRy5uT;
+        "fabric-26.2" = _TFZ54Hyl;
+        "fabric-26.3" = _bhhBlC1Q;
+        "fabric-26.4.1" = _QJTvbRwp;
+        "fabric-26.4" = _QJTvbRwp;
         "pkg-1.0.0-beta" = _Yqsl5Ejr;
         "pkg-1.0.0-lite" = _KK5u2cmr;
         "pkg-1.0.2-beta" = _wyowTeAJ;
         "pkg-1.0.3-beta" = _dW3DMWBf;
         "pkg-1.0.1-lite" = _x1NmDEoH;
-        "default" = _x1NmDEoH;
+        "pkg-1.0.2-lite" = _QJTvbRwp;
+        "default" = _QJTvbRwp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "volume-gamma";

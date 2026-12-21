@@ -16,10 +16,16 @@ let
             "file" = "dont-surf-through-cutscenes-mc26.4-1.1.0.jar";
             "hash" = "sha512-naxFlJ/TOc0+L05n7Dwbr6uzzwbN1OqrQD2ZH4ys8KWsyERH9pe+EFim8EBxFxsZw4eg+ulWWdQ5c6vxcXkGiw==";
         };
+        _FpAsq8GT = {
+            "id" = "FpAsq8GT";
+            "file" = "dont-surf-through-cutscenes-mc26.4.1-1.1.1.jar";
+            "hash" = "sha512-/AWEraOnUzNF7ZNQCJeNpGa9VPpdxcBoxvCZ4ChxTwfId3+jQ251SR+V8fyuPfDlb94V7P4MdLmvgZ0ZgyTsOQ==";
+        };
     in {
         "HskhS3Fc" = _HskhS3Fc;
         "U5UssN4k" = _U5UssN4k;
         "gyJdea8X" = _gyJdea8X;
+        "FpAsq8GT" = _FpAsq8GT;
         "fabric-1.21" = _HskhS3Fc;
         "fabric-1.21.1" = _HskhS3Fc;
         "fabric-1.21.2" = _HskhS3Fc;
@@ -32,10 +38,12 @@ let
         "fabric-1.21.9" = _HskhS3Fc;
         "fabric-1.21.10" = _HskhS3Fc;
         "fabric-1.21.11" = _U5UssN4k;
-        "fabric-26.4" = _gyJdea8X;
+        "fabric-26.4" = _FpAsq8GT;
+        "fabric-26.4.1" = _FpAsq8GT;
         "pkg-1.0.0" = _HskhS3Fc;
         "pkg-1.1.0" = _gyJdea8X;
-        "default" = _gyJdea8X;
+        "pkg-1.1.1" = _FpAsq8GT;
+        "default" = _FpAsq8GT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dont-surf-through-cutscenes!";

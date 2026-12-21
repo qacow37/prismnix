@@ -26,19 +26,26 @@ let
             "file" = "Aurin's ShinobiCraft Icons 1.12.2-1.1.2.zip";
             "hash" = "sha512-ROttOkFWaOGgJU/papR6BYKgC7TkY4zma/xo+9B5hpmLvzOr6Gg6LlEQ3MU15Aqliv6lwjkcvyPBBsWjF/s4cg==";
         };
+        _URStFQLs = {
+            "id" = "URStFQLs";
+            "file" = "Aurin's ShinobiCraft Icons 1.12.2-1.1.3.zip";
+            "hash" = "sha512-xr76mV2kfPXUSrMj8r/0YKFJiQSr3Nr9SBJ+nrIW0SFckag6sIeCM/a/57DO7U4k6XvMdFEH7ddq75xsaGEzFA==";
+        };
     in {
         "caaQDkgL" = _caaQDkgL;
         "dlQJnTIX" = _dlQJnTIX;
         "ZtxKkxHT" = _ZtxKkxHT;
         "AlyK6re8" = _AlyK6re8;
         "na3lksTZ" = _na3lksTZ;
-        "minecraft-1.12.2" = _na3lksTZ;
+        "URStFQLs" = _URStFQLs;
+        "minecraft-1.12.2" = _URStFQLs;
         "pkg-1.0.0" = _caaQDkgL;
         "pkg-1.0.1" = _dlQJnTIX;
         "pkg-1.1.0" = _ZtxKkxHT;
         "pkg-1.1.1" = _AlyK6re8;
         "pkg-1.1.2" = _na3lksTZ;
-        "default" = _na3lksTZ;
+        "pkg-1.1.3" = _URStFQLs;
+        "default" = _URStFQLs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aurins-shinobicraft-icons";

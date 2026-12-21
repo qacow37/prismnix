@@ -1001,6 +1001,16 @@ let
             "file" = "MyTotemDoll-2.7.1+26.3+neoforge.jar";
             "hash" = "sha512-y43qoupVdMxIEu9ffLh2DtHR+lY/m4xpX9XpTufckiKItQ0krmaWKnYzloGrGRakFAbGU01hk84iK07kKfdvRw==";
         };
+        _j7ZHyvsb = {
+            "id" = "j7ZHyvsb";
+            "file" = "MyTotemDoll-2.8.0+26.4+fabric.jar";
+            "hash" = "sha512-Seup39AeiZpjrYwTYLZykrS2Q5tVJyh/XxzD+auQ37GFE+qmjmZzKQciubwkpMLqOm2gK48LEQ/fHK3O76p/mQ==";
+        };
+        _CZDTmxy2 = {
+            "id" = "CZDTmxy2";
+            "file" = "MyTotemDoll-2.8.0+26.4+neoforge.jar";
+            "hash" = "sha512-vZt3jbRGDm40DqGVMwYcUtcwqm4Y6KapPGlXicIMVa5mCW2nr0b5+eiyhQ0zC3xR0z+5UXrOYsdMgSKG0cJz/w==";
+        };
     in {
         "gE8XKKPZ" = _gE8XKKPZ;
         "3GIMn6tG" = _3GIMn6tG;
@@ -1202,6 +1212,8 @@ let
         "Bre9zYl6" = _Bre9zYl6;
         "i13EztLH" = _i13EztLH;
         "4uzkbJW0" = _4uzkbJW0;
+        "j7ZHyvsb" = _j7ZHyvsb;
+        "CZDTmxy2" = _CZDTmxy2;
         "fabric-1.20" = _8YLtIaya;
         "fabric-1.20.1" = _Go5Qi7Oy;
         "fabric-1.20.2" = _ICIHSnrC;
@@ -1226,6 +1238,8 @@ let
         "fabric-26.1.2" = _pkh96Lin;
         "fabric-26.2" = _nufSSvwt;
         "fabric-26.3" = _i13EztLH;
+        "fabric-26.4" = _j7ZHyvsb;
+        "fabric-26.4.1" = _j7ZHyvsb;
         "forge-1.20.1" = _EldynNUm;
         "neoforge-1.21.1" = _7OBALdOg;
         "neoforge-26.1" = _p0q025Cu;
@@ -1233,6 +1247,8 @@ let
         "neoforge-26.1.2" = _p0q025Cu;
         "neoforge-26.2" = _9l62H4R9;
         "neoforge-26.3" = _4uzkbJW0;
+        "neoforge-26.4" = _CZDTmxy2;
+        "neoforge-26.4.1" = _CZDTmxy2;
         "pkg-1.0.0+1.20" = _gE8XKKPZ;
         "pkg-1.0.0+1.20.1" = _3GIMn6tG;
         "pkg-1.0.0+1.20.2" = _GMl3jU0K;
@@ -1433,7 +1449,9 @@ let
         "pkg-2.7.0+26.3+neoforge" = _Bre9zYl6;
         "pkg-2.7.1+26.3+fabric" = _i13EztLH;
         "pkg-2.7.1+26.3+neoforge" = _4uzkbJW0;
-        "default" = _4uzkbJW0;
+        "pkg-2.8.0+26.4+fabric" = _j7ZHyvsb;
+        "pkg-2.8.0+26.4+neoforge" = _CZDTmxy2;
+        "default" = _CZDTmxy2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "my_totem_doll";

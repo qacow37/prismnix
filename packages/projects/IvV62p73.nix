@@ -386,6 +386,66 @@ let
             "file" = "ChainVeinFabric-4.2.0+26.4.jar";
             "hash" = "sha512-Nn1lWHj00qRMPV5qHxZIGxM/9YQRNJyEZEWgQUkSa7vo1YPggLvuUkLJRrPX1PmmWq3vxS7R9RYPdxnjL6mhIg==";
         };
+        _jBzFn7dT = {
+            "id" = "jBzFn7dT";
+            "file" = "ChainVeinFabric-4.2.0+1.21.jar";
+            "hash" = "sha512-5atys7M1Df2yXo6slrXW+qv+uCULbGXJe1dcF6z66/L7+E27vHUVzUOAm/uICnbdl33Mn9ErJbgdtpH4lzEfOQ==";
+        };
+        _i4j5Ir4z = {
+            "id" = "i4j5Ir4z";
+            "file" = "ChainVeinFabric-4.2.0+1.21.1.jar";
+            "hash" = "sha512-/81xEqSQESwmFqw3rsrCvrOPWdaEz48fl7t/clnMe97nFiAek76Cto762setUBWEllBJHX5p77c5VVmobhklhQ==";
+        };
+        _PpNljAV1 = {
+            "id" = "PpNljAV1";
+            "file" = "ChainVeinFabric-4.2.0+1.21.2.jar";
+            "hash" = "sha512-PkFezNxEnpN8ZS/hczg/d27e9vunZA1Hq5zwNQc7DXszXftdA60kb21Rt71Z/5sDZ7wOgzBaH2H6+HEaFdRHKQ==";
+        };
+        _q6tzaDUJ = {
+            "id" = "q6tzaDUJ";
+            "file" = "ChainVeinFabric-4.2.0+1.21.3.jar";
+            "hash" = "sha512-upTk9YxdxVNbnEYYpTv5Pb4x7/gUjNgFTkGCtRLlJEWXG4xZ6YKWcpUEN5skMxjHk5bLaSO0CtnvZaaxQeDqww==";
+        };
+        _DRs2saGu = {
+            "id" = "DRs2saGu";
+            "file" = "ChainVeinFabric-4.2.0+1.21.4.jar";
+            "hash" = "sha512-W/QfOr6vJ9Js7ZaeqMzk6MbMhBD7ChYHSfcMWgV/rKTTmrH7copfUQLK0U8FcdaT+VrrXTHH6VzJJcoPpOBtCg==";
+        };
+        _wV7FUBn4 = {
+            "id" = "wV7FUBn4";
+            "file" = "ChainVeinFabric-4.2.0+1.21.5.jar";
+            "hash" = "sha512-hYbnAU+PFqy7NrYmW2IYAKRMbxAVtLSizqrvD+FgdtYSIfxqbgAcwDBzA/AsziFhiAMwJ6QfVeUNu4svFb2BxQ==";
+        };
+        _5CmXcY0c = {
+            "id" = "5CmXcY0c";
+            "file" = "ChainVeinFabric-4.2.0+1.21.6.jar";
+            "hash" = "sha512-IKBqibj3i7gX4k/tzgdqal2yhCNBShT2r5TqzOmDYETR3snR6EBidlyGU5IqHZWi151qAzlQIMk5x1WeSSBW+A==";
+        };
+        _q2ck9ojm = {
+            "id" = "q2ck9ojm";
+            "file" = "ChainVeinFabric-4.2.0+1.21.7.jar";
+            "hash" = "sha512-LhWyPXu+ZCkSsxD+DI1kUt0MR3xw58fWcZ7rJ/o/M/KrtCJvxi59kHYZMeDVkGblKfiB63+sngofYDYLEtPbpg==";
+        };
+        _iWtsjz41 = {
+            "id" = "iWtsjz41";
+            "file" = "ChainVeinFabric-4.2.0+1.21.8.jar";
+            "hash" = "sha512-vGIunqTrUdT4iXRHbE6Q7Z9/yDLOL7BUQhX+1x1Ej957D5ROQ4j79JWEW12vtS7IJaq7SjZC37pWXtSujeHhmg==";
+        };
+        _19eHFSvO = {
+            "id" = "19eHFSvO";
+            "file" = "ChainVeinFabric-4.2.0+1.21.9.jar";
+            "hash" = "sha512-RxNi5BqXc32fymGTiXImq0PMpUi8HIzX4mNglSEwEKH0oJ7WWRym3blsoKT+k3vdk4r7fTmFlXTZmTtvcrbDqQ==";
+        };
+        _mNcKLifT = {
+            "id" = "mNcKLifT";
+            "file" = "ChainVeinFabric-4.2.0+1.21.10.jar";
+            "hash" = "sha512-om4WoKMgCBw9yrECseZfkPlFO46HQdlVES9ZWTccEMlKoyZDv6lRXFT9k+9oazcr8hOj7PVRznLxaVKYMuMZUA==";
+        };
+        _PiolKVpB = {
+            "id" = "PiolKVpB";
+            "file" = "ChainVeinFabric-4.2.0+1.21.11.jar";
+            "hash" = "sha512-ns2/7wGHjTbsb3laFMPBetwJ6nrDXWyuX0k1TdvRZ/wOUcJnH43Cf+ffNNkGTsmofs4mPGj0Ggtm41ltkP/3EA==";
+        };
     in {
         "g3OY7DKw" = _g3OY7DKw;
         "BvUsaW2w" = _BvUsaW2w;
@@ -464,21 +524,33 @@ let
         "oIgjWqDg" = _oIgjWqDg;
         "xDMCi8TY" = _xDMCi8TY;
         "Jt5Ngm5P" = _Jt5Ngm5P;
-        "fabric-1.21.11" = _Cjs1CVuK;
+        "jBzFn7dT" = _jBzFn7dT;
+        "i4j5Ir4z" = _i4j5Ir4z;
+        "PpNljAV1" = _PpNljAV1;
+        "q6tzaDUJ" = _q6tzaDUJ;
+        "DRs2saGu" = _DRs2saGu;
+        "wV7FUBn4" = _wV7FUBn4;
+        "5CmXcY0c" = _5CmXcY0c;
+        "q2ck9ojm" = _q2ck9ojm;
+        "iWtsjz41" = _iWtsjz41;
+        "19eHFSvO" = _19eHFSvO;
+        "mNcKLifT" = _mNcKLifT;
+        "PiolKVpB" = _PiolKVpB;
+        "fabric-1.21.11" = _PiolKVpB;
         "fabric-26.1" = _1jI93dkJ;
         "fabric-26.1.1" = _1jI93dkJ;
         "fabric-26.1.2" = _1jI93dkJ;
-        "fabric-1.21.1" = _HoAWfI8A;
-        "fabric-1.21.2" = _xwP8LPtn;
-        "fabric-1.21.3" = _RTAwtn2v;
-        "fabric-1.21.4" = _y5R1LQPt;
-        "fabric-1.21.5" = _41jtmdxy;
-        "fabric-1.21.6" = _yf04wUes;
-        "fabric-1.21.7" = _JYtJhKTH;
-        "fabric-1.21.8" = _1KileJZ9;
-        "fabric-1.21.9" = _38dKM1Lc;
-        "fabric-1.21.10" = _Zsb27w4d;
-        "fabric-1.21" = _l6ep3VPl;
+        "fabric-1.21.1" = _i4j5Ir4z;
+        "fabric-1.21.2" = _PpNljAV1;
+        "fabric-1.21.3" = _q6tzaDUJ;
+        "fabric-1.21.4" = _DRs2saGu;
+        "fabric-1.21.5" = _wV7FUBn4;
+        "fabric-1.21.6" = _5CmXcY0c;
+        "fabric-1.21.7" = _q2ck9ojm;
+        "fabric-1.21.8" = _iWtsjz41;
+        "fabric-1.21.9" = _19eHFSvO;
+        "fabric-1.21.10" = _mNcKLifT;
+        "fabric-1.21" = _jBzFn7dT;
         "fabric-26.2" = _oIgjWqDg;
         "fabric-26.3" = _xDMCi8TY;
         "fabric-26.4" = _Jt5Ngm5P;
@@ -559,7 +631,19 @@ let
         "pkg-4.2.0+26.2" = _oIgjWqDg;
         "pkg-4.2.0+26.3" = _xDMCi8TY;
         "pkg-4.2.0+26.4" = _Jt5Ngm5P;
-        "default" = _Jt5Ngm5P;
+        "pkg-4.2.0+1.21" = _jBzFn7dT;
+        "pkg-4.2.0+1.21.1" = _i4j5Ir4z;
+        "pkg-4.2.0+1.21.2" = _PpNljAV1;
+        "pkg-4.2.0+1.21.3" = _q6tzaDUJ;
+        "pkg-4.2.0+1.21.4" = _DRs2saGu;
+        "pkg-4.2.0+1.21.5" = _wV7FUBn4;
+        "pkg-4.2.0+1.21.6" = _5CmXcY0c;
+        "pkg-4.2.0+1.21.7" = _q2ck9ojm;
+        "pkg-4.2.0+1.21.8" = _iWtsjz41;
+        "pkg-4.2.0+1.21.9" = _19eHFSvO;
+        "pkg-4.2.0+1.21.10" = _mNcKLifT;
+        "pkg-4.2.0+1.21.11" = _PiolKVpB;
+        "default" = _PiolKVpB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chainveinfabric";

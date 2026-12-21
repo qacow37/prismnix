@@ -291,6 +291,16 @@ let
             "file" = "slotcycler-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-U2OhOOs9U+G3ukFGreA0q6mhGNBsQjsXk0JG5SRfBzYuzqy0M3JS2PqyooAF//xfBSAciuqLINnBgkvl4LJzRg==";
         };
+        _iiNz78Xo = {
+            "id" = "iiNz78Xo";
+            "file" = "slotcycler-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-2yq2dN1MeKMx8qMsl0z919u8bOU+2tAbx5N4ySuNf4l6phr/Lmsc4exhdy6nS2DPyvcGDAuWTjJiZa8Bm2XM3Q==";
+        };
+        _SuAaxde1 = {
+            "id" = "SuAaxde1";
+            "file" = "slotcycler-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-SOjGUCe4gFt//V5oYTXaxhVZ4E0H4VAfT0uq2WRKGauRLlyVlh+2wdm6ySxfl5FEajL6FrsLDOyhSqFoIR04tw==";
+        };
     in {
         "wdF6U3yC" = _wdF6U3yC;
         "aZM1xDCs" = _aZM1xDCs;
@@ -350,6 +360,8 @@ let
         "GKmqJdx4" = _GKmqJdx4;
         "Qaf9JqLS" = _Qaf9JqLS;
         "RrXpmoFq" = _RrXpmoFq;
+        "iiNz78Xo" = _iiNz78Xo;
+        "SuAaxde1" = _SuAaxde1;
         "fabric-1.19.2" = _h1CD2Sgj;
         "fabric-1.19.3" = _aodnrSN6;
         "fabric-1.19.4" = _xMbgUxJR;
@@ -372,7 +384,8 @@ let
         "fabric-26.1.2" = _lt17KKjA;
         "fabric-26.2" = _h7nhVaCK;
         "fabric-26.3" = _GKmqJdx4;
-        "fabric-26.4" = _Qaf9JqLS;
+        "fabric-26.4" = _SuAaxde1;
+        "fabric-26.4.1" = _SuAaxde1;
         "forge-1.19.2" = _F0cqVmMC;
         "forge-1.19.3" = _536elOMS;
         "forge-1.19.4" = _b9MEtkuw;
@@ -396,7 +409,8 @@ let
         "neoforge-26.1.2" = _XOaX5zN4;
         "neoforge-26.2" = _vvwOcD6w;
         "neoforge-26.3" = _Z3ziNU5b;
-        "neoforge-26.4" = _RrXpmoFq;
+        "neoforge-26.4" = _iiNz78Xo;
+        "neoforge-26.4.1" = _iiNz78Xo;
         "pkg-v4.0.0-1.19.2-Fabric" = _wdF6U3yC;
         "pkg-v4.0.0-1.19.2-Forge" = _aZM1xDCs;
         "pkg-v4.0.1-1.19.2-Fabric" = _enReWGCa;
@@ -447,7 +461,8 @@ let
         "pkg-26.2.1" = _h7nhVaCK;
         "pkg-26.3.0" = _GKmqJdx4;
         "pkg-26.4.0" = _RrXpmoFq;
-        "default" = _RrXpmoFq;
+        "pkg-26.4.1" = _SuAaxde1;
+        "default" = _SuAaxde1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "slot-cycler";

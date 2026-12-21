@@ -2496,6 +2496,11 @@ let
             "file" = "litematica-fabric-26.4.1-0.30.1.jar";
             "hash" = "sha512-87BgQXlEhhk/MGsQVNOuLucfMjoQFk6PkQtdA949JjDOFIYhmSKe4MGJR7SMSsZpUCfdLMAA2nhgw7LZzxFCNQ==";
         };
+        _DjCTpnTQ = {
+            "id" = "DjCTpnTQ";
+            "file" = "litematica-fabric-26.4.1-0.30.2.jar";
+            "hash" = "sha512-SnOL+OWchmP/mPJER1BiY7sQ8lnamFFd2avHwo8z22ZIEnkp6ISp98pR7v00nTiLeXb+3tAaeLjhpERTxicFjw==";
+        };
     in {
         "JGl47jWP" = _JGl47jWP;
         "gYbp92ti" = _gYbp92ti;
@@ -2996,6 +3001,7 @@ let
         "wY6SgUwn" = _wY6SgUwn;
         "HY9kZb7x" = _HY9kZb7x;
         "nOuWQ8NE" = _nOuWQ8NE;
+        "DjCTpnTQ" = _DjCTpnTQ;
         "liteloader-1.12" = _q9Igz9e9;
         "liteloader-1.12.2" = _XS3VIQDt;
         "liteloader-1.12.1" = _w7gIqB54;
@@ -3076,8 +3082,8 @@ let
         "fabric-1.21.7" = _GJMDd9Zq;
         "fabric-1.21.8" = _GJMDd9Zq;
         "fabric-26.3" = _wY6SgUwn;
-        "fabric-26.4" = _nOuWQ8NE;
-        "fabric-26.4.1" = _nOuWQ8NE;
+        "fabric-26.4" = _DjCTpnTQ;
+        "fabric-26.4.1" = _DjCTpnTQ;
         "forge-1.12.2" = _puzJfE7s;
         "forge-1.16.5" = _4KPFnWo3;
         "ornithe-1.12.2" = _iqj6EsbG;
@@ -3574,7 +3580,8 @@ let
         "pkg-0.28.9" = _6SxL1vUL;
         "pkg-0.29.2" = _wY6SgUwn;
         "pkg-0.30.1" = _nOuWQ8NE;
-        "default" = _nOuWQ8NE;
+        "pkg-0.30.2" = _DjCTpnTQ;
+        "default" = _DjCTpnTQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litematica";

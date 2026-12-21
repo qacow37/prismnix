@@ -371,6 +371,51 @@ let
             "file" = "elytra-and-capes-2.4.2+fabric-mc26.4.jar";
             "hash" = "sha512-SluIKcs8UxjxDO4cQaRj68cX4EWMCFORDNNKCaSSGNkW3Dgi8/K1QPrlTBEY73IzwEefIfSIzDvwMo0JV+fkSg==";
         };
+        _oXoORchj = {
+            "id" = "oXoORchj";
+            "file" = "elytra-and-capes-2.4.3+fabric-mc1.20.1.jar";
+            "hash" = "sha512-q+/2j8v/PQcgz96TtR4xcHvgZPtxhuz/vhnEURUSRUeb7u8uO6p6E6vPwSS/iltAiEVZGUaXK4POlSDVMfiTWg==";
+        };
+        _Z0Bnv3gq = {
+            "id" = "Z0Bnv3gq";
+            "file" = "elytra-and-capes-2.4.3+fabric-mc1.21-1.21.1.jar";
+            "hash" = "sha512-v5y8Bq3gVnm1Zyb3VID7idAPEVm6eXxZenQHkNj7vr9JEPeU8RC78W3bziA1rDI5hFPsQ93UqkAlMPS6CTZEzg==";
+        };
+        _Kg30olbi = {
+            "id" = "Kg30olbi";
+            "file" = "elytra-and-capes-2.4.3+fabric-mc1.21.6-1.21.8.jar";
+            "hash" = "sha512-TzrC3CDuqTZIOVbKcNACZsigDcO4UfBPTxzvkWr+M5w5P3xizOWdpPbMeRzCwWmQztr1LQViQKEbQ4obFYiK6A==";
+        };
+        _Ngemgb8G = {
+            "id" = "Ngemgb8G";
+            "file" = "elytra-and-capes-2.4.3+fabric-mc1.21.9-1.21.10.jar";
+            "hash" = "sha512-FDhCTF8Zi3X64Ix6fyB2gIFeLW5YDUNZyOJe12uUhSOxwka7BfdMlv7m8A+zdJykC3oM/FIjGOuFVjRm6QuJ2A==";
+        };
+        _FzVl30Cm = {
+            "id" = "FzVl30Cm";
+            "file" = "elytra-and-capes-2.4.3+fabric-mc1.21.11.jar";
+            "hash" = "sha512-Vp9l0x9lz8OL1U74+jLIYKwlH2oAjSG9uM4stXoVVk3KOlJhXnrNR0JkN2kRH81FEYmOZRSjavdhvPiIT8EC9w==";
+        };
+        _6wpVaj0I = {
+            "id" = "6wpVaj0I";
+            "file" = "elytra-and-capes-2.4.3+fabric-mc26.1x.jar";
+            "hash" = "sha512-3dUmZr5gXGNnj042dv3zETaJrfnB7WJ8aFYupRb5cP/R+ClZL1ij4XoojemZg8FiA2vInsAxv7fX+ebgxDJbQg==";
+        };
+        _g23c8tA6 = {
+            "id" = "g23c8tA6";
+            "file" = "elytra-and-capes-2.4.3+fabric-mc26.2.jar";
+            "hash" = "sha512-iEplIYHquEq6IuvMEt5Xc0cvjpv88XCMjLyUhJbjAOyYsDIo8GqAg6t6Z+qTJunXS6ttlU6LHtOWgUqN5WLM4A==";
+        };
+        _Nlf8e7k0 = {
+            "id" = "Nlf8e7k0";
+            "file" = "elytra-and-capes-2.4.3+fabric-mc26.3.jar";
+            "hash" = "sha512-os8pyfXIhKryFOospbC5dh+laKPCKEO8WzeSJLbnxuEFiSzp4gS8Vo31ukfFSQAsLRSNgw7FNQ4sPCXD3I+TwQ==";
+        };
+        _qhABKgul = {
+            "id" = "qhABKgul";
+            "file" = "elytra-and-capes-2.4.3+fabric-mc26.4.jar";
+            "hash" = "sha512-fA19D8v454H4HEthFPhgo11Lp05dstEoxhgzVBUNrA21fhXOxWJE8LOimnDthdWrd+LnCx1LpVJbeIg1D2WCBg==";
+        };
     in {
         "XQG6y02s" = _XQG6y02s;
         "yQ4G7HTN" = _yQ4G7HTN;
@@ -446,21 +491,31 @@ let
         "inrQCWi4" = _inrQCWi4;
         "jaq4FLwO" = _jaq4FLwO;
         "34rvbNoi" = _34rvbNoi;
-        "fabric-26.1.2" = _HmpXH3aE;
-        "fabric-26.1" = _HmpXH3aE;
-        "fabric-26.1.1" = _HmpXH3aE;
-        "fabric-26.2" = _inrQCWi4;
-        "fabric-26.3" = _jaq4FLwO;
-        "fabric-1.21.6" = _J7sIDn4F;
-        "fabric-1.20.1" = _5QexNLPZ;
-        "fabric-1.21" = _MFzelsB3;
-        "fabric-1.21.1" = _MFzelsB3;
-        "fabric-1.21.7" = _J7sIDn4F;
-        "fabric-1.21.8" = _J7sIDn4F;
-        "fabric-1.21.9" = _AoNiYiNb;
-        "fabric-1.21.10" = _AoNiYiNb;
-        "fabric-1.21.11" = _Zyj9dCO0;
-        "fabric-26.4" = _34rvbNoi;
+        "oXoORchj" = _oXoORchj;
+        "Z0Bnv3gq" = _Z0Bnv3gq;
+        "Kg30olbi" = _Kg30olbi;
+        "Ngemgb8G" = _Ngemgb8G;
+        "FzVl30Cm" = _FzVl30Cm;
+        "6wpVaj0I" = _6wpVaj0I;
+        "g23c8tA6" = _g23c8tA6;
+        "Nlf8e7k0" = _Nlf8e7k0;
+        "qhABKgul" = _qhABKgul;
+        "fabric-26.1.2" = _6wpVaj0I;
+        "fabric-26.1" = _6wpVaj0I;
+        "fabric-26.1.1" = _6wpVaj0I;
+        "fabric-26.2" = _g23c8tA6;
+        "fabric-26.3" = _Nlf8e7k0;
+        "fabric-1.21.6" = _Kg30olbi;
+        "fabric-1.20.1" = _oXoORchj;
+        "fabric-1.21" = _Z0Bnv3gq;
+        "fabric-1.21.1" = _Z0Bnv3gq;
+        "fabric-1.21.7" = _Kg30olbi;
+        "fabric-1.21.8" = _Kg30olbi;
+        "fabric-1.21.9" = _Ngemgb8G;
+        "fabric-1.21.10" = _Ngemgb8G;
+        "fabric-1.21.11" = _FzVl30Cm;
+        "fabric-26.4" = _qhABKgul;
+        "fabric-26.4.1" = _qhABKgul;
         "pkg-1.0.0" = _XQG6y02s;
         "pkg-1.0.0+fabric-mc26.1x" = _yQ4G7HTN;
         "pkg-1.0.0+fabric-mc26.2" = _757NgQUt;
@@ -535,7 +590,16 @@ let
         "pkg-2.4.2+fabric-mc26.2" = _inrQCWi4;
         "pkg-2.4.2+fabric-mc26.3" = _jaq4FLwO;
         "pkg-2.4.2+fabric-mc26.4" = _34rvbNoi;
-        "default" = _34rvbNoi;
+        "pkg-2.4.3+fabric-mc1.20.1" = _oXoORchj;
+        "pkg-2.4.3+fabric-mc1.21-1.21.1" = _Z0Bnv3gq;
+        "pkg-2.4.3+fabric-mc1.21.6-1.21.8" = _Kg30olbi;
+        "pkg-2.4.3+fabric-mc1.21.9-1.21.10" = _Ngemgb8G;
+        "pkg-2.4.3+fabric-mc1.21.11" = _FzVl30Cm;
+        "pkg-2.4.3+fabric-mc26.1x" = _6wpVaj0I;
+        "pkg-2.4.3+fabric-mc26.2" = _g23c8tA6;
+        "pkg-2.4.3+fabric-mc26.3" = _Nlf8e7k0;
+        "pkg-2.4.3+fabric-mc26.4" = _qhABKgul;
+        "default" = _qhABKgul;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "elytra-and-capes";

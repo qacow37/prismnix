@@ -26,20 +26,28 @@ let
             "file" = "viafabricplus-bedrock-1.2.0.jar";
             "hash" = "sha512-b5OT6hUtSaev0pIgRrvyRKYW6j3zfJRVwrWh81K48NhofAs7gWlO96VR7UVTe0vTAsSbXeKqSqXZ5+xGqUIJLw==";
         };
+        _PhkEjqo5 = {
+            "id" = "PhkEjqo5";
+            "file" = "viafabricplus-bedrock-1.3.0.jar";
+            "hash" = "sha512-HUSga0x35+mU0ym9vFkxm0BAo0yKoLWnyPYXtSnZGqYWGcTPD88oTHv8anfzzRLM6iKsaaW0ftNLQeTifuF06Q==";
+        };
     in {
         "UDxYFggT" = _UDxYFggT;
         "kQY31j2a" = _kQY31j2a;
         "UkDWO3v9" = _UkDWO3v9;
         "CejmMkK0" = _CejmMkK0;
         "jiu1Kh9H" = _jiu1Kh9H;
+        "PhkEjqo5" = _PhkEjqo5;
         "fabric-26.2" = _UkDWO3v9;
         "fabric-26.3" = _jiu1Kh9H;
+        "fabric-26.4.1" = _PhkEjqo5;
         "pkg-1.0.0" = _UDxYFggT;
         "pkg-1.0.1" = _kQY31j2a;
         "pkg-1.0.2" = _UkDWO3v9;
         "pkg-1.1.0" = _CejmMkK0;
         "pkg-1.2.0" = _jiu1Kh9H;
-        "default" = _jiu1Kh9H;
+        "pkg-1.3.0" = _PhkEjqo5;
+        "default" = _PhkEjqo5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "viafabricplus-bedrock";

@@ -1141,6 +1141,16 @@ let
             "file" = "BetterCapes-1.6.2+26.3.jar";
             "hash" = "sha512-mPKdh3ugsWjKqStJUyNmasU9HJNJZVOm3vfPjV7w1m9bCSmzH4gJ7XJ65ehKt2SS5asLsrSCBvylOJDRAkYlSw==";
         };
+        _XwscH9iX = {
+            "id" = "XwscH9iX";
+            "file" = "BetterCapes-1.6.2+26.4.jar";
+            "hash" = "sha512-SE0YjoER1CXGu9o2W0Q4TailovpFJLSiRlMpC/nD3ZbFz2dOblQX9dG1uOoeUJk4+OXiYn2PsFoqxG8+VKdawA==";
+        };
+        _q42dBIKs = {
+            "id" = "q42dBIKs";
+            "file" = "BetterCapes-1.6.2+26.4.1.jar";
+            "hash" = "sha512-jzYMIF6s+C/YAumA7OJBmHbR8K27eERAUnezEwX3c6b+JgeijfcgSACJw83UbCLfWBUFCi0OBeZ4Nqw9BVq/1g==";
+        };
     in {
         "nPkit8B3" = _nPkit8B3;
         "GQzmhfho" = _GQzmhfho;
@@ -1370,6 +1380,8 @@ let
         "WluWEa7J" = _WluWEa7J;
         "9MuGWMmd" = _9MuGWMmd;
         "cysyXQj7" = _cysyXQj7;
+        "XwscH9iX" = _XwscH9iX;
+        "q42dBIKs" = _q42dBIKs;
         "fabric-1.20" = _3DNkczYm;
         "fabric-1.20.1" = _r04pgqeF;
         "fabric-1.20.2" = _3sEV6igb;
@@ -1394,6 +1406,8 @@ let
         "fabric-26.1.2" = _WluWEa7J;
         "fabric-26.2" = _9MuGWMmd;
         "fabric-26.3" = _cysyXQj7;
+        "fabric-26.4" = _XwscH9iX;
+        "fabric-26.4.1" = _q42dBIKs;
         "pkg-1.2" = _KfiigOcH;
         "pkg-1.3" = _xwOBVTFo;
         "pkg-1.4" = _DLIlbTW5;
@@ -1405,8 +1419,8 @@ let
         "pkg-1.5.1.1" = _vt7PtmOj;
         "pkg-1.6" = _VpX0SOpm;
         "pkg-1.6.1" = _u5gQp0AM;
-        "pkg-1.6.2" = _cysyXQj7;
-        "default" = _cysyXQj7;
+        "pkg-1.6.2" = _q42dBIKs;
+        "default" = _q42dBIKs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-capes";

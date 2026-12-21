@@ -106,6 +106,36 @@ let
             "file" = "skyhunters_buried_halls-26.4-fabric-1.7.jar";
             "hash" = "sha512-FkTvmLKjmYi7RGHBMvIIciQcfVfq2BSjTu6NSUnbM1h89DPDelauMa25yUvcR/cfnKoOtzkID7/m5qXMcm7B1g==";
         };
+        _AqnEJLxk = {
+            "id" = "AqnEJLxk";
+            "file" = "skyhunters_buried_halls-26.4-fabric-1.8.jar";
+            "hash" = "sha512-Kww55/HKgbnDat3Lfu0ZbKeAqkZmYlUlhK3asrrAzPcu6XnDawEwNXWPNzVsCHVUozhxVH9zyVDEHpyFqBEJVg==";
+        };
+        _MLNZZ56e = {
+            "id" = "MLNZZ56e";
+            "file" = "skyhunters_buried_halls-26.3-fabric-1.8.jar";
+            "hash" = "sha512-+4BaBKUL3mFuVpPgKlQcBQmPWv7smW1osI2IDM1i8tynxSYji0Dg5qIaDD0EuQcxOKL1Bmvd4dZR4DTKhICeLw==";
+        };
+        _8Hwwy1WN = {
+            "id" = "8Hwwy1WN";
+            "file" = "skyhunters_buried_halls-26.4-neoforge-1.8.jar";
+            "hash" = "sha512-LwwN+PghgCIhNf5rv2DrtgUoLw1IWsh4bmIvU9cJ6CTTIkXsiIfkcmby+GwklQRgl76Q17gDR/KqPgv3EMKtug==";
+        };
+        _lEdptLLU = {
+            "id" = "lEdptLLU";
+            "file" = "skyhunters_buried_halls-26.3-neoforge-1.8.jar";
+            "hash" = "sha512-dkeZotC9qDls6LuHp4cTio8pqsFgzdBzDA6ENW2yHWlzh/5B1VtTBZ/OFssO7DwrDw2XnOuWklGnRtyy9jqTEg==";
+        };
+        _KreW6I9w = {
+            "id" = "KreW6I9w";
+            "file" = "skyhunters_buried_halls-26.4-forge-1.8.jar";
+            "hash" = "sha512-64VMk93xEgTxD/aywfhSoeDhptz9UcZdqiNrTadazUXM2HrUdDEVeR4el9dYOnfeLV/aQhHZxO/gNH6VlB4ldg==";
+        };
+        _9zGoVQoR = {
+            "id" = "9zGoVQoR";
+            "file" = "skyhunters_buried_halls-26.3-forge-1.8.jar";
+            "hash" = "sha512-iJV4pOVJ89L+BbaOcwQialL6iy1lZ7oT9lR4zywAD73h1Y5oF2nuwNzHt1xt3zpN70NVigY+k9q7VBBh9n9HAQ==";
+        };
     in {
         "FhzWmReH" = _FhzWmReH;
         "lqJuCgBM" = _lqJuCgBM;
@@ -128,6 +158,12 @@ let
         "4Juj8zTt" = _4Juj8zTt;
         "OhMqMlSU" = _OhMqMlSU;
         "l9WZmCR9" = _l9WZmCR9;
+        "AqnEJLxk" = _AqnEJLxk;
+        "MLNZZ56e" = _MLNZZ56e;
+        "8Hwwy1WN" = _8Hwwy1WN;
+        "lEdptLLU" = _lEdptLLU;
+        "KreW6I9w" = _KreW6I9w;
+        "9zGoVQoR" = _9zGoVQoR;
         "datapack-1.21" = _OhMqMlSU;
         "datapack-1.21.1" = _OhMqMlSU;
         "datapack-26.3" = _Oel6gVuJ;
@@ -156,14 +192,19 @@ let
         "datapack-1.21.6" = _OhMqMlSU;
         "datapack-1.21.7" = _OhMqMlSU;
         "datapack-1.21.8" = _OhMqMlSU;
-        "fabric-26.3" = _4Juj8zTt;
+        "fabric-26.3" = _MLNZZ56e;
         "fabric-26.2" = _DU5UtL3R;
-        "fabric-26.4" = _l9WZmCR9;
-        "neoforge-26.3" = _tssmxHls;
+        "fabric-26.4" = _AqnEJLxk;
+        "fabric-26.4.1" = _AqnEJLxk;
+        "neoforge-26.3" = _lEdptLLU;
+        "neoforge-26.4.1" = _8Hwwy1WN;
+        "neoforge-26.4" = _8Hwwy1WN;
         "forge-1.21" = _3vxj9BSM;
         "forge-1.21.1" = _3vxj9BSM;
         "forge-26.2" = _dn4yaWRs;
-        "forge-26.3" = _91MbZ2Aa;
+        "forge-26.3" = _9zGoVQoR;
+        "forge-26.4.1" = _KreW6I9w;
+        "forge-26.4" = _KreW6I9w;
         "pkg-1.3.2" = _FhzWmReH;
         "pkg-1.4.0" = _lqJuCgBM;
         "pkg-1.5" = _GXg3pdHd;
@@ -172,7 +213,8 @@ let
         "pkg-1.6" = _z2AmCM8B;
         "pkg-1.6.1" = _cPhhHAaJ;
         "pkg-1.7" = _l9WZmCR9;
-        "default" = _l9WZmCR9;
+        "pkg-1.8" = _9zGoVQoR;
+        "default" = _9zGoVQoR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sh-buried-halls-underground-dungeon-structures";

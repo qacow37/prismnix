@@ -221,6 +221,11 @@ let
             "file" = "hearty-meals-fabric-26.3-r2.jar";
             "hash" = "sha512-yQJ3TYHYXoT4zg0TJI5V4wvWsOURo+gkf6Ohp6dsLxGvjMhe7jO387e8zcgwam2Z4rPbQgGKleHs38jD/tLcSw==";
         };
+        _lzWDcaag = {
+            "id" = "lzWDcaag";
+            "file" = "hearty-meals-fabric-26.4-r1.jar";
+            "hash" = "sha512-FGeWgfSV4h794JdJh28/aGY04sKXGup5cXF6Izr7I7nHtItohyTzVCwJZSCWzvx4CZcrfrMyVyQv7YuxNWURCQ==";
+        };
     in {
         "rhwfMu9L" = _rhwfMu9L;
         "CUJUMz0c" = _CUJUMz0c;
@@ -266,6 +271,7 @@ let
         "5F0FQ6m0" = _5F0FQ6m0;
         "v6DeMu52" = _v6DeMu52;
         "YETD1t9p" = _YETD1t9p;
+        "lzWDcaag" = _lzWDcaag;
         "fabric-1.20.1" = _zNw0ihOn;
         "fabric-1.20.6" = _wSq2Yk0f;
         "fabric-1.21" = _kd4u2hPI;
@@ -285,6 +291,8 @@ let
         "fabric-26.1.2" = _dxT6sdd5;
         "fabric-26.2" = _Fg0qgesV;
         "fabric-26.3" = _YETD1t9p;
+        "fabric-26.4" = _lzWDcaag;
+        "fabric-26.4.1" = _lzWDcaag;
         "quilt-1.20.1" = _zNw0ihOn;
         "quilt-1.20.6" = _wSq2Yk0f;
         "quilt-1.21" = _kd4u2hPI;
@@ -347,7 +355,8 @@ let
         "pkg-26.2-r5" = _v6DeMu52;
         "pkg-26.3-r1" = _5F0FQ6m0;
         "pkg-26.3-r2" = _YETD1t9p;
-        "default" = _YETD1t9p;
+        "pkg-26.4-r1" = _lzWDcaag;
+        "default" = _lzWDcaag;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hearty-meals";

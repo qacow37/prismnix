@@ -66,6 +66,16 @@ let
             "file" = "crosshairindicator-1.0.3.jar";
             "hash" = "sha512-QU3Fh2UtaRv1TdewXhcJNW4gVzHEYtjYrIO9daEsRsRTQY87XGuKaixGKSMx/yAm+ZaqOc3Eex8bivpEfRnjzw==";
         };
+        _JaKlYCqP = {
+            "id" = "JaKlYCqP";
+            "file" = "crosshairindicator-1.0.3-mc26.3.jar";
+            "hash" = "sha512-CbjSVm2bxvBeEX8YiAkdQFWqE5w6O3/Uig1kx71YAfQwP/N1oyeClpO32uBs92GApsGzDv4/PQOxOJ+G2ud6OA==";
+        };
+        _CDZIrCYb = {
+            "id" = "CDZIrCYb";
+            "file" = "crosshairindicator-1.0.3-mc26.4.1.jar";
+            "hash" = "sha512-JeQzYGJBbpQiGlMrX5Fs+SVfr0KfPL8U3Nt5unRgBbWhzhQ9Nf0B3a7hCrgZAmgvuBQgwIIOePJ9gsZp/bVE1Q==";
+        };
     in {
         "bvMGKMw7" = _bvMGKMw7;
         "2wAhfn8j" = _2wAhfn8j;
@@ -80,6 +90,8 @@ let
         "acAUyXRW" = _acAUyXRW;
         "CxtG4Xy1" = _CxtG4Xy1;
         "AFfqZSFP" = _AFfqZSFP;
+        "JaKlYCqP" = _JaKlYCqP;
+        "CDZIrCYb" = _CDZIrCYb;
         "fabric-1.20.1" = _bvMGKMw7;
         "fabric-1.20.2" = _bvMGKMw7;
         "fabric-1.20.3" = _bvMGKMw7;
@@ -99,11 +111,14 @@ let
         "fabric-26.1.1" = _CxtG4Xy1;
         "fabric-26.1.2" = _CxtG4Xy1;
         "fabric-26.2" = _AFfqZSFP;
+        "fabric-26.3" = _JaKlYCqP;
+        "fabric-26.4.1" = _CDZIrCYb;
+        "fabric-26.4" = _CDZIrCYb;
         "pkg-1.0" = _bvMGKMw7;
         "pkg-1.21" = _2wAhfn8j;
         "pkg-1.0.1" = _GFgk13Dd;
-        "pkg-1.0.3" = _AFfqZSFP;
-        "default" = _AFfqZSFP;
+        "pkg-1.0.3" = _CDZIrCYb;
+        "default" = _CDZIrCYb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crosshair-indicator";

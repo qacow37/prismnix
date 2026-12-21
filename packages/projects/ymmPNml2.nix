@@ -51,6 +51,16 @@ let
             "file" = "kaleidoscope_sculk-1.5.0-mc1.21.1-neoforge.jar";
             "hash" = "sha512-8GEh65IEC5qurg2jckqKYAOVB/9atpMByBZZAHUcfeFFEI3MdYpB/Smg5ZC+ugr8yVyH7bKNrt+lF1F1+6XBrA==";
         };
+        _b5FG6qFo = {
+            "id" = "b5FG6qFo";
+            "file" = "kaleidoscope_sculk-1.5.1-mc1.20.1-forge.jar";
+            "hash" = "sha512-vXJNdk7LpM4u4iLw6BBvo9NcIFQY+/orRNFg2GijLwCMp7URvI5OgkR0ADVpeVPDlImY+DRTpInl0s2XvrYQWQ==";
+        };
+        _Dnj9R7JA = {
+            "id" = "Dnj9R7JA";
+            "file" = "kaleidoscope_sculk-1.5.1-mc1.21.1-neoforge.jar";
+            "hash" = "sha512-mBi8Z3BxRPbCj3hFs8XqCtNOMB3zUz2GHRRWsX1PMw4QkuuI/vxDG+O7MAB5EXs9tW5/jOaFAKl9ihe6ssoz+A==";
+        };
     in {
         "E6oGzzSK" = _E6oGzzSK;
         "LhZet46c" = _LhZet46c;
@@ -62,8 +72,10 @@ let
         "S0pVTdB0" = _S0pVTdB0;
         "Cmyp6ka5" = _Cmyp6ka5;
         "Qa5GB1jc" = _Qa5GB1jc;
-        "neoforge-1.21.1" = _Qa5GB1jc;
-        "forge-1.20.1" = _Cmyp6ka5;
+        "b5FG6qFo" = _b5FG6qFo;
+        "Dnj9R7JA" = _Dnj9R7JA;
+        "neoforge-1.21.1" = _Dnj9R7JA;
+        "forge-1.20.1" = _b5FG6qFo;
         "pkg-1.0" = _E6oGzzSK;
         "pkg-1.1" = _LhZet46c;
         "pkg-1.2" = _n5bF6dkv;
@@ -72,7 +84,9 @@ let
         "pkg-1.4.2" = _S0pVTdB0;
         "pkg-1.5.0-mc1.20.1-forge" = _Cmyp6ka5;
         "pkg-1.5.0-mc1.21.1-neoforge" = _Qa5GB1jc;
-        "default" = _Qa5GB1jc;
+        "pkg-1.5.1-mc1.20.1-forge" = _b5FG6qFo;
+        "pkg-1.5.1-mc1.21.1-neoforge" = _Dnj9R7JA;
+        "default" = _Dnj9R7JA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kaleidoscope_sculk";

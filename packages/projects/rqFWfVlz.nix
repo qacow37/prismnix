@@ -51,6 +51,16 @@ let
             "file" = "Apotheosis-26.1.2-9.1.0.jar";
             "hash" = "sha512-jbM7kp3kJ+DyFU0AB/sTzG06lbMLa2i4viZcO9RfCZpyKEMV4ZID490mYrvhRHtcBS6uSwFNf9RrntqusxsljA==";
         };
+        _HmPKjBaR = {
+            "id" = "HmPKjBaR";
+            "file" = "Apotheosis-1.21.1-8.9.1.jar";
+            "hash" = "sha512-aSXBFbl8XNV+YrQQFn/FdqHwWKryw6JdJivTNf/S7eZdhA0LzG6pnTDrgJBZ+F9TC421UTrKLuFMKgSWaSTn3Q==";
+        };
+        _zu7FY2Ww = {
+            "id" = "zu7FY2Ww";
+            "file" = "Apotheosis-26.1.2-9.2.0.jar";
+            "hash" = "sha512-/N5tnk/eiQ6VepeVcbogXt+7Wn/oCtn3c646KvPCPH17ZfFRSbwQZquDRZBLepDKFZtiy8Dnso4ENHaPL0ODfg==";
+        };
     in {
         "WLVWuFrn" = _WLVWuFrn;
         "Vp2TR6ib" = _Vp2TR6ib;
@@ -62,8 +72,10 @@ let
         "nEWTeHFF" = _nEWTeHFF;
         "veL1ccTb" = _veL1ccTb;
         "EXaIH7Xm" = _EXaIH7Xm;
-        "neoforge-26.1.2" = _EXaIH7Xm;
-        "neoforge-1.21.1" = _veL1ccTb;
+        "HmPKjBaR" = _HmPKjBaR;
+        "zu7FY2Ww" = _zu7FY2Ww;
+        "neoforge-26.1.2" = _zu7FY2Ww;
+        "neoforge-1.21.1" = _HmPKjBaR;
         "forge-1.20.1" = _tT3CLYvK;
         "pkg-26.1.2-9.0.2" = _WLVWuFrn;
         "pkg-1.21.1-8.5.4" = _Vp2TR6ib;
@@ -75,7 +87,9 @@ let
         "pkg-1.21.1-8.8.0" = _nEWTeHFF;
         "pkg-1.21.1-8.9.0" = _veL1ccTb;
         "pkg-26.1.2-9.1.0" = _EXaIH7Xm;
-        "default" = _EXaIH7Xm;
+        "pkg-1.21.1-8.9.1" = _HmPKjBaR;
+        "pkg-26.1.2-9.2.0" = _zu7FY2Ww;
+        "default" = _zu7FY2Ww;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "apotheosis";

@@ -186,6 +186,16 @@ let
             "file" = "huge-structure-blocks-neoforge-1.1.11.jar";
             "hash" = "sha512-T0tmSYaIt4S6y2TN5ruPC77gi9ejnEQ+2XU7foBANBtxmLShP2BkgfHmD1jkCvgheRgYmMCtW4l2w0yA5OZynA==";
         };
+        _yj6jK1I7 = {
+            "id" = "yj6jK1I7";
+            "file" = "huge-structure-blocks-fabric-1.1.12.jar";
+            "hash" = "sha512-K8U9i3u7+tz7RoxuIuavWYv+X6GhhfAR7I5CtMmbGXUeVxLhfWB55doZzaMPOBUXu/Ftae9KjuQkYA8mm+3CkQ==";
+        };
+        _BRzs3D9p = {
+            "id" = "BRzs3D9p";
+            "file" = "huge-structure-blocks-neoforge-1.1.12.jar";
+            "hash" = "sha512-k9+U5GhSZD/dRyWLz4jz6jkyNpIIuWiVY80tmK9H6nBlKYWksC+5letLC3tDGypKRysfHb/nHhHTg7xMo5yeHA==";
+        };
     in {
         "Dw2AGrDs" = _Dw2AGrDs;
         "OsfLOdQa" = _OsfLOdQa;
@@ -224,6 +234,8 @@ let
         "VJkeBgK8" = _VJkeBgK8;
         "oPvHCf4V" = _oPvHCf4V;
         "YVq72CfK" = _YVq72CfK;
+        "yj6jK1I7" = _yj6jK1I7;
+        "BRzs3D9p" = _BRzs3D9p;
         "fabric-1.16.5" = _Dw2AGrDs;
         "fabric-1.19" = _OsfLOdQa;
         "fabric-1.19.1" = _OsfLOdQa;
@@ -251,6 +263,8 @@ let
         "fabric-26.1.2" = _ozQEZywA;
         "fabric-26.2" = _6YyySEYP;
         "fabric-26.3" = _oPvHCf4V;
+        "fabric-26.4.1" = _yj6jK1I7;
+        "fabric-26.4" = _yj6jK1I7;
         "forge-1.18.1" = _nnX3hLbT;
         "forge-1.18.2" = _nnX3hLbT;
         "forge-1.19" = _Q2SZF37K;
@@ -280,6 +294,8 @@ let
         "neoforge-26.1.2" = _TjBTsG13;
         "neoforge-26.2" = _YeYmXQCD;
         "neoforge-26.3" = _YVq72CfK;
+        "neoforge-26.4.1" = _BRzs3D9p;
+        "neoforge-26.4" = _BRzs3D9p;
         "pkg-1.0.0" = _Dw2AGrDs;
         "pkg-1.0.6" = _OsfLOdQa;
         "pkg-1.0.5" = _nnX3hLbT;
@@ -301,7 +317,8 @@ let
         "pkg-26.2-1.1.10" = _YeYmXQCD;
         "pkg-1.20.1-1.1.10" = _VJkeBgK8;
         "pkg-26.3-1.1.11" = _YVq72CfK;
-        "default" = _YVq72CfK;
+        "pkg-26.4.1-1.1.12" = _BRzs3D9p;
+        "default" = _BRzs3D9p;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "huge-structure-blocks";

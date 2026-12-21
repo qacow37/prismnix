@@ -316,6 +316,16 @@ let
             "file" = "moremousetweaks-fabric-2.104.0+26.3.jar";
             "hash" = "sha512-z4vCRgklSSfAb94h7IKp3HKi8BoZSWnwjGjl4swtHRd6WaX8kxaVXrntApoIwMSB4JWNzQPMKImzc2ZWfp9Igw==";
         };
+        _pKXZk6zs = {
+            "id" = "pKXZk6zs";
+            "file" = "moremousetweaks-neoforge-2.106.0-beta.1+26.4.1.jar";
+            "hash" = "sha512-F1xvmT8j/s4a0vkAi+f0O2zP/ys55GzzbqJjAzNERYCphRt3hIptorNPJxDM1elVIFywYQc64ymzTAtA3kYuPA==";
+        };
+        _orTTbtWz = {
+            "id" = "orTTbtWz";
+            "file" = "moremousetweaks-fabric-2.106.0-beta.1+26.4.1.jar";
+            "hash" = "sha512-uoE2a0g2QnliSh9KvccbxVBTfk1gvWRAWFoeFIFi3wWDzpNjKsxJW11Y4rGLzo7HaVt6GOEZTXo94ClCB3sIfQ==";
+        };
     in {
         "1Z996W5e" = _1Z996W5e;
         "uIfcuJ05" = _uIfcuJ05;
@@ -380,6 +390,8 @@ let
         "zoLnx65I" = _zoLnx65I;
         "fGZBuU6H" = _fGZBuU6H;
         "tZxue3S6" = _tZxue3S6;
+        "pKXZk6zs" = _pKXZk6zs;
+        "orTTbtWz" = _orTTbtWz;
         "fabric-1.21" = _sw6cZo0y;
         "fabric-1.21.1" = _sw6cZo0y;
         "fabric-1.21.2" = _DsITxjLS;
@@ -397,6 +409,8 @@ let
         "fabric-26.1.2" = _qR74o9uC;
         "fabric-26.2" = _GawIMNrg;
         "fabric-26.3" = _tZxue3S6;
+        "fabric-26.4" = _orTTbtWz;
+        "fabric-26.4.1" = _orTTbtWz;
         "neoforge-1.21" = _hQkVkdnb;
         "neoforge-1.21.1" = _vsHdE5kj;
         "neoforge-1.21.2" = _L1sJ2zLp;
@@ -414,6 +428,8 @@ let
         "neoforge-26.1.2" = _q7FUNClN;
         "neoforge-26.2" = _zoLnx65I;
         "neoforge-26.3" = _fGZBuU6H;
+        "neoforge-26.4" = _pKXZk6zs;
+        "neoforge-26.4.1" = _pKXZk6zs;
         "pkg-1.0.0+1.21-alpha.1a" = _1Z996W5e;
         "pkg-1.0.0+1.21-beta.1" = _tw9G1eQc;
         "pkg-1.0.0+1.21-beta.2" = _T5Nqy6Bn;
@@ -446,7 +462,8 @@ let
         "pkg-2.102.2+26.1.2" = _qR74o9uC;
         "pkg-2.103.0+26.2" = _zoLnx65I;
         "pkg-2.104.0+26.3" = _tZxue3S6;
-        "default" = _tZxue3S6;
+        "pkg-2.106.0-beta.1+26.4.1" = _orTTbtWz;
+        "default" = _orTTbtWz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moremousetweaks";

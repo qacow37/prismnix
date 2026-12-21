@@ -796,6 +796,26 @@ let
             "file" = "neovitae-26.3-1.1.59.jar";
             "hash" = "sha512-tlXdSJk3h7TIvvyXR0ZQFlSaNvaKEpPZp1AYC+HTQF0i5qdAgGtdzk9RNY7nl5seJ0/lQEChVIDo5EoqbyBR/g==";
         };
+        _lTkt1sc1 = {
+            "id" = "lTkt1sc1";
+            "file" = "neovitae-26.3-1.1.60.jar";
+            "hash" = "sha512-kGZV06dvfmsS3Oe6jLufJS/qRu9NGSnKnZIRY7dDZSF0FDr6tps5NkznuZjUMLgzTFeadAr4fDYAo3vBLvvTyg==";
+        };
+        _YYLapFeB = {
+            "id" = "YYLapFeB";
+            "file" = "neovitae-26.1.2-1.1.60.jar";
+            "hash" = "sha512-Mpeo9Q7uolJ1GR00Rasbn+spzZ0ZE/Mpr0webSnA6IsRyKBus1ORe0j+ax3uvB5NaY6YGAO8ZFwQAsymGK+fZg==";
+        };
+        _BCwmnIdh = {
+            "id" = "BCwmnIdh";
+            "file" = "neovitae-1.21.1-1.1.60.jar";
+            "hash" = "sha512-ihPZK3VRAsoa7RFNqKoT4wvcm6o1cn65KEPYuxbqfrz1NqAwiG98s6jqWuxtAVmzJobqlQ3pD/k7Hjgc9kjv3A==";
+        };
+        _VGoPCKa5 = {
+            "id" = "VGoPCKa5";
+            "file" = "neovitae-1.21.1-1.1.61.jar";
+            "hash" = "sha512-L7FhDElwjjXIOU+qag+A0mpC8gO01X9VQvCyBsVByYSZZ072a0YoeYOwc9X7sHD/Ol10Wnb7/QoJ9k/cSBJ/Ug==";
+        };
     in {
         "BiznzMYW" = _BiznzMYW;
         "LnPRMiPL" = _LnPRMiPL;
@@ -956,9 +976,13 @@ let
         "vpGCQXvv" = _vpGCQXvv;
         "hoEhYPu1" = _hoEhYPu1;
         "AOHKGFBH" = _AOHKGFBH;
-        "neoforge-1.21.1" = _vpGCQXvv;
-        "neoforge-26.1.2" = _hoEhYPu1;
-        "neoforge-26.3" = _AOHKGFBH;
+        "lTkt1sc1" = _lTkt1sc1;
+        "YYLapFeB" = _YYLapFeB;
+        "BCwmnIdh" = _BCwmnIdh;
+        "VGoPCKa5" = _VGoPCKa5;
+        "neoforge-1.21.1" = _VGoPCKa5;
+        "neoforge-26.1.2" = _YYLapFeB;
+        "neoforge-26.3" = _lTkt1sc1;
         "pkg-3.4.0-2-beta" = _BiznzMYW;
         "pkg-1.21.1-1.0.0" = _LnPRMiPL;
         "pkg-1.21.1-1.0.1" = _ZB23S51J;
@@ -1112,7 +1136,11 @@ let
         "pkg-1.21.1-1.1.59" = _vpGCQXvv;
         "pkg-26.1.2-1.1.59" = _hoEhYPu1;
         "pkg-26.3-1.1.59" = _AOHKGFBH;
-        "default" = _AOHKGFBH;
+        "pkg-26.3-1.1.60" = _lTkt1sc1;
+        "pkg-26.1.2-1.1.60" = _YYLapFeB;
+        "pkg-1.21.1-1.1.60" = _BCwmnIdh;
+        "pkg-1.21.1-1.1.61" = _VGoPCKa5;
+        "default" = _VGoPCKa5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "neovitae";

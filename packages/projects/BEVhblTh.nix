@@ -201,6 +201,16 @@ let
             "file" = "convenienteffects-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-GJ5Yo4hWmxLssd3fug6YmZJ+OPW6YBbr9BScq4a1kdPkbai+2JKp+k9B81S75JBh8gVQuSVyWIm/IKV3hEfANw==";
         };
+        _2C3TZYGC = {
+            "id" = "2C3TZYGC";
+            "file" = "convenienteffects-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-HhGTPkUlUpnN+CmRGysnOMAkih0R8N63nx5NahVfMzcb8tqM0qS1YPkNCyCOcncoIAyFTOX6/qEXjwhv2iTUww==";
+        };
+        _TRTFNhBE = {
+            "id" = "TRTFNhBE";
+            "file" = "convenienteffects-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-rSruHF/ZvTfgyN14Ajgt8F+ZH8fZgi8BLj+MD/M/DikP+2ePvU8GQsEi6TOkkIIgghP7wsdDKhPkDJHDhKql0A==";
+        };
     in {
         "nMvBG6Pi" = _nMvBG6Pi;
         "EPOV6j9i" = _EPOV6j9i;
@@ -242,6 +252,8 @@ let
         "3yvFvSJs" = _3yvFvSJs;
         "251RTtee" = _251RTtee;
         "c1wQ781A" = _c1wQ781A;
+        "2C3TZYGC" = _2C3TZYGC;
+        "TRTFNhBE" = _TRTFNhBE;
         "fabric-1.21.1" = _K61EOYd0;
         "fabric-1.21.3" = _bGTM9IRO;
         "fabric-1.21.4" = _Qxf0s8Be;
@@ -257,7 +269,8 @@ let
         "fabric-1.20.1" = _1nkoCICi;
         "fabric-26.2" = _DEkTaTc2;
         "fabric-26.3" = _XBT22iTe;
-        "fabric-26.4" = _c1wQ781A;
+        "fabric-26.4" = _TRTFNhBE;
+        "fabric-26.4.1" = _TRTFNhBE;
         "neoforge-1.21.1" = _FpdaIV35;
         "neoforge-1.21.3" = _G0zK0WRV;
         "neoforge-1.21.4" = _Q9DGEcGo;
@@ -272,7 +285,8 @@ let
         "neoforge-26.1.2" = _1XWEYiDS;
         "neoforge-26.2" = _STYQMPwb;
         "neoforge-26.3" = _3yvFvSJs;
-        "neoforge-26.4" = _251RTtee;
+        "neoforge-26.4" = _2C3TZYGC;
+        "neoforge-26.4.1" = _2C3TZYGC;
         "forge-1.20.1" = _iwYxR2dv;
         "pkg-v21.1.0-1.21.1-Fabric" = _nMvBG6Pi;
         "pkg-v21.1.0-1.21.1-NeoForge" = _EPOV6j9i;
@@ -305,7 +319,8 @@ let
         "pkg-26.2.0" = _DEkTaTc2;
         "pkg-26.3.0" = _3yvFvSJs;
         "pkg-26.4.0" = _c1wQ781A;
-        "default" = _c1wQ781A;
+        "pkg-26.4.1" = _TRTFNhBE;
+        "default" = _TRTFNhBE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "convenient-effects";

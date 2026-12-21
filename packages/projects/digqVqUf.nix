@@ -56,6 +56,11 @@ let
             "file" = "slugterra-1.3.4-forge-1.20.1.jar";
             "hash" = "sha512-xzsmW1UzzHpWAa0o96TyA5dlO0jwWC8tBt5GMhGF8hsuXoJs4AFwGBT2Ut3XcByVRAeh2gXg2vVANR8sr5ftEg==";
         };
+        _CmLGbFhN = {
+            "id" = "CmLGbFhN";
+            "file" = "slugterra-1.4.0.jar";
+            "hash" = "sha512-8Iip92kTffu6p7jibJ5IgZFLytxqXRt5A4qFn6uBkgkLmBS4BxA7dV6wM1VUhXq652ABGRfOGguw7YCpcJqjNg==";
+        };
     in {
         "Frp4ATt4" = _Frp4ATt4;
         "xy5F1a6T" = _xy5F1a6T;
@@ -68,7 +73,8 @@ let
         "8qEjIfVW" = _8qEjIfVW;
         "cJJIRNXN" = _cJJIRNXN;
         "W6DJTExT" = _W6DJTExT;
-        "forge-1.20.1" = _W6DJTExT;
+        "CmLGbFhN" = _CmLGbFhN;
+        "forge-1.20.1" = _CmLGbFhN;
         "pkg-1.0.0" = _Frp4ATt4;
         "pkg-1.1.0" = _xy5F1a6T;
         "pkg-1.1.1" = _RGifZPVI;
@@ -80,7 +86,8 @@ let
         "pkg-1.3.2" = _8qEjIfVW;
         "pkg-1.3.3" = _cJJIRNXN;
         "pkg-1.3.4" = _W6DJTExT;
-        "default" = _W6DJTExT;
+        "pkg-1.4.0" = _CmLGbFhN;
+        "default" = _CmLGbFhN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "legends-of-slugterra";

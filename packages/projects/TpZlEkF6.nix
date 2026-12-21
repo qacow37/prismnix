@@ -96,6 +96,11 @@ let
             "file" = "vanilib-1.0.3.jar";
             "hash" = "sha512-O6nspVPBitm0a6mWqGIZAxSfu35XP1AZ96//rMzcsdGOD9nE0/8MJcHy/R+ECFctW5OlnlN7qzFcjQeSx5FIDg==";
         };
+        _91nnGAwH = {
+            "id" = "91nnGAwH";
+            "file" = "vanilib-1.0.3.jar";
+            "hash" = "sha512-ZSonRhheamdIbXdXSrUO4tXB3YikTZ6n3stA/TsSk+SV7jOAlxYIB7zB3fPTlxOK6hUWHItFYLB8GI+F2fRXSQ==";
+        };
     in {
         "RQTFn01T" = _RQTFn01T;
         "sck1yiJG" = _sck1yiJG;
@@ -116,6 +121,7 @@ let
         "RPBE6RdF" = _RPBE6RdF;
         "sO9uDn33" = _sO9uDn33;
         "2SBWdAV7" = _2SBWdAV7;
+        "91nnGAwH" = _91nnGAwH;
         "fabric-26.2" = _RVncftjf;
         "fabric-26.1" = _sck1yiJG;
         "fabric-26.1.1" = _sck1yiJG;
@@ -133,6 +139,8 @@ let
         "fabric-1.21" = _voapICkd;
         "fabric-1.21.1" = _2SBWdAV7;
         "fabric-26.3" = _sO9uDn33;
+        "fabric-26.4" = _91nnGAwH;
+        "fabric-26.4.1" = _91nnGAwH;
         "pkg-0.2.0" = _voapICkd;
         "pkg-0.2.1" = _3ppBAlkM;
         "pkg-0.2.2" = _whNrhIfQ;
@@ -141,8 +149,8 @@ let
         "pkg-1.0.0" = _uc1vi7EB;
         "pkg-1.0.1" = _MHjAD5sG;
         "pkg-1.0.2" = _RPBE6RdF;
-        "pkg-1.0.3" = _2SBWdAV7;
-        "default" = _2SBWdAV7;
+        "pkg-1.0.3" = _91nnGAwH;
+        "default" = _91nnGAwH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilib";

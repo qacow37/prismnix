@@ -96,6 +96,16 @@ let
             "file" = "saturation_regen-neoforge-26.4-1.0.8.jar";
             "hash" = "sha512-gYxNjRUXUJM8AImk7rYiJRndVkmCVweaBLlSbGRdfjlvT67MHKuoTemjarufUIrsvyPeBCca0ZinZJ8sRgRaJg==";
         };
+        _67vdUmn1 = {
+            "id" = "67vdUmn1";
+            "file" = "saturation_regen-fabric-26.4.1-1.0.9.jar";
+            "hash" = "sha512-dWs/dFBHSLWaPVs3xJjL6TtqoJNx0fL41gsJtP+VgFkNNoEB9PgtE0rHtXSgktCDoHD2x9fZRX4+AacqJ4evlg==";
+        };
+        _Tk4ET5eO = {
+            "id" = "Tk4ET5eO";
+            "file" = "saturation_regen-neoforge-26.4.1-1.0.9.jar";
+            "hash" = "sha512-Cp4zEkeASjTplR97VxvSE/it8G6OD+YGjA+Dikf9sBZVUlUSMr13J3EJVtJMUxqEsze291rKFNuJoFAt5ZuYOQ==";
+        };
     in {
         "H8IU0oXj" = _H8IU0oXj;
         "A26WERcp" = _A26WERcp;
@@ -116,6 +126,8 @@ let
         "SuHIOmWe" = _SuHIOmWe;
         "kkuN8Yvq" = _kkuN8Yvq;
         "JfDzsdMs" = _JfDzsdMs;
+        "67vdUmn1" = _67vdUmn1;
+        "Tk4ET5eO" = _Tk4ET5eO;
         "fabric-26.1" = _dQaWlSJN;
         "fabric-26.1.1" = _dQaWlSJN;
         "fabric-26.1.2" = _dQaWlSJN;
@@ -157,14 +169,16 @@ let
         "fabric-26.4-pre-1" = _MrjTsX9U;
         "fabric-26.4-pre-2" = _6nC9bWHN;
         "fabric-26.4-rc-1" = _SuHIOmWe;
-        "fabric-26.4" = _kkuN8Yvq;
+        "fabric-26.4" = _67vdUmn1;
+        "fabric-26.4.1" = _67vdUmn1;
         "neoforge-26.1.2" = _ZvCdOYxP;
         "neoforge-26.1" = _ZvCdOYxP;
         "neoforge-26.1.1" = _ZvCdOYxP;
         "neoforge-1.21.1" = _PfBIqi14;
         "neoforge-26.2" = _5o9Tih1V;
         "neoforge-26.3" = _o5XRTNnl;
-        "neoforge-26.4" = _JfDzsdMs;
+        "neoforge-26.4" = _Tk4ET5eO;
+        "neoforge-26.4.1" = _Tk4ET5eO;
         "pkg-0.1.0" = _H8IU0oXj;
         "pkg-0.2.0" = _dQaWlSJN;
         "pkg-0.2.1" = _ZvCdOYxP;
@@ -178,7 +192,8 @@ let
         "pkg-1.0.6" = _6nC9bWHN;
         "pkg-1.0.7" = _SuHIOmWe;
         "pkg-1.0.8" = _JfDzsdMs;
-        "default" = _JfDzsdMs;
+        "pkg-1.0.9" = _Tk4ET5eO;
+        "default" = _Tk4ET5eO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saturation-regen";

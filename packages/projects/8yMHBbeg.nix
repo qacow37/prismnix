@@ -256,6 +256,11 @@ let
             "file" = "placeablemaxwell-2.1.2+26.2-neoforge.jar";
             "hash" = "sha512-kZSNrKebRcAAQ/mei9l243djm/1Wx8TBwi2LtPjtOqrG29GMl+Xce2NG/WeHtpeKDriCKUrNRSdy6bGmWR1f/g==";
         };
+        _l6HZJOCK = {
+            "id" = "l6HZJOCK";
+            "file" = "placeablemaxwell-2.1.2+26.3-neoforge.jar";
+            "hash" = "sha512-G6uSx3kcNP4r8oBB13GNV9J4OahYBGUPXYn23MHAxz82lj8irv7XZeZeziLiiUSPTm/Gln7t671in0n8UCUlGA==";
+        };
     in {
         "tiEZhmML" = _tiEZhmML;
         "9nQjPbaQ" = _9nQjPbaQ;
@@ -308,6 +313,7 @@ let
         "tKDNFgEN" = _tKDNFgEN;
         "mkOboXrW" = _mkOboXrW;
         "bkninzlL" = _bkninzlL;
+        "l6HZJOCK" = _l6HZJOCK;
         "fabric-1.19" = _tiEZhmML;
         "fabric-1.19.1" = _tiEZhmML;
         "fabric-1.19.2" = _tiEZhmML;
@@ -335,6 +341,7 @@ let
         "neoforge-26.1.1" = _tKDNFgEN;
         "neoforge-26.1.2" = _mkOboXrW;
         "neoforge-26.2" = _bkninzlL;
+        "neoforge-26.3" = _l6HZJOCK;
         "pkg-1.0.1" = _tiEZhmML;
         "pkg-1.2.2" = _EvWvvYSA;
         "pkg-1.2.3" = _BtS2gaGf;
@@ -374,7 +381,8 @@ let
         "pkg-2.1.2+26.1.1-neoforge" = _tKDNFgEN;
         "pkg-2.1.2+26.1.2-neoforge" = _mkOboXrW;
         "pkg-2.1.2+26.2-neoforge" = _bkninzlL;
-        "default" = _bkninzlL;
+        "pkg-2.1.2+26.3-neoforge" = _l6HZJOCK;
+        "default" = _l6HZJOCK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "maxwell-the-placeable-cat";

@@ -351,6 +351,11 @@ let
             "file" = "craftsense-2.0.0-fabric-mc26.3.jar";
             "hash" = "sha512-AtSUjA9fblpQQFZpRUZmuTAXLSHs75//ZmKtXSZiCxf9n/n7T/7bIIJTosk8eDEp3gEytMZHJYQRnUVoTd0/zA==";
         };
+        _IbojnZeJ = {
+            "id" = "IbojnZeJ";
+            "file" = "craftsense-2.0.0-fabric-mc26.4.jar";
+            "hash" = "sha512-Ribqertao6ncT6IsH7eNahdnZBFErzE8MJ4b9835W1wyVzzzvUB4Co5Cx2RygtINGPM9Rw3tzf9Re3WYtakhvg==";
+        };
     in {
         "CAK6okZx" = _CAK6okZx;
         "WYIMkaMR" = _WYIMkaMR;
@@ -422,6 +427,7 @@ let
         "iWKl4xO3" = _iWKl4xO3;
         "Kmc03giW" = _Kmc03giW;
         "utjpLy24" = _utjpLy24;
+        "IbojnZeJ" = _IbojnZeJ;
         "fabric-1.21" = _TDOCHRl8;
         "fabric-1.21.1" = _iWKl4xO3;
         "fabric-1.20.1" = _oVI6gGCD;
@@ -437,6 +443,8 @@ let
         "fabric-1.21.10" = _Yk86MNss;
         "fabric-1.21.11" = _Kmc03giW;
         "fabric-26.3" = _utjpLy24;
+        "fabric-26.4.1" = _IbojnZeJ;
+        "fabric-26.4" = _IbojnZeJ;
         "forge-1.20.1" = _HZDkr0Ux;
         "neoforge-1.20.1" = _HZDkr0Ux;
         "neoforge-1.21.1" = _7BNVODNW;
@@ -460,8 +468,8 @@ let
         "pkg-1.1.7" = _uJR23z3R;
         "pkg-1.1.8" = _O4GhGgUL;
         "pkg-1.1.9" = _Yk86MNss;
-        "pkg-2.0.0" = _utjpLy24;
-        "default" = _utjpLy24;
+        "pkg-2.0.0" = _IbojnZeJ;
+        "default" = _IbojnZeJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftsense";

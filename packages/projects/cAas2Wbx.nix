@@ -41,6 +41,11 @@ let
             "file" = "26.zip";
             "hash" = "sha512-sTmqup6NuGXtLbLkgmKkDzZh4fzkbbInUhz4YgnGgxufgiktLIOAlwzgeOSuE5oY8pJcsuh2w0mQYIvnD873NQ==";
         };
+        _G1hhrQHe = {
+            "id" = "G1hhrQHe";
+            "file" = "blueOverlay26.4.zip";
+            "hash" = "sha512-3VlJrRVtR+n24furMRxfKr+Gfb3ijN/cgpnDcEPaPBSZstHRdLDJC2UF9HrSoywLjeW1upULUNDrUNd4INQK3w==";
+        };
     in {
         "uSzzzlIm" = _uSzzzlIm;
         "Vg4e4hlG" = _Vg4e4hlG;
@@ -50,6 +55,7 @@ let
         "iP0tKAkG" = _iP0tKAkG;
         "1lvMaM8F" = _1lvMaM8F;
         "YJs6mSTj" = _YJs6mSTj;
+        "G1hhrQHe" = _G1hhrQHe;
         "minecraft-1.21.4" = _skosh7Fq;
         "minecraft-1.21" = _skosh7Fq;
         "minecraft-1.21.1" = _skosh7Fq;
@@ -67,6 +73,8 @@ let
         "minecraft-26.1.2" = _1lvMaM8F;
         "minecraft-26.2" = _1lvMaM8F;
         "minecraft-26.3" = _YJs6mSTj;
+        "minecraft-26.4.1" = _G1hhrQHe;
+        "minecraft-26.4" = _G1hhrQHe;
         "pkg-1.21.4" = _uSzzzlIm;
         "pkg-1.21" = _Vg4e4hlG;
         "pkg-1.21.5" = _YlwBbWap;
@@ -74,7 +82,8 @@ let
         "pkg-1.21.10" = _iP0tKAkG;
         "pkg-26.1" = _1lvMaM8F;
         "pkg-26.3" = _YJs6mSTj;
-        "default" = _YJs6mSTj;
+        "pkg-26.4" = _G1hhrQHe;
+        "default" = _G1hhrQHe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aaircrafters-blue-ui";

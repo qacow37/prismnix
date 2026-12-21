@@ -326,6 +326,16 @@ let
             "file" = "universalbonemeal-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-kNIvUwgh8pdZpvKWiZ/U9D7hnN/x+U6+a6CyQ6CE1A40Xi8hUQqipYRb1G6SInoIx1w0ZNIlMNZpNnlh+4jvag==";
         };
+        _ddYrwd57 = {
+            "id" = "ddYrwd57";
+            "file" = "universalbonemeal-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-Qe5Jsr4yDTdcLRmdeFdzGXS9Hh2LbLBfXqjs+ZVZvFw/TNIjxHOPVlDt+DCnL1zIAC5LKWm//Wfq6pGOqziOuQ==";
+        };
+        _avrlEwx0 = {
+            "id" = "avrlEwx0";
+            "file" = "universalbonemeal-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-UNGyUN6/DBz7hKqyUuIxorS0XXYWvC8sk8umUEylVxa9x4M+2HpHUIZrZh8gUJairQy7zDZhYsM4uju2F7qViQ==";
+        };
     in {
         "smmFyvzR" = _smmFyvzR;
         "8uQv8Tvu" = _8uQv8Tvu;
@@ -392,6 +402,8 @@ let
         "ikcuA9Cf" = _ikcuA9Cf;
         "AYkVOFek" = _AYkVOFek;
         "rIUsbMYV" = _rIUsbMYV;
+        "ddYrwd57" = _ddYrwd57;
+        "avrlEwx0" = _avrlEwx0;
         "forge-1.19" = _240sWFba;
         "forge-1.19.1" = _uuvhNgzJ;
         "forge-1.19.2" = _uuvhNgzJ;
@@ -426,7 +438,8 @@ let
         "fabric-26.1.2" = _wuGuZd3d;
         "fabric-26.2" = _DBr4XW76;
         "fabric-26.3" = _ikcuA9Cf;
-        "fabric-26.4" = _AYkVOFek;
+        "fabric-26.4" = _avrlEwx0;
+        "fabric-26.4.1" = _avrlEwx0;
         "neoforge-1.20.4" = _IoEv8x7w;
         "neoforge-1.21" = _X18P3NAh;
         "neoforge-1.21.1" = _5g9aZDW0;
@@ -444,7 +457,8 @@ let
         "neoforge-26.1.2" = _HYSsFTfE;
         "neoforge-26.2" = _jyUayu3e;
         "neoforge-26.3" = _uiF1k0NV;
-        "neoforge-26.4" = _rIUsbMYV;
+        "neoforge-26.4" = _ddYrwd57;
+        "neoforge-26.4.1" = _ddYrwd57;
         "pkg-v4.0.0-1.19-Forge" = _smmFyvzR;
         "pkg-v4.0.0-1.19-Fabric" = _8uQv8Tvu;
         "pkg-v4.0.1-1.19-Forge" = _240sWFba;
@@ -502,7 +516,8 @@ let
         "pkg-26.3.0" = _LeYC1anz;
         "pkg-26.3.1" = _ikcuA9Cf;
         "pkg-26.4.0" = _rIUsbMYV;
-        "default" = _rIUsbMYV;
+        "pkg-26.4.1" = _avrlEwx0;
+        "default" = _avrlEwx0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "universal-bone-meal";

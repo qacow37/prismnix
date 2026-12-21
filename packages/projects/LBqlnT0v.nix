@@ -106,6 +106,11 @@ let
             "file" = "quickshare-1.0.8.jar";
             "hash" = "sha512-cjs2Cp40stJ39FNkSVJBApdRj/e06qbUJJTRjm+wWcani98gazCy2wlbkAt31bXmJpS4VF0mmLvizseLtdyINw==";
         };
+        _hcRyBEqX = {
+            "id" = "hcRyBEqX";
+            "file" = "quickshare-1.0.8.jar";
+            "hash" = "sha512-d6AJT482PEEnaiaLN1ejvBR91uPk1P2LTR23+ZSn7r3OtJx6tKM/7ZWmxuQ2wPbr8nHZbUWM8L4Zfg7/1+uB4Q==";
+        };
     in {
         "vtFuCNLO" = _vtFuCNLO;
         "G6mrkL9q" = _G6mrkL9q;
@@ -128,6 +133,7 @@ let
         "qrVVjXrb" = _qrVVjXrb;
         "4j8QawFC" = _4j8QawFC;
         "mRVJj5Q3" = _mRVJj5Q3;
+        "hcRyBEqX" = _hcRyBEqX;
         "fabric-1.21.11" = _xZTHiiBw;
         "fabric-1.21.9" = _sLJ1sfGR;
         "fabric-1.21.10" = _sLJ1sfGR;
@@ -145,6 +151,8 @@ let
         "fabric-26.1.2" = _R7pDNfBc;
         "fabric-26.2" = _qrVVjXrb;
         "fabric-26.3" = _mRVJj5Q3;
+        "fabric-26.4" = _hcRyBEqX;
+        "fabric-26.4.1" = _hcRyBEqX;
         "pkg-1.0.0" = _rQxtMc2R;
         "pkg-1.0.1" = _ylzh6xet;
         "pkg-1.0.2" = _xZTHiiBw;
@@ -153,8 +161,8 @@ let
         "pkg-1.0.5" = _qSGZJzDb;
         "pkg-1.0.6" = _qrVVjXrb;
         "pkg-1.0.7" = _4j8QawFC;
-        "pkg-1.0.8" = _mRVJj5Q3;
-        "default" = _mRVJj5Q3;
+        "pkg-1.0.8" = _hcRyBEqX;
+        "default" = _hcRyBEqX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "llitematica-quick-share-addon";

@@ -136,6 +136,26 @@ let
             "file" = "harmonize-0.6.0.jar";
             "hash" = "sha512-MpJASKCXEqFVegsPQmVvfC7T/F80S5VStnI3VoD9GHR/GDGDyJdua+b9N91R4JGZoa1D0Y+zTtyzPSjC4OW+cA==";
         };
+        _y52n9jO1 = {
+            "id" = "y52n9jO1";
+            "file" = "harmonize-0.6.1.jar";
+            "hash" = "sha512-4gn5VgdoZ9JqjHUuOGn0cHZGwc92sOLa1R17e1Z1j79kKwb2fZc9XyJb2JAt0ghAjgvJw0JiJbjXXxFun0H7uA==";
+        };
+        _MX8GFzVo = {
+            "id" = "MX8GFzVo";
+            "file" = "harmonize-0.6.1.jar";
+            "hash" = "sha512-ttc5wRYwbU+qZOnQyKCHX4FSG1BQ/AKhfKRH0vRoNZDJajuEYfp17vg9H2rAB4aHDH+7KMwjTXuEzdAwkDT3zQ==";
+        };
+        _AyEoGNof = {
+            "id" = "AyEoGNof";
+            "file" = "harmonize-0.6.1.jar";
+            "hash" = "sha512-lpQv1YAB76HbdilyKuR5SZSWVdeDyjOkPPFeL9VNcqa1ZTqM8HOOKydcytKen7szMEsf8+CKo5Gr9mKvzsNEhw==";
+        };
+        _38odYihT = {
+            "id" = "38odYihT";
+            "file" = "harmonize-0.6.1.jar";
+            "hash" = "sha512-muJBLSednWIYqKE2zb+lPh6dmXYyUaNKns06DztnZpGo4BrL6rpHT4+vxZrTCzBbEnpMgYjb85FUZNxzjUCi7A==";
+        };
     in {
         "qULjMzTb" = _qULjMzTb;
         "j4A7uUmB" = _j4A7uUmB;
@@ -164,13 +184,18 @@ let
         "R4qv1IyY" = _R4qv1IyY;
         "Id56CeZy" = _Id56CeZy;
         "QLOVEozU" = _QLOVEozU;
+        "y52n9jO1" = _y52n9jO1;
+        "MX8GFzVo" = _MX8GFzVo;
+        "AyEoGNof" = _AyEoGNof;
+        "38odYihT" = _38odYihT;
         "fabric-1.21.11" = _j6f1Atmo;
-        "fabric-26.1" = _XiKnu6n5;
-        "fabric-26.1.1" = _XiKnu6n5;
-        "fabric-26.1.2" = _XiKnu6n5;
-        "fabric-26.2" = _R4qv1IyY;
-        "fabric-26.3" = _Id56CeZy;
-        "fabric-26.4" = _QLOVEozU;
+        "fabric-26.1" = _y52n9jO1;
+        "fabric-26.1.1" = _y52n9jO1;
+        "fabric-26.1.2" = _y52n9jO1;
+        "fabric-26.2" = _MX8GFzVo;
+        "fabric-26.3" = _AyEoGNof;
+        "fabric-26.4" = _38odYihT;
+        "fabric-26.4.1" = _38odYihT;
         "pkg-0.1" = _qULjMzTb;
         "pkg-0.1.1" = _j4A7uUmB;
         "pkg-0.2" = _xnAgRRD8;
@@ -191,7 +216,8 @@ let
         "pkg-0.5" = _wdUx82Gz;
         "pkg-0.5.1" = _SPJOHEEH;
         "pkg-0.6.0" = _QLOVEozU;
-        "default" = _QLOVEozU;
+        "pkg-0.6.1" = _38odYihT;
+        "default" = _38odYihT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "harmonize";

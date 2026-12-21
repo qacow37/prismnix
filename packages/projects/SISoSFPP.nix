@@ -251,6 +251,16 @@ let
             "file" = "configureddefaults-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-k09/+h8Wjy5KRBKWLxL8YiIFdCckHvYd7EY0JKF0zLJ161QS1e4DVaEkKnjnH+6RpH2PStZWwJgelejlu5ReEQ==";
         };
+        _WP13drUr = {
+            "id" = "WP13drUr";
+            "file" = "configureddefaults-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-n1ilCwDS/bGwh40EhjBK4/vn6PsLEzTEQHYIOVb1CQAGe5nRiN93Xp6R6hmA7gYnB+LhDm/ADMdtmrdSZuGYaw==";
+        };
+        _mbn5DTZf = {
+            "id" = "mbn5DTZf";
+            "file" = "configureddefaults-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-Xy4MLrU7EkKJOl+BVvnVlikLGdYl+QnFNAhNfc5vywhPfFv3UYGyWYUkPiabtDwCtnBmTOaBvt69zLA9JXYipw==";
+        };
     in {
         "dM076Kdl" = _dM076Kdl;
         "P84iuu53" = _P84iuu53;
@@ -302,6 +312,8 @@ let
         "n59tNXR8" = _n59tNXR8;
         "vsrfHDGU" = _vsrfHDGU;
         "iU2HKUKd" = _iU2HKUKd;
+        "WP13drUr" = _WP13drUr;
+        "mbn5DTZf" = _mbn5DTZf;
         "forge-1.18" = _A2wzQZLe;
         "forge-1.18.1" = _A2wzQZLe;
         "forge-1.18.2" = _A2wzQZLe;
@@ -342,7 +354,8 @@ let
         "fabric-26.1.2" = _RGA6Pnqb;
         "fabric-26.2" = _oM0C4RRZ;
         "fabric-26.3" = _frAVVzBj;
-        "fabric-26.4" = _vsrfHDGU;
+        "fabric-26.4" = _mbn5DTZf;
+        "fabric-26.4.1" = _mbn5DTZf;
         "neoforge-1.21.1" = _HJxTPhTM;
         "neoforge-1.21.3" = _CPzink4Z;
         "neoforge-1.21.4" = _mAuWsrDx;
@@ -357,7 +370,8 @@ let
         "neoforge-26.1.2" = _n59tNXR8;
         "neoforge-26.2" = _3aZNz3Fl;
         "neoforge-26.3" = _pfEowHru;
-        "neoforge-26.4" = _iU2HKUKd;
+        "neoforge-26.4" = _WP13drUr;
+        "neoforge-26.4.1" = _WP13drUr;
         "pkg-v8.0.0-1.20.1-Forge" = _dM076Kdl;
         "pkg-v8.0.0-1.20.1-Fabric" = _P84iuu53;
         "pkg-v8.0.1-1.20.1-Fabric" = _hOcrPrzr;
@@ -400,7 +414,8 @@ let
         "pkg-26.3.0" = _pfEowHru;
         "pkg-26.1.1" = _n59tNXR8;
         "pkg-26.4.0" = _iU2HKUKd;
-        "default" = _iU2HKUKd;
+        "pkg-26.4.1" = _mbn5DTZf;
+        "default" = _mbn5DTZf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "configured-defaults";

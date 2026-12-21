@@ -41,6 +41,16 @@ let
             "file" = "create_more_fluid_tanks-1.31.jar";
             "hash" = "sha512-ESlddK1gc6gemeUhba3UagNSpgsckQHuYsTcwa9fU7dVJX2hVdN0pdiKM/k6+SXPh5Gg+zh3psJkJdfNUEFuAw==";
         };
+        _E9T9EPgS = {
+            "id" = "E9T9EPgS";
+            "file" = "create_more_fluid_tanks-1.4.jar";
+            "hash" = "sha512-AhIMyGPZ6UPEjZf7LeMRXJpZ2rtLVbCXUr4c1pDg2p9MJ7r7Ucy+KZeDc0rBEBcuoYemLEiKPtCBFlAjXOrdFw==";
+        };
+        _M9Lgri1Y = {
+            "id" = "M9Lgri1Y";
+            "file" = "create_more_fluid_tanks-1.41.jar";
+            "hash" = "sha512-/33BCXZeDUWoXCoOuEdxF5yI7/jQ6SXocFTvyBOZMR1G6y5AvcgQn+ZIXrwwGcM4x86hBePtjKrntJ4QFlUENw==";
+        };
     in {
         "5JsqnUol" = _5JsqnUol;
         "ejOUGFAV" = _ejOUGFAV;
@@ -50,7 +60,9 @@ let
         "xD6BVT9A" = _xD6BVT9A;
         "bzgFHH1P" = _bzgFHH1P;
         "5a9BIPfc" = _5a9BIPfc;
-        "neoforge-1.21.1" = _5a9BIPfc;
+        "E9T9EPgS" = _E9T9EPgS;
+        "M9Lgri1Y" = _M9Lgri1Y;
+        "neoforge-1.21.1" = _M9Lgri1Y;
         "pkg-1.0.0" = _5JsqnUol;
         "pkg-1.0.5" = _ejOUGFAV;
         "pkg-1.1.0" = _p2a66Hw4;
@@ -59,7 +71,9 @@ let
         "pkg-1.2" = _xD6BVT9A;
         "pkg-1.3" = _bzgFHH1P;
         "pkg-1.31" = _5a9BIPfc;
-        "default" = _5a9BIPfc;
+        "pkg-1.4" = _E9T9EPgS;
+        "pkg-1.41" = _M9Lgri1Y;
+        "default" = _M9Lgri1Y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-more-fluid-tanks";

@@ -46,6 +46,41 @@ let
             "file" = "apple-skin-fix-1.1.2+mc1.21.11.jar";
             "hash" = "sha512-S2CgbuxUpZe6ZqgYj4JqXLDo9nzj9Bc+LTRik78QI04ypJ5zohvTpGnWyO6Qsb87AhobJ1WViUfiufnIoBQQ2A==";
         };
+        _W9i6TVFd = {
+            "id" = "W9i6TVFd";
+            "file" = "apple-skin-fix-1.1.4+mc26.4.jar";
+            "hash" = "sha512-lthwToOC4YSSDf2gud9ALtAL+C5jEW4G0tZgiJwTzcnsuoJ1cPWO9SJHeCVTwuMOnYR4MzYFqI7QAVZQITykDA==";
+        };
+        _usvQKqge = {
+            "id" = "usvQKqge";
+            "file" = "apple-skin-fix-1.1.4+mc26.3.jar";
+            "hash" = "sha512-8viWTmivXp2m8DSzVdoAOK8RjQ5yIHFCyUQZ7Y3jFSKNrTSgqOWrzs57fozaIkQX16K13GqmXOY6GHiyqU0bvQ==";
+        };
+        _1DQOxGek = {
+            "id" = "1DQOxGek";
+            "file" = "apple-skin-fix-1.1.4+mc26.2.jar";
+            "hash" = "sha512-WoJJG1df4zkQgeJtB7+eou/uhGcYEmArGGCicJN3rlQLbjkRcvmiWMiU23vZIWL32Lnj2OBYEty1PeWxvTYRWA==";
+        };
+        _wibsPuCc = {
+            "id" = "wibsPuCc";
+            "file" = "apple-skin-fix-1.1.4+mc26.1.2.jar";
+            "hash" = "sha512-Eb9uQ1jIH83YEUnPIQ8d5+LVT2g3TKRkxrViNFTAQqQgLBflcRQCivxgXfnCNHLan2YrsftOFeUNH4X/xz3e2w==";
+        };
+        _d9F1l740 = {
+            "id" = "d9F1l740";
+            "file" = "apple-skin-fix-1.1.4+mc26.1.1.jar";
+            "hash" = "sha512-awZIokBstyNYX6xtY96P7beDEgaxtjaKWSSRgdJVJ8tI/D3erDNXOvzkRH73M3Mh27i+CWtQSWyiPaW+QNpteg==";
+        };
+        _blTWy1A5 = {
+            "id" = "blTWy1A5";
+            "file" = "apple-skin-fix-1.1.4+mc26.1.jar";
+            "hash" = "sha512-O4OkCrPf+izjjLe0ilKOtUjvl8dOGlbLE2fbszN+dQwYKaDOOvwFb7/gd6HMpIK2D2l+TJsjiwiSwbca/7kO0w==";
+        };
+        _fyTTzlur = {
+            "id" = "fyTTzlur";
+            "file" = "apple-skin-fix-1.1.4+mc1.21.11.jar";
+            "hash" = "sha512-58M6DHS+nwKo/yXu5O8CLOclVjPqY2xWonTerpH8OfJt239zD7mJYtFUCLQQm3BXz1r6ra3AJQmZc6rz5IamHQ==";
+        };
     in {
         "ONeDuI2J" = _ONeDuI2J;
         "q8GCvhaL" = _q8GCvhaL;
@@ -56,12 +91,20 @@ let
         "twZEVpnD" = _twZEVpnD;
         "MNE36gGV" = _MNE36gGV;
         "ElZ218k2" = _ElZ218k2;
-        "fabric-26.2" = _2dClIaj0;
-        "fabric-26.1.2" = _Nw0fnpzu;
-        "fabric-1.21.11" = _ElZ218k2;
-        "fabric-26.3" = _EnYLdXID;
-        "fabric-26.1.1" = _twZEVpnD;
-        "fabric-26.1" = _MNE36gGV;
+        "W9i6TVFd" = _W9i6TVFd;
+        "usvQKqge" = _usvQKqge;
+        "1DQOxGek" = _1DQOxGek;
+        "wibsPuCc" = _wibsPuCc;
+        "d9F1l740" = _d9F1l740;
+        "blTWy1A5" = _blTWy1A5;
+        "fyTTzlur" = _fyTTzlur;
+        "fabric-26.2" = _1DQOxGek;
+        "fabric-26.1.2" = _wibsPuCc;
+        "fabric-1.21.11" = _fyTTzlur;
+        "fabric-26.3" = _usvQKqge;
+        "fabric-26.1.1" = _d9F1l740;
+        "fabric-26.1" = _blTWy1A5;
+        "fabric-26.4" = _W9i6TVFd;
         "pkg-1.0.1" = _1YKIGsLs;
         "pkg-1.1.2+mc26.3" = _EnYLdXID;
         "pkg-1.1.2+mc26.2" = _2dClIaj0;
@@ -69,7 +112,14 @@ let
         "pkg-1.1.2+mc26.1.1" = _twZEVpnD;
         "pkg-1.1.2+mc26.1" = _MNE36gGV;
         "pkg-1.1.2+mc1.21.11" = _ElZ218k2;
-        "default" = _ElZ218k2;
+        "pkg-1.1.4+mc26.4" = _W9i6TVFd;
+        "pkg-1.1.4+mc26.3" = _usvQKqge;
+        "pkg-1.1.4+mc26.2" = _1DQOxGek;
+        "pkg-1.1.4+mc26.1.2" = _wibsPuCc;
+        "pkg-1.1.4+mc26.1.1" = _d9F1l740;
+        "pkg-1.1.4+mc26.1" = _blTWy1A5;
+        "pkg-1.1.4+mc1.21.11" = _fyTTzlur;
+        "default" = _fyTTzlur;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "apple-skin-lunge-fix";

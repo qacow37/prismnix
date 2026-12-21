@@ -486,6 +486,11 @@ let
             "file" = "§6§l§k~§r §9§lNwoof's §a§lWynn §9§lShader §4Beta§7-§40§7.§42§7.§43 §6§l§k~.zip";
             "hash" = "sha512-jYmvAhLX+Gt0MfaqZR0L9TvRMn1FtHncJKJ9XghF6fPDoZh6JEZJZdgJk2JkAwMuLfHfV7tLRD0gR/sZHShYvA==";
         };
+        _8zFPIyD2 = {
+            "id" = "8zFPIyD2";
+            "file" = "§6§l§k~§r §9§lNwoof's §a§lWynn §9§lShader §4Beta§7-§40§7.§42§7.§44 §6§l§k~.zip";
+            "hash" = "sha512-wcngzqct6T35EoSC8oIkeVInimkIfBDzIOdLAMDa0mCUM9amZBGIt/NLjJPK0klhLMaHqlK5kIlU7jDDNrg0TA==";
+        };
     in {
         "fJ3O0BNP" = _fJ3O0BNP;
         "Zm68halE" = _Zm68halE;
@@ -584,23 +589,24 @@ let
         "GuR4xdR4" = _GuR4xdR4;
         "OStc8zIW" = _OStc8zIW;
         "NPuXqzCi" = _NPuXqzCi;
-        "iris-1.21" = _NPuXqzCi;
-        "iris-1.21.1" = _NPuXqzCi;
-        "iris-1.21.2" = _NPuXqzCi;
-        "iris-1.21.3" = _NPuXqzCi;
-        "iris-1.21.4" = _NPuXqzCi;
-        "iris-1.21.5" = _NPuXqzCi;
-        "iris-1.21.6" = _NPuXqzCi;
-        "iris-1.21.7" = _NPuXqzCi;
-        "iris-1.21.8" = _NPuXqzCi;
-        "iris-1.21.9" = _NPuXqzCi;
-        "iris-1.21.10" = _NPuXqzCi;
-        "iris-1.21.11" = _NPuXqzCi;
-        "iris-26.1" = _NPuXqzCi;
-        "iris-26.1.1" = _NPuXqzCi;
-        "iris-26.1.2" = _NPuXqzCi;
-        "iris-26.2" = _NPuXqzCi;
-        "iris-26.3" = _NPuXqzCi;
+        "8zFPIyD2" = _8zFPIyD2;
+        "iris-1.21" = _8zFPIyD2;
+        "iris-1.21.1" = _8zFPIyD2;
+        "iris-1.21.2" = _8zFPIyD2;
+        "iris-1.21.3" = _8zFPIyD2;
+        "iris-1.21.4" = _8zFPIyD2;
+        "iris-1.21.5" = _8zFPIyD2;
+        "iris-1.21.6" = _8zFPIyD2;
+        "iris-1.21.7" = _8zFPIyD2;
+        "iris-1.21.8" = _8zFPIyD2;
+        "iris-1.21.9" = _8zFPIyD2;
+        "iris-1.21.10" = _8zFPIyD2;
+        "iris-1.21.11" = _8zFPIyD2;
+        "iris-26.1" = _8zFPIyD2;
+        "iris-26.1.1" = _8zFPIyD2;
+        "iris-26.1.2" = _8zFPIyD2;
+        "iris-26.2" = _8zFPIyD2;
+        "iris-26.3" = _8zFPIyD2;
         "pkg-0.1" = _fJ3O0BNP;
         "pkg-0.1.1" = _Vd4cVSfC;
         "pkg-0.1.2" = _Kmg8WcKM;
@@ -619,7 +625,7 @@ let
         "pkg-0.2.1" = _GuR4xdR4;
         "pkg-0.2.2" = _OStc8zIW;
         "pkg-0.2.3" = _NPuXqzCi;
-        "pkg-0.2.4" = _DVVa1JPh;
+        "pkg-0.2.4" = _8zFPIyD2;
         "pkg-0.2.5" = _JMolMQQh;
         "pkg-0.2.6" = _DjVPx1Rl;
         "pkg-0.2.7" = _uAAfvmYD;
@@ -659,7 +665,7 @@ let
         "pkg-0.3.18" = _pmm7N6hJ;
         "pkg-0.3.19" = _Juo8Pr4S;
         "pkg-0.1.0" = _jMpbPwHu;
-        "default" = _NPuXqzCi;
+        "default" = _8zFPIyD2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nwoofs-wynn-shader";

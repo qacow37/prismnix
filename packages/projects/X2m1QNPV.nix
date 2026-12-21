@@ -201,6 +201,76 @@ let
             "file" = "salts_animal_farm-26.3-NeoForge-0.3.1.jar";
             "hash" = "sha512-MbeS6cqwQhqk3A26Fb+NdvCl1GUEOlxfxOkXC+zm3G5rRxb/QppeoR8nNBEG/mXWHnoXK5rVmwZRuRe4vbZT8Q==";
         };
+        _4fjEF3cc = {
+            "id" = "4fjEF3cc";
+            "file" = "salts_animal_farm-1.20.1-Fabric-1.0.jar";
+            "hash" = "sha512-M5HAuqHroeF05cUHyYRF363aAVorHbTajW1GhGGdXtr3j/1wlAP6BMOVeUP9Dxbkk05mpn2HUnS9QtqNMwt4ng==";
+        };
+        _neajC9VD = {
+            "id" = "neajC9VD";
+            "file" = "salts_animal_farm-1.20.1-Forge-1.0.jar";
+            "hash" = "sha512-r6uvLVUG+frbzYeDedCNaQfj+wNxATs4X2Zo6iZIVuJP9qSDAsrpxEbCKUz/LBndOkDezaikenhpLylz1Yhyhw==";
+        };
+        _jhunSpp3 = {
+            "id" = "jhunSpp3";
+            "file" = "salts_animal_farm-1.21.1-Fabric-1.0.jar";
+            "hash" = "sha512-GnIiDTROKvH1i2QezdubL6jJWQ+dTxSXMxr/TJaVM4EJQ5PmsgxocOhQGJUbu9QZ4JTDZkkpkq7DvW846/seeg==";
+        };
+        _6C9ks7Xd = {
+            "id" = "6C9ks7Xd";
+            "file" = "salts_animal_farm-1.21.1-NeoForge-1.0.jar";
+            "hash" = "sha512-LeHK9c6E2ZZVAZJBEiak75xLCYYCl/m/hoQpM7h3bhsG/krbdBN0gM7PdeJM1O9W9Ieru36uC28iFVUC0n5uuw==";
+        };
+        _78SX06xz = {
+            "id" = "78SX06xz";
+            "file" = "salts_animal_farm-1.21.11-Fabric-1.0.jar";
+            "hash" = "sha512-Xrljw+R6NVtTqPkvG/TqT3u+MIZ17kwz0tWnDMLufaAYjxkFdiyee07czJdB0hr6t2263LVbD1GWuaxL1TQCKg==";
+        };
+        _eHldOdqQ = {
+            "id" = "eHldOdqQ";
+            "file" = "salts_animal_farm-1.21.11-NeoForge-1.0.jar";
+            "hash" = "sha512-Dn5g1AF1yzDHmEaQ/Bt6330FU6wstJfGhoR2Xie6I5Bs9tEl7aSLs3AlGAJUqVDtxKte71soOmC9zMcrlpy7ww==";
+        };
+        _LjIG8w54 = {
+            "id" = "LjIG8w54";
+            "file" = "salts_animal_farm-26.1.2-Fabric-1.0.jar";
+            "hash" = "sha512-PO1jzLIGTfvWoQfP/gcTaSKP7TTSprdeXLUSHLj5aUBbb3BqTS2XOmataCfFGptT9kCfuMAwgFgsVxsA5E1oHw==";
+        };
+        _4aeaqYXK = {
+            "id" = "4aeaqYXK";
+            "file" = "salts_animal_farm-26.1.2-NeoForge-1.0.jar";
+            "hash" = "sha512-98OTnewWOikQtPnyBGv1aAhGRud2NcEFiTwxQMHS9VchHdBqQntyhVI97wR5jVY6t0SSbWGgJuzsyfJTB11Xtw==";
+        };
+        _xl7kFnvB = {
+            "id" = "xl7kFnvB";
+            "file" = "salts_animal_farm-26.2-Fabric-1.0.jar";
+            "hash" = "sha512-rse2wwvC8Gbm9aXCIF4Q200AS4lkze5EWqG4O7lxHOa6k4dYQfOG9gKmyJjZpi+1oDYAPMtgcpBzlyU6wFfCBg==";
+        };
+        _v64vhTiB = {
+            "id" = "v64vhTiB";
+            "file" = "salts_animal_farm-26.2-NeoForge-1.0.jar";
+            "hash" = "sha512-fz8/IHsoWF6ZyjojB6DBg2zyehtf5XD5XpGhD+Kr1slm0zZ5mHL4DHQySc6lvxaGmcGVh+BvF8t+0SNnJ3Tkxg==";
+        };
+        _UJAfBMAL = {
+            "id" = "UJAfBMAL";
+            "file" = "salts_animal_farm-26.3-Fabric-1.0.jar";
+            "hash" = "sha512-a75LZfcUPMq4buRKX5ULL5LOEAVeciqnfUGQZdZ0QWTUdlEOr1D1xy8zAhPlKjih/5jq1d/ZRcGzLror8daQRA==";
+        };
+        _2pymfGcd = {
+            "id" = "2pymfGcd";
+            "file" = "salts_animal_farm-26.3-NeoForge-1.0.jar";
+            "hash" = "sha512-e2hMIyEWZZ5qnmF6hr/LemFvs3d3CpRkRl4XQlRb8m0FB2gKpTdAFQSsp2sZgM148Pg2z5K//VVPWlnULo6c1Q==";
+        };
+        _58vLINwk = {
+            "id" = "58vLINwk";
+            "file" = "salts_animal_farm-26.4.x-Fabric-1.0.jar";
+            "hash" = "sha512-NX7NZ6Oqw37y270G6N9NhbuMsaDR0RnqhBW2J6kWX5WH/m6bzslAlHhE12+9rL9YiaJE9D+qr6p0jSx76MTyvA==";
+        };
+        _UHm5pA9J = {
+            "id" = "UHm5pA9J";
+            "file" = "salts_animal_farm-26.4.x-NeoForge-1.0.jar";
+            "hash" = "sha512-qNeycuu438sqc65Ncq1irGDM/y691olcRmk4GkzoH+VPbmUePI34j8mZp+YV2X/v2fBcuLAhyF9V2A3u9c0gIQ==";
+        };
     in {
         "7eW7Zf1G" = _7eW7Zf1G;
         "tcBdykKg" = _tcBdykKg;
@@ -242,23 +312,42 @@ let
         "bvdech2Y" = _bvdech2Y;
         "RrBZg2FH" = _RrBZg2FH;
         "4zz3JTEC" = _4zz3JTEC;
-        "fabric-1.20.1" = _aqzWSSaC;
-        "fabric-1.21.1" = _ErtLW7BX;
-        "fabric-1.21.11" = _ymXtlr3Q;
-        "fabric-26.1.2" = _O9QfAe4k;
-        "fabric-26.2" = _6kQ5tF2Q;
-        "fabric-26.3" = _RrBZg2FH;
-        "forge-1.20.1" = _ddD1l7zB;
-        "neoforge-1.21.1" = _swuw4Eef;
-        "neoforge-1.21.11" = _YTIaXuYi;
-        "neoforge-26.1.2" = _Q5MM582E;
-        "neoforge-26.2" = _bvdech2Y;
-        "neoforge-26.3" = _4zz3JTEC;
+        "4fjEF3cc" = _4fjEF3cc;
+        "neajC9VD" = _neajC9VD;
+        "jhunSpp3" = _jhunSpp3;
+        "6C9ks7Xd" = _6C9ks7Xd;
+        "78SX06xz" = _78SX06xz;
+        "eHldOdqQ" = _eHldOdqQ;
+        "LjIG8w54" = _LjIG8w54;
+        "4aeaqYXK" = _4aeaqYXK;
+        "xl7kFnvB" = _xl7kFnvB;
+        "v64vhTiB" = _v64vhTiB;
+        "UJAfBMAL" = _UJAfBMAL;
+        "2pymfGcd" = _2pymfGcd;
+        "58vLINwk" = _58vLINwk;
+        "UHm5pA9J" = _UHm5pA9J;
+        "fabric-1.20.1" = _4fjEF3cc;
+        "fabric-1.21.1" = _jhunSpp3;
+        "fabric-1.21.11" = _78SX06xz;
+        "fabric-26.1.2" = _LjIG8w54;
+        "fabric-26.2" = _xl7kFnvB;
+        "fabric-26.3" = _UJAfBMAL;
+        "fabric-26.4.1" = _58vLINwk;
+        "fabric-26.4" = _58vLINwk;
+        "forge-1.20.1" = _neajC9VD;
+        "neoforge-1.21.1" = _6C9ks7Xd;
+        "neoforge-1.21.11" = _eHldOdqQ;
+        "neoforge-26.1.2" = _4aeaqYXK;
+        "neoforge-26.2" = _v64vhTiB;
+        "neoforge-26.3" = _2pymfGcd;
+        "neoforge-26.4.1" = _UHm5pA9J;
+        "neoforge-26.4" = _UHm5pA9J;
         "pkg-0.1" = _Fm1BKTNm;
         "pkg-0.2" = _Z7rhpN4O;
         "pkg-0.3" = _G7CRVNv9;
         "pkg-0.3.1" = _4zz3JTEC;
-        "default" = _4zz3JTEC;
+        "pkg-1.0" = _UHm5pA9J;
+        "default" = _UHm5pA9J;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "salts-animal-farm";

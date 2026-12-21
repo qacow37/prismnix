@@ -416,6 +416,21 @@ let
             "file" = "xaeros-playerposition-forge-1.12.2-1.0.0.jar";
             "hash" = "sha512-/PAcMwQOAM1w9x8hbGkKBxVGojpPaSEynpNkCICM4lQ4BXA1G1r0ZlYLFoDHYxJi5RGWdf5wCMkQJNSArdrXig==";
         };
+        _JAFG4w33 = {
+            "id" = "JAFG4w33";
+            "file" = "xaeros-playerposition-fabric-26.4.1-1.0.0.jar";
+            "hash" = "sha512-Xix/blFnVbtjMCV6Joo8wKbYrbsWCZr03taJsXm1E7lUEdn2DeMiWnj9bgoqdTwK8Vi80epPg5lJ8XXTxyBblw==";
+        };
+        _P4f4p82H = {
+            "id" = "P4f4p82H";
+            "file" = "xaeros-playerposition-forge-26.4-1.0.0.jar";
+            "hash" = "sha512-8frbVLvftGTzJ9zqLUgMSwapjlaOIPEFb+k1DcrHW9E3jyT+tPxjzAapXupP7s3jU+cqbQM1b6hTLo5/aKOm4A==";
+        };
+        _awns96G3 = {
+            "id" = "awns96G3";
+            "file" = "xaeros-playerposition-1.0.0-forge-26.4.1.jar";
+            "hash" = "sha512-Mcj2g7OS6udMmkLixfBdbLvk1IMTkDLG6nZGVYnFa/a0OIQOz9jiNSYozZs8kELOmPsdZYPFEV36BRcmzyO9qg==";
+        };
     in {
         "woCcKFwG" = _woCcKFwG;
         "eapbgnCH" = _eapbgnCH;
@@ -500,6 +515,9 @@ let
         "xNB5s6CD" = _xNB5s6CD;
         "X7r0eiiN" = _X7r0eiiN;
         "lrFyemxq" = _lrFyemxq;
+        "JAFG4w33" = _JAFG4w33;
+        "P4f4p82H" = _P4f4p82H;
+        "awns96G3" = _awns96G3;
         "fabric-1.21.11" = _66qOnfpj;
         "fabric-1.20.1" = _NrSAwxwa;
         "fabric-26.2" = _tinmPwEu;
@@ -523,6 +541,7 @@ let
         "fabric-26.3" = _eqPXgC9I;
         "fabric-1.21" = _P0j7wvZO;
         "fabric-26.4" = _X7r0eiiN;
+        "fabric-26.4.1" = _JAFG4w33;
         "neoforge-1.21.1" = _rf6ZVyrO;
         "forge-1.20.1" = _THZYXtKv;
         "forge-1.21" = _9l79Icyl;
@@ -542,6 +561,8 @@ let
         "forge-26.2" = _5dCx7STx;
         "forge-26.3" = _xNB5s6CD;
         "forge-1.12.2" = _lrFyemxq;
+        "forge-26.4" = _P4f4p82H;
+        "forge-26.4.1" = _awns96G3;
         "pkg-fabric-1.0.0+mc1.21.11" = _woCcKFwG;
         "pkg-fabric-1.0.0+mc1.20.1" = _eapbgnCH;
         "pkg-neoforge-1.0.0+mc1.21.1" = _RyyM9dm3;
@@ -617,7 +638,10 @@ let
         "pkg-forge-1.3.0+mc26.3" = _xNB5s6CD;
         "pkg-fabric-1.0.0+mc26.4" = _X7r0eiiN;
         "pkg-forge-1.0.0+mc1.12.2" = _lrFyemxq;
-        "default" = _lrFyemxq;
+        "pkg-fabric-1.0.0+mc26.4.1" = _JAFG4w33;
+        "pkg-forge-1.0.0+mc26.4" = _P4f4p82H;
+        "pkg-forge-1.0.0+mc26.4.1" = _awns96G3;
+        "default" = _awns96G3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xaeros-playerposition";

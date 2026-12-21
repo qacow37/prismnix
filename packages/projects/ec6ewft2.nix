@@ -81,6 +81,16 @@ let
             "file" = "safepaths-2.5.2-1.21.1-neoforge.jar";
             "hash" = "sha512-YV41MN6x83C7PpZjOGmjNpoHkdiqJ9j528UxfgEpiYEzssCr3uQZiq5APUcNxEt8P6dMeZWRmNFxHT74dbLM1g==";
         };
+        _KLzrcxXR = {
+            "id" = "KLzrcxXR";
+            "file" = "safepaths-3.0.0-1.20.1-forge.jar";
+            "hash" = "sha512-nNZkutk3FxkhVRA+ZqXUpNcPykcSJmPrJMQeCReM4+CfjF+RYt3UEuso56dBKDcTqf5+W+vzJKjhCKsd2up4YA==";
+        };
+        _emqoMxdT = {
+            "id" = "emqoMxdT";
+            "file" = "safepaths-3.0.0-1.21.1-neoforge.jar";
+            "hash" = "sha512-kg7c/ABDGjRFs1ijshjMXx1BoJqQHda3ih1d8VlLH/lrItUfA6vamskRPu+ExWxdYFIVUkuogtJnlba/L8VIIw==";
+        };
     in {
         "WpVKTCja" = _WpVKTCja;
         "T0RtUInc" = _T0RtUInc;
@@ -98,8 +108,10 @@ let
         "yPbIdGnN" = _yPbIdGnN;
         "KYWXdk3n" = _KYWXdk3n;
         "8Dnpr7yb" = _8Dnpr7yb;
-        "neoforge-1.21.1" = _8Dnpr7yb;
-        "forge-1.20.1" = _KYWXdk3n;
+        "KLzrcxXR" = _KLzrcxXR;
+        "emqoMxdT" = _emqoMxdT;
+        "neoforge-1.21.1" = _emqoMxdT;
+        "forge-1.20.1" = _KLzrcxXR;
         "pkg-1.0.0" = _WpVKTCja;
         "pkg-1.0.1" = _T0RtUInc;
         "pkg-1.0.2" = _tMg8nVWQ;
@@ -111,7 +123,8 @@ let
         "pkg-2.5.0" = _k5L9wQNo;
         "pkg-2.5.1" = _yPbIdGnN;
         "pkg-2.5.2" = _8Dnpr7yb;
-        "default" = _8Dnpr7yb;
+        "pkg-3.0.0" = _emqoMxdT;
+        "default" = _emqoMxdT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "safepaths";

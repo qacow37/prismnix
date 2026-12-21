@@ -31,6 +31,11 @@ let
             "file" = "ignissoulfires-1.8.1.jar";
             "hash" = "sha512-K4vkV6tSKfMp3DDzQX+KIPlFDJ0vkxbZGG2u9VsZaFNhOglRkIvsMF/eGSrM30vChpLMOO7NnZo/memdSSuw7w==";
         };
+        _SMSDOonh = {
+            "id" = "SMSDOonh";
+            "file" = "ignissoulfires-2.0.0.jar";
+            "hash" = "sha512-N+osNzTlaIhHFsBYh5tB+KmFxtfWyFObogqIJf06myEyo4n52rRt8Y4/8GMu2JIcj9sOEi20mJVEiH5bRHwkiQ==";
+        };
     in {
         "T3wtnrfg" = _T3wtnrfg;
         "tLHmGt6A" = _tLHmGt6A;
@@ -38,14 +43,16 @@ let
         "WI5itJi5" = _WI5itJi5;
         "c8OxPdHE" = _c8OxPdHE;
         "TwPvEV7c" = _TwPvEV7c;
-        "neoforge-1.21.1" = _TwPvEV7c;
+        "SMSDOonh" = _SMSDOonh;
+        "neoforge-1.21.1" = _SMSDOonh;
         "pkg-Ignis_Soulfires-1.6.0" = _T3wtnrfg;
         "pkg-Ignis_Soulfires-1.7.0" = _tLHmGt6A;
         "pkg-Ignis_Soulfires-1.7.1" = _AQKHr3kf;
         "pkg-Ignis_Soulfires-1.7.2" = _WI5itJi5;
         "pkg-Ignis_Soulfires-1.8.0" = _c8OxPdHE;
         "pkg-Ignis_Soulfires-1.8.1" = _TwPvEV7c;
-        "default" = _TwPvEV7c;
+        "pkg-Ignis_Soulfires-2.0.0" = _SMSDOonh;
+        "default" = _SMSDOonh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cataclysm-ignis-soulfires";

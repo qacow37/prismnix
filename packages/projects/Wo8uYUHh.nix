@@ -361,6 +361,51 @@ let
             "file" = "clientsidecosmetics-26.3-4.0.0+mc26.3.jar";
             "hash" = "sha512-uN0Nc7b/cNa3ZmAOLKJW/kqFMY6/2L9UdfmWjSuFJuryH/mhxMQuPh9+UgRQygAFfjCvECH5fEoY9UkKC2TfZA==";
         };
+        _SrZpCZmy = {
+            "id" = "SrZpCZmy";
+            "file" = "clientsidecosmetics-1.21.4-4.1.0+mc1.21.4.jar";
+            "hash" = "sha512-h7L2o2V2dm1mn4/kYC67BHnxpUHeUuna7Isk+tOyAzNHtflRJ3TjowfYBrqmZe+3PiCif1poquOAm4OKDS1OJg==";
+        };
+        _LNliVgaA = {
+            "id" = "LNliVgaA";
+            "file" = "clientsidecosmetics-1.21.8-4.1.0+mc1.21.8.jar";
+            "hash" = "sha512-Ik/vs+zJmGkq9a2lGm1nMGMp/66W+bzjwQfJynQXu5xK4QYRiXDWzGPYTX21osiCTfoy1M50iXM3O6sEkQRiCw==";
+        };
+        _cCN8nz4a = {
+            "id" = "cCN8nz4a";
+            "file" = "clientsidecosmetics-1.21.11-4.1.0+mc1.21.11.jar";
+            "hash" = "sha512-DeY1gzdxlT2ugFVQZMISS41NOlWxcHwhyS3fz3omq1jiaeiaLRmnJV7jYS2BCr4AxLNb4BeM2d9T3oByJipAuw==";
+        };
+        _HsdyTilq = {
+            "id" = "HsdyTilq";
+            "file" = "clientsidecosmetics-26.1.1-4.1.0+mc26.1.1.jar";
+            "hash" = "sha512-hKLWRRb/CiPALNTjbvWZAkdTrMi70lLnMjkfYsSu3mavYj2p+hOC5c89Aqe/vZ4HrBbeQANIZmumBVqgXSjNYA==";
+        };
+        _JOBbkz6Y = {
+            "id" = "JOBbkz6Y";
+            "file" = "clientsidecosmetics-26.1.2-4.1.0+mc26.1.2.jar";
+            "hash" = "sha512-hii9j4pZ/MqNutk2/nYnrgyALQnP4HVHdRMPnE2phKWg47OsVQyE9Wx8rWTJjAJlyUBug9OoThaV1vAV4Yky5g==";
+        };
+        _OjtCylhp = {
+            "id" = "OjtCylhp";
+            "file" = "clientsidecosmetics-26.2-4.1.0+mc26.2.jar";
+            "hash" = "sha512-zvMlsAVvLKhchJ95XH19GXPhLWLm8mOVtZi4Ayr+MLK4HqfyX0qhjVHm5CWE1hMs68J3AR92pmNuqHAEOm1VaA==";
+        };
+        _Uh3G62B4 = {
+            "id" = "Uh3G62B4";
+            "file" = "clientsidecosmetics-26.3-4.1.0+mc26.3.jar";
+            "hash" = "sha512-DUwls68bsJh8tkoM31rg6UdOEhhccq+2HIHkZtXdOt5i9AT1ql6RQrLtKTdggmApCzXExaoIdqqu9GFrwhL3jg==";
+        };
+        _gT9tKpti = {
+            "id" = "gT9tKpti";
+            "file" = "clientsidecosmetics-26.4-4.1.0+mc26.4.jar";
+            "hash" = "sha512-jCQyWRt8zQz0smslu95ByeqKQg5bURBKaDou2bxmDNjvJ6s6YPXiFI4CfU7sHcwSNz+rYSTos25iq51SbRiVJg==";
+        };
+        _8hMtVYm0 = {
+            "id" = "8hMtVYm0";
+            "file" = "clientsidecosmetics-26.4.1-4.1.0+mc26.4.1.jar";
+            "hash" = "sha512-YkRFO+YEkEM2uwpO7ANRZkveae1iEpvSeK5vsPTXUn2ub1dcLH35e5cm9gWDrQK7miu+PK01waJXFsvQDMcXiw==";
+        };
     in {
         "JEcqpMFU" = _JEcqpMFU;
         "YVRFKezE" = _YVRFKezE;
@@ -434,14 +479,25 @@ let
         "69ONxb0Q" = _69ONxb0Q;
         "XEavzrFp" = _XEavzrFp;
         "GjnA9ANU" = _GjnA9ANU;
-        "fabric-1.21.11" = _jQXOY0dl;
-        "fabric-1.21.8" = _IkeRjY0t;
-        "fabric-1.21.4" = _CPvwNyW5;
+        "SrZpCZmy" = _SrZpCZmy;
+        "LNliVgaA" = _LNliVgaA;
+        "cCN8nz4a" = _cCN8nz4a;
+        "HsdyTilq" = _HsdyTilq;
+        "JOBbkz6Y" = _JOBbkz6Y;
+        "OjtCylhp" = _OjtCylhp;
+        "Uh3G62B4" = _Uh3G62B4;
+        "gT9tKpti" = _gT9tKpti;
+        "8hMtVYm0" = _8hMtVYm0;
+        "fabric-1.21.11" = _cCN8nz4a;
+        "fabric-1.21.8" = _LNliVgaA;
+        "fabric-1.21.4" = _SrZpCZmy;
         "fabric-1.21.1" = _Rd6gczG5;
-        "fabric-26.1.1" = _vUKv3wdd;
-        "fabric-26.1.2" = _69ONxb0Q;
-        "fabric-26.2" = _XEavzrFp;
-        "fabric-26.3" = _GjnA9ANU;
+        "fabric-26.1.1" = _HsdyTilq;
+        "fabric-26.1.2" = _JOBbkz6Y;
+        "fabric-26.2" = _OjtCylhp;
+        "fabric-26.3" = _Uh3G62B4;
+        "fabric-26.4" = _gT9tKpti;
+        "fabric-26.4.1" = _8hMtVYm0;
         "pkg-1.0.0" = _JEcqpMFU;
         "pkg-1.0.1" = _YVRFKezE;
         "pkg-1.0.2" = _GxeO3PiB;
@@ -512,7 +568,16 @@ let
         "pkg-4.0.0+mc26.1.2" = _69ONxb0Q;
         "pkg-4.0.0+mc26.2" = _XEavzrFp;
         "pkg-4.0.0+mc26.3" = _GjnA9ANU;
-        "default" = _GjnA9ANU;
+        "pkg-4.1.0+mc1.21.4" = _SrZpCZmy;
+        "pkg-4.1.0+mc1.21.8" = _LNliVgaA;
+        "pkg-4.1.0+mc1.21.11" = _cCN8nz4a;
+        "pkg-4.1.0+mc26.1.1" = _HsdyTilq;
+        "pkg-4.1.0+mc26.1.2" = _JOBbkz6Y;
+        "pkg-4.1.0+mc26.2" = _OjtCylhp;
+        "pkg-4.1.0+mc26.3" = _Uh3G62B4;
+        "pkg-4.1.0+mc26.4" = _gT9tKpti;
+        "pkg-4.1.0+mc26.4.1" = _8hMtVYm0;
+        "default" = _8hMtVYm0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "client-side-cosmetics";

@@ -36,6 +36,11 @@ let
             "file" = "FunVisuals-1.0.jar";
             "hash" = "sha512-DToTmgPOM7Yit5j2YdSMUemns+CQGB5og6EozX7HabPD5XXzZeMHTisI9YmmFpQ449Ew9j3Je49fiMUUCsXtsQ==";
         };
+        _fUIVNHe5 = {
+            "id" = "fUIVNHe5";
+            "file" = "FunVisuals-1.1.jar";
+            "hash" = "sha512-Wk2Iee0Es2be4QWvgSa3Pi9OwSTjoQq9hvXBsMJXb1/LnMBh/6f8RkhbKPVZsGF25OKG/QukxsdX5oWhN6fukw==";
+        };
     in {
         "5TWr2hFl" = _5TWr2hFl;
         "BGDNdXwU" = _BGDNdXwU;
@@ -44,8 +49,9 @@ let
         "lFWpd3l7" = _lFWpd3l7;
         "2L9EJ8T7" = _2L9EJ8T7;
         "Ek1EQ4UO" = _Ek1EQ4UO;
+        "fUIVNHe5" = _fUIVNHe5;
         "fabric-1.21.4" = _2L9EJ8T7;
-        "fabric-1.21.11" = _Ek1EQ4UO;
+        "fabric-1.21.11" = _fUIVNHe5;
         "pkg-1.0-beta" = _5TWr2hFl;
         "pkg-1.01-beta" = _BGDNdXwU;
         "pkg-1.1-beta" = _M5FiIHDT;
@@ -53,7 +59,8 @@ let
         "pkg-1.3-beta" = _lFWpd3l7;
         "pkg-2.0" = _2L9EJ8T7;
         "pkg-recode" = _Ek1EQ4UO;
-        "default" = _Ek1EQ4UO;
+        "pkg-v1.1" = _fUIVNHe5;
+        "default" = _fUIVNHe5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "funvisuals";

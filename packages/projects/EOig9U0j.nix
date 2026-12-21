@@ -261,6 +261,26 @@ let
             "file" = "barteringstation-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-ee9Xvz1gTnbCOLIOaLEZvOlpQo14Vjm4CG9MXMXJ3mFXcfhf0SUZF2G9I6y79xAuEhVky12RAqpQr2Oz3gR/JA==";
         };
+        _xmtdZVZI = {
+            "id" = "xmtdZVZI";
+            "file" = "barteringstation-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-EcRZpaUus4h6gp0SUXwjZm7eDc0pM2P4wKXmL5VCLp2b03xPyTeNQN/Y4Bi6kZM1LLhK2DbcTn/hrySa1jqb5g==";
+        };
+        _FDNMzYop = {
+            "id" = "FDNMzYop";
+            "file" = "barteringstation-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-SE479AM+9JiAeWBGpiLg8PilcXJFytt2Sqpr+X7lrmfxGMv34SF/8/yAeNuaLjsxyQI1Yfyf3LxhqHHafxpfNw==";
+        };
+        _pIzsKner = {
+            "id" = "pIzsKner";
+            "file" = "barteringstation-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-6P7av4A83pcZpNZH9TMkZFyr6yha6Q87qjKRlzWld7RYNTuuhfaKlHdmD4Kzvwqc4VcqMHrir1gJxXa4YabKGQ==";
+        };
+        _8PRwuskB = {
+            "id" = "8PRwuskB";
+            "file" = "barteringstation-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-MG6ziGxgWM3eIisziuEiI5PpqG4Qx0MLYyugUZOlpK3oDaOU9hp17fSVh0Xup7Hda61be8j6LOYC6bmZXbMRgw==";
+        };
     in {
         "3gvKygfX" = _3gvKygfX;
         "rfAq5PWK" = _rfAq5PWK;
@@ -314,6 +334,10 @@ let
         "FHYV3FNX" = _FHYV3FNX;
         "UDFpv97n" = _UDFpv97n;
         "4U7GH465" = _4U7GH465;
+        "xmtdZVZI" = _xmtdZVZI;
+        "FDNMzYop" = _FDNMzYop;
+        "pIzsKner" = _pIzsKner;
+        "8PRwuskB" = _8PRwuskB;
         "forge-1.19.2" = _xiH2XGVy;
         "forge-1.19.3" = _dyunQyeX;
         "forge-1.19.4" = _WGFUTnsb;
@@ -342,7 +366,8 @@ let
         "fabric-26.1.2" = _u0rjIDkh;
         "fabric-26.2" = _vaBOiOWp;
         "fabric-26.3" = _FHYV3FNX;
-        "fabric-26.4" = _4U7GH465;
+        "fabric-26.4" = _8PRwuskB;
+        "fabric-26.4.1" = _8PRwuskB;
         "neoforge-1.20.4" = _togVOSPM;
         "neoforge-1.21" = _MFsrniyK;
         "neoforge-1.21.1" = _GOAgiH0l;
@@ -360,7 +385,8 @@ let
         "neoforge-26.1.2" = _9FVjKLNO;
         "neoforge-26.2" = _oBpzTtDD;
         "neoforge-26.3" = _m2jTYyh9;
-        "neoforge-26.4" = _UDFpv97n;
+        "neoforge-26.4" = _pIzsKner;
+        "neoforge-26.4.1" = _pIzsKner;
         "pkg-v4.0.0-1.19.2-Forge" = _3gvKygfX;
         "pkg-v4.0.0-1.19.2-Fabric" = _rfAq5PWK;
         "pkg-v4.0.1-1.19.2-Fabric" = _lOLPxUKc;
@@ -406,7 +432,9 @@ let
         "pkg-26.2.0" = _oBpzTtDD;
         "pkg-26.3.0" = _FHYV3FNX;
         "pkg-26.4.0" = _4U7GH465;
-        "default" = _4U7GH465;
+        "pkg-26.4.1" = _FDNMzYop;
+        "pkg-26.4.2" = _8PRwuskB;
+        "default" = _8PRwuskB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bartering-station";

@@ -46,6 +46,11 @@ let
             "file" = "omnichunk-1.2.4-26.4.jar";
             "hash" = "sha512-YA6UuzhEVn8+N6ClTpoIOMRuYJFlC4nIAxHrE1Z/nqZyDbRfFf9mzw5Gt0hQJ/K7+D/g7xFjpNHpOKW2CpOzeQ==";
         };
+        _ZpZnCvqy = {
+            "id" = "ZpZnCvqy";
+            "file" = "omnichunk-1.2.5.jar";
+            "hash" = "sha512-D3fkdBCbrnw39C4U1ikcJHyr+E+y3eUuleQ8XHcUsbgkHft9nyGljSwvWcVbIqzfG6E15AA9/zOY2BDGUd9slg==";
+        };
     in {
         "P8rOGi6h" = _P8rOGi6h;
         "YdxmWLcC" = _YdxmWLcC;
@@ -56,10 +61,11 @@ let
         "8C6goXWt" = _8C6goXWt;
         "QWHcZBre" = _QWHcZBre;
         "sWrZlaIM" = _sWrZlaIM;
-        "fabric-26.1" = _QWHcZBre;
-        "fabric-26.1.1" = _QWHcZBre;
-        "fabric-26.1.2" = _QWHcZBre;
-        "fabric-26.2" = _QWHcZBre;
+        "ZpZnCvqy" = _ZpZnCvqy;
+        "fabric-26.1" = _ZpZnCvqy;
+        "fabric-26.1.1" = _ZpZnCvqy;
+        "fabric-26.1.2" = _ZpZnCvqy;
+        "fabric-26.2" = _ZpZnCvqy;
         "fabric-1.21" = _TpZb34Kz;
         "fabric-1.21.1" = _TpZb34Kz;
         "fabric-1.21.2" = _FMGAkYWW;
@@ -72,13 +78,15 @@ let
         "fabric-1.21.9" = _MRZVIlB7;
         "fabric-1.21.10" = _MRZVIlB7;
         "fabric-1.21.11" = _8C6goXWt;
-        "fabric-26.3" = _QWHcZBre;
-        "fabric-26.4" = _sWrZlaIM;
+        "fabric-26.3" = _ZpZnCvqy;
+        "fabric-26.4" = _ZpZnCvqy;
+        "fabric-26.4.1" = _ZpZnCvqy;
         "pkg-1.2.1" = _YdxmWLcC;
         "pkg-1.2.2" = _8C6goXWt;
         "pkg-1.2.3" = _QWHcZBre;
         "pkg-1.2.4" = _sWrZlaIM;
-        "default" = _sWrZlaIM;
+        "pkg-1.2.5" = _ZpZnCvqy;
+        "default" = _ZpZnCvqy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "omni-chunk";

@@ -161,6 +161,16 @@ let
             "file" = "goetydelight-1.5.3fix3.jar";
             "hash" = "sha512-RJxoqHu8OPIxjOPCXiCPQv7EztGd/uyj8oeRQJpsJJipaq/1XnE9VbJJDqBS5Rw+lusAyDCu3vy/1A8gMhhhrw==";
         };
+        _RYakY4bG = {
+            "id" = "RYakY4bG";
+            "file" = "goetydelight-1.5.4.jar";
+            "hash" = "sha512-0UVd1Dw2ok/iyMIgMJnsgo47eKlnQbmvk2+yK4vlwRn5gCcloloWLPujqbFThut1v7mR3mTfYfCelQmrazZ2LA==";
+        };
+        _1GIf4t5j = {
+            "id" = "1GIf4t5j";
+            "file" = "goetydelight-1.5.4-1.21.1-20261220_beta-6(1).jar";
+            "hash" = "sha512-wjJnj2YvWhYVm0B7+AX4JV+501tH8dgnO2x2RH2bRikVFP+YaTG9CLrOsrvnSzxbHZVFCxbeJjamqHeRrNT84w==";
+        };
     in {
         "n6IkKzLM" = _n6IkKzLM;
         "pfn5VTmF" = _pfn5VTmF;
@@ -194,8 +204,10 @@ let
         "S55mQHJS" = _S55mQHJS;
         "Opy9j9mc" = _Opy9j9mc;
         "1gDBa59U" = _1gDBa59U;
-        "forge-1.20.1" = _1gDBa59U;
-        "neoforge-1.21.1" = _RnBqHDpE;
+        "RYakY4bG" = _RYakY4bG;
+        "1GIf4t5j" = _1GIf4t5j;
+        "forge-1.20.1" = _RYakY4bG;
+        "neoforge-1.21.1" = _1GIf4t5j;
         "pkg-1.0.0" = _pfn5VTmF;
         "pkg-1.0.0-alpha.11" = _c7inzWOf;
         "pkg-1.0.0-alpha.12" = _2iDDRPtY;
@@ -227,7 +239,9 @@ let
         "pkg-1.5.3fix1" = _S55mQHJS;
         "pkg-1.5.3fix2" = _Opy9j9mc;
         "pkg-1.5.3fix3" = _1gDBa59U;
-        "default" = _1gDBa59U;
+        "pkg-1.5.4" = _RYakY4bG;
+        "pkg-1.5.4-1.21.1-20261220_beta-6" = _1GIf4t5j;
+        "default" = _1GIf4t5j;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "goetydelight";

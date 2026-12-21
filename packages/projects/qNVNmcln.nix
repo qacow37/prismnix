@@ -41,6 +41,11 @@ let
             "file" = "!!! §3§lNostalgia+ 26.3.zip";
             "hash" = "sha512-qEEo8q3ZIr81yPFQtv/k64bP/+GuDOs6brJ4yQfL0SPv7m6ZwvlUQ4c/HlH4cdrSt7znsmpzqpLD15/S5Trmjg==";
         };
+        _tyqX6QE6 = {
+            "id" = "tyqX6QE6";
+            "file" = "!!! §3§lNostalgia+ 26.4.zip";
+            "hash" = "sha512-CwX0cL0D2oiMNF72DCzCqmXD9cb97YEOOKnQxLD8Nb29gNEz0v7Hv/+EF6uBzB1Ih/D/VC9F0U9h9EGXFa59xQ==";
+        };
     in {
         "whLan9P3" = _whLan9P3;
         "XqNsnEVK" = _XqNsnEVK;
@@ -50,6 +55,7 @@ let
         "XzcwjTlx" = _XzcwjTlx;
         "R8T273F6" = _R8T273F6;
         "jn6qPmVP" = _jn6qPmVP;
+        "tyqX6QE6" = _tyqX6QE6;
         "minecraft-1.19" = _whLan9P3;
         "minecraft-1.19.1" = _whLan9P3;
         "minecraft-1.19.2" = _whLan9P3;
@@ -78,6 +84,8 @@ let
         "minecraft-26.1.2" = _jn6qPmVP;
         "minecraft-26.2" = _jn6qPmVP;
         "minecraft-26.3-snapshot-1" = _jn6qPmVP;
+        "minecraft-26.4" = _tyqX6QE6;
+        "minecraft-26.4.1" = _tyqX6QE6;
         "pkg-65432" = _whLan9P3;
         "pkg-12" = _XqNsnEVK;
         "pkg-4" = _Cu89Hzk0;
@@ -86,7 +94,8 @@ let
         "pkg-13" = _XzcwjTlx;
         "pkg-26.2" = _R8T273F6;
         "pkg-26.3" = _jn6qPmVP;
-        "default" = _jn6qPmVP;
+        "pkg-26.4.1" = _tyqX6QE6;
+        "default" = _tyqX6QE6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nostalgia+";

@@ -126,6 +126,16 @@ let
             "file" = "EasyVillagerTrade-1.2.4-26.2.jar";
             "hash" = "sha512-Nel5YZ85rEIY4AuMksCd60etSnADLHSXIJTIwPXeYatp+qjHvgEMq8QabhIg2LSlR9nsrpAfN88COXceAMIYPA==";
         };
+        _96flXV0a = {
+            "id" = "96flXV0a";
+            "file" = "EasyVillagerTrade-1.2.5-26.3.jar";
+            "hash" = "sha512-dKEJDVBG16A85/lJdgUITnHRyf5QUBxIPi1+hD1oNPoSj1+5PidxMd0VkrV2i4S7dYOOjB2m6/Dc2XnPLaVC2A==";
+        };
+        _pJVmhXG4 = {
+            "id" = "pJVmhXG4";
+            "file" = "EasyVillagerTrade-1.2.5-26.4.jar";
+            "hash" = "sha512-Bdm5JNi4wGVVMrn5HNtr5Kkc0t7jfwxOSZU8yvn36Z1In15IGwc5m+d8ineSUbij1FbJErqMkZQFqZqbwqyGeg==";
+        };
     in {
         "DE6fR7K1" = _DE6fR7K1;
         "HBr8lhqI" = _HBr8lhqI;
@@ -152,6 +162,8 @@ let
         "BwzCdepg" = _BwzCdepg;
         "FPyAcQY8" = _FPyAcQY8;
         "owsFyjnR" = _owsFyjnR;
+        "96flXV0a" = _96flXV0a;
+        "pJVmhXG4" = _pJVmhXG4;
         "fabric-1.19.2" = _Ziu31OI4;
         "fabric-1.20" = _ckZo2TlY;
         "fabric-1.20.1" = _ckZo2TlY;
@@ -177,6 +189,9 @@ let
         "fabric-26.1.1" = _FPyAcQY8;
         "fabric-26.1.2" = _FPyAcQY8;
         "fabric-26.2" = _owsFyjnR;
+        "fabric-26.3" = _96flXV0a;
+        "fabric-26.4.1" = _pJVmhXG4;
+        "fabric-26.4" = _pJVmhXG4;
         "pkg-1.2+1.19.2" = _DE6fR7K1;
         "pkg-1.2+1.20" = _HBr8lhqI;
         "pkg-1.2+1.20.1" = _79h7vU6x;
@@ -192,7 +207,8 @@ let
         "pkg-1.2.4-donutsmp" = _UdWEeuyD;
         "pkg-1.2.3-1.21.6" = _KEJoiL8s;
         "pkg-1.2.4" = _owsFyjnR;
-        "default" = _owsFyjnR;
+        "pkg-1.2.5" = _pJVmhXG4;
+        "default" = _pJVmhXG4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easyvillagertrade";

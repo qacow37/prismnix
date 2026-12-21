@@ -76,6 +76,16 @@ let
             "file" = "dagger-1.2.3-neoforge.jar";
             "hash" = "sha512-/noKwoV/tAXuPK5w8axAXGS8vGRSzAOUXeV3VqdOw5FyC2j23VDW4nRgXJDoIU7Kx4XOOMx0Gzsb7Gj3CrHZIA==";
         };
+        _1O8pYcnZ = {
+            "id" = "1O8pYcnZ";
+            "file" = "dagger-1.2.4.jar";
+            "hash" = "sha512-LGEAst5Qz6oRmmAlt18uEjxnXnzVEFy6hYswFXXKAFq1NMw1n/8BMtnWBA7JtdirPhxyxMY6Cytk9wpzU9bKCw==";
+        };
+        _MH5qnTHR = {
+            "id" = "MH5qnTHR";
+            "file" = "dagger-1.2.4-neoforge.jar";
+            "hash" = "sha512-+LuE1pWM4bI2nFU2e8twduusqXH4mDoWFnbXICvehwe11XyugtnlyQalr30nLa2PtgUFwAZXFrBBBs6qMYdKnA==";
+        };
     in {
         "4ToXbifM" = _4ToXbifM;
         "jlTkFoPX" = _jlTkFoPX;
@@ -92,11 +102,15 @@ let
         "SIKQNTiC" = _SIKQNTiC;
         "B2uwccj1" = _B2uwccj1;
         "QwEMFbYy" = _QwEMFbYy;
+        "1O8pYcnZ" = _1O8pYcnZ;
+        "MH5qnTHR" = _MH5qnTHR;
         "fabric-26.1" = _4ToXbifM;
         "fabric-26.1.1" = _4ToXbifM;
         "fabric-26.1.2" = _4ToXbifM;
         "fabric-26.2" = _O7VrT6tr;
         "fabric-26.3" = _B2uwccj1;
+        "fabric-26.4" = _1O8pYcnZ;
+        "fabric-26.4.1" = _1O8pYcnZ;
         "forge-26.1" = _jlTkFoPX;
         "forge-26.1.1" = _jlTkFoPX;
         "forge-26.1.2" = _jlTkFoPX;
@@ -105,6 +119,8 @@ let
         "neoforge-26.1.2" = _3eSWTfLv;
         "neoforge-26.2" = _zr2ENRCs;
         "neoforge-26.3" = _QwEMFbYy;
+        "neoforge-26.4.1" = _MH5qnTHR;
+        "neoforge-26.4" = _MH5qnTHR;
         "pkg-1.0.0" = _3eSWTfLv;
         "pkg-1.0.1" = _Of5R021i;
         "pkg-1.1.0" = _QlNXu2rS;
@@ -112,7 +128,8 @@ let
         "pkg-1.2.1" = _9mIQnihq;
         "pkg-1.2.2" = _SIKQNTiC;
         "pkg-1.2.3" = _QwEMFbYy;
-        "default" = _QwEMFbYy;
+        "pkg-1.2.4" = _MH5qnTHR;
+        "default" = _MH5qnTHR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dual-daggers";

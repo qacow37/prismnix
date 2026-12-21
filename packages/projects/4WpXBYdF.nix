@@ -176,6 +176,16 @@ let
             "file" = "villagertradingoverhanful-0.3.0.264-neoforge-26.4.jar";
             "hash" = "sha512-fJD2MVDN7AoJC032Rbk8TnJ/+eg3gCSCfRnAwfgj6KHxyAlXRt/q/QUss5gw2ZPbRFu7vrIwXkibWXvk/WsTpQ==";
         };
+        _HgE0Zrbf = {
+            "id" = "HgE0Zrbf";
+            "file" = "villagertradingoverhanful-0.3.1-fabric-26.4.jar";
+            "hash" = "sha512-NTN6BwBA1XyrnrPg6SEZFKJz4oGOxb4AI4x6sJjorkMQq3FRQEw5cyPVxgMPAwg5OQrKxCRekpCap1vw7B2J+w==";
+        };
+        _BAg8juZb = {
+            "id" = "BAg8juZb";
+            "file" = "villagertradingoverhanful-0.3.1-neoforge-26.4.jar";
+            "hash" = "sha512-tsBdtX9S77IrdPGcY28pO0NGvNpe8cvfP8O+PTrcm4MTneG4+afL5Im9atgPTe6unWZbJXUt7nFwiFLkync96g==";
+        };
     in {
         "3zRiV3OF" = _3zRiV3OF;
         "JNpJDnVA" = _JNpJDnVA;
@@ -212,19 +222,23 @@ let
         "ciLrW389" = _ciLrW389;
         "egpOIvTU" = _egpOIvTU;
         "vcVFeTsR" = _vcVFeTsR;
+        "HgE0Zrbf" = _HgE0Zrbf;
+        "BAg8juZb" = _BAg8juZb;
         "fabric-26.2" = _73u1TbYS;
         "fabric-26.1.2" = _73u1TbYS;
         "fabric-1.21.11" = _mLLsvVYX;
         "fabric-1.21.1" = _lhT18VbS;
         "fabric-1.20.1" = _ya434m6c;
         "fabric-26.3" = _7a7FxHJg;
-        "fabric-26.4" = _egpOIvTU;
+        "fabric-26.4" = _HgE0Zrbf;
+        "fabric-26.4.1" = _HgE0Zrbf;
         "neoforge-26.2" = _ReOzZQ5Z;
         "neoforge-26.1.2" = _ReOzZQ5Z;
         "neoforge-1.21.11" = _lCnGdG1e;
         "neoforge-1.21.1" = _Pdj2mGPo;
         "neoforge-26.3" = _ciLrW389;
-        "neoforge-26.4" = _vcVFeTsR;
+        "neoforge-26.4" = _BAg8juZb;
+        "neoforge-26.4.1" = _BAg8juZb;
         "forge-1.20.1" = _oIx7i7Ix;
         "pkg-v0.1.0-fabric-mc26.2" = _3zRiV3OF;
         "pkg-v0.1.0-fabric-mc26.1.2" = _JNpJDnVA;
@@ -250,7 +264,8 @@ let
         "pkg-0.2.1.2612" = _ReOzZQ5Z;
         "pkg-0.2.1.263" = _ciLrW389;
         "pkg-0.3.0.264" = _vcVFeTsR;
-        "default" = _vcVFeTsR;
+        "pkg-0.3.1" = _BAg8juZb;
+        "default" = _BAg8juZb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-trading-overhaul";

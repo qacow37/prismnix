@@ -31,6 +31,11 @@ let
             "file" = "PolyZoom-1.0.5.jar";
             "hash" = "sha512-CNCbGCGvXoFN2nfhrN1ca0qxkVYHAMYmNnSiLOKMXxsFLd1GZz5Hu0T29HVrZyjwbWDWNcQcPRmxv3hGGp/aAA==";
         };
+        _Difq6vJ8 = {
+            "id" = "Difq6vJ8";
+            "file" = "PolyZoom-1.0.6.jar";
+            "hash" = "sha512-oDfb7vD6gCIX2AAOHvVsC915IO/r/HG+hfZNI/c2OZtxXLn2byJesau5BfzHV3qDt9bL4f5kgleTCMPqjt+BTg==";
+        };
     in {
         "3wdJWObK" = _3wdJWObK;
         "CecT6haB" = _CecT6haB;
@@ -38,14 +43,16 @@ let
         "K8JEvM6g" = _K8JEvM6g;
         "575JOMpG" = _575JOMpG;
         "1mlAtEYW" = _1mlAtEYW;
-        "ornithe-1.8.9" = _1mlAtEYW;
+        "Difq6vJ8" = _Difq6vJ8;
+        "ornithe-1.8.9" = _Difq6vJ8;
         "pkg-1.0.0" = _3wdJWObK;
         "pkg-1.0.1" = _CecT6haB;
         "pkg-1.0.2" = _QIrZJ9f7;
         "pkg-1.0.3" = _K8JEvM6g;
         "pkg-1.0.4" = _575JOMpG;
         "pkg-1.0.5" = _1mlAtEYW;
-        "default" = _1mlAtEYW;
+        "pkg-1.0.6" = _Difq6vJ8;
+        "default" = _Difq6vJ8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polyzoom";

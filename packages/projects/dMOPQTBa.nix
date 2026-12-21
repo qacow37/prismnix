@@ -96,6 +96,11 @@ let
             "file" = "sivage-1.2.0+mc26.3.jar";
             "hash" = "sha512-gr7dqUNzX2aY3BTVFzb1rQAa36+tpxf9vWlLzvaWAB4V7Mr8YOEVtedGmLk5Io3duhyK/o7S5soPq5e8Y/Z1mw==";
         };
+        _cehm1UmN = {
+            "id" = "cehm1UmN";
+            "file" = "sivage-1.2.0+mc26.4.1.jar";
+            "hash" = "sha512-TDZkF3Yc5UNcZBgJ5JYDUxh3ehlTVwuw1aGmKBx981awEjDN8KO3DSHWjiHiSAx/2Cotp0rhKwV4LG2rNeFe9Q==";
+        };
     in {
         "ELr3fQ3U" = _ELr3fQ3U;
         "O4AcXC06" = _O4AcXC06;
@@ -116,6 +121,7 @@ let
         "jFujNDul" = _jFujNDul;
         "BlwCKW12" = _BlwCKW12;
         "rgr6MPq7" = _rgr6MPq7;
+        "cehm1UmN" = _cehm1UmN;
         "fabric-1.21.9" = _rJgjLtqu;
         "fabric-1.21.10" = _rJgjLtqu;
         "fabric-1.21.6" = _guQSMz8B;
@@ -127,6 +133,8 @@ let
         "fabric-26.1.2" = _jFujNDul;
         "fabric-26.2" = _BlwCKW12;
         "fabric-26.3" = _rgr6MPq7;
+        "fabric-26.4.1" = _cehm1UmN;
+        "fabric-26.4" = _cehm1UmN;
         "pkg-0.1.0" = _ELr3fQ3U;
         "pkg-0.5.0" = _O4AcXC06;
         "pkg-1.0.0" = _MkpajAZ9;
@@ -137,7 +145,8 @@ let
         "pkg-1.2.0+mc26.1.2" = _jFujNDul;
         "pkg-1.2.0+mc26.2" = _BlwCKW12;
         "pkg-1.2.0+mc26.3" = _rgr6MPq7;
-        "default" = _rgr6MPq7;
+        "pkg-1.2.0+mc26.4.1" = _cehm1UmN;
+        "default" = _cehm1UmN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sivage";

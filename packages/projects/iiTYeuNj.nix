@@ -46,6 +46,11 @@ let
             "file" = "clearvision-1.3.1.jar";
             "hash" = "sha512-OCyO+gSbuEbI0r74FzB3yWLXyLVGxW6ndIM7mPa7BviYowkDDfIDxQfoJZb3JtdCDasdYkqGamP+RMvX6Qbsig==";
         };
+        _2EQ7WRco = {
+            "id" = "2EQ7WRco";
+            "file" = "clearvision-1.4.0.jar";
+            "hash" = "sha512-iGQ2uqrN5WPjhlFy8U7zPWpl7jKZ+eVbWnYZ4+dJ1xqk5Eum3eTiSMLQpXNgncxa6VvshbVUum+1QAF/VfFQMw==";
+        };
     in {
         "UTyWWgxm" = _UTyWWgxm;
         "vRIJew18" = _vRIJew18;
@@ -56,20 +61,34 @@ let
         "7RhZidtu" = _7RhZidtu;
         "IWm60hBJ" = _IWm60hBJ;
         "m6e9o8t1" = _m6e9o8t1;
-        "fabric-1.21.10" = _vRIJew18;
-        "fabric-26.1" = _jqW9QK1z;
-        "fabric-1.21.11" = _pd8quUSd;
-        "fabric-26.1.1" = _jqW9QK1z;
-        "fabric-26.1.2" = _jqW9QK1z;
-        "fabric-26.3" = _IWm60hBJ;
-        "fabric-26.2" = _m6e9o8t1;
+        "2EQ7WRco" = _2EQ7WRco;
+        "fabric-1.21.10" = _2EQ7WRco;
+        "fabric-26.1" = _2EQ7WRco;
+        "fabric-1.21.11" = _2EQ7WRco;
+        "fabric-26.1.1" = _2EQ7WRco;
+        "fabric-26.1.2" = _2EQ7WRco;
+        "fabric-26.3" = _2EQ7WRco;
+        "fabric-26.2" = _2EQ7WRco;
+        "fabric-26.4.1" = _2EQ7WRco;
+        "fabric-26.4" = _2EQ7WRco;
+        "fabric-1.21.9" = _2EQ7WRco;
+        "fabric-1.21.8" = _2EQ7WRco;
+        "fabric-1.21.7" = _2EQ7WRco;
+        "fabric-1.21.6" = _2EQ7WRco;
+        "fabric-1.21.5" = _2EQ7WRco;
+        "fabric-1.21.4" = _2EQ7WRco;
+        "fabric-1.21.3" = _2EQ7WRco;
+        "fabric-1.21.2" = _2EQ7WRco;
+        "fabric-1.21.1" = _2EQ7WRco;
+        "fabric-1.21" = _2EQ7WRco;
         "pkg-1.0.0" = _UTyWWgxm;
         "pkg-1.0.1" = _vRIJew18;
         "pkg-1.1.0" = _pd8quUSd;
         "pkg-1.2.0" = _jqW9QK1z;
         "pkg-1.3.0" = _7RhZidtu;
         "pkg-1.3.1" = _m6e9o8t1;
-        "default" = _m6e9o8t1;
+        "pkg-1.4.0" = _2EQ7WRco;
+        "default" = _2EQ7WRco;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clearvision";

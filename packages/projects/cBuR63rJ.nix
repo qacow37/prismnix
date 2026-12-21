@@ -186,6 +186,16 @@ let
             "file" = "camp_fires_cook_mobs-1.11.0+MC26.3.x.jar";
             "hash" = "sha512-K3SZoWgFg2VfiS6tAKOFrmDJQtsBeVMfLhHd8Od/WJjCT4/ow99j5uTDUu9p9iyQLlLvEryqgJ2vbbcyASls7w==";
         };
+        _XDnb3w5E = {
+            "id" = "XDnb3w5E";
+            "file" = "camp_fires_cook_mobs-1.12.0+MC26.4.x.jar";
+            "hash" = "sha512-OffkRU2uJNCAroGj2lAESSB346okPxttmpMw2UdzZVjaZMjZTjkrDMocWBrWR0aAHQs8I/yyDkw6ZFKE6Q49Eg==";
+        };
+        _y94XqR72 = {
+            "id" = "y94XqR72";
+            "file" = "camp_fires_cook_mobs-1.12.1+MC26.4.x.jar";
+            "hash" = "sha512-cDxl2vJ1Fv2XIWtYTv9rD+drNHbMl8Doxd0jKoAnU+DJzedxgyfsEdmPug+jq8kdts9JUC+sqAGncF1ZtpjuOA==";
+        };
     in {
         "i4bZwfvm" = _i4bZwfvm;
         "w1pN3k1f" = _w1pN3k1f;
@@ -224,6 +234,8 @@ let
         "iWNS1ctH" = _iWNS1ctH;
         "4E0zBkjF" = _4E0zBkjF;
         "zWlJJJ6R" = _zWlJJJ6R;
+        "XDnb3w5E" = _XDnb3w5E;
+        "y94XqR72" = _y94XqR72;
         "fabric-1.17" = _xQ4OiBHV;
         "fabric-1.17.1" = _xQ4OiBHV;
         "fabric-1.18" = _ATrxihQH;
@@ -255,6 +267,8 @@ let
         "fabric-26.1.2" = _iWNS1ctH;
         "fabric-26.2" = _4E0zBkjF;
         "fabric-26.3" = _zWlJJJ6R;
+        "fabric-26.4" = _y94XqR72;
+        "fabric-26.4.1" = _y94XqR72;
         "quilt-1.19" = _zOubdwcj;
         "quilt-1.19.1" = _zOubdwcj;
         "quilt-1.19.2" = _zOubdwcj;
@@ -282,6 +296,8 @@ let
         "quilt-26.1.2" = _iWNS1ctH;
         "quilt-26.2" = _4E0zBkjF;
         "quilt-26.3" = _zWlJJJ6R;
+        "quilt-26.4" = _y94XqR72;
+        "quilt-26.4.1" = _y94XqR72;
         "pkg-1.1.8+MC1.17" = _i4bZwfvm;
         "pkg-1.1.9+MC1.17-1.17.1" = _w1pN3k1f;
         "pkg-1.1.10+MC1.17-1.17.1" = _lPRPWys8;
@@ -319,7 +335,9 @@ let
         "pkg-1.9.0+MC26.1-26.1.x" = _iWNS1ctH;
         "pkg-1.10.0+MC26.2.x" = _4E0zBkjF;
         "pkg-1.11.0+MC26.3.x" = _zWlJJJ6R;
-        "default" = _zWlJJJ6R;
+        "pkg-1.12.0+MC26.4.x" = _XDnb3w5E;
+        "pkg-1.12.1+MC26.4.x" = _y94XqR72;
+        "default" = _y94XqR72;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "camp-fires-cook-mobs";

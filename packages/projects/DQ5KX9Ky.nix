@@ -151,6 +151,11 @@ let
             "file" = "tiger_shark-0.0.4beta-neoforge-1.21.1.jar";
             "hash" = "sha512-rjXP4B0GdzUc3WMsUgATFhJVSt6MtXt/DKJ5RBe0HA088GULJ057QoQLCZIDH6PBwFtYlHDvvH5xewFc9XuHYA==";
         };
+        _Vv9qkhDf = {
+            "id" = "Vv9qkhDf";
+            "file" = "tigershark-1.0.0-alpha.1.jar";
+            "hash" = "sha512-zcFZeCBChpjKZD6k0F92ymJsn2Q6Ndmp+kAtdg90lD7YaN/DS9DmeEWPYPPW31w+HVJzKQbeMZdUWraARZQ+ug==";
+        };
     in {
         "nqSLgvtg" = _nqSLgvtg;
         "x5qjRNin" = _x5qjRNin;
@@ -182,8 +187,9 @@ let
         "zhWyFtd4" = _zhWyFtd4;
         "Fu6CIrNI" = _Fu6CIrNI;
         "FqsAW29G" = _FqsAW29G;
+        "Vv9qkhDf" = _Vv9qkhDf;
         "forge-1.20.1" = _VQqqZDRz;
-        "neoforge-1.21.1" = _FqsAW29G;
+        "neoforge-1.21.1" = _Vv9qkhDf;
         "pkg-0.0.4" = _nqSLgvtg;
         "pkg-0.0.5" = _x5qjRNin;
         "pkg-0.0.6" = _gQQOitjJ;
@@ -212,7 +218,8 @@ let
         "pkg-0.0.2beta" = _zhWyFtd4;
         "pkg-0.0.3beta" = _Fu6CIrNI;
         "pkg-0.0.4beta" = _FqsAW29G;
-        "default" = _FqsAW29G;
+        "pkg-1.0.0-alpha.1" = _Vv9qkhDf;
+        "default" = _Vv9qkhDf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tigershark";

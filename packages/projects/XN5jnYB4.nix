@@ -1141,6 +1141,21 @@ let
             "file" = "angelica-2.2.56.jar";
             "hash" = "sha512-ZzmFqiboo6TEGU2x15dLO4UrE/OV7ZyVw6Um5ncVX5p0azVygW+RNmgHnTOiJcpyQ2oj9gbAYOA++xA4lTbnHg==";
         };
+        _EtUn9l0M = {
+            "id" = "EtUn9l0M";
+            "file" = "angelica-2.2.57.jar";
+            "hash" = "sha512-FO7rUjMub+obsii+S6MLOegA5AP45ph8QDybo/HmgXcK0c2mj/BHSltutmB9hFVKWWSsPl+rg4K161D6gKHZWQ==";
+        };
+        _oeqclCyy = {
+            "id" = "oeqclCyy";
+            "file" = "angelica-2.2.58.jar";
+            "hash" = "sha512-uHYK1325tcSRhEiWggXrElIR20X2+HSUnK4Fyjo3bIVk69ix9UO0m/LiAmf9GnA8zOcUBYCjYlaKuFnhLp8dUw==";
+        };
+        _sISRqLGW = {
+            "id" = "sISRqLGW";
+            "file" = "angelica-2.2.59.jar";
+            "hash" = "sha512-zDf8dcLEHwZlrR8w0i482Qc/KnFu2yP/i0rMrT9DFKqv7kaYFGtXTepSMy7+gycUY4MYke6mkRWcwyJfX5nQzA==";
+        };
     in {
         "GRmV423v" = _GRmV423v;
         "YkDiZW8D" = _YkDiZW8D;
@@ -1370,7 +1385,10 @@ let
         "qVic5lYB" = _qVic5lYB;
         "8uenDoPc" = _8uenDoPc;
         "PULx24tJ" = _PULx24tJ;
-        "forge-1.7.10" = _PULx24tJ;
+        "EtUn9l0M" = _EtUn9l0M;
+        "oeqclCyy" = _oeqclCyy;
+        "sISRqLGW" = _sISRqLGW;
+        "forge-1.7.10" = _sISRqLGW;
         "pkg-1.0.0-alpha35" = _GRmV423v;
         "pkg-1.0.0-alpha36a" = _YkDiZW8D;
         "pkg-1.0.0-alpha37" = _jsoYE0Si;
@@ -1599,7 +1617,10 @@ let
         "pkg-2.2.54" = _qVic5lYB;
         "pkg-2.2.55" = _8uenDoPc;
         "pkg-2.2.56" = _PULx24tJ;
-        "default" = _PULx24tJ;
+        "pkg-2.2.57" = _EtUn9l0M;
+        "pkg-2.2.58" = _oeqclCyy;
+        "pkg-2.2.59" = _sISRqLGW;
+        "default" = _sISRqLGW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "angelica";

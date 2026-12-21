@@ -316,6 +316,16 @@ let
             "file" = "hoppergadgetry-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-876FTVRWxzKmYFZEmTQn7F7aty8aDX6892dTU4qoS8eBfgJKg+sc34snPMexF7Kis1u7sk8DY+5iu/R0eZNv7w==";
         };
+        _2MxYY1rL = {
+            "id" = "2MxYY1rL";
+            "file" = "hoppergadgetry-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-PRrVRnz1L2idTkKuQFxa5ufE2GDDc1wQ0vo3/FiLIlgxOYJCQ++vCcjabbzLV1wHk1L/XXsw2Yjn47zDEIJ8ig==";
+        };
+        _OCVzaLiV = {
+            "id" = "OCVzaLiV";
+            "file" = "hoppergadgetry-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-QqkOgsPmRdCP5MzQQb6A1Dw3U7C4sYFkrisOa2u1JgacNyvCEyWHudX/B7/19OA0nGcCxVjnLCRR5ciajXKIvQ==";
+        };
     in {
         "oQFxkCLP" = _oQFxkCLP;
         "uozBsjn8" = _uozBsjn8;
@@ -380,6 +390,8 @@ let
         "OJjIBgtL" = _OJjIBgtL;
         "VnAiBh4A" = _VnAiBh4A;
         "zDnAmamQ" = _zDnAmamQ;
+        "2MxYY1rL" = _2MxYY1rL;
+        "OCVzaLiV" = _OCVzaLiV;
         "fabric-1.20.1" = _xBGglNV9;
         "fabric-1.20.4" = _43VQmJqZ;
         "fabric-1.21.1" = _oFDXEdZD;
@@ -397,7 +409,8 @@ let
         "fabric-26.1.2" = _UiVq1Tf3;
         "fabric-26.2" = _62brqYey;
         "fabric-26.3" = _OJjIBgtL;
-        "fabric-26.4" = _VnAiBh4A;
+        "fabric-26.4" = _OCVzaLiV;
+        "fabric-26.4.1" = _OCVzaLiV;
         "forge-1.20.1" = _oxYWsAHC;
         "forge-1.20.4" = _l5mgC3AL;
         "neoforge-1.20.4" = _NdJ4SNWJ;
@@ -416,7 +429,8 @@ let
         "neoforge-26.1.2" = _m3HOFG4c;
         "neoforge-26.2" = _JvF0d4zV;
         "neoforge-26.3" = _HU6ux7Zg;
-        "neoforge-26.4" = _zDnAmamQ;
+        "neoforge-26.4" = _2MxYY1rL;
+        "neoforge-26.4.1" = _2MxYY1rL;
         "pkg-v20.1.0-1.20.1-Fabric" = _oQFxkCLP;
         "pkg-v20.1.0-1.20.1-Forge" = _uozBsjn8;
         "pkg-v20.4.0-1.20.4-Fabric" = _43VQmJqZ;
@@ -470,7 +484,8 @@ let
         "pkg-26.1.1" = _UiVq1Tf3;
         "pkg-26.3.1" = _OJjIBgtL;
         "pkg-26.4.0" = _zDnAmamQ;
-        "default" = _zDnAmamQ;
+        "pkg-26.4.1" = _OCVzaLiV;
+        "default" = _OCVzaLiV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hopper-gadgetry";

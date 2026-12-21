@@ -226,6 +226,11 @@ let
             "file" = "shellbound-for-airship-2.0.1-mc26.3-neoforge.jar";
             "hash" = "sha512-PkJQwZBEif6yL28WtoS6TLMaxFm5RPycAG2Q8olPFJd4ifbbmcaFDYS8pwdR0i4RK9oFAvqm11ptj/Dp0bXNyA==";
         };
+        _OEqz8ppx = {
+            "id" = "OEqz8ppx";
+            "file" = "shellbound-for-airship-2.0.1-mc26.4-26.4.1-fabric.jar";
+            "hash" = "sha512-SXoV/Esx0obB4QBSqU01Da2etc41cjCZebxfIe7p+/D8MBsgcc+KOsO3b35p8XKDTeQBdYHu8dCzONtIl+ZHGQ==";
+        };
     in {
         "eQWdHGbC" = _eQWdHGbC;
         "OtFNinbJ" = _OtFNinbJ;
@@ -272,6 +277,7 @@ let
         "zip5ZQxz" = _zip5ZQxz;
         "d1UGXMt9" = _d1UGXMt9;
         "E48318eU" = _E48318eU;
+        "OEqz8ppx" = _OEqz8ppx;
         "fabric-1.21.9" = _z2uux3QQ;
         "fabric-1.21.10" = _z2uux3QQ;
         "fabric-1.21.6" = _OtFNinbJ;
@@ -296,6 +302,8 @@ let
         "fabric-26.1.2" = _x3JC0SOO;
         "fabric-26.2" = _yLucuJqy;
         "fabric-26.3" = _d1UGXMt9;
+        "fabric-26.4.1" = _OEqz8ppx;
+        "fabric-26.4" = _OEqz8ppx;
         "quilt-1.21" = _s511WoyI;
         "quilt-1.21.1" = _s511WoyI;
         "quilt-1.20" = _6tOKTsIN;
@@ -319,8 +327,8 @@ let
         "pkg-1.0.1" = _JnnyJTxT;
         "pkg-1.2.1" = _33tQCq5C;
         "pkg-2.0.0" = _zMsDe7Sc;
-        "pkg-2.0.1" = _E48318eU;
-        "default" = _E48318eU;
+        "pkg-2.0.1" = _OEqz8ppx;
+        "default" = _OEqz8ppx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shellbound-for-airship";

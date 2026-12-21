@@ -51,6 +51,11 @@ let
             "file" = "Placebo-1.21.1-9.9.4.jar";
             "hash" = "sha512-TzqcWXQTLzY4wmLFawwoht8rxYAnyWGqEdBtCuLmCLY/JPlJsvjCQJieKhv+MD/SN8Xy1JJpRTrWwv8fhfLGSA==";
         };
+        _lfQEq8kr = {
+            "id" = "lfQEq8kr";
+            "file" = "Placebo-26.1.2-10.0.3.jar";
+            "hash" = "sha512-rNqvn3tBE1NBDa3lJzf2m6qGKyoYWl/SyDHZZtnujY9mpx05f4x2QrIOfVl8x6bRnQXUbq1Ebu1S4wM5ocB6sA==";
+        };
     in {
         "NK0coiau" = _NK0coiau;
         "6SkuAGoz" = _6SkuAGoz;
@@ -62,9 +67,10 @@ let
         "c4uzJQYp" = _c4uzJQYp;
         "h326cnw1" = _h326cnw1;
         "B5zbSVlT" = _B5zbSVlT;
+        "lfQEq8kr" = _lfQEq8kr;
         "neoforge-1.20.1" = _NK0coiau;
         "neoforge-1.21.1" = _B5zbSVlT;
-        "neoforge-26.1.2" = _c4uzJQYp;
+        "neoforge-26.1.2" = _lfQEq8kr;
         "forge-1.20.1" = _6SkuAGoz;
         "pkg-8.2.0" = _NK0coiau;
         "pkg-8.6.3" = _6SkuAGoz;
@@ -76,7 +82,8 @@ let
         "pkg-26.1.2-10.0.2" = _c4uzJQYp;
         "pkg-1.21.1-9.9.3" = _h326cnw1;
         "pkg-1.21.1-9.9.4" = _B5zbSVlT;
-        "default" = _B5zbSVlT;
+        "pkg-26.1.2-10.0.3" = _lfQEq8kr;
+        "default" = _lfQEq8kr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "placebo";

@@ -1811,6 +1811,16 @@ let
             "file" = "Controlling-neoforge-26.4-26.4.3.jar";
             "hash" = "sha512-OyDLdzuXlR4LZfU74P6ecxk7MF0XtGClN9duuFLT6QC28vfP8cKUoa921u+nYvRk0Q+VUzD4RRsFbJDqN3K6Tg==";
         };
+        _JlOaVcRt = {
+            "id" = "JlOaVcRt";
+            "file" = "Controlling-fabric-26.4.1-26.4.1.jar";
+            "hash" = "sha512-8RqGwIL0jkMEyS9QyPS44Dj7wdJJ6sewNk1tOoj94eeoyzys/oW1IKzlJUT0bnywQUlZS5YykdvPrmqyasNzmA==";
+        };
+        _nNDMYWAk = {
+            "id" = "nNDMYWAk";
+            "file" = "Controlling-neoforge-26.4.1-26.4.1.jar";
+            "hash" = "sha512-4OnZr8LjEXoiUUpIgSFPHSV4yMRXyrqeYLP36PF3np4DW7kdIqlMblP566ZgeX62VOeR+E8fI5YlAHvTTTjYYw==";
+        };
     in {
         "9K883kr6" = _9K883kr6;
         "PdkCGgRt" = _PdkCGgRt;
@@ -2174,6 +2184,8 @@ let
         "DyTcbR9f" = _DyTcbR9f;
         "lHSh7lKA" = _lHSh7lKA;
         "vXlRTLks" = _vXlRTLks;
+        "JlOaVcRt" = _JlOaVcRt;
+        "nNDMYWAk" = _nNDMYWAk;
         "forge-1.10.2" = _tV7xoWfV;
         "forge-1.7.10" = _xnHAqJdJ;
         "forge-1.11.2" = _Bu7IRmTe;
@@ -2273,6 +2285,7 @@ let
         "fabric-26.2" = _sZHXONgm;
         "fabric-26.3" = _V6AbRm67;
         "fabric-26.4" = _lHSh7lKA;
+        "fabric-26.4.1" = _JlOaVcRt;
         "neoforge-1.20.2" = _coj1ynEJ;
         "neoforge-1.20.3" = _grQTiN7A;
         "neoforge-1.20.4" = _yLWDcBEy;
@@ -2296,6 +2309,7 @@ let
         "neoforge-26.2" = _dnK3EzBH;
         "neoforge-26.3" = _k8C4cEvR;
         "neoforge-26.4" = _vXlRTLks;
+        "neoforge-26.4.1" = _nNDMYWAk;
         "pkg-1.0.0" = _bZtVYdgI;
         "pkg-1.0.0." = _PdkCGgRt;
         "pkg-1.0.1" = _hVqXMByC;
@@ -2477,10 +2491,10 @@ let
         "pkg-26.1.0.3" = _pxpVTB3f;
         "pkg-26.3.4" = _k8C4cEvR;
         "pkg-19.0.7" = _oxEkNE0l;
-        "pkg-26.4.1" = _GclazVVK;
+        "pkg-26.4.1" = _nNDMYWAk;
         "pkg-26.4.2" = _DyTcbR9f;
         "pkg-26.4.3" = _vXlRTLks;
-        "default" = _vXlRTLks;
+        "default" = _nNDMYWAk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "controlling";

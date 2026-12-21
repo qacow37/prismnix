@@ -61,6 +61,11 @@ let
             "file" = "dynamicnutrition-fabric-4.0.0.jar";
             "hash" = "sha512-ANB+uIy8sgul8UwAF6zJ1pGJ19CdXf1RzmrJYiADbqik5tBg1NYQroe9Tsesv7/oldjs1t+2i1HqsdMbkYG9/A==";
         };
+        _dfNWASPZ = {
+            "id" = "dfNWASPZ";
+            "file" = "dynamicnutrition-neoforge-4.0.1.jar";
+            "hash" = "sha512-gLIyA0nXkncmV4cKBdUFUr45xNEbVWo9UPRWcUMKDAQxK99JQ2xqbRA6izrwRcCxHLK+OvQ1lJxQxadwiWn08w==";
+        };
     in {
         "CX7cF2C2" = _CX7cF2C2;
         "ahvFKMey" = _ahvFKMey;
@@ -74,21 +79,23 @@ let
         "mxOaxrv3" = _mxOaxrv3;
         "qAW6X0tG" = _qAW6X0tG;
         "EqS98Txp" = _EqS98Txp;
+        "dfNWASPZ" = _dfNWASPZ;
         "forge-1.20" = _mxOaxrv3;
         "forge-1.20.1" = _mxOaxrv3;
         "forge-1.21" = _Y3qyjamg;
         "forge-1.21.1" = _Y3qyjamg;
         "forge-1.21.11" = _Y3qyjamg;
-        "neoforge-1.20.1" = _qAW6X0tG;
-        "neoforge-1.21" = _qAW6X0tG;
-        "neoforge-1.21.1" = _qAW6X0tG;
-        "neoforge-1.21.11" = _qAW6X0tG;
-        "neoforge-26.1" = _qAW6X0tG;
-        "neoforge-26.1.1" = _qAW6X0tG;
-        "neoforge-26.1.2" = _qAW6X0tG;
-        "neoforge-26.2" = _qAW6X0tG;
-        "neoforge-26.3" = _qAW6X0tG;
-        "neoforge-26.4" = _qAW6X0tG;
+        "neoforge-1.20.1" = _dfNWASPZ;
+        "neoforge-1.21" = _dfNWASPZ;
+        "neoforge-1.21.1" = _dfNWASPZ;
+        "neoforge-1.21.11" = _dfNWASPZ;
+        "neoforge-26.1" = _dfNWASPZ;
+        "neoforge-26.1.1" = _dfNWASPZ;
+        "neoforge-26.1.2" = _dfNWASPZ;
+        "neoforge-26.2" = _dfNWASPZ;
+        "neoforge-26.3" = _dfNWASPZ;
+        "neoforge-26.4" = _dfNWASPZ;
+        "neoforge-26.4.1" = _dfNWASPZ;
         "fabric-1.20" = _EqS98Txp;
         "fabric-1.20.1" = _EqS98Txp;
         "fabric-1.21" = _EqS98Txp;
@@ -123,7 +130,8 @@ let
         "pkg-4.0.0+forge" = _mxOaxrv3;
         "pkg-4.0.0+neoforge" = _qAW6X0tG;
         "pkg-4.0.0+fabric" = _EqS98Txp;
-        "default" = _EqS98Txp;
+        "pkg-4.0.1+neoforge" = _dfNWASPZ;
+        "default" = _dfNWASPZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dynamic-nutrition";

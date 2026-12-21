@@ -316,6 +316,26 @@ let
             "file" = "betteranimationscollection-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-sSh5y/U24cA5O1LitakcXZ5aM9OKk2wBJUGfAz4As6LjDMnI3i52NJCbrRkd5wxzJwFaPwk+GMZgjCxF7Wabwg==";
         };
+        _FRIzsD13 = {
+            "id" = "FRIzsD13";
+            "file" = "betteranimationscollection-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-BzkknR05iYohVtfayVrf37CNtsNo/Zy3hFvX8x2vhB0j8/FCDWqhKwwSf4EKsa551EsujWb9aVHrYn8Vg698wQ==";
+        };
+        _rn5UBMj4 = {
+            "id" = "rn5UBMj4";
+            "file" = "betteranimationscollection-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-rt3KH/svc1jBZpSchIxPmHFJOluN9Rd6n4IChHD+dpt127YIsfA3/+6mvIgms9+eSfG27e4OvSCdskwTRuasLg==";
+        };
+        _GbU3JtLi = {
+            "id" = "GbU3JtLi";
+            "file" = "betteranimationscollection-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-rvK3v6IVSZJj+qyRmCcW4J1fk+DemVuYAsxr1c6cJut1F3BP1M6GTojXL591QlI/PLGowpULBBgaElAbxtEaJA==";
+        };
+        _ibnmlOrD = {
+            "id" = "ibnmlOrD";
+            "file" = "betteranimationscollection-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-TNLv9We9s/mVQODMPHjolwc/3o957VWMEN4FkOzGc2ysjvkjkWp9Y1Yh7oSbC13gPzrTsN5skLalGDMX6N/z6w==";
+        };
     in {
         "eD22DTTC" = _eD22DTTC;
         "LCZWEmKu" = _LCZWEmKu;
@@ -380,6 +400,10 @@ let
         "8lTxJ3mR" = _8lTxJ3mR;
         "5a8vUtaf" = _5a8vUtaf;
         "zziZmdn1" = _zziZmdn1;
+        "FRIzsD13" = _FRIzsD13;
+        "rn5UBMj4" = _rn5UBMj4;
+        "GbU3JtLi" = _GbU3JtLi;
+        "ibnmlOrD" = _ibnmlOrD;
         "forge-1.19.2" = _Hf33v5Jd;
         "forge-1.19.3" = _4C4VggVc;
         "forge-1.19.4" = _cxuYKRSc;
@@ -410,7 +434,8 @@ let
         "fabric-26.1.2" = _OP9prFVJ;
         "fabric-26.2" = _8j8HCP0X;
         "fabric-26.3" = _E801ZfV3;
-        "fabric-26.4" = _zziZmdn1;
+        "fabric-26.4" = _ibnmlOrD;
+        "fabric-26.4.1" = _ibnmlOrD;
         "neoforge-1.20.4" = _WzdlD1lh;
         "neoforge-1.21" = _TkBeLVd3;
         "neoforge-1.21.1" = _3sJ71XQz;
@@ -428,7 +453,8 @@ let
         "neoforge-26.1.2" = _uaOB5SeH;
         "neoforge-26.2" = _DzpmIn6r;
         "neoforge-26.3" = _8lTxJ3mR;
-        "neoforge-26.4" = _5a8vUtaf;
+        "neoforge-26.4" = _GbU3JtLi;
+        "neoforge-26.4.1" = _GbU3JtLi;
         "pkg-v4.0.0-1.19.2-Forge" = _eD22DTTC;
         "pkg-v4.0.0-1.19.2-Fabric" = _LCZWEmKu;
         "pkg-v4.0.1-1.19.2-Forge" = _xwaxrw7s;
@@ -484,7 +510,9 @@ let
         "pkg-26.2.0" = _DzpmIn6r;
         "pkg-26.3.0" = _8lTxJ3mR;
         "pkg-26.4.0" = _zziZmdn1;
-        "default" = _zziZmdn1;
+        "pkg-26.4.1" = _rn5UBMj4;
+        "pkg-26.4.2" = _ibnmlOrD;
+        "default" = _ibnmlOrD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-animations-collection";

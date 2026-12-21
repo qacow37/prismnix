@@ -131,6 +131,16 @@ let
             "file" = "dtvanillabackport-1.21.1-2.0.0h.jar";
             "hash" = "sha512-zmPxG0eoWHhfwCf1ukRMtjUkFSiZ1KeCSQO6A3ueUBCtXU4zPVkbl07St9dDApO/V0rKrOo4DW+SWur2bxykAQ==";
         };
+        _VB6A0olv = {
+            "id" = "VB6A0olv";
+            "file" = "dtvanillabackport-1.20.1-2.0.0h2.jar";
+            "hash" = "sha512-UbAyM0vbZqi9r7miMi/QGv0hgBYPSoTHhPsK08qHTJTJ735/aGRgo3s6yPKyHiuWpFUnFrQKziczKlqUgDbpuQ==";
+        };
+        _dAKLHBu0 = {
+            "id" = "dAKLHBu0";
+            "file" = "dtvanillabackport-1.21.1-2.0.0h2.jar";
+            "hash" = "sha512-+DN4ie92bTrWcJKlN8sbqO4+Xv5cnaCmWb5vw+oMX/mkiE4gvuq68hyJSE4utfRPwdkGTlb8ulqYu2vji6OIJA==";
+        };
     in {
         "FA5zwTUH" = _FA5zwTUH;
         "o5GDTHYN" = _o5GDTHYN;
@@ -158,8 +168,10 @@ let
         "lOH4PMFh" = _lOH4PMFh;
         "QelCs9gs" = _QelCs9gs;
         "HXpZyorN" = _HXpZyorN;
-        "forge-1.20.1" = _QelCs9gs;
-        "neoforge-1.21.1" = _HXpZyorN;
+        "VB6A0olv" = _VB6A0olv;
+        "dAKLHBu0" = _dAKLHBu0;
+        "forge-1.20.1" = _VB6A0olv;
+        "neoforge-1.21.1" = _dAKLHBu0;
         "pkg-1.20.1-1.0.0" = _FA5zwTUH;
         "pkg-1.21.1-1.0.0" = _o5GDTHYN;
         "pkg-1.20.1-1.1.0" = _3KNmYdWY;
@@ -186,7 +198,9 @@ let
         "pkg-1.21.1-2.0.0" = _lOH4PMFh;
         "pkg-1.20.1-2.0.0h" = _QelCs9gs;
         "pkg-1.21.1-2.0.0h" = _HXpZyorN;
-        "default" = _HXpZyorN;
+        "pkg-1.20.1-2.0.0h2" = _VB6A0olv;
+        "pkg-1.21.1-2.0.0h2" = _dAKLHBu0;
+        "default" = _dAKLHBu0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dynamictrees-vanillabackport";

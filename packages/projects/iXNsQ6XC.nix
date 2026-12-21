@@ -196,6 +196,11 @@ let
             "file" = "pvp-tweaks-1.9.5-mc26.4.jar";
             "hash" = "sha512-w27XwJyJ401SWUwE0lcWEXijlchwKmH9SKBD9pQ/gCfg+C6n36y9jjYRsczHgQMazEEhOIn8SfO5vFdSnLUHLQ==";
         };
+        _NJb9OEHR = {
+            "id" = "NJb9OEHR";
+            "file" = "pvp-tweaks-1.9.5-mc26.4.X.jar";
+            "hash" = "sha512-z3ueDEy0XeuXxPUOEU6pZ21YE3HUrWi3hlvW6AvgspB7N9IuQiKh2NuA37oMVEy4idkHSQ9BkxTHxC14RBR46Q==";
+        };
     in {
         "tTsodOqE" = _tTsodOqE;
         "8vxW7sbh" = _8vxW7sbh;
@@ -236,6 +241,7 @@ let
         "Mb7KRMAO" = _Mb7KRMAO;
         "ZNNRXVXy" = _ZNNRXVXy;
         "u01HH7QC" = _u01HH7QC;
+        "NJb9OEHR" = _NJb9OEHR;
         "fabric-1.21.11" = _TrUkgyRk;
         "fabric-1.21.4" = _6nTDSGhd;
         "fabric-1.21.5" = _6nTDSGhd;
@@ -250,7 +256,8 @@ let
         "fabric-26.1.2" = _zXwG38Lc;
         "fabric-26.3" = _ZNNRXVXy;
         "fabric-1.21.7" = _NViFa5lQ;
-        "fabric-26.4" = _u01HH7QC;
+        "fabric-26.4" = _NJb9OEHR;
+        "fabric-26.4.1" = _NJb9OEHR;
         "pkg-1.0.0-1.21.11" = _8vxW7sbh;
         "pkg-1.2.0-beta-1.21.11" = _B9HxB3a4;
         "pkg-1.4.0-1.21.11" = _UJefg2Ym;
@@ -286,8 +293,8 @@ let
         "pkg-1.9.5-mc26.1.x" = _zXwG38Lc;
         "pkg-1.9.5-mc26.2" = _Mb7KRMAO;
         "pkg-1.9.5-mc26.3" = _ZNNRXVXy;
-        "pkg-1.9.5-mc26.4" = _u01HH7QC;
-        "default" = _u01HH7QC;
+        "pkg-1.9.5-mc26.4" = _NJb9OEHR;
+        "default" = _NJb9OEHR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pvptweak";

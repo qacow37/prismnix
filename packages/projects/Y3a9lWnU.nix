@@ -116,6 +116,16 @@ let
             "file" = "adlods-26.4.0.0-forge-build.0108.jar";
             "hash" = "sha512-tOYYG6IRBzpvH+dhv0xJzxaGaZPAxXGcwrRkadiDT6S7vVrBL0y4kc1A0vBG1qqfvpGOWQtUdX64aXtTFxT0sA==";
         };
+        _sBJsmXLn = {
+            "id" = "sBJsmXLn";
+            "file" = "adlods-26.4.1.0-fabric-build.0002.jar";
+            "hash" = "sha512-9Fd0XFMXhXOkct2WVdN+1gvK5XoEV5F3+3VhkgXgUv9X/XXLu8OimHY4Z3sjdrbbjSgOoQQF7cOkruDUFcZSfQ==";
+        };
+        _Bffm8ldN = {
+            "id" = "Bffm8ldN";
+            "file" = "adlods-26.4.1.0-neoforge-build.0005.jar";
+            "hash" = "sha512-Mo4jQYAOGpePiMADE24Y/ptXVTVS69QWAy5tAs7CfU98NsTjaum69a1Li0QvpvclTjMHoRNHFjPsd3bM98iS2A==";
+        };
     in {
         "emX9Y0Y0" = _emX9Y0Y0;
         "cUYRXb3F" = _cUYRXb3F;
@@ -140,13 +150,17 @@ let
         "ZT67ASaV" = _ZT67ASaV;
         "x9wafgxq" = _x9wafgxq;
         "OETdgpVY" = _OETdgpVY;
+        "sBJsmXLn" = _sBJsmXLn;
+        "Bffm8ldN" = _Bffm8ldN;
         "fabric-26.2" = _sVvMPF4Z;
         "fabric-26.3" = _dEq4HE20;
         "fabric-26.4" = _ZT67ASaV;
+        "fabric-26.4.1" = _sBJsmXLn;
         "neoforge-26.2" = _DdGAevGx;
         "neoforge-1.21.1" = _7lChYQyN;
         "neoforge-26.3" = _CbM5a8pV;
-        "neoforge-26.4" = _x9wafgxq;
+        "neoforge-26.4" = _Bffm8ldN;
+        "neoforge-26.4.1" = _Bffm8ldN;
         "forge-26.2" = _I3IKQVEu;
         "forge-1.20.1" = _C5jWqrnx;
         "forge-26.3" = _EKiYr49C;
@@ -164,7 +178,8 @@ let
         "pkg-9.1.7.1" = _7lChYQyN;
         "pkg-8.1.12.1" = _C5jWqrnx;
         "pkg-26.4.0.0" = _OETdgpVY;
-        "default" = _OETdgpVY;
+        "pkg-26.4.1.0" = _Bffm8ldN;
+        "default" = _Bffm8ldN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "large-ore-deposits";

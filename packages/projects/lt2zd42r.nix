@@ -541,6 +541,11 @@ let
             "file" = "palladium-5.0.1+26.1.2.jar";
             "hash" = "sha512-Bay7QjtN69lTRyZlcVMgwKOLAJkkPDS7ORdp+0M81IfpHHmbEhydjJKADuqrWOewKVfbTHEzQhhtTl5DV5pMCA==";
         };
+        _72PiNkPH = {
+            "id" = "72PiNkPH";
+            "file" = "palladium-5.1.0+26.1.2.jar";
+            "hash" = "sha512-sjR9jwicPc+PeRiaqGL/yKzu0nm7kXEDnQoskysuR8GeWDyZK/XStqs3WqUQfiTXf6QJdhkQY3ljzZ/nmWvvFQ==";
+        };
     in {
         "YXaR7QC4" = _YXaR7QC4;
         "8omqvqHs" = _8omqvqHs;
@@ -650,9 +655,10 @@ let
         "naFdzsle" = _naFdzsle;
         "ECslLgLw" = _ECslLgLw;
         "jwXmUzHu" = _jwXmUzHu;
+        "72PiNkPH" = _72PiNkPH;
         "forge-1.20.1" = _aqNx175c;
         "neoforge-1.20.1" = _aqNx175c;
-        "neoforge-26.1.2" = _jwXmUzHu;
+        "neoforge-26.1.2" = _72PiNkPH;
         "fabric-1.20.1" = _naFdzsle;
         "quilt-1.20.1" = _naFdzsle;
         "pkg-4.0.0+1.20.1-forge" = _YXaR7QC4;
@@ -763,7 +769,8 @@ let
         "pkg-4.5.10+1.20.1-fabric" = _naFdzsle;
         "pkg-5.0.0+26.1.2" = _ECslLgLw;
         "pkg-5.0.1+26.1.2" = _jwXmUzHu;
-        "default" = _jwXmUzHu;
+        "pkg-5.1.0+26.1.2" = _72PiNkPH;
+        "default" = _72PiNkPH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "threetag-palladium";

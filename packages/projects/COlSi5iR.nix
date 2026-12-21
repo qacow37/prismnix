@@ -616,6 +616,11 @@ let
             "file" = "c2me-neoforge-mc26.4-0.4.2-alpha.0.115.jar";
             "hash" = "sha512-RAM6/79n/YQpdK77AvSDWg321WRBIzpzr59JGJ8uCG4DtmLiR+Fp4Ov+Kp1h3RCmxEqh0t2dgf/I59Wj+jkzqg==";
         };
+        _ERtiqDtX = {
+            "id" = "ERtiqDtX";
+            "file" = "c2me-neoforge-mc26.4.1-0.4.2-alpha.0.117.jar";
+            "hash" = "sha512-wzbLFSh40IL+Uty66CaJZ7uewMjONWWzwDRg5D4esQrYKmgzNg6UUxZLKXj4dHOeEdTrbGv8/jo+s5Xa5PjoJQ==";
+        };
     in {
         "S2taMPLe" = _S2taMPLe;
         "W7hQe9cD" = _W7hQe9cD;
@@ -740,6 +745,7 @@ let
         "IXRIvCpV" = _IXRIvCpV;
         "D58Nahj3" = _D58Nahj3;
         "AtB6N7CB" = _AtB6N7CB;
+        "ERtiqDtX" = _ERtiqDtX;
         "neoforge-1.21.1" = _VACgDPOc;
         "neoforge-1.21.5" = _zaZMwdfX;
         "neoforge-1.21.6-pre4" = _kWnX1Ffh;
@@ -760,6 +766,7 @@ let
         "neoforge-26.3" = _tsjMpKNj;
         "neoforge-26.4-rc-2" = _D58Nahj3;
         "neoforge-26.4" = _AtB6N7CB;
+        "neoforge-26.4.1" = _ERtiqDtX;
         "pkg-0.3.0+alpha.0.19+1.21.1" = _S2taMPLe;
         "pkg-0.3.0+alpha.0.21+1.21.1" = _W7hQe9cD;
         "pkg-0.3.0+alpha.0.22+1.21.1" = _DANm1TXY;
@@ -883,7 +890,8 @@ let
         "pkg-0.4.2-alpha.0.101+26.2" = _IXRIvCpV;
         "pkg-0.4.2-alpha.0.113+26.4-rc-2" = _D58Nahj3;
         "pkg-0.4.2-alpha.0.115+26.4" = _AtB6N7CB;
-        "default" = _AtB6N7CB;
+        "pkg-0.4.2-alpha.0.117+26.4.1" = _ERtiqDtX;
+        "default" = _ERtiqDtX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "c2me-neoforge";

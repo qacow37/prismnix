@@ -336,6 +336,16 @@ let
             "file" = "goldenagecombat-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-QSE3PD/xDD427uGOWLEcam57QvzIuO4T4nTY1xAOVU42CrpKuGvEhZ7OmyVfBKHzfp9rQ+F/cNXsrbUl9iNDdg==";
         };
+        _uZxLHxks = {
+            "id" = "uZxLHxks";
+            "file" = "goldenagecombat-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-ThhbHN1TzebMiUE94/Ig4wcu6zwrrWx7my768BEG1c4rQpOC+LJy92UYzo2IfmBSX/dWBVtmKm59BNIVBST0mA==";
+        };
+        _Z7xyvLyo = {
+            "id" = "Z7xyvLyo";
+            "file" = "goldenagecombat-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-dXMyTDuN9jAAH6sWsSDjmxZXqdZJlp9iCnz1um06I+4wKXqSIOcLevoYY+oBBjmgfbxRzjNrKSIuWo92TMD2yg==";
+        };
     in {
         "t5hBOMV3" = _t5hBOMV3;
         "G5ewuiFG" = _G5ewuiFG;
@@ -404,6 +414,8 @@ let
         "EQFAjeNa" = _EQFAjeNa;
         "60BkB4QT" = _60BkB4QT;
         "616YMR9F" = _616YMR9F;
+        "uZxLHxks" = _uZxLHxks;
+        "Z7xyvLyo" = _Z7xyvLyo;
         "forge-1.11.2" = _t5hBOMV3;
         "forge-1.12" = _t5hBOMV3;
         "forge-1.12.1" = _t5hBOMV3;
@@ -435,7 +447,8 @@ let
         "fabric-26.1.2" = _ybUCDgDK;
         "fabric-26.2" = _weSmuBWh;
         "fabric-26.3" = _xeWVjQkt;
-        "fabric-26.4" = _60BkB4QT;
+        "fabric-26.4" = _Z7xyvLyo;
+        "fabric-26.4.1" = _Z7xyvLyo;
         "neoforge-1.20.4" = _4egyAA1F;
         "neoforge-1.21.1" = _xkWAUBub;
         "neoforge-1.21.3" = _cOxXYjML;
@@ -451,7 +464,8 @@ let
         "neoforge-26.1.2" = _hGTJ7NO1;
         "neoforge-26.2" = _a6uSPHaY;
         "neoforge-26.3" = _EQFAjeNa;
-        "neoforge-26.4" = _616YMR9F;
+        "neoforge-26.4" = _uZxLHxks;
+        "neoforge-26.4.1" = _uZxLHxks;
         "pkg-v1.0.2-1.12.2" = _t5hBOMV3;
         "pkg-v1.2.3-1.12.2" = _G5ewuiFG;
         "pkg-v1.0.2-1.13.2" = _jV4CIAAG;
@@ -511,7 +525,8 @@ let
         "pkg-26.3.0" = _oobYxqRH;
         "pkg-26.3.1" = _EQFAjeNa;
         "pkg-26.4.0" = _616YMR9F;
-        "default" = _616YMR9F;
+        "pkg-26.4.1" = _Z7xyvLyo;
+        "default" = _Z7xyvLyo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "golden-age-combat";

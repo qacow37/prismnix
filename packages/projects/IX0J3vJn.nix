@@ -201,6 +201,16 @@ let
             "file" = "trident-killers-4-java-1.5.0+26.4-neoforge.jar";
             "hash" = "sha512-iHX72Pg/1+s9twEcYWRk8QXQCQviS6ImE06U8qfI+wPpeQ1z+QdNA/oAvYRIM1TmXjVywlTShJXFIELC0Ia61Q==";
         };
+        _HPr2N6yV = {
+            "id" = "HPr2N6yV";
+            "file" = "trident-killers-4-java-1.5.1+26.4-fabric.jar";
+            "hash" = "sha512-+Ppjd8jXH3y1aEYEorMewLDE2+KdXEUeCyla0ttLUYWaBTCQWx+JYHKG9S+K7C8y9x52oypIXstzMBrXd25wMg==";
+        };
+        _QsKNSWbP = {
+            "id" = "QsKNSWbP";
+            "file" = "trident-killers-4-java-1.5.1+26.4-neoforge.jar";
+            "hash" = "sha512-3ALtWFEsgPV1NNuXgX7d+yMnt6YHebKKmQ9w5hyUs4CcWTy0xFU4oRDcEZ7yiwcV+lie/DlOAlqdRj+NPqXCOQ==";
+        };
     in {
         "6c4wLetY" = _6c4wLetY;
         "3TQp9moj" = _3TQp9moj;
@@ -242,6 +252,8 @@ let
         "qmdnZht0" = _qmdnZht0;
         "L56bUg6J" = _L56bUg6J;
         "OIN6MGMp" = _OIN6MGMp;
+        "HPr2N6yV" = _HPr2N6yV;
+        "QsKNSWbP" = _QsKNSWbP;
         "forge-1.20.1" = _6c4wLetY;
         "forge-1.20.2" = _pmQbb4Z2;
         "forge-1.20.4" = _XKtcvnEz;
@@ -271,7 +283,8 @@ let
         "neoforge-26.1.2" = _dSaD3yV5;
         "neoforge-26.2" = _qpBT5MCW;
         "neoforge-26.3" = _qmdnZht0;
-        "neoforge-26.4" = _OIN6MGMp;
+        "neoforge-26.4" = _QsKNSWbP;
+        "neoforge-26.4.1" = _QsKNSWbP;
         "fabric-1.20" = _zSEZM3Qr;
         "fabric-1.20.1" = _zSEZM3Qr;
         "fabric-1.20.2" = _zSEZM3Qr;
@@ -298,7 +311,8 @@ let
         "fabric-26.3-snapshot-6" = _Bc9Ikh7E;
         "fabric-26.3-snapshot-7" = _SgbCilk5;
         "fabric-26.3" = _QeNOhXU1;
-        "fabric-26.4" = _L56bUg6J;
+        "fabric-26.4" = _HPr2N6yV;
+        "fabric-26.4.1" = _HPr2N6yV;
         "quilt-1.20" = _zSEZM3Qr;
         "quilt-1.20.1" = _zSEZM3Qr;
         "quilt-1.20.2" = _zSEZM3Qr;
@@ -358,7 +372,9 @@ let
         "pkg-1.3.0+26.3-neoforge" = _qmdnZht0;
         "pkg-1.5.0+26.4" = _L56bUg6J;
         "pkg-1.5.0+26.4-neoforge" = _OIN6MGMp;
-        "default" = _OIN6MGMp;
+        "pkg-1.5.1+26.4" = _HPr2N6yV;
+        "pkg-1.5.1+26.4-neoforge" = _QsKNSWbP;
+        "default" = _QsKNSWbP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trident-killers-4-java";

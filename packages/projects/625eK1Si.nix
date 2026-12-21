@@ -496,6 +496,16 @@ let
             "file" = "kissmod-2.0.0-alpha.4+mc26.4-neoforge.jar";
             "hash" = "sha512-4wB2YJ1K9CHdYg7PrP99BD7iW1m7lrAP/bMWnJMiT+59hajD3/34ZaNhVesaL2MP9edVMCHd6IQq2wahDH9vgA==";
         };
+        _UpGg2yKW = {
+            "id" = "UpGg2yKW";
+            "file" = "kissmod-2.0.0-alpha.5+mc26.4.1-fabric.jar";
+            "hash" = "sha512-hc2e5BgLIdCa7N/VJ1sF2tti8uHiW+D9ScwtC6YK65tCYhD/IOlsNl2OH8M7lli67f+2ywBmswAeEP1+UhbVFA==";
+        };
+        _FaOSiRXn = {
+            "id" = "FaOSiRXn";
+            "file" = "kissmod-2.0.0-alpha.5+mc26.4.1-neoforge.jar";
+            "hash" = "sha512-uYBapxx7rlG9VBxPs4+LNxWiCyZLZOpRTl50aqdKW7veuEJD82C5E/bWOufPsmXvyaGKrdIyx6PDZegIKv1LAg==";
+        };
     in {
         "XU27QbgQ" = _XU27QbgQ;
         "Wka4azeX" = _Wka4azeX;
@@ -596,6 +606,8 @@ let
         "3Np9bbM7" = _3Np9bbM7;
         "RQVNACMR" = _RQVNACMR;
         "N4VbOlGS" = _N4VbOlGS;
+        "UpGg2yKW" = _UpGg2yKW;
+        "FaOSiRXn" = _FaOSiRXn;
         "fabric-1.21" = _zU5qJkT1;
         "fabric-1.21.1" = _qs0d984Z;
         "fabric-1.21.2" = _zU5qJkT1;
@@ -626,6 +638,7 @@ let
         "fabric-26.2" = _dTxL3yJO;
         "fabric-26.3" = _xBTrxtDb;
         "fabric-26.4" = _RQVNACMR;
+        "fabric-26.4.1" = _UpGg2yKW;
         "quilt-1.21.2" = _qxaJCHj6;
         "quilt-1.21.3" = _qxaJCHj6;
         "quilt-1.21.4" = _qxaJCHj6;
@@ -652,6 +665,7 @@ let
         "neoforge-26.2" = _l0eZn1QN;
         "neoforge-26.3" = _3Np9bbM7;
         "neoforge-26.4" = _N4VbOlGS;
+        "neoforge-26.4.1" = _FaOSiRXn;
         "pkg-1.0.0" = _XU27QbgQ;
         "pkg-1.1.0" = _Wka4azeX;
         "pkg-1.1.0-1.20.4" = _JYO3kzqX;
@@ -749,7 +763,9 @@ let
         "pkg-2.0.0-alpha.3+mc26.3-neoforge" = _3Np9bbM7;
         "pkg-2.0.0-alpha.4+mc26.4-fabric" = _RQVNACMR;
         "pkg-2.0.0-alpha.4+mc26.4-neoforge" = _N4VbOlGS;
-        "default" = _N4VbOlGS;
+        "pkg-2.0.0-alpha.5+mc26.4.1-fabric" = _UpGg2yKW;
+        "pkg-2.0.0-alpha.5+mc26.4.1-neoforge" = _FaOSiRXn;
+        "default" = _FaOSiRXn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kiss-fabric";

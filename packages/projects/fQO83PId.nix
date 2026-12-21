@@ -1301,6 +1301,26 @@ let
             "file" = "reliquary-1.21.1-2.0.87.1606.jar";
             "hash" = "sha512-KE5VMi8lrdeuWUApt6bPtCIIBBly1EyO/uzjpmNgSuw5L0i87Sld8ztQNjHXTrdz6vfmk55AOdJZ+A88D3Poug==";
         };
+        _vza15THo = {
+            "id" = "vza15THo";
+            "file" = "reliquary-26.3-2.0.105.1618.jar";
+            "hash" = "sha512-w0m501vBJaxf06G5ZJ9pZCbYol4Pz/x3qhT+mfmjpTq8yEhyoDgBsK+25rkQT4hoWXpa+MBuTCGw5BT/M3HQ1w==";
+        };
+        _sFUkABLR = {
+            "id" = "sFUkABLR";
+            "file" = "reliquary-1.21.1-2.0.88.1619.jar";
+            "hash" = "sha512-7vZBB61x7PBYg2jl3KV8yryafRbpyP410HZyPWP4n0MNa0rt2zueefab0iulVi/MlRjCK4rbd2aQVUTj7VIOqg==";
+        };
+        _ifTRtM73 = {
+            "id" = "ifTRtM73";
+            "file" = "reliquary-26.1.2-2.0.103.1620.jar";
+            "hash" = "sha512-Ps6ZPxGXN2Agz3BQBpKr61bvm+IiNKxsTQjYNx7roPeQNvbjciVGQniC5mAhL6cDOuZhqHZF12BHMkLOnuRTPg==";
+        };
+        _nx7Z7zS7 = {
+            "id" = "nx7Z7zS7";
+            "file" = "reliquary-26.2-2.0.103.1617.jar";
+            "hash" = "sha512-pK9P+PqxkEY4oKUiOXKgkRSYUJnU20qiY+Hqb1P35PiOmNZz8mTbd8bTj0J5p4dzo737N9Bm5PYV3sNpA10yzA==";
+        };
     in {
         "dgdNJAdF" = _dgdNJAdF;
         "F7iOLki0" = _F7iOLki0;
@@ -1562,6 +1582,10 @@ let
         "rJbWQ2D8" = _rJbWQ2D8;
         "bek1JbQD" = _bek1JbQD;
         "QVuRkPfR" = _QVuRkPfR;
+        "vza15THo" = _vza15THo;
+        "sFUkABLR" = _sFUkABLR;
+        "ifTRtM73" = _ifTRtM73;
+        "nx7Z7zS7" = _nx7Z7zS7;
         "forge-1.20.1" = _rJbWQ2D8;
         "forge-1.8.9" = _kQqo1Ui8;
         "forge-1.10.2" = _aVRfqARk;
@@ -1570,7 +1594,7 @@ let
         "forge-1.18.2" = _LbhMjrUe;
         "forge-1.19.2" = _ZYC7gzKd;
         "neoforge-1.20.1" = _rJbWQ2D8;
-        "neoforge-1.21.1" = _QVuRkPfR;
+        "neoforge-1.21.1" = _sFUkABLR;
         "neoforge-1.21.4" = _qo46o7sL;
         "neoforge-1.21.5" = _IS2jN6UZ;
         "neoforge-1.21.8" = _2tFwWcWD;
@@ -1578,9 +1602,9 @@ let
         "neoforge-1.21.11" = _40gMkmgJ;
         "neoforge-26.1" = _AzFaSvQn;
         "neoforge-26.1.1" = _AzFaSvQn;
-        "neoforge-26.1.2" = _dKgyKA3t;
-        "neoforge-26.2" = _hHQjI50D;
-        "neoforge-26.3" = _SfiLLeuk;
+        "neoforge-26.1.2" = _ifTRtM73;
+        "neoforge-26.2" = _nx7Z7zS7;
+        "neoforge-26.3" = _vza15THo;
         "pkg-1.20.1-2.0.42.1238" = _dgdNJAdF;
         "pkg-1.20.1-2.0.44.1241" = _F7iOLki0;
         "pkg-1.20.1-2.0.44.1243" = _SXFN7gz9;
@@ -1841,7 +1865,11 @@ let
         "pkg-1.20.1-2.0.69.1603" = _rJbWQ2D8;
         "pkg-1.21.1-2.0.86.1601" = _bek1JbQD;
         "pkg-1.21.1-2.0.87.1606" = _QVuRkPfR;
-        "default" = _QVuRkPfR;
+        "pkg-26.3-2.0.105.1618" = _vza15THo;
+        "pkg-1.21.1-2.0.88.1619" = _sFUkABLR;
+        "pkg-26.1.2-2.0.103.1620" = _ifTRtM73;
+        "pkg-26.2-2.0.103.1617" = _nx7Z7zS7;
+        "default" = _nx7Z7zS7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reliquary-reincarnations";

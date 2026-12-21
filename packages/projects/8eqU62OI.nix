@@ -191,6 +191,36 @@ let
             "file" = "pokebike-fabric-1.21.1-4.1.jar";
             "hash" = "sha512-YiGTtvarEJDR9Q0TgvXh6qH3pVeSXKdUTpPawX4t/AvazvNdRi8/aZPw7523M/2Klf7yjBTcNCWMDT1uBz8sRQ==";
         };
+        _vSVgwZ40 = {
+            "id" = "vSVgwZ40";
+            "file" = "pokebike-fabric-4.1.1.jar";
+            "hash" = "sha512-ufhxZ7gtgyupRAPy6QV5UEuElrI1G4hLRjUZse5ONz35mSrWH1MjjUaYSF+d3pLgCf3LKyop9raZmn3ED8P2ng==";
+        };
+        _pqZpyv0u = {
+            "id" = "pqZpyv0u";
+            "file" = "pokebike-neoforge-4.1.1.jar";
+            "hash" = "sha512-f8mj6MmQY+Yf7p6EHfOfOAeIDLIFR51kNE+KfDUx6jpUmmsLE5zYagQrjmvN2QVFl8+5iG1nip4kk8cANORFvg==";
+        };
+        _tJoKTY2Y = {
+            "id" = "tJoKTY2Y";
+            "file" = "pokebike-fabric-1.20.1-4.1.1.jar";
+            "hash" = "sha512-u5lW4rUnkMXv2S1EEHD6Mx6jz0bN03PZc8gbtW97baqy37O16pydMQpU1ISUBHUszOsAgrtzMLKYam0N1jxE+g==";
+        };
+        _qNdwE7g1 = {
+            "id" = "qNdwE7g1";
+            "file" = "pokebike-forge-1.20.1-4.1.1.jar";
+            "hash" = "sha512-OrNy7uNuSNBrB0UdFwIEx1Gx+mwHgYA8ENJ8+3OW5Ka+8RzIOvlHeyyoKRSvSL6axOV7SdgE/2M/vzqWnPorXg==";
+        };
+        _PhSSOq6o = {
+            "id" = "PhSSOq6o";
+            "file" = "pokebike-fabric-1.19.2-4.1.1.jar";
+            "hash" = "sha512-BKCmU2Z+hIVItsL7ixB547PsXzsSNAdIJ0mZ/xkLBfdM4gOGTSfHe54P5InEiGx0X5krqIQ0bCRGhBe6aFiR7Q==";
+        };
+        _txWh3777 = {
+            "id" = "txWh3777";
+            "file" = "pokebike-forge-1.19.2-4.1.1.jar";
+            "hash" = "sha512-GtotKeq+c8Z44bwk2li9+7NCxY+laUAq3nlJZHwyUlwvze8C9BxFgARtGNluSpuQq9JJL+AxdWYagatl399h0w==";
+        };
     in {
         "GMWbdxCy" = _GMWbdxCy;
         "JKDn9xEC" = _JKDn9xEC;
@@ -230,10 +260,16 @@ let
         "Niwnl7SH" = _Niwnl7SH;
         "zT6NmonI" = _zT6NmonI;
         "LNuA6ENV" = _LNuA6ENV;
-        "fabric-1.21.1" = _LNuA6ENV;
-        "fabric-1.20.1" = _xPAJZGtw;
-        "fabric-1.19.2" = _Niwnl7SH;
-        "neoforge-1.21.1" = _zT6NmonI;
+        "vSVgwZ40" = _vSVgwZ40;
+        "pqZpyv0u" = _pqZpyv0u;
+        "tJoKTY2Y" = _tJoKTY2Y;
+        "qNdwE7g1" = _qNdwE7g1;
+        "PhSSOq6o" = _PhSSOq6o;
+        "txWh3777" = _txWh3777;
+        "fabric-1.21.1" = _vSVgwZ40;
+        "fabric-1.20.1" = _tJoKTY2Y;
+        "fabric-1.19.2" = _PhSSOq6o;
+        "neoforge-1.21.1" = _pqZpyv0u;
         "neoforge-1.21.2" = _XuOKUH6Z;
         "neoforge-1.21.3" = _XuOKUH6Z;
         "neoforge-1.21.4" = _XuOKUH6Z;
@@ -247,8 +283,8 @@ let
         "neoforge-26.1" = _XuOKUH6Z;
         "neoforge-26.1.1" = _XuOKUH6Z;
         "neoforge-26.1.2" = _XuOKUH6Z;
-        "forge-1.20.1" = _OwV9Rt7b;
-        "forge-1.19.2" = _Th8KA7no;
+        "forge-1.20.1" = _qNdwE7g1;
+        "forge-1.19.2" = _txWh3777;
         "pkg-1.0" = _JKDn9xEC;
         "pkg-1.1" = _SzWTStTB;
         "pkg-1.2" = _rTMdN8pH;
@@ -267,7 +303,13 @@ let
         "pkg-3.0" = _Us8koRQY;
         "pkg-4.0" = _m4jGQbcm;
         "pkg-4.1" = _LNuA6ENV;
-        "default" = _LNuA6ENV;
+        "pkg-4.1.1+1.21.1-fabric" = _vSVgwZ40;
+        "pkg-4.1.1+1.21.1-neoforge" = _pqZpyv0u;
+        "pkg-4.1.1+1.20.1-fabric" = _tJoKTY2Y;
+        "pkg-4.1.1+1.20.1-forge" = _qNdwE7g1;
+        "pkg-4.1.1+1.19.2-fabric" = _PhSSOq6o;
+        "pkg-4.1.1+1.19.2-forge" = _txWh3777;
+        "default" = _txWh3777;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pokebike";

@@ -66,6 +66,16 @@ let
             "file" = "carrybabyanimals-neoforge-0.3.3+mc26.3.jar";
             "hash" = "sha512-/keUYHBzq9bm5XtOhwoWtYgV2IOEU719M33W/AJAzIbA84RHmZY8uj2/HhT7mL7cKfUtu7PK93qTNJ4y7S6Oug==";
         };
+        _SheoAjGk = {
+            "id" = "SheoAjGk";
+            "file" = "carrybabyanimals-fabric-0.3.4+mc26.4.1.jar";
+            "hash" = "sha512-HntJERBIO5xnoBE6+pGUjQyTsqMf7wb2cBejrMwHKeE4u0TocrR3RjzOBF7sfoJxpRfxrVJBMrPBQolOoCxfIA==";
+        };
+        _jeXDTcqf = {
+            "id" = "jeXDTcqf";
+            "file" = "carrybabyanimals-neoforge-0.3.4+mc26.4.1.jar";
+            "hash" = "sha512-XMEDyfO0DccPAsY9eZCRjXPE0Wmdn6d6nCXRn/aWirVZCgwcm3g2ip/7+0+pCl1M45W7bURvmpgdPhO9LmzD9w==";
+        };
     in {
         "MxDCXmiU" = _MxDCXmiU;
         "SCrOtZYe" = _SCrOtZYe;
@@ -80,12 +90,16 @@ let
         "zmF3rRz5" = _zmF3rRz5;
         "KnAg76Fd" = _KnAg76Fd;
         "zm5UoQaT" = _zm5UoQaT;
+        "SheoAjGk" = _SheoAjGk;
+        "jeXDTcqf" = _jeXDTcqf;
         "fabric-26.1.2" = _m6V4jSUS;
         "fabric-26.2" = _7BBRumzT;
         "fabric-26.3" = _KnAg76Fd;
+        "fabric-26.4.1" = _SheoAjGk;
         "neoforge-26.1.2" = _OGZyk4aZ;
         "neoforge-26.2" = _zmF3rRz5;
         "neoforge-26.3" = _zm5UoQaT;
+        "neoforge-26.4.1" = _jeXDTcqf;
         "pkg-0.1.0" = _MxDCXmiU;
         "pkg-0.1.1" = _SCrOtZYe;
         "pkg-0.1.2" = _PL5N7Y9O;
@@ -97,7 +111,8 @@ let
         "pkg-0.3.1-neoforge" = _Uo4tjqv3;
         "pkg-0.3.2+mc26.2" = _zmF3rRz5;
         "pkg-0.3.3+mc26.3" = _zm5UoQaT;
-        "default" = _zm5UoQaT;
+        "pkg-0.3.4+mc26.4.1" = _jeXDTcqf;
+        "default" = _jeXDTcqf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "carrybabyanimals";

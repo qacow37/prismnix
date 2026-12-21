@@ -581,6 +581,36 @@ let
             "file" = "kaleidoscope_tavern-1.2.0.15-fabric+mc26.3.jar";
             "hash" = "sha512-jOr4LkoL5Db9hvjR0o1LU+VR6A75ojJFzrLK1u+ET01Wnu2TzjsiRhwLV2K1RL0oTg4UWT/6XIBd2guvXjRaeQ==";
         };
+        _KzSAtO7G = {
+            "id" = "KzSAtO7G";
+            "file" = "kaleidoscope_tavern-1.2.0.16-fabric+mc1.20.1.jar";
+            "hash" = "sha512-olJXJ3xO6JSzp8zLep7mjaMurrsb4cm2ahJbEIiJlfkbAgYwomvgTx4UiTMZ9GT0y6MSSATucr5RA0YYqowy3A==";
+        };
+        _GCxTEeNQ = {
+            "id" = "GCxTEeNQ";
+            "file" = "kaleidoscope_tavern-1.2.0.16-fabric+mc1.21.1.jar";
+            "hash" = "sha512-G6I9mWfNC3svDagSrP4/n7MYL7804oxkc1YigT7RWV5jLtmgmgyEPZ9e0wE37JIg4N7JuB1k6rM33itbdAx5eg==";
+        };
+        _mpFdpzGa = {
+            "id" = "mpFdpzGa";
+            "file" = "kaleidoscope_tavern-1.2.0.16-fabric+mc26.1.2.jar";
+            "hash" = "sha512-ylnWTa6u5gx0+fnCa2K4+8teR9647G4ag3znHy3qxDu/z0tnS+BlsqkxckUlNMwgR/gv2Y1VsZRDpP3wiAQaAw==";
+        };
+        _s2RSEUQn = {
+            "id" = "s2RSEUQn";
+            "file" = "kaleidoscope_tavern-1.2.0.16-fabric+mc26.2.jar";
+            "hash" = "sha512-scwXyJkW2W/Rn6xOfgoTpq4QSbO660+d72pPH57PmB0lSOxJlKuKaBZHhLcDigEFbFSAm3dm9IQKWdKCCD7/0A==";
+        };
+        _FALIdkKs = {
+            "id" = "FALIdkKs";
+            "file" = "kaleidoscope_tavern-1.2.0.16-fabric+mc26.3.jar";
+            "hash" = "sha512-ft4MwJjn5BIdIijR0Ex5tnHEozgbuXPycxXjR2ZqbBX1z2bJV3seIm6e9/ZjUX7IJlbkONli+sO1iqdnHmx6LQ==";
+        };
+        _gn1LM8YU = {
+            "id" = "gn1LM8YU";
+            "file" = "kaleidoscope_tavern-1.2.0.16-fabric+mc26.4.1.jar";
+            "hash" = "sha512-RtLFdwnJ7qKCDOfYiH2u2nXOwoV/CykuHnBb6Q0CfGpvnAL9JTq3OKOWo8W4ScZcsf6ms2WIPG7DWBstKw0VuA==";
+        };
     in {
         "bJ1AWGPd" = _bJ1AWGPd;
         "lIjAnD4c" = _lIjAnD4c;
@@ -698,14 +728,22 @@ let
         "q9JDGcNu" = _q9JDGcNu;
         "wTUVMeiZ" = _wTUVMeiZ;
         "PKn1sinN" = _PKn1sinN;
-        "fabric-1.20.1" = _znP9HYU1;
-        "fabric-1.21.1" = _VM9TCLAb;
+        "KzSAtO7G" = _KzSAtO7G;
+        "GCxTEeNQ" = _GCxTEeNQ;
+        "mpFdpzGa" = _mpFdpzGa;
+        "s2RSEUQn" = _s2RSEUQn;
+        "FALIdkKs" = _FALIdkKs;
+        "gn1LM8YU" = _gn1LM8YU;
+        "fabric-1.20.1" = _KzSAtO7G;
+        "fabric-1.21.1" = _GCxTEeNQ;
         "fabric-1.21.11" = _rcsRCqe1;
-        "fabric-26.1" = _q9JDGcNu;
-        "fabric-26.1.1" = _q9JDGcNu;
-        "fabric-26.1.2" = _q9JDGcNu;
-        "fabric-26.2" = _wTUVMeiZ;
-        "fabric-26.3" = _PKn1sinN;
+        "fabric-26.1" = _mpFdpzGa;
+        "fabric-26.1.1" = _mpFdpzGa;
+        "fabric-26.1.2" = _mpFdpzGa;
+        "fabric-26.2" = _s2RSEUQn;
+        "fabric-26.3" = _FALIdkKs;
+        "fabric-26.4.1" = _gn1LM8YU;
+        "fabric-26.4" = _gn1LM8YU;
         "pkg-1.0.0-fabric+mc1.20.1" = _bJ1AWGPd;
         "pkg-1.0.0b-fabric+mc1.20.1" = _lIjAnD4c;
         "pkg-1.0.0b-fabric+mc1.21.1" = _K9N98FAw;
@@ -822,7 +860,13 @@ let
         "pkg-1.2.0.15-fabric+mc26.1.2" = _q9JDGcNu;
         "pkg-1.2.0.15-fabric+mc26.2" = _wTUVMeiZ;
         "pkg-1.2.0.15-fabric+mc26.3" = _PKn1sinN;
-        "default" = _PKn1sinN;
+        "pkg-1.2.0.16-fabric+mc1.20.1" = _KzSAtO7G;
+        "pkg-1.2.0.16-fabric+mc1.21.1" = _GCxTEeNQ;
+        "pkg-1.2.0.16-fabric+mc26.1.2" = _mpFdpzGa;
+        "pkg-1.2.0.16-fabric+mc26.2" = _s2RSEUQn;
+        "pkg-1.2.0.16-fabric+mc26.3" = _FALIdkKs;
+        "pkg-1.2.0.16-fabric+mc26.4.1" = _gn1LM8YU;
+        "default" = _gn1LM8YU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kaleidoscope-tavern-refabricated";

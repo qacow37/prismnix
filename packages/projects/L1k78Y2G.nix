@@ -346,6 +346,16 @@ let
             "file" = "easyautocycler-neoforge-26.4-3.1.3.jar";
             "hash" = "sha512-4ppZwFv0eKZehQlf1or3RuTMnth/LOCg7LkZEeB+AEYM8hOcJZfcwOYXdyt9uktY0IYwMVuL+B7IO0ba+2F3Ig==";
         };
+        _VVYuze1f = {
+            "id" = "VVYuze1f";
+            "file" = "easyautocycler-neoforge-26.4-3.1.4.jar";
+            "hash" = "sha512-TWfWmwwji7kzCWZWgm3WZoNoNQcTY5jTqp7qzAsH9Aj+kAm/E5+d6xFGXzPADTahsvxOjaWR5AEPzgQ/y2rICg==";
+        };
+        _r23vqrza = {
+            "id" = "r23vqrza";
+            "file" = "easyautocycler-fabric-26.4-3.1.4.jar";
+            "hash" = "sha512-Z4v3tMzBMmPqojPIE1PtGLQtVvNWm6ENb7IH0D32sohX5yZdXIa9edN7FdLcfwnZBaaJnhudZHYB8QrqYgapQw==";
+        };
     in {
         "ySi8iy58" = _ySi8iy58;
         "RuWh62DE" = _RuWh62DE;
@@ -416,13 +426,16 @@ let
         "kJF4pFXt" = _kJF4pFXt;
         "ZvmmxZNa" = _ZvmmxZNa;
         "VS0bQCPG" = _VS0bQCPG;
+        "VVYuze1f" = _VVYuze1f;
+        "r23vqrza" = _r23vqrza;
         "neoforge-1.21.1" = _LDcogmty;
         "neoforge-1.21" = _I0QXylIk;
         "neoforge-26.1.2" = _ZlgB6AK9;
         "neoforge-1.21.11" = _kJF4pFXt;
         "neoforge-26.2" = _e0jsRq48;
         "neoforge-26.3" = _ZvmmxZNa;
-        "neoforge-26.4" = _VS0bQCPG;
+        "neoforge-26.4" = _VVYuze1f;
+        "neoforge-26.4.1" = _VVYuze1f;
         "forge-1.20.1" = _huPIJjNp;
         "fabric-1.20.1" = _VOIXvMdW;
         "fabric-1.21.1" = _J9g17kMo;
@@ -430,7 +443,8 @@ let
         "fabric-1.21.11" = _e66KKQ5F;
         "fabric-26.2" = _pg0R0qzz;
         "fabric-26.3" = _dbuJH9sY;
-        "fabric-26.4" = _Fhm8Ng8p;
+        "fabric-26.4" = _r23vqrza;
+        "fabric-26.4.1" = _r23vqrza;
         "pkg-1.1.0" = _RuWh62DE;
         "pkg-1.2.0" = _IVvnhs0s;
         "pkg-1.2.1" = _RVdez6gQ;
@@ -445,7 +459,8 @@ let
         "pkg-3.1.1" = _dtPBqGzK;
         "pkg-3.1.2" = _C6aIB32R;
         "pkg-3.1.3" = _VS0bQCPG;
-        "default" = _VS0bQCPG;
+        "pkg-3.1.4" = _r23vqrza;
+        "default" = _r23vqrza;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-auto-cycler";

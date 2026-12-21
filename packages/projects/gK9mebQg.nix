@@ -241,6 +241,16 @@ let
             "file" = "leavemybarsalone-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-K388lM6snQUR6BXJOO2dUuC0ddJqdEat0OWY6/psMjNs682uOV/1Ovqzi3kPAxZLv0sKdqEVV1WSji3eUevgKQ==";
         };
+        _i5cX8iVH = {
+            "id" = "i5cX8iVH";
+            "file" = "leavemybarsalone-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-wfk4ppjoWRwRsh9MrALJjXF+5XDW+yfwSpQkG1zkioK25XbP/oQAMUj2LQU4mDKmLfaCkML/6vPg1F4YT7fNqA==";
+        };
+        _uZZxh5lI = {
+            "id" = "uZZxh5lI";
+            "file" = "leavemybarsalone-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-EXdgNaN91qpEB+UOf7+wK8f4bWZqQMkul4RRZcbopfbDo6x0gXYpu37a8360MQkKLabTsDutoJe7AlRXaa1z8w==";
+        };
     in {
         "5ZVGevBq" = _5ZVGevBq;
         "tKsIKH5k" = _tKsIKH5k;
@@ -290,6 +300,8 @@ let
         "bPpk7PnO" = _bPpk7PnO;
         "JLnOzttp" = _JLnOzttp;
         "f1dsGTWq" = _f1dsGTWq;
+        "i5cX8iVH" = _i5cX8iVH;
+        "uZZxh5lI" = _uZZxh5lI;
         "forge-1.19.2" = _5ZVGevBq;
         "forge-1.19.3" = _Y2bJJseT;
         "forge-1.19.4" = _ky9czhBW;
@@ -318,7 +330,8 @@ let
         "fabric-26.1.2" = _juW8kakA;
         "fabric-26.2" = _8xoAPNDL;
         "fabric-26.3" = _536Rcc1N;
-        "fabric-26.4" = _JLnOzttp;
+        "fabric-26.4" = _uZZxh5lI;
+        "fabric-26.4.1" = _uZZxh5lI;
         "neoforge-1.20.4" = _U6QaV0Gd;
         "neoforge-1.21.1" = _27kYf7JI;
         "neoforge-1.21.3" = _LgLbLLui;
@@ -334,7 +347,8 @@ let
         "neoforge-26.1.2" = _GMW8DNh9;
         "neoforge-26.2" = _ki6Upjtw;
         "neoforge-26.3" = _bPpk7PnO;
-        "neoforge-26.4" = _f1dsGTWq;
+        "neoforge-26.4" = _i5cX8iVH;
+        "neoforge-26.4.1" = _i5cX8iVH;
         "pkg-v4.0.0-1.19.2-Forge" = _5ZVGevBq;
         "pkg-v4.0.0-1.19.2-Fabric" = _tKsIKH5k;
         "pkg-v5.0.0-1.19.3-Fabric" = _EOgwCGZY;
@@ -376,7 +390,8 @@ let
         "pkg-26.2.0" = _8xoAPNDL;
         "pkg-26.3.0" = _bPpk7PnO;
         "pkg-26.4.0" = _f1dsGTWq;
-        "default" = _f1dsGTWq;
+        "pkg-26.4.1" = _uZZxh5lI;
+        "default" = _uZZxh5lI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "leave-my-bars-alone";

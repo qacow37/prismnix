@@ -371,6 +371,11 @@ let
             "file" = "Warden++-1.3.9.0.jar";
             "hash" = "sha512-qx2yt/SzF9CmnlCJtCqFY6p17DO+5hn6L0mKizVAZOhlW7zsTCwwvpKTOKXaLYsSROC7YqV7+IcCVnO6QAj0YA==";
         };
+        _yYCVVQVx = {
+            "id" = "yYCVVQVx";
+            "file" = "Warden++-1.4.0.0.jar";
+            "hash" = "sha512-kee9dm4OfXab2y/v0GB0vhzy3Qon8ur4OguLaaGcZ7AB2VeWgzxeUEzmoNVk3p5IPCqiBdBbKv2S8FwT/gqggQ==";
+        };
     in {
         "mQ3XjwHu" = _mQ3XjwHu;
         "2SRG12ch" = _2SRG12ch;
@@ -446,7 +451,8 @@ let
         "vyttnCRu" = _vyttnCRu;
         "agDRiB9Y" = _agDRiB9Y;
         "3HaLybQy" = _3HaLybQy;
-        "forge-1.20.1" = _3HaLybQy;
+        "yYCVVQVx" = _yYCVVQVx;
+        "forge-1.20.1" = _yYCVVQVx;
         "pkg-1.1.8" = _mQ3XjwHu;
         "pkg-1.1.9" = _2SRG12ch;
         "pkg-1.2.0" = _emZIkeH1;
@@ -519,7 +525,8 @@ let
         "pkg-1.3.8.8" = _vyttnCRu;
         "pkg-1.3.8.9" = _agDRiB9Y;
         "pkg-1.3.9.0" = _3HaLybQy;
-        "default" = _3HaLybQy;
+        "pkg-1.4.0.0" = _yYCVVQVx;
+        "default" = _yYCVVQVx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wardenplus";

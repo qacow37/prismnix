@@ -111,6 +111,16 @@ let
             "file" = "phayriosisreborn-B.0.31-forge-1.20.1.jar";
             "hash" = "sha512-RH5B8YbAxJOnSqIPzWmqFawJXjTHRxCBUZBf6VIY0WVHTOweT2OCK1rbBwTCnxUeuRU1cSO3+Q+efXebILQOag==";
         };
+        _3QCq3NNU = {
+            "id" = "3QCq3NNU";
+            "file" = "phayriosisreborn-THE_GREAT_MERGE-1.0-forge-1.20.1.jar";
+            "hash" = "sha512-+RDrx3A71skRaOWysmF1QQ+sAiPlnbk0X3RUSkQmo5NV4wsVvVyVcsAcoj/cO0T/lOnn5C+XjZS4uIFeekg74Q==";
+        };
+        _rMYCZZ8V = {
+            "id" = "rMYCZZ8V";
+            "file" = "phayriosisreborn-1.01-forge-1.20.1.jar";
+            "hash" = "sha512-EHL+XTx2gLePrDC6mP16YFbDsuIepYAtqjqFMQqBCs1gzcNFRGidzV3EQeXOZA9SwqbkvM3fC8dmbllW2rBPgg==";
+        };
     in {
         "By4y52SY" = _By4y52SY;
         "uDgPGpLw" = _uDgPGpLw;
@@ -134,7 +144,9 @@ let
         "5uVWw29v" = _5uVWw29v;
         "exQOF1a1" = _exQOF1a1;
         "sYok8eUS" = _sYok8eUS;
-        "forge-1.20.1" = _sYok8eUS;
+        "3QCq3NNU" = _3QCq3NNU;
+        "rMYCZZ8V" = _rMYCZZ8V;
+        "forge-1.20.1" = _rMYCZZ8V;
         "pkg-0.2.0.0" = _By4y52SY;
         "pkg-0.3.0.0" = _uDgPGpLw;
         "pkg-0.3.1.0" = _AJF7Tb2u;
@@ -156,7 +168,9 @@ let
         "pkg-0.2" = _5uVWw29v;
         "pkg-0.3" = _exQOF1a1;
         "pkg-0.31" = _sYok8eUS;
-        "default" = _sYok8eUS;
+        "pkg-1.0" = _3QCq3NNU;
+        "pkg-1.01" = _rMYCZZ8V;
+        "default" = _rMYCZZ8V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "phayriosis-parasite-infection";

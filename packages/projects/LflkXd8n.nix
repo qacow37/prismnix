@@ -161,6 +161,26 @@ let
             "file" = "hysi-mc26.3-1.0.0+mc26.3.jar";
             "hash" = "sha512-Es83b3belpQkgWF1U92OnI3TsIVGgVhEAQk2Zab372CAZ39TL86zHQBpy868hzdMaxNTehkO/B4wna2nLY3GYg==";
         };
+        _TT6SDR8d = {
+            "id" = "TT6SDR8d";
+            "file" = "hysi-mc26.4-1.0.0+mc26.4.jar";
+            "hash" = "sha512-dgRfdITd34SGf85CAvRWhMZ778gg8pIIvqJjaZeNj3zpbaTXDQl1RWjgv4rSpeLvqi1nnKPB97FO01LZrrjTnA==";
+        };
+        _2C1p5Orm = {
+            "id" = "2C1p5Orm";
+            "file" = "hysi-mc26.4.1-1.0.0+mc26.4.1.jar";
+            "hash" = "sha512-CcXO3Kzp7BLekZPDD/4+rqOnVw/AR7oen/MF4Udv2IV5TwUlzxp4lzIVfWeCSJ8sEGyzLUNbQ9/AEEwmMRoxoQ==";
+        };
+        _xGk4CIyt = {
+            "id" = "xGk4CIyt";
+            "file" = "hysi-mc26.4.1-neoforge-1.0.0+mc26.4.1.jar";
+            "hash" = "sha512-KaLc22rwimNitxOG6byn+F58D66U5OInsxDumXznugK0Lh1c3wSQvMmnRBuHaCYkTPhJsri1Wg28m/WrZKIlVw==";
+        };
+        _AFr4c3jg = {
+            "id" = "AFr4c3jg";
+            "file" = "hysi-mc26.4-neoforge-1.0.0+mc26.4.jar";
+            "hash" = "sha512-GhTh8HTf/p2rT1bOYBsJBu0TFxIf0QUiSKDDV7Z9aNSxsLov0V6Ni2UoUNkdV2bBL83COfYBaMblEOAaXhixWQ==";
+        };
     in {
         "NVRb2kbn" = _NVRb2kbn;
         "Y5UfHydS" = _Y5UfHydS;
@@ -194,6 +214,10 @@ let
         "N1MarXSe" = _N1MarXSe;
         "LJ5Mygrb" = _LJ5Mygrb;
         "Dl9rNfPH" = _Dl9rNfPH;
+        "TT6SDR8d" = _TT6SDR8d;
+        "2C1p5Orm" = _2C1p5Orm;
+        "xGk4CIyt" = _xGk4CIyt;
+        "AFr4c3jg" = _AFr4c3jg;
         "neoforge-1.21.11" = _NVRb2kbn;
         "neoforge-1.21.5" = _7LG6DpwT;
         "neoforge-1.21.1" = _Y7rZKRyS;
@@ -210,6 +234,8 @@ let
         "neoforge-1.21.3" = _E6TXHhH4;
         "neoforge-26.2" = _UBW4xx7U;
         "neoforge-26.3" = _LJ5Mygrb;
+        "neoforge-26.4.1" = _xGk4CIyt;
+        "neoforge-26.4" = _AFr4c3jg;
         "fabric-26.1.1" = _Y5UfHydS;
         "fabric-1.21.6" = _c6y9Etn2;
         "fabric-26.1.2" = _hP9LOXcc;
@@ -226,6 +252,8 @@ let
         "fabric-1.21.8" = _iT0EwWkm;
         "fabric-26.2" = _N1MarXSe;
         "fabric-26.3" = _Dl9rNfPH;
+        "fabric-26.4" = _TT6SDR8d;
+        "fabric-26.4.1" = _2C1p5Orm;
         "pkg-1.0.0+mc1.21.11-neoforge" = _NVRb2kbn;
         "pkg-1.0.0+mc26.1.1-fabric" = _Y5UfHydS;
         "pkg-1.0.0+mc1.21.6-fabric" = _c6y9Etn2;
@@ -258,7 +286,11 @@ let
         "pkg-1.0.0+mc26.2-fabric" = _N1MarXSe;
         "pkg-1.0.0+mc26.3-neoforge" = _LJ5Mygrb;
         "pkg-1.0.0+mc26.3-fabric" = _Dl9rNfPH;
-        "default" = _Dl9rNfPH;
+        "pkg-1.0.0+mc26.4-fabric" = _TT6SDR8d;
+        "pkg-1.0.0+mc26.4.1-fabric" = _2C1p5Orm;
+        "pkg-1.0.0+mc26.4.1-neoforge" = _xGk4CIyt;
+        "pkg-1.0.0+mc26.4-neoforge" = _AFr4c3jg;
+        "default" = _AFr4c3jg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hide-your-server-ip";

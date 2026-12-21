@@ -401,6 +401,16 @@ let
             "file" = "nerb-neoforge-0.6.2.1+1.21.1.jar";
             "hash" = "sha512-08ub0RkNV8objYMZA6tD7Hak6pzhLtx2LeWoTqKNMm4Rw7m8e7xHBVTsDswFG2EsdkxzaO6r0L7c10aje9RcJg==";
         };
+        _nE6eKFsc = {
+            "id" = "nE6eKFsc";
+            "file" = "nerb-fabric-0.6.2+26.4.1.jar";
+            "hash" = "sha512-Yl6LGSEefdXh02W/b7da/RCcuqssoInwQZ9ICAwtn1u0WF0i58olE9VtRKxo0v5Zw7na0MB4QysPoFkCslt7hQ==";
+        };
+        _NXYE8jcm = {
+            "id" = "NXYE8jcm";
+            "file" = "nerb-neoforge-0.6.2+26.4.1.jar";
+            "hash" = "sha512-vWs+ge6CEj56/bpMypNiOBQhIfCXEvBpNxB4WeZGAoc5hGMXIg57nY3NSqwJbMZMEaJFHdKNJmGAEc9YUAd2EA==";
+        };
     in {
         "TXL5AFHt" = _TXL5AFHt;
         "hRhjlsGv" = _hRhjlsGv;
@@ -482,6 +492,8 @@ let
         "OrjthXly" = _OrjthXly;
         "ZdaiS3rt" = _ZdaiS3rt;
         "xYoXxIVs" = _xYoXxIVs;
+        "nE6eKFsc" = _nE6eKFsc;
+        "NXYE8jcm" = _NXYE8jcm;
         "fabric-1.20" = _TXL5AFHt;
         "fabric-1.20.1" = _hiLb6QFe;
         "fabric-1.19.4" = _21LpGT5f;
@@ -499,6 +511,7 @@ let
         "fabric-26.1.2" = _PFZnozRg;
         "fabric-26.3" = _Tle5TQt1;
         "fabric-26.2" = _vzHsnu7X;
+        "fabric-26.4.1" = _nE6eKFsc;
         "forge-1.20" = _hRhjlsGv;
         "forge-1.20.1" = _xXV9YBzF;
         "forge-1.19.4" = _pS6CtSMa;
@@ -534,6 +547,7 @@ let
         "neoforge-26.1.2" = _yaO4UWu7;
         "neoforge-26.3" = _UZ8eH7X1;
         "neoforge-26.2" = _1I7BFfB3;
+        "neoforge-26.4.1" = _NXYE8jcm;
         "pkg-0.3" = _hygTWrEc;
         "pkg-0.3.1" = _TF263yIt;
         "pkg-0.4" = _LcOyiz2j;
@@ -561,7 +575,8 @@ let
         "pkg-0.6.2+1.21.1" = _JxnUIrYz;
         "pkg-0.4.0.1" = _OrjthXly;
         "pkg-0.6.2.1+1.21.1" = _xYoXxIVs;
-        "default" = _xYoXxIVs;
+        "pkg-0.6.2+26.4.1" = _NXYE8jcm;
+        "default" = _NXYE8jcm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "notenoughrecipebook";

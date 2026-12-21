@@ -391,6 +391,36 @@ let
             "file" = "armorstatues-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-slM/heyABOP5Wg5hivkw43evqoXvcsoziT3CZ0sBm3uwiScFIGdzUX5N6bx2rRjBVernLhHLcIu9pxiCbfCTfQ==";
         };
+        _jJOcC7VB = {
+            "id" = "jJOcC7VB";
+            "file" = "armorstatues-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-is1FMROvg2Ocl5Snn3+jFrSQyxUG2Q5NsuZ30iV6a4XiH72EpFmiYbSE1qfeHCFrnfVH3i9Rdzg3Vcf1bGbQ8w==";
+        };
+        _dmUTlPf5 = {
+            "id" = "dmUTlPf5";
+            "file" = "armorstatues-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-5MWREyT5GQcXVJsP8FYBhkKDd6nOLoa0afFr3pUMYiQDfJvkvyJho3sdcqeWlwVUEA2b5qemE8LNMtcD+IQHuw==";
+        };
+        _8D2Db6Vi = {
+            "id" = "8D2Db6Vi";
+            "file" = "armorstatues-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-REPYHW4sLx18eYddJD2dOF+Za82QXWmVvg60SDg9IHHwae4UREI7TCIYi9OyW+ggK6G8/kn8iHVMaWD1dc4zMw==";
+        };
+        _FZlzitZz = {
+            "id" = "FZlzitZz";
+            "file" = "armorstatues-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-xqPhgimhqrLD2c6xKjqEqRYuv7uIK78cp4PNIkAPgD/avY1v+z5tnSgA4oPGQvq2GmYrr35+v5DGIyVY1FRICA==";
+        };
+        _Pv5qJ1SO = {
+            "id" = "Pv5qJ1SO";
+            "file" = "armorstatues-v26.4.3-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-unBea1dENKpUfaZxWz+VXBwJAkx0G9d66cvapwuDCji+H97bccgzegyEz0hW7ySkocoK5hbO5is2DLllO2WjXA==";
+        };
+        _XZav2dzm = {
+            "id" = "XZav2dzm";
+            "file" = "armorstatues-v26.4.3-mc26.4.x+fabric.jar";
+            "hash" = "sha512-XPHB9hbM3i310Sc7GqIurMfUDJLicrDTZg9Gu2ReEGh8leA3fmsGhazJi6VLFilhmqFOyVi0dYi2joIOsqefAg==";
+        };
     in {
         "pFjsdj0w" = _pFjsdj0w;
         "wCjS2nPm" = _wCjS2nPm;
@@ -470,6 +500,12 @@ let
         "RVyryuxi" = _RVyryuxi;
         "6cqYDk4U" = _6cqYDk4U;
         "bHU8eFqX" = _bHU8eFqX;
+        "jJOcC7VB" = _jJOcC7VB;
+        "dmUTlPf5" = _dmUTlPf5;
+        "8D2Db6Vi" = _8D2Db6Vi;
+        "FZlzitZz" = _FZlzitZz;
+        "Pv5qJ1SO" = _Pv5qJ1SO;
+        "XZav2dzm" = _XZav2dzm;
         "forge-1.19.2" = _ASuYpCVK;
         "forge-1.20.1" = _Oa75lUzE;
         "forge-1.20.4" = _xXaJqRLu;
@@ -491,7 +527,8 @@ let
         "fabric-26.1.2" = _yLTFQpRr;
         "fabric-26.2" = _OTrTFyqZ;
         "fabric-26.3" = _9Yhd6zJ9;
-        "fabric-26.4" = _bHU8eFqX;
+        "fabric-26.4" = _XZav2dzm;
+        "fabric-26.4.1" = _XZav2dzm;
         "neoforge-1.20.4" = _nR13iWhg;
         "neoforge-1.21" = _hTrGF0fo;
         "neoforge-1.21.1" = _SGpwIu7v;
@@ -508,7 +545,8 @@ let
         "neoforge-26.1.2" = _IP75msWr;
         "neoforge-26.2" = _7p70dAw6;
         "neoforge-26.3" = _RVyryuxi;
-        "neoforge-26.4" = _6cqYDk4U;
+        "neoforge-26.4" = _Pv5qJ1SO;
+        "neoforge-26.4.1" = _Pv5qJ1SO;
         "pkg-v4.0.0-1.19.2-Forge" = _pFjsdj0w;
         "pkg-v4.0.0-1.19.2-Fabric" = _wCjS2nPm;
         "pkg-v4.0.1-1.19.2-Fabric" = _d9TIPZeE;
@@ -579,7 +617,10 @@ let
         "pkg-26.2.0" = _7p70dAw6;
         "pkg-26.3.0" = _RVyryuxi;
         "pkg-26.4.0" = _bHU8eFqX;
-        "default" = _bHU8eFqX;
+        "pkg-26.4.1" = _dmUTlPf5;
+        "pkg-26.4.2" = _FZlzitZz;
+        "pkg-26.4.3" = _XZav2dzm;
+        "default" = _XZav2dzm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armor-statues";

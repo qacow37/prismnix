@@ -61,6 +61,21 @@ let
             "file" = "villagerdrops-neoforge-1.0.0+26.1.2.jar";
             "hash" = "sha512-NUB1+vGTqGgeNhdNOI0EsMcZSssSFsmQKTpnbPJZBRkqplr5q3E4LDXVL/tC7C71eGM0hOyQuVwqZ422Fixf2w==";
         };
+        _NitkYDgE = {
+            "id" = "NitkYDgE";
+            "file" = "villagerdrops-1.0.1-fabric+26.4.1.jar";
+            "hash" = "sha512-41AzxXVFGP/VP2C88pJqp6mkCr3ObmV5LjJCH7PbNdjlYNAPWyPO0lYo/w9Qwp3Rz9YModS5NvBUei1zYinE9A==";
+        };
+        _LyBFnHBz = {
+            "id" = "LyBFnHBz";
+            "file" = "villagerdrops-1.0.1-neoforge+26.4.1.jar";
+            "hash" = "sha512-bLsxljBhKaHZsTLrhTkXUeF5rsWTXn+jGS43VPefVbbKeV0CSJxwM7tCNSdQ9cXV0BztV2gcYTA6WDnGXl+dzA==";
+        };
+        _CYbUhXCd = {
+            "id" = "CYbUhXCd";
+            "file" = "villagerdrops-1.0.1-forge+26.4.1.jar";
+            "hash" = "sha512-wnNvyMzgxoy7V+pQ3wdJk/xCCNuh1P3tmfhj96jy62ygfNGndsl+7iFR2CXUQkz5cgH4ARARI3gXM08JlGDgsA==";
+        };
     in {
         "dulKWTCy" = _dulKWTCy;
         "Tp9zLHYh" = _Tp9zLHYh;
@@ -74,6 +89,9 @@ let
         "v93IEkjx" = _v93IEkjx;
         "1WsL9Z8e" = _1WsL9Z8e;
         "llDjCsdR" = _llDjCsdR;
+        "NitkYDgE" = _NitkYDgE;
+        "LyBFnHBz" = _LyBFnHBz;
+        "CYbUhXCd" = _CYbUhXCd;
         "fabric-1.19.4" = _dulKWTCy;
         "fabric-1.20.1" = _Tp9zLHYh;
         "fabric-1.20.2" = _Uw6NNHmA;
@@ -83,10 +101,13 @@ let
         "fabric-1.21.3" = _8okF1BCy;
         "fabric-1.21.5" = _v93IEkjx;
         "fabric-1.21.10" = _1WsL9Z8e;
+        "fabric-26.4.1" = _NitkYDgE;
         "quilt-1.20.1" = _Tp9zLHYh;
         "forge-1.20.1" = _kuh2PqVf;
         "forge-1.20" = _LTbJvHIQ;
+        "forge-26.4.1" = _CYbUhXCd;
         "neoforge-26.1.2" = _llDjCsdR;
+        "neoforge-26.4.1" = _LyBFnHBz;
         "pkg-1.1.4" = _dulKWTCy;
         "pkg-1.1.6" = _Tp9zLHYh;
         "pkg-1.3.0" = _LTbJvHIQ;
@@ -94,7 +115,8 @@ let
         "pkg-1.5.1" = _oEB4VLoo;
         "pkg-1.0.0" = _llDjCsdR;
         "pkg-1.1.0" = _Spp2OJnB;
-        "default" = _llDjCsdR;
+        "pkg-1.0.1" = _CYbUhXCd;
+        "default" = _CYbUhXCd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villagers-drop-emeralds-on-death";

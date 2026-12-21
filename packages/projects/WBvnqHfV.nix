@@ -341,6 +341,16 @@ let
             "file" = "natures_spirit-fabric-1.21.1-2.4.2.jar";
             "hash" = "sha512-2wmLjWMH8vJl/MGHC65KSd5IXy8JdBwd4vsiMOEwnBhaD+F/7ZWGNttfxsURh2AsVFxjH3uIE6aIDVdfQFOStw==";
         };
+        _xaMI45uJ = {
+            "id" = "xaMI45uJ";
+            "file" = "natures_spirit-fabric-1.21.1-2.4.3.jar";
+            "hash" = "sha512-5l7erwioC1Nxrd5htMCLw/P5pp2/rYxtIveH5pksr+1u3CE9YvEV+Yyf86n7sAJsTzyC1B/iRdUx8QAzW3+amw==";
+        };
+        _s7iUNnAb = {
+            "id" = "s7iUNnAb";
+            "file" = "natures_spirit-neoforge-1.21.1-2.4.3.jar";
+            "hash" = "sha512-pwZFPsnS5aLO7yaR7osAUIWZMgY0RNeuGmkDovLdKVaemKU8YvnnCjVvPNBr2Y5T+hBa1rwmOGTdLNEhrd40aA==";
+        };
     in {
         "6GCFqmxu" = _6GCFqmxu;
         "cUt9cfpK" = _cUt9cfpK;
@@ -410,11 +420,13 @@ let
         "9ukaoAYN" = _9ukaoAYN;
         "XZJTOmL2" = _XZJTOmL2;
         "wruJEw5m" = _wruJEw5m;
+        "xaMI45uJ" = _xaMI45uJ;
+        "s7iUNnAb" = _s7iUNnAb;
         "fabric-1.20.1" = _GW1xcaGA;
         "fabric-1.20.4" = _t2i6toEm;
         "fabric-1.20.6" = _PEDBSmFj;
         "fabric-1.21" = _tDTCH8Qv;
-        "fabric-1.21.1" = _wruJEw5m;
+        "fabric-1.21.1" = _xaMI45uJ;
         "fabric-26.1.2" = _WTzZA3gg;
         "quilt-1.20.1" = _vLbQwq6H;
         "quilt-1.20.4" = _t2i6toEm;
@@ -422,8 +434,8 @@ let
         "quilt-1.21" = _tDTCH8Qv;
         "quilt-1.21.1" = _znuiO1Jm;
         "forge-1.20.1" = _ri5j4RHM;
-        "neoforge-1.21.1" = _XZJTOmL2;
-        "neoforge-1.21" = _XZJTOmL2;
+        "neoforge-1.21.1" = _s7iUNnAb;
+        "neoforge-1.21" = _s7iUNnAb;
         "neoforge-26.1.2" = _fXzcxJN1;
         "pkg-1.0" = _6GCFqmxu;
         "pkg-1.1" = _cUt9cfpK;
@@ -484,7 +496,8 @@ let
         "pkg-2.3.2-1.21.1" = _EQReaqUo;
         "pkg-2.4.1" = _9ukaoAYN;
         "pkg-2.4.2" = _wruJEw5m;
-        "default" = _wruJEw5m;
+        "pkg-2.4.3" = _s7iUNnAb;
+        "default" = _s7iUNnAb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "natures-spirit";

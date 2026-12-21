@@ -81,6 +81,11 @@ let
             "file" = "Bow & Crossbow reworked.zip";
             "hash" = "sha512-2GJZEaJLeC450xQi8bSXHcYmk+MMEDSAOMtEWLlzS/iSVtM20k8QgNo9WJI9k9/JVKyssUnhTDwFNmKoi/JTyA==";
         };
+        _feSZY3pk = {
+            "id" = "feSZY3pk";
+            "file" = "Bow & Crossbow reworked 26.4.zip";
+            "hash" = "sha512-zE8gm4VP2SNH7IJjSEpKEB6EddOq+lYjSL4Lj7yF1bgVxzuEG2Szyr1RnvqmVDJrAQqE/A2YpEbI3FKhtnXmXg==";
+        };
     in {
         "CsItOXzH" = _CsItOXzH;
         "YVgq9nke" = _YVgq9nke;
@@ -98,6 +103,7 @@ let
         "bdjUiqu6" = _bdjUiqu6;
         "GWuumuYM" = _GWuumuYM;
         "5B6lD4bY" = _5B6lD4bY;
+        "feSZY3pk" = _feSZY3pk;
         "minecraft-1.20" = _CsItOXzH;
         "minecraft-1.20.1" = _CsItOXzH;
         "minecraft-1.20.2" = _YVgq9nke;
@@ -122,6 +128,7 @@ let
         "minecraft-26.1.2" = _bdjUiqu6;
         "minecraft-26.2" = _GWuumuYM;
         "minecraft-26.3" = _5B6lD4bY;
+        "minecraft-26.4" = _feSZY3pk;
         "pkg-v1-1.20-1.20.1" = _CsItOXzH;
         "pkg-1.20.2" = _YVgq9nke;
         "pkg-1.20.3-1.20.4" = _enb1EvQF;
@@ -138,7 +145,8 @@ let
         "pkg-26.1.2" = _bdjUiqu6;
         "pkg-26.2" = _GWuumuYM;
         "pkg-26.3" = _5B6lD4bY;
-        "default" = _5B6lD4bY;
+        "pkg-26.4" = _feSZY3pk;
+        "default" = _feSZY3pk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bow-crossbow-reworked";

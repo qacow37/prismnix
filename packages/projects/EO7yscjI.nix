@@ -46,6 +46,11 @@ let
             "file" = "EffectMonitor-build-014.jar";
             "hash" = "sha512-J22Zd3dVN4ISKhmG2c9nzqdyWdmYvBrK/xhTbV1gBJrhEaFiriRdaZ5Hh3bT0weDQXy2uOJQOHprXiol1AO6Fg==";
         };
+        _LipnnN3a = {
+            "id" = "LipnnN3a";
+            "file" = "EffectMonitor-build-015.jar";
+            "hash" = "sha512-PfUt+uEp3u0U00UYf/dyGnz6iwdv/bGfXmNINRnAeCOyrPaRHHwFppJIwffdlsL+WanaL+Zs/OKEQt2MhQHtgQ==";
+        };
     in {
         "dTzFe0ks" = _dTzFe0ks;
         "8IB1Gd8z" = _8IB1Gd8z;
@@ -56,6 +61,7 @@ let
         "hqgexpWW" = _hqgexpWW;
         "VDG078Bg" = _VDG078Bg;
         "6QyBGMIH" = _6QyBGMIH;
+        "LipnnN3a" = _LipnnN3a;
         "fabric-1.21.5" = _dTzFe0ks;
         "fabric-1.21.6" = _8IB1Gd8z;
         "fabric-1.21.7" = _Em4Rrc5F;
@@ -65,6 +71,7 @@ let
         "fabric-26.1.2" = _hqgexpWW;
         "fabric-26.2" = _VDG078Bg;
         "fabric-26.3" = _6QyBGMIH;
+        "fabric-26.4.1" = _LipnnN3a;
         "pkg-1.0.0" = _dTzFe0ks;
         "pkg-1.0.1" = _8IB1Gd8z;
         "pkg-1.0.2" = _Em4Rrc5F;
@@ -74,7 +81,8 @@ let
         "pkg-1.0.6" = _hqgexpWW;
         "pkg-1.0.7" = _VDG078Bg;
         "pkg-1.0.8" = _6QyBGMIH;
-        "default" = _6QyBGMIH;
+        "pkg-1.0.9" = _LipnnN3a;
+        "default" = _LipnnN3a;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "effect-monitor";

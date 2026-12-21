@@ -231,6 +231,16 @@ let
             "file" = "resourcepackoverrides-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-3PpgY6MIiHb9ml0LoXMHDhOHmU7G7oGqNtukRdSz9LY4RMacolZsNC28LGj9nufPykBWUcMgEu3upv2gbdsndg==";
         };
+        _vZdIRYMJ = {
+            "id" = "vZdIRYMJ";
+            "file" = "resourcepackoverrides-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-oihAFAqJGYL17iwZzYFtaRKRe4aUlw7hZqI/Hv75WECrSXYTJRTIY3NZebDh0N5D/PzmP/W5VPjH5Esql9kNsg==";
+        };
+        _WneMdHsG = {
+            "id" = "WneMdHsG";
+            "file" = "resourcepackoverrides-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-jDEg4dPQMLWUjaQgUTm3ZeRXcDL1cyOieSOL5I97cYcPkBeKEWqEXspQlBYVfLIwFdbOUpFlbSDwpJ31nsoOvQ==";
+        };
     in {
         "75cP6OFf" = _75cP6OFf;
         "VURGnnOp" = _VURGnnOp;
@@ -278,6 +288,8 @@ let
         "SpIS4iHy" = _SpIS4iHy;
         "fm8mb267" = _fm8mb267;
         "tpOnPWr9" = _tpOnPWr9;
+        "vZdIRYMJ" = _vZdIRYMJ;
+        "WneMdHsG" = _WneMdHsG;
         "forge-1.20.1" = _fw5ouviG;
         "forge-1.20" = _BZk6Rpzr;
         "forge-1.20.4" = _ca1gtWor;
@@ -298,7 +310,8 @@ let
         "fabric-26.1.2" = _IBl86Vl9;
         "fabric-26.2" = _rzgCX4qP;
         "fabric-26.3" = _SpIS4iHy;
-        "fabric-26.4" = _fm8mb267;
+        "fabric-26.4" = _WneMdHsG;
+        "fabric-26.4.1" = _WneMdHsG;
         "neoforge-1.20.4" = _HNAkJD9z;
         "neoforge-1.21" = _NWSqgGWz;
         "neoforge-1.21.1" = _xf3H2eJV;
@@ -314,7 +327,8 @@ let
         "neoforge-26.1.2" = _CUBr5BFo;
         "neoforge-26.2" = _5OLft2pU;
         "neoforge-26.3" = _ASmjx5da;
-        "neoforge-26.4" = _tpOnPWr9;
+        "neoforge-26.4" = _vZdIRYMJ;
+        "neoforge-26.4.1" = _vZdIRYMJ;
         "pkg-v8.0.0-1.20.1-Forge" = _75cP6OFf;
         "pkg-v8.0.0-1.20.1-Fabric" = _VURGnnOp;
         "pkg-v7.0.0-1.20-Forge" = _BZk6Rpzr;
@@ -353,7 +367,8 @@ let
         "pkg-26.2.0" = _5OLft2pU;
         "pkg-26.3.0" = _SpIS4iHy;
         "pkg-26.4.0" = _tpOnPWr9;
-        "default" = _tpOnPWr9;
+        "pkg-26.4.1" = _WneMdHsG;
+        "default" = _WneMdHsG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "resource-pack-overrides";

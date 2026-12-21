@@ -96,6 +96,31 @@ let
             "file" = "butterfly-api-1.4.1+1.21.11.jar";
             "hash" = "sha512-FLz+fiBLgBpu1WGh8RL7BRNUHTKQKc82OkoMSL8dAlvN3zbHhEM6xD4AtUXwNW1Y0EKH1QQh1KCblCG3IIjumA==";
         };
+        _vKjBgZrk = {
+            "id" = "vKjBgZrk";
+            "file" = "butterfly-api-1.4.2+1.21.1.jar";
+            "hash" = "sha512-1CvzCwiJcAWLMRNdKGINczKiCDJyTAug5vSJxIMUu+L/HBFx/VNKMP4PQ3q1E3pDHMuxvnhGpEqsii5zjmrcow==";
+        };
+        _wGYmSFbY = {
+            "id" = "wGYmSFbY";
+            "file" = "butterfly-api-1.4.2+1.21.11.jar";
+            "hash" = "sha512-wKy808/okno/XlqgS3o6y7iv4mxDWKSvxHVQiNtUDmkjJe9T9gllc1giCwpcTzd756T/BmWJUAdWsg3qScQjgw==";
+        };
+        _goD4allG = {
+            "id" = "goD4allG";
+            "file" = "butterfly-api-1.4.2+26.1.jar";
+            "hash" = "sha512-GNYHuastswA4FdJYOqV3wjcPFrQxicdDKMlaqUNMP8s5mQSwHo+URjIwJ/EtMWqIQ0FQRq9pXZSnLtqVbI8RAg==";
+        };
+        _PiTMCeQP = {
+            "id" = "PiTMCeQP";
+            "file" = "butterfly-api-1.4.2+26.2.jar";
+            "hash" = "sha512-6NIUkAxZjnNso+3V8zrgtXyDR4pe5Ciaq/SafQlv8rtJo5sZyXq4HnNtj5sLywLTN4PL8eNG24Iy/e2KZ5ppVw==";
+        };
+        _O5BWOXo3 = {
+            "id" = "O5BWOXo3";
+            "file" = "butterfly-api-1.4.2+26.3.jar";
+            "hash" = "sha512-Z7zAQaoZnuecjP7j0wvw/3tTnCLVzxn1QFMvbU56BDluqT7glg+jnG3t2cqlv1Ztw8R9bXnd03KoLDUXN8TXIw==";
+        };
     in {
         "Vuuc2HCK" = _Vuuc2HCK;
         "K4OEqLfg" = _K4OEqLfg;
@@ -116,12 +141,17 @@ let
         "C9LGjkTK" = _C9LGjkTK;
         "5FH16Djg" = _5FH16Djg;
         "P7COqzyq" = _P7COqzyq;
+        "vKjBgZrk" = _vKjBgZrk;
+        "wGYmSFbY" = _wGYmSFbY;
+        "goD4allG" = _goD4allG;
+        "PiTMCeQP" = _PiTMCeQP;
+        "O5BWOXo3" = _O5BWOXo3;
         "fabric-1.20.1" = _lKk5fTMs;
-        "fabric-1.21.1" = _5FH16Djg;
-        "fabric-1.21.11" = _P7COqzyq;
-        "fabric-26.3" = _KrzLmtAb;
-        "fabric-26.2" = _Ku3sWUX4;
-        "fabric-26.1" = _TXUbY6YC;
+        "fabric-1.21.1" = _vKjBgZrk;
+        "fabric-1.21.11" = _wGYmSFbY;
+        "fabric-26.3" = _O5BWOXo3;
+        "fabric-26.2" = _PiTMCeQP;
+        "fabric-26.1" = _goD4allG;
         "quilt-1.20.1" = _lKk5fTMs;
         "quilt-1.21.11" = _C9LGjkTK;
         "quilt-1.21.1" = _5FH16Djg;
@@ -144,7 +174,12 @@ let
         "pkg-1.4.0+1.21.11" = _C9LGjkTK;
         "pkg-1.4.0+1.21.1" = _5FH16Djg;
         "pkg-1.4.1+1.21.11" = _P7COqzyq;
-        "default" = _P7COqzyq;
+        "pkg-1.4.2+1.21.1" = _vKjBgZrk;
+        "pkg-1.4.2+1.21.11" = _wGYmSFbY;
+        "pkg-1.4.2+26.1" = _goD4allG;
+        "pkg-1.4.2+26.2" = _PiTMCeQP;
+        "pkg-1.4.2+26.3" = _O5BWOXo3;
+        "default" = _O5BWOXo3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "butterfly-api";

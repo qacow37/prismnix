@@ -231,6 +231,16 @@ let
             "file" = "helditemtooltips-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-aCWx6u1V0GzMv2UW1YV8qa7uFuMOz565fSCTZNu+AWrR+NI/H1lcGUHoDrQV+nfcERjrHMtv271gTvwtWmnwzA==";
         };
+        _QNj0Zufc = {
+            "id" = "QNj0Zufc";
+            "file" = "helditemtooltips-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-o4s/3rKCnOyf2jh0xYwgHggd4BghvboGGywO3mAPhl7KBVlgYJ9rwILHVHuPGIm7eGOcM0g7pQyGBGwn0xXUPw==";
+        };
+        _W9pa38ux = {
+            "id" = "W9pa38ux";
+            "file" = "helditemtooltips-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-FmQiWsT8qoVe1Av0JXnH+ts8SXwZiGM0BjR5hLG2udkFl7Z+sp7A9xqLlTFbRtn/9/JyiDsKmMrcSTjeYrj5vw==";
+        };
     in {
         "q3WY4GQl" = _q3WY4GQl;
         "tLUWTl3e" = _tLUWTl3e;
@@ -278,6 +288,8 @@ let
         "bCaIXr3p" = _bCaIXr3p;
         "liKJFGy6" = _liKJFGy6;
         "EU9QmDFK" = _EU9QmDFK;
+        "QNj0Zufc" = _QNj0Zufc;
+        "W9pa38ux" = _W9pa38ux;
         "forge-1.19.2" = _q3WY4GQl;
         "forge-1.19.3" = _PNGvUyIg;
         "forge-1.19.4" = _fG06ALW8;
@@ -304,7 +316,8 @@ let
         "fabric-26.1.2" = _yIcgS2IU;
         "fabric-26.2" = _a9PRB0aK;
         "fabric-26.3" = _3uxwamnO;
-        "fabric-26.4" = _liKJFGy6;
+        "fabric-26.4" = _W9pa38ux;
+        "fabric-26.4.1" = _W9pa38ux;
         "neoforge-1.20.4" = _gfwyM0Mn;
         "neoforge-1.21.1" = _GLzG8UbN;
         "neoforge-1.21.3" = _NrxxieZW;
@@ -320,7 +333,8 @@ let
         "neoforge-26.1.2" = _ICBcNKiA;
         "neoforge-26.2" = _JgPYTlnq;
         "neoforge-26.3" = _bCaIXr3p;
-        "neoforge-26.4" = _EU9QmDFK;
+        "neoforge-26.4" = _QNj0Zufc;
+        "neoforge-26.4.1" = _QNj0Zufc;
         "pkg-v4.0.0-1.19.2-Forge" = _q3WY4GQl;
         "pkg-v4.0.0-1.19.2-Fabric" = _tLUWTl3e;
         "pkg-v5.0.0-1.19.3-Fabric" = _MVKq40fY;
@@ -358,7 +372,8 @@ let
         "pkg-26.2.0" = _a9PRB0aK;
         "pkg-26.3.0" = _bCaIXr3p;
         "pkg-26.4.0" = _EU9QmDFK;
-        "default" = _EU9QmDFK;
+        "pkg-26.4.1" = _W9pa38ux;
+        "default" = _W9pa38ux;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "held-item-tooltips";

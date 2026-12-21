@@ -86,6 +86,11 @@ let
             "file" = "++relauncher-0.8.4-beta-shadow.jar";
             "hash" = "sha512-QzKMEKGAydVlpBtlYi84ypAm2kLFZZtNsU4Yv+0r41K9sZe1VuE13R/QHQD0wa3EUF3quxujXGv449DJHNdWWw==";
         };
+        _H6Dbpj7n = {
+            "id" = "H6Dbpj7n";
+            "file" = "++relauncher-0.8.5-shadow.jar";
+            "hash" = "sha512-QFql3bvarrV5i0Q0Ac1dcEWzWQlg5ELTTB2zrsMXRr5x3cuIMYWJTNOyPUfzuy/NOFYcDhHdlxgl/+tRhrtMcA==";
+        };
     in {
         "RNC2TCZf" = _RNC2TCZf;
         "JoHAMQXu" = _JoHAMQXu;
@@ -104,7 +109,8 @@ let
         "EGetBgU3" = _EGetBgU3;
         "7h1RIhQ8" = _7h1RIhQ8;
         "3ZIpUBVp" = _3ZIpUBVp;
-        "forge-1.12.2" = _3ZIpUBVp;
+        "H6Dbpj7n" = _H6Dbpj7n;
+        "forge-1.12.2" = _H6Dbpj7n;
         "pkg-0.3.10-beta" = _RNC2TCZf;
         "pkg-0.3.12-beta" = _JoHAMQXu;
         "pkg-0.4.6-beta" = _AW3lT0sc;
@@ -122,7 +128,8 @@ let
         "pkg-0.8.2" = _EGetBgU3;
         "pkg-0.8.3-beta" = _7h1RIhQ8;
         "pkg-0.8.4" = _3ZIpUBVp;
-        "default" = _3ZIpUBVp;
+        "pkg-0.8.5" = _H6Dbpj7n;
+        "default" = _H6Dbpj7n;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cleanroom-relauncher-unofficial";

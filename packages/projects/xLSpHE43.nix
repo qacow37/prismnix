@@ -221,6 +221,16 @@ let
             "file" = "enchantmentinsights-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-sOZBsO+xxbHhMTCHza2MDantKJPJhzWkHLQmjXuGv3L0o8eDtqWIupwtHQwFVa1m/aXee2vgFGdcPXv1vUw+5A==";
         };
+        _JoqO36rb = {
+            "id" = "JoqO36rb";
+            "file" = "enchantmentinsights-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-902bZgJbMsG/IuCmOmUyHHnVM0xT0VMY1Xbmo8SUb7TjZD/HM0JNmW8DgX6hB4q5JzuFeacOridh+pDhdIm8ug==";
+        };
+        _2IfAkOuT = {
+            "id" = "2IfAkOuT";
+            "file" = "enchantmentinsights-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-5t/dNYBfyEMz4JNSMMW0+xq+4jkgkCT1CyzL6se/1LzNAdy7Ou3cdiQ9o1Nfd7+j9GY4HrtsQ2jhtPH6mkZEFQ==";
+        };
     in {
         "mIpPKNvC" = _mIpPKNvC;
         "EpYkaKqE" = _EpYkaKqE;
@@ -266,6 +276,8 @@ let
         "y8IuwWv2" = _y8IuwWv2;
         "O82HsRkK" = _O82HsRkK;
         "UL1l8qHW" = _UL1l8qHW;
+        "JoqO36rb" = _JoqO36rb;
+        "2IfAkOuT" = _2IfAkOuT;
         "fabric-1.21.8" = _mIpPKNvC;
         "fabric-1.21.10" = _NcBeg5HX;
         "fabric-1.21.11" = _RDTXBhBP;
@@ -275,7 +287,8 @@ let
         "fabric-1.21.1" = _D7bxQmgQ;
         "fabric-26.2" = _P8CPaUO3;
         "fabric-26.3" = _y8IuwWv2;
-        "fabric-26.4" = _O82HsRkK;
+        "fabric-26.4" = _2IfAkOuT;
+        "fabric-26.4.1" = _2IfAkOuT;
         "neoforge-1.21.8" = _EpYkaKqE;
         "neoforge-1.21.10" = _BBcd8lID;
         "neoforge-1.21.11" = _gsbJS9Ds;
@@ -285,7 +298,8 @@ let
         "neoforge-1.21.1" = _WpxqM4fh;
         "neoforge-26.2" = _Rx7r3kk9;
         "neoforge-26.3" = _YnU4wYuF;
-        "neoforge-26.4" = _UL1l8qHW;
+        "neoforge-26.4" = _JoqO36rb;
+        "neoforge-26.4.1" = _JoqO36rb;
         "pkg-v21.8.1-1.21.8-Fabric" = _mIpPKNvC;
         "pkg-v21.8.1-1.21.8-NeoForge" = _EpYkaKqE;
         "pkg-21.10.0" = _UfM1JDe5;
@@ -309,7 +323,8 @@ let
         "pkg-26.2.3" = _Rx7r3kk9;
         "pkg-26.3.0" = _y8IuwWv2;
         "pkg-26.4.0" = _UL1l8qHW;
-        "default" = _UL1l8qHW;
+        "pkg-26.4.1" = _2IfAkOuT;
+        "default" = _2IfAkOuT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantment-insights";

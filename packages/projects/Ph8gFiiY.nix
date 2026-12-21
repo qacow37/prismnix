@@ -81,6 +81,21 @@ let
             "file" = "create_connected-1.3.3.4+fly-mc26.3.jar";
             "hash" = "sha512-SCoo1p/trs52r7CElBdfA9tD+z5UFPJl5xt2KvGsvSUBZtIhqOoHlLnoUz3B1+v8BVNLEVSMDxSZ9jhRaxc2KA==";
         };
+        _qj38yO9O = {
+            "id" = "qj38yO9O";
+            "file" = "create_connected-1.3.4+fly-mc26.2.jar";
+            "hash" = "sha512-VBKHOMEbPmPH2jasNW6XalnL3vFvPf6JWW72lp0uF3npwhxtZ9o9qfeLvOkcGVgH+VQpBByt6qoq9bBaAF0IFA==";
+        };
+        _rKg71NTg = {
+            "id" = "rKg71NTg";
+            "file" = "create_connected-1.3.4+fly-mc26.1.jar";
+            "hash" = "sha512-p+AWNeYUUolMC3i1tk2i98PCLmA1nv2XvBIFJ50kgVqw5i5QtwNCFu2O+LPklo9J1C4jb8Xt+fImQ5Bza2UCxw==";
+        };
+        _UpDSjff4 = {
+            "id" = "UpDSjff4";
+            "file" = "create_connected-1.3.4+fly-mc26.3.jar";
+            "hash" = "sha512-U387fgFmGdmUFnCxYchFilv5CRa/KfAzszR0VKeSWoLz0nZOExJVI7AQGqxJ134rVq3qI5c6pDBO38K5ROYTvw==";
+        };
     in {
         "lSxBveV6" = _lSxBveV6;
         "b3K8ZmOo" = _b3K8ZmOo;
@@ -98,11 +113,14 @@ let
         "bi4Gndci" = _bi4Gndci;
         "ZM3nwhCI" = _ZM3nwhCI;
         "RDh148Qu" = _RDh148Qu;
-        "fabric-26.2" = _7XMpohty;
-        "fabric-26.1.2" = _bi4Gndci;
-        "fabric-26.1" = _bi4Gndci;
-        "fabric-26.1.1" = _bi4Gndci;
-        "fabric-26.3" = _RDh148Qu;
+        "qj38yO9O" = _qj38yO9O;
+        "rKg71NTg" = _rKg71NTg;
+        "UpDSjff4" = _UpDSjff4;
+        "fabric-26.2" = _qj38yO9O;
+        "fabric-26.1.2" = _rKg71NTg;
+        "fabric-26.1" = _rKg71NTg;
+        "fabric-26.1.1" = _rKg71NTg;
+        "fabric-26.3" = _UpDSjff4;
         "pkg-1.3.2-fly.26.2-beta.5" = _lSxBveV6;
         "pkg-1.3.2-fly.26.2-beta.6" = _b3K8ZmOo;
         "pkg-1.3.2-fly.26.2-beta.7" = _7HG5WrgB;
@@ -119,7 +137,10 @@ let
         "pkg-1.3.3.3+fly-mc26.1" = _bi4Gndci;
         "pkg-1.3.3.3+fly-mc26.3" = _ZM3nwhCI;
         "pkg-1.3.3.4+fly-mc26.3" = _RDh148Qu;
-        "default" = _RDh148Qu;
+        "pkg-1.3.4+fly-mc26.2" = _qj38yO9O;
+        "pkg-1.3.4+fly-mc26.1" = _rKg71NTg;
+        "pkg-1.3.4+fly-mc26.3" = _UpDSjff4;
+        "default" = _UpDSjff4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-connected-unofficial-port";

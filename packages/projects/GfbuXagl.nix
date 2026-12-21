@@ -561,6 +561,16 @@ let
             "file" = "bank-vault-1.7.0+26.4-neoforge.jar";
             "hash" = "sha512-XmF2ptVdInGO+clWBcTZLB/sObjtaRSLwrA/8QPtGLnSHVH4DOtdt/GMLgOsp900EC7rRX7tD0sGydovaRPWKQ==";
         };
+        _TdPsHJS2 = {
+            "id" = "TdPsHJS2";
+            "file" = "bank-vault-1.7.1+26.4-fabric.jar";
+            "hash" = "sha512-mTLzrLKo330HcvUZAST1bLBU8GHPoTa/08QXTfWaX/Fkw7yFbwybTqP26UPv319lJ/HudyTolk2velAAVpSh5Q==";
+        };
+        _mv9m9THV = {
+            "id" = "mv9m9THV";
+            "file" = "bank-vault-1.7.1+26.4-neoforge.jar";
+            "hash" = "sha512-wF4CGoSWqr6PsFN1HvXomV1m4TcD93jEw1hPpok4bPpI+180rmbdJnxoIKg++5IsEPvAHtwlVeqYsRCot/3yYw==";
+        };
     in {
         "8ZE5cVic" = _8ZE5cVic;
         "JVmTRIwH" = _JVmTRIwH;
@@ -674,6 +684,8 @@ let
         "vdYNk2gc" = _vdYNk2gc;
         "S0W9OZoP" = _S0W9OZoP;
         "BcWoZ5yn" = _BcWoZ5yn;
+        "TdPsHJS2" = _TdPsHJS2;
+        "mv9m9THV" = _mv9m9THV;
         "fabric-1.20" = _oPFTTjqY;
         "fabric-1.20.1" = _oPFTTjqY;
         "fabric-1.20.2" = _oPFTTjqY;
@@ -713,7 +725,8 @@ let
         "fabric-26.3-snapshot-7" = _FvRk3nnY;
         "fabric-26.3-rc-1" = _LuMbwTjB;
         "fabric-26.3" = _zNTvLP3f;
-        "fabric-26.4" = _S0W9OZoP;
+        "fabric-26.4" = _TdPsHJS2;
+        "fabric-26.4.1" = _TdPsHJS2;
         "forge-1.20" = _8ZE5cVic;
         "forge-1.20.1" = _3u0YLTTB;
         "forge-1.20.2" = _8ZE5cVic;
@@ -765,7 +778,8 @@ let
         "neoforge-1.21.10" = _yumg5U77;
         "neoforge-26.2" = _9oIFFQ0X;
         "neoforge-26.3" = _vdYNk2gc;
-        "neoforge-26.4" = _BcWoZ5yn;
+        "neoforge-26.4" = _mv9m9THV;
+        "neoforge-26.4.1" = _mv9m9THV;
         "quilt-1.20" = _oPFTTjqY;
         "quilt-1.20.1" = _oPFTTjqY;
         "quilt-1.20.2" = _oPFTTjqY;
@@ -897,7 +911,9 @@ let
         "pkg-1.5.5+26.3-neoforge" = _vdYNk2gc;
         "pkg-1.7.0+26.4" = _S0W9OZoP;
         "pkg-1.7.0+26.4-neoforge" = _BcWoZ5yn;
-        "default" = _BcWoZ5yn;
+        "pkg-1.7.1+26.4" = _TdPsHJS2;
+        "pkg-1.7.1+26.4-neoforge" = _mv9m9THV;
+        "default" = _mv9m9THV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bank-vault";

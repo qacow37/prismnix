@@ -81,6 +81,11 @@ let
             "file" = "framepacer-1.2.2-[1.8.8-1.12.2]-forge.jar";
             "hash" = "sha512-022ULI3juRCGTjlgTiU6gqP3SAH4cRmOAE1O1b2Br5nMIqGFJw7KaEYHpvzvFzQjGCdIY7IJn7jbTZiGWgVU8A==";
         };
+        _pvzcW13T = {
+            "id" = "pvzcW13T";
+            "file" = "framepacer-1.2.3-[26.1-26.4]-multiloader(FIX).jar";
+            "hash" = "sha512-lTxxbzU8RL5cSlY0xwa1TNGERYfcZI9Z+jPrcDMm4dFAX9OD4OUb1ZbN8kYZjeWXpGqqArM/TUmA7kTOyEqzjw==";
+        };
     in {
         "Q0ElItUN" = _Q0ElItUN;
         "jB3T6YLz" = _jB3T6YLz;
@@ -98,6 +103,7 @@ let
         "r24AyeRC" = _r24AyeRC;
         "uobKJI7Y" = _uobKJI7Y;
         "4WDpIuvd" = _4WDpIuvd;
+        "pvzcW13T" = _pvzcW13T;
         "forge-1.15" = _aKAM8jUE;
         "forge-1.15.1" = _aKAM8jUE;
         "forge-1.15.2" = _aKAM8jUE;
@@ -135,11 +141,11 @@ let
         "forge-1.21.9" = _aKAM8jUE;
         "forge-1.21.10" = _aKAM8jUE;
         "forge-1.21.11" = _aKAM8jUE;
-        "forge-26.1" = _uobKJI7Y;
-        "forge-26.1.1" = _uobKJI7Y;
+        "forge-26.1" = _pvzcW13T;
+        "forge-26.1.1" = _pvzcW13T;
         "forge-26w14a" = _uobKJI7Y;
         "forge-26.2-snapshot-1" = _uobKJI7Y;
-        "forge-26.1.2" = _uobKJI7Y;
+        "forge-26.1.2" = _pvzcW13T;
         "forge-26.2-snapshot-2" = _uobKJI7Y;
         "forge-26.2-snapshot-3" = _uobKJI7Y;
         "forge-26.2-snapshot-4" = _uobKJI7Y;
@@ -155,7 +161,7 @@ let
         "forge-26.2-pre-6" = _uobKJI7Y;
         "forge-26.2-rc-1" = _uobKJI7Y;
         "forge-26.2-rc-2" = _uobKJI7Y;
-        "forge-26.2" = _uobKJI7Y;
+        "forge-26.2" = _pvzcW13T;
         "forge-26.3-snapshot-1" = _uobKJI7Y;
         "forge-26.3-snapshot-2" = _uobKJI7Y;
         "forge-26.3-snapshot-3" = _uobKJI7Y;
@@ -172,7 +178,7 @@ let
         "forge-26.3-rc-1" = _uobKJI7Y;
         "forge-26.3-rc-2" = _uobKJI7Y;
         "forge-26.3-rc-3" = _uobKJI7Y;
-        "forge-26.3" = _uobKJI7Y;
+        "forge-26.3" = _pvzcW13T;
         "forge-26.4-snapshot-1" = _uobKJI7Y;
         "forge-26.4-snapshot-2" = _uobKJI7Y;
         "forge-26.4-snapshot-3" = _uobKJI7Y;
@@ -192,6 +198,8 @@ let
         "forge-1.12" = _4WDpIuvd;
         "forge-1.12.1" = _4WDpIuvd;
         "forge-1.12.2" = _4WDpIuvd;
+        "forge-26.4.1" = _pvzcW13T;
+        "forge-26.4" = _pvzcW13T;
         "neoforge-1.20.4" = _SSOdxW33;
         "neoforge-1.20.5" = _SSOdxW33;
         "neoforge-1.20.6" = _SSOdxW33;
@@ -207,10 +215,10 @@ let
         "neoforge-1.21.9" = _SSOdxW33;
         "neoforge-1.21.10" = _SSOdxW33;
         "neoforge-1.21.11" = _SSOdxW33;
-        "neoforge-26.1" = _uobKJI7Y;
-        "neoforge-26.1.1" = _uobKJI7Y;
-        "neoforge-26.1.2" = _uobKJI7Y;
-        "neoforge-26.2" = _uobKJI7Y;
+        "neoforge-26.1" = _pvzcW13T;
+        "neoforge-26.1.1" = _pvzcW13T;
+        "neoforge-26.1.2" = _pvzcW13T;
+        "neoforge-26.2" = _pvzcW13T;
         "neoforge-1.15" = _SSOdxW33;
         "neoforge-1.15.1" = _SSOdxW33;
         "neoforge-1.15.2" = _SSOdxW33;
@@ -589,10 +597,12 @@ let
         "neoforge-26.3-rc-1" = _uobKJI7Y;
         "neoforge-26.3-rc-2" = _uobKJI7Y;
         "neoforge-26.3-rc-3" = _uobKJI7Y;
-        "neoforge-26.3" = _uobKJI7Y;
+        "neoforge-26.3" = _pvzcW13T;
         "neoforge-26.4-snapshot-1" = _uobKJI7Y;
         "neoforge-26.4-snapshot-2" = _uobKJI7Y;
         "neoforge-26.4-snapshot-3" = _uobKJI7Y;
+        "neoforge-26.4.1" = _pvzcW13T;
+        "neoforge-26.4" = _pvzcW13T;
         "fabric-1.14" = _r24AyeRC;
         "fabric-1.14.1" = _r24AyeRC;
         "fabric-1.14.2" = _r24AyeRC;
@@ -636,10 +646,10 @@ let
         "fabric-1.21.9" = _SSOdxW33;
         "fabric-1.21.10" = _SSOdxW33;
         "fabric-1.21.11" = _SSOdxW33;
-        "fabric-26.1" = _uobKJI7Y;
-        "fabric-26.1.1" = _uobKJI7Y;
-        "fabric-26.1.2" = _uobKJI7Y;
-        "fabric-26.2" = _uobKJI7Y;
+        "fabric-26.1" = _pvzcW13T;
+        "fabric-26.1.1" = _pvzcW13T;
+        "fabric-26.1.2" = _pvzcW13T;
+        "fabric-26.2" = _pvzcW13T;
         "fabric-20w06a" = _SSOdxW33;
         "fabric-20w07a" = _SSOdxW33;
         "fabric-20w08a" = _SSOdxW33;
@@ -995,10 +1005,12 @@ let
         "fabric-26.3-rc-1" = _uobKJI7Y;
         "fabric-26.3-rc-2" = _uobKJI7Y;
         "fabric-26.3-rc-3" = _uobKJI7Y;
-        "fabric-26.3" = _uobKJI7Y;
+        "fabric-26.3" = _pvzcW13T;
         "fabric-26.4-snapshot-1" = _uobKJI7Y;
         "fabric-26.4-snapshot-2" = _uobKJI7Y;
         "fabric-26.4-snapshot-3" = _uobKJI7Y;
+        "fabric-26.4.1" = _pvzcW13T;
+        "fabric-26.4" = _pvzcW13T;
         "quilt-1.14" = _r24AyeRC;
         "quilt-1.14.1" = _r24AyeRC;
         "quilt-1.14.2" = _r24AyeRC;
@@ -1042,10 +1054,10 @@ let
         "quilt-1.21.9" = _SSOdxW33;
         "quilt-1.21.10" = _SSOdxW33;
         "quilt-1.21.11" = _SSOdxW33;
-        "quilt-26.1" = _uobKJI7Y;
-        "quilt-26.1.1" = _uobKJI7Y;
-        "quilt-26.1.2" = _uobKJI7Y;
-        "quilt-26.2" = _uobKJI7Y;
+        "quilt-26.1" = _pvzcW13T;
+        "quilt-26.1.1" = _pvzcW13T;
+        "quilt-26.1.2" = _pvzcW13T;
+        "quilt-26.2" = _pvzcW13T;
         "quilt-20w06a" = _SSOdxW33;
         "quilt-20w07a" = _SSOdxW33;
         "quilt-20w08a" = _SSOdxW33;
@@ -1401,15 +1413,18 @@ let
         "quilt-26.3-rc-1" = _uobKJI7Y;
         "quilt-26.3-rc-2" = _uobKJI7Y;
         "quilt-26.3-rc-3" = _uobKJI7Y;
-        "quilt-26.3" = _uobKJI7Y;
+        "quilt-26.3" = _pvzcW13T;
         "quilt-26.4-snapshot-1" = _uobKJI7Y;
         "quilt-26.4-snapshot-2" = _uobKJI7Y;
         "quilt-26.4-snapshot-3" = _uobKJI7Y;
+        "quilt-26.4.1" = _pvzcW13T;
+        "quilt-26.4" = _pvzcW13T;
         "pkg-1.1" = _ELLrC5X3;
         "pkg-1.2" = _r24AyeRC;
         "pkg-1.2.1" = _uobKJI7Y;
         "pkg-1.2.2" = _4WDpIuvd;
-        "default" = _4WDpIuvd;
+        "pkg-1.2.3" = _pvzcW13T;
+        "default" = _pvzcW13T;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "framepacer";

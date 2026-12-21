@@ -56,6 +56,16 @@ let
             "file" = "puppycraft-neoforge-26.1.2-3.0.1.jar";
             "hash" = "sha512-ow3KqABnkAm03sQykaKIJeo1aHHKku/JstTn4Av9CWxnZ4SOZTjg0JfsVe+GkB78nNAA9AuBdVoZAz2gUYBlgg==";
         };
+        _ccP22BMp = {
+            "id" = "ccP22BMp";
+            "file" = "puppycraft-neoforge-26.1.2-3.1.0.jar";
+            "hash" = "sha512-OHou9GR2h2RgjdAET2ZezGld4E7jt7utQvoY5ONxKErnhnHHnCsl1yms4kyIquaKA17o06hSnCY4FcrEYzF6Ig==";
+        };
+        _a0O95flc = {
+            "id" = "a0O95flc";
+            "file" = "puppycraft-fabric-26.1.2-3.1.0.jar";
+            "hash" = "sha512-4ZOfUmIik5Cy4KS3BpVMA85+08dPdxc1I/xb6fvZzoRht0UX1UOmmkrZpZGgU6DSmv6cx4fXKsNy5KmbgEoEUg==";
+        };
     in {
         "NmC1kNgJ" = _NmC1kNgJ;
         "Rmsh29T5" = _Rmsh29T5;
@@ -68,10 +78,12 @@ let
         "SPcxgws7" = _SPcxgws7;
         "D5dKPrJt" = _D5dKPrJt;
         "OSLUB53q" = _OSLUB53q;
+        "ccP22BMp" = _ccP22BMp;
+        "a0O95flc" = _a0O95flc;
         "fabric-1.18.2" = _jymntrLj;
-        "fabric-26.1.2" = _D5dKPrJt;
+        "fabric-26.1.2" = _a0O95flc;
         "neoforge-1.21.1" = _p1Yqq95x;
-        "neoforge-26.1.2" = _OSLUB53q;
+        "neoforge-26.1.2" = _ccP22BMp;
         "pkg-1.1.2-1.18.2" = _NmC1kNgJ;
         "pkg-1.2.0-1.18.2" = _Rmsh29T5;
         "pkg-1.2.1-1.18.2" = _xsfpRKKV;
@@ -83,7 +95,8 @@ let
         "pkg-3.0.0-neoforge" = _SPcxgws7;
         "pkg-3.0.1-fabric" = _D5dKPrJt;
         "pkg-3.0.1-neoforge" = _OSLUB53q;
-        "default" = _OSLUB53q;
+        "pkg-3.1.0" = _a0O95flc;
+        "default" = _a0O95flc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "puppy-craft";

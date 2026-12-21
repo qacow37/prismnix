@@ -361,6 +361,16 @@ let
             "file" = "mmcr-neoforge-mc1.21.1-0.2.6+dev-9b20979ad.jar";
             "hash" = "sha512-mctujKIFMPqkL8biq9p3h6kR6GqvDtAD5vyi0DOzm2UXDEgzI4UDTaRQyshVbn0/KjWLllbRUg8lvqmo4afz0w==";
         };
+        _BpIrtv1s = {
+            "id" = "BpIrtv1s";
+            "file" = "mmcr-neoforge-mc26.1.2-0.2.7.jar";
+            "hash" = "sha512-KN/2AdNbphDa2UpcM9pT/xs1BJW7RSEzkJCnHhXNBbqud7VtL/9ZUfCl1Ton8XvMjUG08hK4LoPwXfDlsfEIog==";
+        };
+        _7PU70t6k = {
+            "id" = "7PU70t6k";
+            "file" = "mmcr-neoforge-mc1.21.1-0.2.7.jar";
+            "hash" = "sha512-goTn50mzpibeTrKDOMIH0OlkKpR0ZzAOY6uMolThFeHeQrBWYtkCx/x59Vtl7FHIFRSrmYVG9pvEMC1wieJpAQ==";
+        };
     in {
         "amIF6orc" = _amIF6orc;
         "OreDduA4" = _OreDduA4;
@@ -434,8 +444,10 @@ let
         "9Zjp9JuB" = _9Zjp9JuB;
         "57wGy4JU" = _57wGy4JU;
         "hW63yzUp" = _hW63yzUp;
-        "neoforge-26.1.2" = _57wGy4JU;
-        "neoforge-1.21.1" = _hW63yzUp;
+        "BpIrtv1s" = _BpIrtv1s;
+        "7PU70t6k" = _7PU70t6k;
+        "neoforge-26.1.2" = _BpIrtv1s;
+        "neoforge-1.21.1" = _7PU70t6k;
         "pkg-0.0.0+dev-a75aded" = _amIF6orc;
         "pkg-0.0.0+dev-029b30c4" = _OreDduA4;
         "pkg-0.0.0+dev-e252e388" = _8OyQd9LL;
@@ -508,7 +520,9 @@ let
         "pkg-1.21.1-0.2.5+dev-3701aae93" = _9Zjp9JuB;
         "pkg-26.1.2-0.2.6+dev-9171d9bde" = _57wGy4JU;
         "pkg-1.21.1-0.2.6+dev-9b20979ad" = _hW63yzUp;
-        "default" = _hW63yzUp;
+        "pkg-26.1.2-0.2.7" = _BpIrtv1s;
+        "pkg-1.21.1-0.2.7" = _7PU70t6k;
+        "default" = _7PU70t6k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modular-machinery-community-refoxed";

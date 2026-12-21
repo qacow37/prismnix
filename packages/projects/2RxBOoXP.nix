@@ -111,6 +111,16 @@ let
             "file" = "sealife-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-DpUcR/8UFhnEqj23xz7O1RtumwVhlKF8YwbBMRjw7Ii6iVsCH3H5Iy92dugiqioD+CYqjgHYx6OSG7e6D6kXdQ==";
         };
+        _9jkq1ZVG = {
+            "id" = "9jkq1ZVG";
+            "file" = "sealife-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-+EHAYkNA8PyJFr1qPvxjwdfx3d0tA9FCYQHzWyzVy7vAzNo9jf0HV2KE+iqKnJN1l/2kEibSTK5rsw0oUEtVUA==";
+        };
+        _sXa2LowK = {
+            "id" = "sXa2LowK";
+            "file" = "sealife-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-gdsTzyfnU4s7oTN8Kh6nWlPuYduDBzfU/wApx+seA+DbeDGez3/MDVCFEsGuHtClm4y/5Z28HbzH4Ikf2KYAcQ==";
+        };
     in {
         "z8ofO1V5" = _z8ofO1V5;
         "d9bsrHSK" = _d9bsrHSK;
@@ -134,6 +144,8 @@ let
         "PDVJH9c3" = _PDVJH9c3;
         "ZwAXu2ji" = _ZwAXu2ji;
         "Hj6eG3nF" = _Hj6eG3nF;
+        "9jkq1ZVG" = _9jkq1ZVG;
+        "sXa2LowK" = _sXa2LowK;
         "neoforge-1.21.10" = _ffsC8we8;
         "neoforge-1.21.8" = _opnhbE4t;
         "neoforge-1.21.5" = _F0Ofw609;
@@ -144,7 +156,8 @@ let
         "neoforge-1.21.1" = _dSNJ1iNb;
         "neoforge-26.2" = _mjQd5wfb;
         "neoforge-26.3" = _PDVJH9c3;
-        "neoforge-26.4" = _Hj6eG3nF;
+        "neoforge-26.4" = _9jkq1ZVG;
+        "neoforge-26.4.1" = _9jkq1ZVG;
         "fabric-1.21.10" = _ObYYge6I;
         "fabric-1.21.8" = _6HGRsIyB;
         "fabric-1.21.5" = _3zPOdMcO;
@@ -155,7 +168,8 @@ let
         "fabric-1.21.1" = _NT5Ov2UN;
         "fabric-26.2" = _lWzitsEC;
         "fabric-26.3" = _7w1aet11;
-        "fabric-26.4" = _ZwAXu2ji;
+        "fabric-26.4" = _sXa2LowK;
+        "fabric-26.4.1" = _sXa2LowK;
         "pkg-21.10.0" = _d9bsrHSK;
         "pkg-v21.8.0-1.21.8-Fabric" = _6HGRsIyB;
         "pkg-v21.8.0-1.21.8-NeoForge" = _opnhbE4t;
@@ -169,7 +183,8 @@ let
         "pkg-26.2.0" = _lWzitsEC;
         "pkg-26.3.0" = _PDVJH9c3;
         "pkg-26.4.0" = _Hj6eG3nF;
-        "default" = _Hj6eG3nF;
+        "pkg-26.4.1" = _sXa2LowK;
+        "default" = _sXa2LowK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "new-sea-life";

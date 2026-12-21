@@ -141,6 +141,16 @@ let
             "file" = "ruins-and-towers-0.4.jar";
             "hash" = "sha512-fPHzuIjG56qdAVhLUCyCzyFEgdbBHTP5ZQBtzScdMrjH8ZBSeRxRAZ7gb0dedyyrpTmUwfnAf1J7FOnuFBkgLw==";
         };
+        _h9NUeKeq = {
+            "id" = "h9NUeKeq";
+            "file" = "ruins_n_towers_0.4.1_26.4.zip";
+            "hash" = "sha512-On1nc/1rVbLflY/9i2Mlz0SBRVrs3wWIldp1ytEnW9Gb+U7TnreQVVXbBDbSiRDn5SXjLRBlHGzk5qkl0k2nfw==";
+        };
+        _I4oxbjPJ = {
+            "id" = "I4oxbjPJ";
+            "file" = "ruins-and-towers-0.4.1.jar";
+            "hash" = "sha512-dtqgHoxmls919CjqX+zCeMuy12mvJjCeQkXOd/zrVvzSNIuN03s+83P5gjhsTQ+9tZXyzEriuWooxC5R0Ujmyw==";
+        };
     in {
         "uJp6Hm3m" = _uJp6Hm3m;
         "2M5cxzP9" = _2M5cxzP9;
@@ -170,6 +180,8 @@ let
         "WUNVOmDr" = _WUNVOmDr;
         "gJCMCdco" = _gJCMCdco;
         "tg57pOtC" = _tg57pOtC;
+        "h9NUeKeq" = _h9NUeKeq;
+        "I4oxbjPJ" = _I4oxbjPJ;
         "datapack-1.21.6" = _oG0sW6s8;
         "datapack-1.21.7" = _oG0sW6s8;
         "datapack-1.21.8" = _oG0sW6s8;
@@ -181,7 +193,8 @@ let
         "datapack-26.1.2" = _XtCyT40d;
         "datapack-26.2" = _HPMcSpZs;
         "datapack-26.3" = _OUgB4igV;
-        "datapack-26.4" = _gJCMCdco;
+        "datapack-26.4" = _h9NUeKeq;
+        "datapack-26.4.1" = _h9NUeKeq;
         "fabric-1.21.6" = _l9IjgeQo;
         "fabric-1.21.7" = _l9IjgeQo;
         "fabric-1.21.8" = _l9IjgeQo;
@@ -193,7 +206,8 @@ let
         "fabric-26.1.2" = _yhtj83mv;
         "fabric-26.2" = _JDK1wtTo;
         "fabric-26.3" = _WUNVOmDr;
-        "fabric-26.4" = _tg57pOtC;
+        "fabric-26.4" = _I4oxbjPJ;
+        "fabric-26.4.1" = _I4oxbjPJ;
         "forge-1.21.6" = _l9IjgeQo;
         "forge-1.21.7" = _l9IjgeQo;
         "forge-1.21.8" = _l9IjgeQo;
@@ -205,7 +219,8 @@ let
         "forge-26.1.2" = _yhtj83mv;
         "forge-26.2" = _JDK1wtTo;
         "forge-26.3" = _WUNVOmDr;
-        "forge-26.4" = _tg57pOtC;
+        "forge-26.4" = _I4oxbjPJ;
+        "forge-26.4.1" = _I4oxbjPJ;
         "neoforge-1.21.6" = _l9IjgeQo;
         "neoforge-1.21.7" = _l9IjgeQo;
         "neoforge-1.21.8" = _l9IjgeQo;
@@ -217,7 +232,8 @@ let
         "neoforge-26.1.2" = _yhtj83mv;
         "neoforge-26.2" = _JDK1wtTo;
         "neoforge-26.3" = _WUNVOmDr;
-        "neoforge-26.4" = _tg57pOtC;
+        "neoforge-26.4" = _I4oxbjPJ;
+        "neoforge-26.4.1" = _I4oxbjPJ;
         "quilt-1.21.6" = _l9IjgeQo;
         "quilt-1.21.7" = _l9IjgeQo;
         "quilt-1.21.8" = _l9IjgeQo;
@@ -229,7 +245,8 @@ let
         "quilt-26.1.2" = _yhtj83mv;
         "quilt-26.2" = _JDK1wtTo;
         "quilt-26.3" = _WUNVOmDr;
-        "quilt-26.4" = _tg57pOtC;
+        "quilt-26.4" = _I4oxbjPJ;
+        "quilt-26.4.1" = _I4oxbjPJ;
         "pkg-0.1" = _L2QzTzCE;
         "pkg-0.1+mod" = _y7RxOAuy;
         "pkg-0.1.1" = _n4vTou4q;
@@ -252,7 +269,9 @@ let
         "pkg-0.3.3+mod" = _WUNVOmDr;
         "pkg-0.4" = _gJCMCdco;
         "pkg-0.4+mod" = _tg57pOtC;
-        "default" = _tg57pOtC;
+        "pkg-0.4.1" = _h9NUeKeq;
+        "pkg-0.4.1+mod" = _I4oxbjPJ;
+        "default" = _I4oxbjPJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ruins-and-towers";

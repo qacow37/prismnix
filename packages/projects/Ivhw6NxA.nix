@@ -96,6 +96,16 @@ let
             "file" = "diamond-piglins-V1.2.11-data.jar";
             "hash" = "sha512-LlQZDMVlSVglIt4eKFysCnQzh/Ft+VfQb/Ong2SjYhZl5ZNtOOYZTexX7DFv61b2fFU4iV6WNOmCUuXwCORJQg==";
         };
+        _6kSfyWMu = {
+            "id" = "6kSfyWMu";
+            "file" = "Diamond Piglins V1.2.12.zip";
+            "hash" = "sha512-3yKflrGRM4Dm5qnntU9ZR0t7m0/8C3WAY5BbQddh24S2EUmmYRJ28qPypom9girkeIWd5gH5eRdmrA5//bMqjQ==";
+        };
+        _4BiDJscp = {
+            "id" = "4BiDJscp";
+            "file" = "diamond-piglins-V1.2.12-data.jar";
+            "hash" = "sha512-WvDsgGzJMEjlTagq8yoIad4qC6a7iQX3L8jzCcMXrlegFyoBPX8iL9HdHt3+SSG67v1tYQcvmoXX37oFu2KPDQ==";
+        };
     in {
         "lLVo4TMf" = _lLVo4TMf;
         "xKuN0ry2" = _xKuN0ry2;
@@ -116,6 +126,8 @@ let
         "ua7nZW0O" = _ua7nZW0O;
         "gqNCw3Bi" = _gqNCw3Bi;
         "PwPnXX0z" = _PwPnXX0z;
+        "6kSfyWMu" = _6kSfyWMu;
+        "4BiDJscp" = _4BiDJscp;
         "datapack-1.20.2" = _lLVo4TMf;
         "datapack-1.20.4" = _xKuN0ry2;
         "datapack-1.20.6" = _HhlWQGyZ;
@@ -132,6 +144,8 @@ let
         "datapack-26.1.2" = _ZFBzEjlw;
         "datapack-26.2" = _8NhimTrA;
         "datapack-26.3" = _gqNCw3Bi;
+        "datapack-26.4.1" = _6kSfyWMu;
+        "datapack-26.4" = _6kSfyWMu;
         "fabric-1.21" = _hCQ3Jch0;
         "fabric-1.21.5" = _rouPOwQd;
         "fabric-1.21.6" = _NG22VqlY;
@@ -145,6 +159,8 @@ let
         "fabric-26.1.2" = _vpmw2gko;
         "fabric-26.2" = _ua7nZW0O;
         "fabric-26.3" = _PwPnXX0z;
+        "fabric-26.4.1" = _4BiDJscp;
+        "fabric-26.4" = _4BiDJscp;
         "forge-1.21" = _hCQ3Jch0;
         "forge-1.21.5" = _rouPOwQd;
         "forge-1.21.6" = _NG22VqlY;
@@ -158,6 +174,8 @@ let
         "forge-26.1.2" = _vpmw2gko;
         "forge-26.2" = _ua7nZW0O;
         "forge-26.3" = _PwPnXX0z;
+        "forge-26.4.1" = _4BiDJscp;
+        "forge-26.4" = _4BiDJscp;
         "neoforge-1.21" = _hCQ3Jch0;
         "neoforge-1.21.5" = _rouPOwQd;
         "neoforge-1.21.6" = _NG22VqlY;
@@ -171,6 +189,8 @@ let
         "neoforge-26.1.2" = _vpmw2gko;
         "neoforge-26.2" = _ua7nZW0O;
         "neoforge-26.3" = _PwPnXX0z;
+        "neoforge-26.4.1" = _4BiDJscp;
+        "neoforge-26.4" = _4BiDJscp;
         "quilt-1.21" = _hCQ3Jch0;
         "quilt-1.21.5" = _rouPOwQd;
         "quilt-1.21.6" = _NG22VqlY;
@@ -184,6 +204,8 @@ let
         "quilt-26.1.2" = _vpmw2gko;
         "quilt-26.2" = _ua7nZW0O;
         "quilt-26.3" = _PwPnXX0z;
+        "quilt-26.4.1" = _4BiDJscp;
+        "quilt-26.4" = _4BiDJscp;
         "pkg-V1.2.1" = _lLVo4TMf;
         "pkg-V1.2.2" = _xKuN0ry2;
         "pkg-V1.2.3" = _HhlWQGyZ;
@@ -203,7 +225,9 @@ let
         "pkg-V1.2.10-mod" = _ua7nZW0O;
         "pkg-V1.2.11-data" = _gqNCw3Bi;
         "pkg-V1.2.11-mod" = _PwPnXX0z;
-        "default" = _PwPnXX0z;
+        "pkg-V1.2.12-data" = _6kSfyWMu;
+        "pkg-V1.2.12-mod" = _4BiDJscp;
+        "default" = _4BiDJscp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "diamond-piglins";

@@ -21,20 +21,29 @@ let
             "file" = "low-static-fire-1.1.0+26.3.jar";
             "hash" = "sha512-VOHC4vdBTPrcDtl64VlQBT634Edls1sB7JXz37p1EzfWGMtdWoX8urjxbERyxnZpLPmHkFKkrBWOKhNSs/PT0w==";
         };
+        _fE8QQnhx = {
+            "id" = "fE8QQnhx";
+            "file" = "low-static-fire-1.1.0+26.4.jar";
+            "hash" = "sha512-uPA4AX46Uk3hbNPbDMCqpl4jDUXBf2yC+MpL2mM5lf9hfMj6O6T+2Kbq0sBseFSttr9vL7wMYd/obPK2x2azqg==";
+        };
     in {
         "imSyQkr2" = _imSyQkr2;
         "C5f9fUkG" = _C5f9fUkG;
         "LLlfXSnY" = _LLlfXSnY;
         "gvxQNnkU" = _gvxQNnkU;
+        "fE8QQnhx" = _fE8QQnhx;
         "fabric-1.21.11" = _imSyQkr2;
         "fabric-26.2" = _C5f9fUkG;
         "fabric-1.21.1" = _LLlfXSnY;
         "fabric-26.3" = _gvxQNnkU;
+        "fabric-26.4.1" = _fE8QQnhx;
+        "fabric-26.4" = _fE8QQnhx;
         "pkg-1.5.3" = _imSyQkr2;
         "pkg-1.1.0+26.2" = _C5f9fUkG;
         "pkg-1.1.0+1.21.1" = _LLlfXSnY;
         "pkg-1.1.0+26.3" = _gvxQNnkU;
-        "default" = _gvxQNnkU;
+        "pkg-1.1.0+26.4" = _fE8QQnhx;
+        "default" = _fE8QQnhx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "low-static-fire";

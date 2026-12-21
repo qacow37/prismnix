@@ -31,6 +31,16 @@ let
             "file" = "forge-1.19.4-eyemod-2.3.2a.jar";
             "hash" = "sha512-pWdJf44uyxt2qqRnEINJyNahXoZreijjSeL4jrtVSsGeDkngAt2W4Bwq/evU0F6NLjhgohIt3Rp1gBsZrrJzZQ==";
         };
+        _jCcvDW79 = {
+            "id" = "jCcvDW79";
+            "file" = "eyemod-1.21.11-forge-3.1.1.jar";
+            "hash" = "sha512-UYtQsmuZcwaohAibArogdld7UbRUPKo3S2JSkn9dZX47FCia9nAHsUWN/3u1mm0IuqgCiuCZTZ8ZqJitSOKPzQ==";
+        };
+        _YqJUanL0 = {
+            "id" = "YqJUanL0";
+            "file" = "eyemod-26.4.1-forge-3.1.1.jar";
+            "hash" = "sha512-Ez/wIVTagnVz7JaP/r3xB+kFoxfuaTeU0+M4Z/c97/yrC/pEp3nye2VgbOfsiCIymIx69yFoW+eUZVJpDz1LKA==";
+        };
     in {
         "4HmdUikk" = _4HmdUikk;
         "OQ65pKdY" = _OQ65pKdY;
@@ -38,6 +48,8 @@ let
         "2oF5KFbJ" = _2oF5KFbJ;
         "hosp7pl1" = _hosp7pl1;
         "kvdZLae4" = _kvdZLae4;
+        "jCcvDW79" = _jCcvDW79;
+        "YqJUanL0" = _YqJUanL0;
         "forge-1.20.1" = _4HmdUikk;
         "forge-1.20.2" = _4HmdUikk;
         "forge-1.20.3" = _4HmdUikk;
@@ -49,11 +61,32 @@ let
         "forge-1.19.2" = _2oF5KFbJ;
         "forge-1.19.3" = _hosp7pl1;
         "forge-1.19.4" = _kvdZLae4;
+        "forge-1.21.11" = _jCcvDW79;
+        "forge-1.21.10" = _jCcvDW79;
+        "forge-1.21.9" = _jCcvDW79;
+        "forge-1.21.8" = _jCcvDW79;
+        "forge-1.21.7" = _jCcvDW79;
+        "forge-1.21.6" = _jCcvDW79;
+        "forge-1.21" = _jCcvDW79;
+        "forge-1.21.1" = _jCcvDW79;
+        "forge-1.21.2" = _jCcvDW79;
+        "forge-1.21.3" = _jCcvDW79;
+        "forge-1.21.4" = _jCcvDW79;
+        "forge-1.21.5" = _jCcvDW79;
+        "forge-26.4.1" = _YqJUanL0;
+        "forge-26.4" = _YqJUanL0;
+        "forge-26.3" = _YqJUanL0;
+        "forge-26.2" = _YqJUanL0;
+        "forge-26.1.2" = _YqJUanL0;
+        "forge-26.1.1" = _YqJUanL0;
+        "forge-26.1" = _YqJUanL0;
         "pkg-3.0.0" = _4HmdUikk;
         "pkg-1.0" = _kvdZLae4;
         "pkg-2.1.1" = _FydGLTuI;
         "pkg-2.2" = _2oF5KFbJ;
-        "default" = _kvdZLae4;
+        "pkg-3.1.1" = _jCcvDW79;
+        "pkg-3.1.2" = _YqJUanL0;
+        "default" = _YqJUanL0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "eyemodphone";

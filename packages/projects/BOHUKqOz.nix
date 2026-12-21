@@ -456,6 +456,16 @@ let
             "file" = "mezz_config_gui-26.4-fabric-mc26.4-0.6.7.jar";
             "hash" = "sha512-AitSiHGwtSTtvbIhA4HksnJgEY7D4NGHbRTteAw1xJjJrau36kJ6fA+DFPIsFkwFg8ih3nAsQI82XGpo/NRMaw==";
         };
+        _8dIqO7e8 = {
+            "id" = "8dIqO7e8";
+            "file" = "mezz_config_gui-26.4.1-neoforge-mc26.4.1-0.6.8.jar";
+            "hash" = "sha512-RvS6tQc989LOiDka+LV28fYXPmcxJ0+KHuz3l4OL1f1qj5Bhf0AJ7csDns7dTxmrzAsuXihdnZbNxs3LKmcSIw==";
+        };
+        _oP5LtnbM = {
+            "id" = "oP5LtnbM";
+            "file" = "mezz_config_gui-26.4.1-fabric-mc26.4.1-0.6.8.jar";
+            "hash" = "sha512-iKHTVA0ruNZWp/uC45Tm9aB8EPNhZ8EKvqdu43WYXMPLZFJYM08Hvk1MTo3NCZ3YeWYiHR11hFzwIS01bI8fzg==";
+        };
     in {
         "ZruvSbde" = _ZruvSbde;
         "QUXYoDnP" = _QUXYoDnP;
@@ -548,6 +558,8 @@ let
         "qy2xt7zV" = _qy2xt7zV;
         "veRJnl6H" = _veRJnl6H;
         "Ixk5fXCJ" = _Ixk5fXCJ;
+        "8dIqO7e8" = _8dIqO7e8;
+        "oP5LtnbM" = _oP5LtnbM;
         "forge-1.21.1" = _lL85Brke;
         "forge-1.20.1" = _rHGm7e23;
         "forge-1.19.2" = _mpm8ZGqL;
@@ -558,15 +570,15 @@ let
         "fabric-1.21.11" = _WSOIWDoc;
         "fabric-1.20.1" = _jLXt5Y1D;
         "fabric-1.19.2" = _6Lvou3pA;
-        "fabric-26.4" = _Ixk5fXCJ;
-        "fabric-26.4.1" = _Ixk5fXCJ;
+        "fabric-26.4" = _oP5LtnbM;
+        "fabric-26.4.1" = _oP5LtnbM;
         "neoforge-1.21.1" = _w3KJAJXs;
         "neoforge-26.3" = _CtflwGq2;
         "neoforge-26.2" = _3QoTdPCR;
         "neoforge-26.1.2" = _xQGlHvQm;
         "neoforge-1.21.11" = _NiuN3ZCu;
-        "neoforge-26.4" = _veRJnl6H;
-        "neoforge-26.4.1" = _veRJnl6H;
+        "neoforge-26.4" = _8dIqO7e8;
+        "neoforge-26.4.1" = _8dIqO7e8;
         "pkg-0.4.0" = _RdpReGCp;
         "pkg-0.5.1" = _KOXdawM6;
         "pkg-mc26.3-0.5.2" = _VEGYV2Z3;
@@ -609,7 +621,8 @@ let
         "pkg-mc1.20.1-0.7.2" = _rHGm7e23;
         "pkg-mc26.4-0.6.6" = _qy2xt7zV;
         "pkg-mc26.4-0.6.7" = _Ixk5fXCJ;
-        "default" = _Ixk5fXCJ;
+        "pkg-mc26.4.1-0.6.8" = _oP5LtnbM;
+        "default" = _oP5LtnbM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mezzconfiggui";

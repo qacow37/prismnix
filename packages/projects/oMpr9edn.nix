@@ -26,29 +26,36 @@ let
             "file" = "tcg-cobblemon-2.0.0.jar";
             "hash" = "sha512-rPEQrE/Zv18QCXqV+CuVGRFtkMAJeitsP2Yf50rXF/SR4a7zHuLQ5WLVWe9E7T8OUloHOBs3IY1Bw2cgnp0KUQ==";
         };
+        _7r3LAmWg = {
+            "id" = "7r3LAmWg";
+            "file" = "tcg-cobblemon-2.3.0.jar";
+            "hash" = "sha512-hcsup3waVrCq9VzcOSn4THLihGga56LTzxPjT6sMiqOm7bv81esrKtCIhyav0p8bAP8YDuFzJJTI7Nfm7aVP4Q==";
+        };
     in {
         "gnmi9FqH" = _gnmi9FqH;
         "kqaRNEHs" = _kqaRNEHs;
         "DLZfOtiQ" = _DLZfOtiQ;
         "QrflegAG" = _QrflegAG;
         "zhMEoLl8" = _zhMEoLl8;
-        "fabric-1.21.1" = _zhMEoLl8;
-        "fabric-1.21.2" = _zhMEoLl8;
-        "fabric-1.21.3" = _zhMEoLl8;
-        "fabric-1.21.4" = _zhMEoLl8;
-        "fabric-1.21.5" = _zhMEoLl8;
-        "fabric-1.21.6" = _zhMEoLl8;
-        "fabric-1.21.7" = _zhMEoLl8;
-        "fabric-1.21.8" = _zhMEoLl8;
-        "fabric-1.21.9" = _zhMEoLl8;
-        "fabric-1.21.10" = _zhMEoLl8;
-        "fabric-1.21.11" = _zhMEoLl8;
+        "7r3LAmWg" = _7r3LAmWg;
+        "fabric-1.21.1" = _7r3LAmWg;
+        "fabric-1.21.2" = _7r3LAmWg;
+        "fabric-1.21.3" = _7r3LAmWg;
+        "fabric-1.21.4" = _7r3LAmWg;
+        "fabric-1.21.5" = _7r3LAmWg;
+        "fabric-1.21.6" = _7r3LAmWg;
+        "fabric-1.21.7" = _7r3LAmWg;
+        "fabric-1.21.8" = _7r3LAmWg;
+        "fabric-1.21.9" = _7r3LAmWg;
+        "fabric-1.21.10" = _7r3LAmWg;
+        "fabric-1.21.11" = _7r3LAmWg;
         "pkg-1.0.0" = _gnmi9FqH;
         "pkg-1.1.0" = _kqaRNEHs;
         "pkg-1.2.0" = _DLZfOtiQ;
         "pkg-1.3.0" = _QrflegAG;
         "pkg-2.0.0" = _zhMEoLl8;
-        "default" = _zhMEoLl8;
+        "pkg-2.3.0" = _7r3LAmWg;
+        "default" = _7r3LAmWg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobble-card-quest";

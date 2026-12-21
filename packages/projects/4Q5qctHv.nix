@@ -326,6 +326,56 @@ let
             "file" = "reanimal-forge-0.7.2+1.20.1.jar";
             "hash" = "sha512-clExKuzUyv6M/4MjTc/Yvfenjbd7xZUFelnhcRuduhsSu8bsbCHk+yPUOdwFdgoSAUG2rQwkvMsqLZRxEgdpHA==";
         };
+        _PZfHQBSe = {
+            "id" = "PZfHQBSe";
+            "file" = "reanimal-fabric-0.7.3+26.3.jar";
+            "hash" = "sha512-PtoIqT0jjPE3d0dULtjaTWMFHtNMjhfIzezb4BUvIqjCQB5inyzuNnRChdGK0efLQAhkoG3Na2Kq/LBfhFkToQ==";
+        };
+        _JjyGDf6u = {
+            "id" = "JjyGDf6u";
+            "file" = "reanimal-neoforge-0.7.3+26.3.jar";
+            "hash" = "sha512-kpLG/dV4YgVfuvYe8qsiEI2sl3avv6QZ+95qhaYxVSTI+hezo/fxtJE3rUNMywy75+ZeSq0Z1al0re4Lifj04g==";
+        };
+        _OiFXojqV = {
+            "id" = "OiFXojqV";
+            "file" = "reanimal-fabric-0.7.3+26.1.2.jar";
+            "hash" = "sha512-03h7GnZtmHJaJsOUnlZ75dX9wIJoD1moWQ8AnW0Zxy/wshBqlhWKn3YFNczdO9hFR+9wn9Ebyl+OdeIeSkdbqQ==";
+        };
+        _iAqnltA7 = {
+            "id" = "iAqnltA7";
+            "file" = "reanimal-neoforge-0.7.3+26.1.2.jar";
+            "hash" = "sha512-5DXLGxADRaPN2DKtHOgNzFtqPe2APUgBhyeHhejWdAYtmhdgLT6q2tsK/3RhRnfQ//v6dmZAoSzIO1TTC+vG9g==";
+        };
+        _f2WjBXqq = {
+            "id" = "f2WjBXqq";
+            "file" = "reanimal-fabric-0.7.3+1.21.1.jar";
+            "hash" = "sha512-anp2SfZdClP5irOlfOBbuF7KBG0i/xYKqdbIoL4v94lAoSeV0otCZB9FeLR9WNIFUN1crGnK9k3Ep2eKE8CkoQ==";
+        };
+        _TPX2yVNg = {
+            "id" = "TPX2yVNg";
+            "file" = "reanimal-neoforge-0.7.3+1.21.1.jar";
+            "hash" = "sha512-ATabpctzYWW0W2ejO5ZLmqKCOpmgnbNBdskxnm9jJaVjMqpRDZ7NQ6dZXb+kOY536DcrtdKZ/97ME3LXz5sqDQ==";
+        };
+        _Rm5MjPVw = {
+            "id" = "Rm5MjPVw";
+            "file" = "reanimal-fabric-0.7.3+1.20.1.jar";
+            "hash" = "sha512-UxTIIoA0kixuqKzwk+Bhv5wpO8ueq6juC/s5fug/OqqwNPTHJ2QQ6hOPMmL7XmlWWM9ZiMbSucEcnBRgf2hNNQ==";
+        };
+        _DOrZYFvv = {
+            "id" = "DOrZYFvv";
+            "file" = "reanimal-forge-0.7.3+1.20.1.jar";
+            "hash" = "sha512-LBDs/G3Ss8D0B2+gbYOV+iNg+M1enk3NQsLmzIxwrxdrqA6AUF0k3oJH96+UGjOV1QJyl0j9ndBx52DKwn789Q==";
+        };
+        _nWUgFPWf = {
+            "id" = "nWUgFPWf";
+            "file" = "reanimal-fabric-0.7.3+26.4.1.jar";
+            "hash" = "sha512-+DGzZISWIP7ENK8VH2Md8UkhWtDvrDjN6IXRoudR+LEqFW/Kem7Dr4pZ31J3280xvTmGFyVyHYW2NE09tXgq/w==";
+        };
+        _681ZW3by = {
+            "id" = "681ZW3by";
+            "file" = "reanimal-neoforge-0.7.3+26.4.1.jar";
+            "hash" = "sha512-NwtNfC9DFFznsPD3BNmv1W7CH7HxTVzWPXjiIfFejyCLAbY2IK5DLmvFO1143YExYp/cefHZwZf4IEyJqQ/sjQ==";
+        };
     in {
         "dKygY4fF" = _dKygY4fF;
         "5M9w4zgt" = _5M9w4zgt;
@@ -392,14 +442,26 @@ let
         "p94AFeaB" = _p94AFeaB;
         "uoPOC9y8" = _uoPOC9y8;
         "1qcQXfF7" = _1qcQXfF7;
-        "neoforge-1.21.1" = _p94AFeaB;
-        "neoforge-26.3" = _9Ie3FGy6;
-        "neoforge-26.1.2" = _Lekety2F;
-        "fabric-26.3" = _F9yksPbB;
-        "fabric-26.1.2" = _oGchUUFp;
-        "fabric-1.21.1" = _NV4E9BPS;
-        "fabric-1.20.1" = _uoPOC9y8;
-        "forge-1.20.1" = _1qcQXfF7;
+        "PZfHQBSe" = _PZfHQBSe;
+        "JjyGDf6u" = _JjyGDf6u;
+        "OiFXojqV" = _OiFXojqV;
+        "iAqnltA7" = _iAqnltA7;
+        "f2WjBXqq" = _f2WjBXqq;
+        "TPX2yVNg" = _TPX2yVNg;
+        "Rm5MjPVw" = _Rm5MjPVw;
+        "DOrZYFvv" = _DOrZYFvv;
+        "nWUgFPWf" = _nWUgFPWf;
+        "681ZW3by" = _681ZW3by;
+        "neoforge-1.21.1" = _TPX2yVNg;
+        "neoforge-26.3" = _JjyGDf6u;
+        "neoforge-26.1.2" = _iAqnltA7;
+        "neoforge-26.4.1" = _681ZW3by;
+        "fabric-26.3" = _PZfHQBSe;
+        "fabric-26.1.2" = _OiFXojqV;
+        "fabric-1.21.1" = _f2WjBXqq;
+        "fabric-1.20.1" = _Rm5MjPVw;
+        "fabric-26.4.1" = _nWUgFPWf;
+        "forge-1.20.1" = _DOrZYFvv;
         "pkg-0.2" = _dKygY4fF;
         "pkg-0.2.1" = _5M9w4zgt;
         "pkg-0.2.2" = _d6KmbWDe;
@@ -437,7 +499,12 @@ let
         "pkg-0.7.2+26.1.2" = _Lekety2F;
         "pkg-0.7.2+1.21.1" = _p94AFeaB;
         "pkg-0.7.2+1.20.1" = _1qcQXfF7;
-        "default" = _1qcQXfF7;
+        "pkg-0.7.3+26.3" = _JjyGDf6u;
+        "pkg-0.7.3+26.1.2" = _iAqnltA7;
+        "pkg-0.7.3+1.21.1" = _TPX2yVNg;
+        "pkg-0.7.3+1.20.1" = _DOrZYFvv;
+        "pkg-0.7.3+26.4.1" = _681ZW3by;
+        "default" = _681ZW3by;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "re-animal";

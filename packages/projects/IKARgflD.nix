@@ -461,6 +461,16 @@ let
             "file" = "diagonalfences-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-CsqtPitG4rAq6gRmT41oWoLECCwHWeLE1s0bAfhYmhqIsaV3XbocMwYJbARKMaB+su8EIeLa4UBVST+7DFFhJg==";
         };
+        _Y4LCBLfo = {
+            "id" = "Y4LCBLfo";
+            "file" = "diagonalfences-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-li/pGncOxM+wT3KcybwZtrnAJxKqkTiIGQ7lwdJxnlGcwabULN08t/YdMwS70t3HT6As7J/6WVKgUqbnSHUMcQ==";
+        };
+        _zKaFJErG = {
+            "id" = "zKaFJErG";
+            "file" = "diagonalfences-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-VnLGq4Ru5n9k00oQZiE2+DDFd5c6FbBE9MSEVqqzSJ/pAlRkngcl5pXZG24G9boGWZIlluBB04oT8/yvabHBSQ==";
+        };
     in {
         "bp4FJaKV" = _bp4FJaKV;
         "R3s9LanO" = _R3s9LanO;
@@ -554,6 +564,8 @@ let
         "CHD6edDK" = _CHD6edDK;
         "wBnY2g79" = _wBnY2g79;
         "5LYO9fSK" = _5LYO9fSK;
+        "Y4LCBLfo" = _Y4LCBLfo;
+        "zKaFJErG" = _zKaFJErG;
         "forge-1.19" = _heUWdlAs;
         "forge-1.19.1" = _caZE9dfG;
         "forge-1.19.2" = _KbmgjzHt;
@@ -588,7 +600,8 @@ let
         "fabric-26.1.2" = _UUuyVvvj;
         "fabric-26.2" = _XxnvsgPA;
         "fabric-26.3" = _CHD6edDK;
-        "fabric-26.4" = _wBnY2g79;
+        "fabric-26.4" = _zKaFJErG;
+        "fabric-26.4.1" = _zKaFJErG;
         "neoforge-1.20.4" = _q5BqKwQX;
         "neoforge-1.21" = _vRSnDLGj;
         "neoforge-1.21.1" = _bgR1e0O5;
@@ -606,7 +619,8 @@ let
         "neoforge-26.1.2" = _LeJEFOb1;
         "neoforge-26.2" = _lQWC1r8U;
         "neoforge-26.3" = _W0cmNrxC;
-        "neoforge-26.4" = _5LYO9fSK;
+        "neoforge-26.4" = _Y4LCBLfo;
+        "neoforge-26.4.1" = _Y4LCBLfo;
         "pkg-v4.0.0-1.19-Forge" = _bp4FJaKV;
         "pkg-v4.0.0-1.19-Fabric" = _R3s9LanO;
         "pkg-v4.0.1-1.19-Forge" = _heUWdlAs;
@@ -691,7 +705,8 @@ let
         "pkg-26.2.0" = _lQWC1r8U;
         "pkg-26.3.0" = _CHD6edDK;
         "pkg-26.4.0" = _5LYO9fSK;
-        "default" = _5LYO9fSK;
+        "pkg-26.4.1" = _zKaFJErG;
+        "default" = _zKaFJErG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "diagonal-fences";

@@ -116,6 +116,11 @@ let
             "file" = "expandedweather2dynamics-neoforge-1.21.1-1.08.1.jar";
             "hash" = "sha512-kvbB0m8IZpK2p6iZDgenQNjdp14QGsGxRwtfB3zo2flZJbvQQpiOWtms1Z/PSsghqiRpktI9bzYv0eY7n7W81w==";
         };
+        _jUSlUbin = {
+            "id" = "jUSlUbin";
+            "file" = "expandedweather2dynamics-neoforge-1.21.1-1.09.jar";
+            "hash" = "sha512-NCb9/oxOnUF/IHaoMX69+8xlex0Zivl00XKsg239YxRfyS7j+zGz83SgmxhBWITtt1AGXpfQbHX/l7jFt1moPA==";
+        };
     in {
         "irCbQ1Al" = _irCbQ1Al;
         "nveYQS1Y" = _nveYQS1Y;
@@ -140,7 +145,8 @@ let
         "SL1mQ8l4" = _SL1mQ8l4;
         "odMIHwzB" = _odMIHwzB;
         "apnwC2Rh" = _apnwC2Rh;
-        "neoforge-1.21.1" = _apnwC2Rh;
+        "jUSlUbin" = _jUSlUbin;
+        "neoforge-1.21.1" = _jUSlUbin;
         "forge-1.20.1" = _2X39YkHQ;
         "pkg-1.0.0" = _irCbQ1Al;
         "pkg-1.0.1" = _vLabqfol;
@@ -161,7 +167,8 @@ let
         "pkg-1.07.4" = _SL1mQ8l4;
         "pkg-1.08" = _odMIHwzB;
         "pkg-1.08.1" = _apnwC2Rh;
-        "default" = _apnwC2Rh;
+        "pkg-1.09" = _jUSlUbin;
+        "default" = _jUSlUbin;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "expanded-weather2-dynamics";

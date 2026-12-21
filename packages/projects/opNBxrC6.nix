@@ -166,6 +166,11 @@ let
             "file" = "Extended-Storage-1.21.1-1.3.4b.jar";
             "hash" = "sha512-MG4Vc+uzAxmj+hiG17MUxsZE2z5gwOX3fAD2pKJRhel6B2eyAATsquHbFkWS0d7o7ifbVMpvFjuCbaA/Nqc6wA==";
         };
+        _2TkD1CS7 = {
+            "id" = "2TkD1CS7";
+            "file" = "Extended-Storage-26.1.2-1.3.4c.jar";
+            "hash" = "sha512-jNAcFAk41+Ihymja98e/azyHDVMQ9Yxma99Mt7DJJZOKAMNts6E5ay9W2O01VaN41UZUyiw0pBtJKRNT8Q63jg==";
+        };
     in {
         "Xj9Bo4Vu" = _Xj9Bo4Vu;
         "sWh3lqFi" = _sWh3lqFi;
@@ -200,12 +205,13 @@ let
         "uwL5etof" = _uwL5etof;
         "dctl4GaK" = _dctl4GaK;
         "RhztwASR" = _RhztwASR;
+        "2TkD1CS7" = _2TkD1CS7;
         "forge-1.20.1" = _kumjhGuu;
         "neoforge-1.21.1" = _RhztwASR;
         "neoforge-26.1" = _dctl4GaK;
         "neoforge-26.1.1" = _dctl4GaK;
-        "neoforge-26.1.2" = _dctl4GaK;
-        "neoforge-26.2" = _dctl4GaK;
+        "neoforge-26.1.2" = _2TkD1CS7;
+        "neoforge-26.2" = _2TkD1CS7;
         "fabric-1.20.1" = _OSOGhf2d;
         "pkg-1.1.0" = _Xj9Bo4Vu;
         "pkg-1.1.1" = _sWh3lqFi;
@@ -221,7 +227,8 @@ let
         "pkg-1.3.3" = _qMCsr247;
         "pkg-1.3.4" = _uwL5etof;
         "pkg-1.3.4b" = _RhztwASR;
-        "default" = _RhztwASR;
+        "pkg-1.3.4c" = _2TkD1CS7;
+        "default" = _2TkD1CS7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extended-storage";

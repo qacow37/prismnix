@@ -121,6 +121,16 @@ let
             "file" = "opentogether-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-CXbUANwI/lR8/05lWCt1cVNIUnRm1p8ChsJzC/4mAI8/Ldf8L9JQiHDqUlJdtBr2b2qT5Vpa0voDOByyS7eXwQ==";
         };
+        _VUsjc6SB = {
+            "id" = "VUsjc6SB";
+            "file" = "opentogether-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-YrRnYdEivHe2bZgwLwSr9KxgH5rTD5soVLr8jqCTNRBtzCNWGFRm+kPJFdUQ95dBRfudTjTyo1cfGNhiUtIvcA==";
+        };
+        _NrmbzfR4 = {
+            "id" = "NrmbzfR4";
+            "file" = "opentogether-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-XVp0JgwiQO5F/00nxuFwKduemgaS0e+q5ImN5pqS+LcLl5gX9Ckuh7w/zULDPcVbRpE4nJiaU44jnCrzrwqZAg==";
+        };
     in {
         "8yVhgdI9" = _8yVhgdI9;
         "Hx30Jx29" = _Hx30Jx29;
@@ -146,6 +156,8 @@ let
         "CtzKCBur" = _CtzKCBur;
         "ncqijQ3J" = _ncqijQ3J;
         "Mt93WO2E" = _Mt93WO2E;
+        "VUsjc6SB" = _VUsjc6SB;
+        "NrmbzfR4" = _NrmbzfR4;
         "neoforge-26.1" = _NLdVw9kF;
         "neoforge-26.1.1" = _NLdVw9kF;
         "neoforge-26.1.2" = _NLdVw9kF;
@@ -153,7 +165,8 @@ let
         "neoforge-1.21.1" = _804hl1hL;
         "neoforge-26.2" = _z3NoVq3k;
         "neoforge-26.3" = _XypEJ7fu;
-        "neoforge-26.4" = _Mt93WO2E;
+        "neoforge-26.4" = _VUsjc6SB;
+        "neoforge-26.4.1" = _VUsjc6SB;
         "fabric-26.1" = _FkK4vgwU;
         "fabric-26.1.1" = _FkK4vgwU;
         "fabric-26.1.2" = _FkK4vgwU;
@@ -161,7 +174,8 @@ let
         "fabric-1.21.1" = _S9VXgcsB;
         "fabric-26.2" = _M8MqPzNu;
         "fabric-26.3" = _CtzKCBur;
-        "fabric-26.4" = _ncqijQ3J;
+        "fabric-26.4" = _NrmbzfR4;
+        "fabric-26.4.1" = _NrmbzfR4;
         "pkg-26.1.0" = _Hx30Jx29;
         "pkg-21.11.0" = _DWkJEFHp;
         "pkg-21.1.0" = _Fq6qszLk;
@@ -174,7 +188,8 @@ let
         "pkg-26.2.2" = _M8MqPzNu;
         "pkg-26.3.0" = _CtzKCBur;
         "pkg-26.4.0" = _Mt93WO2E;
-        "default" = _Mt93WO2E;
+        "pkg-26.4.1" = _NrmbzfR4;
+        "default" = _NrmbzfR4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "open-together";

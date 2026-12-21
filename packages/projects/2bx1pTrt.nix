@@ -151,6 +151,16 @@ let
             "file" = "beyondvanilla-1.2.8.jar";
             "hash" = "sha512-uxZrSvNMociLyXmnfgMV0YbErLJ9bvKZm1Sn1e7CYbyAO1qImtifHXhzhhyfT+r6v14BT5F76tPqz6XQVCFeNA==";
         };
+        _OmAlUOqL = {
+            "id" = "OmAlUOqL";
+            "file" = "tntoptimizer-1.2.9.jar";
+            "hash" = "sha512-VmajsBAc2p+1XhYxro0kFhDaJ9AovP/2znAzv2BxTDTrRMIuXiRq1yUFPg9lp1AdL9tjCSvR+FyfYUUm3WmdKQ==";
+        };
+        _lKEsxtcR = {
+            "id" = "lKEsxtcR";
+            "file" = "beyondvanilla-1.3.0.jar";
+            "hash" = "sha512-3rxPIrzrOu8zA4WB8vAo790SbU16GaJqmQE2yGETSjmyYIpTPhz4aEnqXY2gjUpn0e+y0R+WX+WGqQzAMb/llA==";
+        };
     in {
         "JNlSKL6S" = _JNlSKL6S;
         "GDTg4b64" = _GDTg4b64;
@@ -182,9 +192,11 @@ let
         "KaUF00MZ" = _KaUF00MZ;
         "gklBNN7r" = _gklBNN7r;
         "swojeavQ" = _swojeavQ;
+        "OmAlUOqL" = _OmAlUOqL;
+        "lKEsxtcR" = _lKEsxtcR;
         "fabric-1.21.11" = _ZmBR1rxC;
         "fabric-26.1.2" = _oVidfp0V;
-        "fabric-26.2" = _swojeavQ;
+        "fabric-26.2" = _lKEsxtcR;
         "pkg-A-1.0.0" = _JNlSKL6S;
         "pkg-A-1.0.1" = _GDTg4b64;
         "pkg-A-1.0.2" = _DNlfSoHF;
@@ -215,7 +227,9 @@ let
         "pkg-PRE2.2_1.2.7" = _KaUF00MZ;
         "pkg-1.2.7" = _gklBNN7r;
         "pkg-1.2.8" = _swojeavQ;
-        "default" = _swojeavQ;
+        "pkg-1.2.9" = _OmAlUOqL;
+        "pkg-1.3.0" = _lKEsxtcR;
+        "default" = _lKEsxtcR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "beyond_vanilla";

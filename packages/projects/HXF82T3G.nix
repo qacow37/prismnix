@@ -10776,6 +10776,21 @@ let
             "file" = "BiomesOPlenty-fabric-1.21.11-21.11.0.33.jar";
             "hash" = "sha512-gpXL69JtlVJo3OHy9YlYY/UrdlCf+VY2fYveHBnI3/zqWztZveHukLH9lwGMYswfMBye8mQkNUNW/d0toCzl4A==";
         };
+        _r4BKaUq2 = {
+            "id" = "r4BKaUq2";
+            "file" = "BiomesOPlenty-forge-26.4.1-26.3.0.0.33.jar";
+            "hash" = "sha512-WcS6ned9TK7gyRl7QblnFm3U09zjBPEp9ozDbKQZVq8EjrmfK9M8Cs5kSLE4DH6zJGIoD3wk3p/z9LJkGYdhiw==";
+        };
+        _HHzoHwtc = {
+            "id" = "HHzoHwtc";
+            "file" = "BiomesOPlenty-neoforge-26.4.1-26.3.0.0.33.jar";
+            "hash" = "sha512-Cz1W8/OmstoIaxicsPVletqmyFg/fHkuRKq9jgGcVtro6NMPX4ikoJlj4pdOuoqRTIsNWYNikE7aRnUWlEhTtw==";
+        };
+        _Get8StPK = {
+            "id" = "Get8StPK";
+            "file" = "BiomesOPlenty-fabric-26.4.1-26.3.0.0.33.jar";
+            "hash" = "sha512-ifb6y1p7d1WYIHVqnVp79DEeklqWLdE/VnBrmA3ywqa51Vnvsp6IyXSwX9DjI7kd30ioeXvU4s+ugbFDoPzytA==";
+        };
     in {
         "qQSedQAe" = _qQSedQAe;
         "MHt23aM2" = _MHt23aM2;
@@ -12932,6 +12947,9 @@ let
         "hmIMxkT6" = _hmIMxkT6;
         "USaMn9Wm" = _USaMn9Wm;
         "ZVbrql2S" = _ZVbrql2S;
+        "r4BKaUq2" = _r4BKaUq2;
+        "HHzoHwtc" = _HHzoHwtc;
+        "Get8StPK" = _Get8StPK;
         "forge-1.8" = _Cjq4ELMv;
         "forge-1.7.10" = _YoWpRk0h;
         "forge-1.8.8" = _SCfPOXUR;
@@ -12982,6 +13000,7 @@ let
         "forge-26.2" = _DyL9yBDx;
         "forge-26.3" = _D43dUFEv;
         "forge-26.4" = _dMiHitX2;
+        "forge-26.4.1" = _r4BKaUq2;
         "neoforge-1.20.4" = _IsClCU50;
         "neoforge-1.20.6" = _sAWtkTFs;
         "neoforge-1.21" = _r2WRwsce;
@@ -12999,6 +13018,7 @@ let
         "neoforge-26.2" = _Kpuzuokl;
         "neoforge-26.3" = _3XPWb2Po;
         "neoforge-26.4" = _9KJfxt0u;
+        "neoforge-26.4.1" = _HHzoHwtc;
         "fabric-1.20.4" = _TCPjNaJ0;
         "fabric-1.20.6" = _J8FfkwPL;
         "fabric-1.21" = _qAKuAKD7;
@@ -13017,6 +13037,7 @@ let
         "fabric-26.2" = _MNZPk6V0;
         "fabric-26.3" = _DdHnfIrt;
         "fabric-26.4" = _Gk4Mf9ak;
+        "fabric-26.4.1" = _Get8StPK;
         "pkg-3.0.0.1085" = _qQSedQAe;
         "pkg-3.0.0.1086" = _MHt23aM2;
         "pkg-3.0.0.1092" = _jZ9cNlNL;
@@ -14633,7 +14654,8 @@ let
         "pkg-26.3.0.0.19" = _sYOuw90J;
         "pkg-26.3.0.0.31" = _Gk4Mf9ak;
         "pkg-21.11.0.33" = _ZVbrql2S;
-        "default" = _ZVbrql2S;
+        "pkg-26.3.0.0.33" = _Get8StPK;
+        "default" = _Get8StPK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "biomes-o-plenty";

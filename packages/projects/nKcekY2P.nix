@@ -191,6 +191,11 @@ let
             "file" = "smoke_suppression-1.6.0+MC26.4.x.jar";
             "hash" = "sha512-uG1KKKKsqZYuVGerRNLcikyGy+7Cei1a3k6gJL4q6UrJNBCxAUDjRXdTykmwhCctwwxOyuqz6M/xkcxIY+cYwA==";
         };
+        _LrqtSUvC = {
+            "id" = "LrqtSUvC";
+            "file" = "smoke_suppression-1.6.1+MC26.4.x.jar";
+            "hash" = "sha512-kgggdJ2rg0NMi/iXOEb5iykqlFLyC2XuUdfHYOAQQOVHqoejrs0YIePKG3mYQW31uUIp5xHfZsXp2uLtc42NDA==";
+        };
     in {
         "l6TImehX" = _l6TImehX;
         "ww2UCuXQ" = _ww2UCuXQ;
@@ -230,6 +235,7 @@ let
         "DoapPg8t" = _DoapPg8t;
         "yZuAkddB" = _yZuAkddB;
         "jHdksBIp" = _jHdksBIp;
+        "LrqtSUvC" = _LrqtSUvC;
         "fabric-1.17" = _77Zd2SeA;
         "fabric-1.17.1" = _77Zd2SeA;
         "fabric-1.16.5" = _9rUHuSH0;
@@ -265,7 +271,7 @@ let
         "fabric-26.1.2" = _PAwUdZh7;
         "fabric-26.2" = _yZuAkddB;
         "fabric-26.3" = _yZuAkddB;
-        "fabric-26.4" = _jHdksBIp;
+        "fabric-26.4" = _LrqtSUvC;
         "quilt-1.19" = _7y4OhMYn;
         "quilt-1.19.1" = _7y4OhMYn;
         "quilt-1.19.2" = _7y4OhMYn;
@@ -295,7 +301,7 @@ let
         "quilt-26.1.2" = _PAwUdZh7;
         "quilt-26.2" = _yZuAkddB;
         "quilt-26.3" = _yZuAkddB;
-        "quilt-26.4" = _jHdksBIp;
+        "quilt-26.4" = _LrqtSUvC;
         "pkg-1.0.1+MC1.17" = _l6TImehX;
         "pkg-1.0.2+MC1.17-1.17.1" = _ww2UCuXQ;
         "pkg-1.0.3+MC1.17-1.17.1" = _ULKXShy8;
@@ -334,7 +340,8 @@ let
         "pkg-1.5.0+MC26.2.x" = _DoapPg8t;
         "pkg-1.5.1+MC26.2-26.3.x" = _yZuAkddB;
         "pkg-1.6.0+MC26.4.x" = _jHdksBIp;
-        "default" = _jHdksBIp;
+        "pkg-1.6.1+MC26.4.x" = _LrqtSUvC;
+        "default" = _LrqtSUvC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smoke-suppression";

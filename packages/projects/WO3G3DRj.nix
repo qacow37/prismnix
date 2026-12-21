@@ -176,6 +176,16 @@ let
             "file" = "emi_discovery-forge-1.20.1-2.2.0.jar";
             "hash" = "sha512-jKvsPWqdKcDi0QNSe8dfGUWcoczoqhVYBtoA9AT4ZVKifPkm2YZHTM5EzLvRzG40AyK1odJ6tOE01xFsIx8g7A==";
         };
+        _VbNCMhQL = {
+            "id" = "VbNCMhQL";
+            "file" = "emi_discovery-fabric-1.20.1-2.2.1.jar";
+            "hash" = "sha512-HdRGbyjGxcYJMRlvHaaiX11wWeETTFFZjmTAG0RkPjSaqymxNdK95xmOhZ20TRZ5X3bZKNMMN3Ey86BopPfPNw==";
+        };
+        _hfoIHLyY = {
+            "id" = "hfoIHLyY";
+            "file" = "emi_discovery-forge-1.20.1-2.2.1.jar";
+            "hash" = "sha512-ECT9IXdeBKtDOBz7JvhH2z2skirc/IWgkYnMCxrKGJdFNCWBdiRHhsfw5f493FVJ+8aiqDunZves4McJnwIBdA==";
+        };
     in {
         "OtpGbnJo" = _OtpGbnJo;
         "YDT8JkWc" = _YDT8JkWc;
@@ -212,8 +222,10 @@ let
         "WzRBkhOh" = _WzRBkhOh;
         "M5yebcOI" = _M5yebcOI;
         "DzfFl4ls" = _DzfFl4ls;
-        "forge-1.20.1" = _DzfFl4ls;
-        "fabric-1.20.1" = _M5yebcOI;
+        "VbNCMhQL" = _VbNCMhQL;
+        "hfoIHLyY" = _hfoIHLyY;
+        "forge-1.20.1" = _hfoIHLyY;
+        "fabric-1.20.1" = _VbNCMhQL;
         "fabric-1.21.1" = _yb2DqepL;
         "neoforge-1.21.1" = _WzRBkhOh;
         "pkg-1.0.0" = _YDT8JkWc;
@@ -234,7 +246,8 @@ let
         "pkg-2.1.0+1.20.1" = _yw1RaAVg;
         "pkg-2.2.0+1.21.1" = _WzRBkhOh;
         "pkg-2.2.0+1.20.1" = _DzfFl4ls;
-        "default" = _DzfFl4ls;
+        "pkg-2.2.1+1.20.1" = _hfoIHLyY;
+        "default" = _hfoIHLyY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "emi-discovery";

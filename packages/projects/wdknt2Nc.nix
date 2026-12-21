@@ -171,6 +171,11 @@ let
             "file" = "discontinuous_beacon_beams-1.8.1+MC26.2-26.3.x.jar";
             "hash" = "sha512-mdGcWACqYBBH620OaMa7V7/L3GEsSTXJfoPbuELuPDlGR96E2RulTce7R00JbxAco6eYirt87nyvAwCZwfH3sA==";
         };
+        _nzsFELUG = {
+            "id" = "nzsFELUG";
+            "file" = "discontinuous_beacon_beams-1.9.0+MC26.4.x.jar";
+            "hash" = "sha512-mhapFGmuiqwvWBHT8LMryhx642Rb4Wj+A60vTml8ebugnGX10cexwMS3j6gf92HIpUicW2LXrfDeZaeq5ye6yQ==";
+        };
     in {
         "CcJHYSTe" = _CcJHYSTe;
         "Ugt8CPZF" = _Ugt8CPZF;
@@ -206,6 +211,7 @@ let
         "Kq2eU4mH" = _Kq2eU4mH;
         "IRi5ELNa" = _IRi5ELNa;
         "gMMN9ov9" = _gMMN9ov9;
+        "nzsFELUG" = _nzsFELUG;
         "fabric-1.17" = _xpDETXMY;
         "fabric-1.17.1" = _xpDETXMY;
         "fabric-1.18" = _sVCHaNRt;
@@ -240,6 +246,8 @@ let
         "fabric-26.1.2" = _Kq2eU4mH;
         "fabric-26.2" = _gMMN9ov9;
         "fabric-26.3" = _gMMN9ov9;
+        "fabric-26.4" = _nzsFELUG;
+        "fabric-26.4.1" = _nzsFELUG;
         "quilt-1.19" = _t3HgW82x;
         "quilt-1.19.1" = _t3HgW82x;
         "quilt-1.19.2" = _t3HgW82x;
@@ -269,6 +277,8 @@ let
         "quilt-26.1.2" = _Kq2eU4mH;
         "quilt-26.2" = _gMMN9ov9;
         "quilt-26.3" = _gMMN9ov9;
+        "quilt-26.4" = _nzsFELUG;
+        "quilt-26.4.1" = _nzsFELUG;
         "pkg-1.0.3+MC1.17" = _CcJHYSTe;
         "pkg-1.0.3-1+MC1.17" = _Ugt8CPZF;
         "pkg-1.0.4+MC1.17-1.17.1" = _xpDETXMY;
@@ -303,7 +313,8 @@ let
         "pkg-1.7.0+MC26.1-26.1.x" = _Kq2eU4mH;
         "pkg-1.8.0+MC26.2.x" = _IRi5ELNa;
         "pkg-1.8.1+MC26.2-26.3.x" = _gMMN9ov9;
-        "default" = _gMMN9ov9;
+        "pkg-1.9.0+MC26.4.x" = _nzsFELUG;
+        "default" = _nzsFELUG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "discontinuous-beacon-beams";

@@ -46,6 +46,11 @@ let
             "file" = "create_avionics-neoforge-1.21.1-0.7.0.jar";
             "hash" = "sha512-ZHI/4Dzj4qrrYjv3l2xP8Ii0Ph7YcwpDlEidPHfpUlR7ZKkTkp2kiUVOPFu9SSXnaj5x7q909fuTPDuB3SLcBA==";
         };
+        _zed37dry = {
+            "id" = "zed37dry";
+            "file" = "create_avionics-neoforge-1.21.1-0.8.0.jar";
+            "hash" = "sha512-le4H2YDxgy9oVZqbn1CZxcPxTTBenVPYx6c8qpdXpdLkhuByZKfEASyJjRtPl5EDiKPl4LhlyYi2J3Gf7e2CBg==";
+        };
     in {
         "DGVIs6Q7" = _DGVIs6Q7;
         "T2x09uDi" = _T2x09uDi;
@@ -56,7 +61,8 @@ let
         "sWhAueMC" = _sWhAueMC;
         "9siqVCcu" = _9siqVCcu;
         "5ONoEedX" = _5ONoEedX;
-        "neoforge-1.21.1" = _5ONoEedX;
+        "zed37dry" = _zed37dry;
+        "neoforge-1.21.1" = _zed37dry;
         "pkg-0.2.0" = _DGVIs6Q7;
         "pkg-0.2.1" = _T2x09uDi;
         "pkg-0.3.0" = _N4AquPfg;
@@ -66,7 +72,8 @@ let
         "pkg-0.5.2" = _sWhAueMC;
         "pkg-0.6.0" = _9siqVCcu;
         "pkg-0.7.0" = _5ONoEedX;
-        "default" = _5ONoEedX;
+        "pkg-0.8.0" = _zed37dry;
+        "default" = _zed37dry;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-avionics";

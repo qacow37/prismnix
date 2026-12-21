@@ -636,6 +636,16 @@ let
             "file" = "easyanvils-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-Q8YwUfovYI3L/OFoB//6OFobNrCJ9w4rxd/Fxbfh2Y8/76fSj7ZjBgzyvt4ozky3Fq9vjlpKzDixs38w9Eyhng==";
         };
+        _gs3vYi14 = {
+            "id" = "gs3vYi14";
+            "file" = "easyanvils-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-WoWUxh7x6/WlLz9PegiiNleYxqMLhBEa6pwOqpdT/qbPln8v2oAGRuoLh2nHZxpaja7bi2lfm5HvrUaVQoe+3Q==";
+        };
+        _9PEaOpqM = {
+            "id" = "9PEaOpqM";
+            "file" = "easyanvils-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-tFRVesj2M6La83snzqskgo9bVO4VsR56DZKxeaOzObj8UPxsqjtam6mTQy/+sgn2JMU+ihbnsRIDA9f5COl3rA==";
+        };
     in {
         "rCbT5K7D" = _rCbT5K7D;
         "8GWLVHc6" = _8GWLVHc6;
@@ -764,6 +774,8 @@ let
         "OrZ7LOgZ" = _OrZ7LOgZ;
         "8kSnEIvC" = _8kSnEIvC;
         "UeZIUwnE" = _UeZIUwnE;
+        "gs3vYi14" = _gs3vYi14;
+        "9PEaOpqM" = _9PEaOpqM;
         "fabric-1.19.2" = _JtDnifrB;
         "fabric-1.19.3" = _jb7JDOsg;
         "fabric-1.19.4" = _yNwfm0bQ;
@@ -787,7 +799,8 @@ let
         "fabric-26.1.2" = _lJsWupuW;
         "fabric-26.2" = _LXFiKoIu;
         "fabric-26.3" = _Unluz4cP;
-        "fabric-26.4" = _UeZIUwnE;
+        "fabric-26.4" = _9PEaOpqM;
+        "fabric-26.4.1" = _9PEaOpqM;
         "forge-1.19.2" = _iYAQ1oaP;
         "forge-1.19.3" = _BdF7GYlv;
         "forge-1.19.4" = _NbbGmb9T;
@@ -812,7 +825,8 @@ let
         "neoforge-26.1.2" = _OrZ7LOgZ;
         "neoforge-26.2" = _SFTxlmII;
         "neoforge-26.3" = _fFfK3Llq;
-        "neoforge-26.4" = _8kSnEIvC;
+        "neoforge-26.4" = _gs3vYi14;
+        "neoforge-26.4.1" = _gs3vYi14;
         "pkg-v4.0.0-1.19.2-Fabric" = _rCbT5K7D;
         "pkg-v4.0.0-1.19.2-Forge" = _8GWLVHc6;
         "pkg-v4.0.1-1.19.2-Forge" = _BtX60KJE;
@@ -923,7 +937,8 @@ let
         "pkg-26.3.1" = _fFfK3Llq;
         "pkg-26.1.5" = _OrZ7LOgZ;
         "pkg-26.4.0" = _UeZIUwnE;
-        "default" = _UeZIUwnE;
+        "pkg-26.4.1" = _9PEaOpqM;
+        "default" = _9PEaOpqM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-anvils";

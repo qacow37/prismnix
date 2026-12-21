@@ -166,6 +166,11 @@ let
             "file" = "AlwaysOpenWater-26.4-1.0.2.jar";
             "hash" = "sha512-p0bPQ8TDJNPPWHGbPnePwEPB3KmvvgNtZ/aMx06fzbKnKeDLrM8HNOvul9lnzNH8E/lcHXkd0PSr9N7xr8dJoA==";
         };
+        _2DF8A076 = {
+            "id" = "2DF8A076";
+            "file" = "AlwaysOpenWater-26.4.1-1.0.2.jar";
+            "hash" = "sha512-w+j+/B695tvavshMHojdY6448eVqUkSlen9cW9tcMf4UOeSDBVIQe+VeevnWjqd2TiMslm2iI9dbwxNyPRanQw==";
+        };
     in {
         "WL2ktBOJ" = _WL2ktBOJ;
         "VP5lypbj" = _VP5lypbj;
@@ -200,6 +205,7 @@ let
         "YTNl7r3b" = _YTNl7r3b;
         "imtvcJdo" = _imtvcJdo;
         "BJf5krWC" = _BJf5krWC;
+        "2DF8A076" = _2DF8A076;
         "fabric-1.16" = _GBh2EFYN;
         "fabric-1.16.1" = _GBh2EFYN;
         "fabric-1.16.2" = _GBh2EFYN;
@@ -232,6 +238,7 @@ let
         "fabric-26.1.2" = _DFlcqwx8;
         "fabric-26.3" = _imtvcJdo;
         "fabric-26.4" = _BJf5krWC;
+        "fabric-26.4.1" = _2DF8A076;
         "pkg-1.16.5-1.0.0" = _WL2ktBOJ;
         "pkg-1.17.1-1.0.0" = _VP5lypbj;
         "pkg-1.18.2-1.0.0" = _2crUbgci;
@@ -265,7 +272,8 @@ let
         "pkg-26.2-1.0.2" = _YTNl7r3b;
         "pkg-26.3-1.0.2" = _imtvcJdo;
         "pkg-26.4-1.0.2" = _BJf5krWC;
-        "default" = _BJf5krWC;
+        "pkg-26.4.1-1.0.2" = _2DF8A076;
+        "default" = _2DF8A076;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "alwaysopenwater";

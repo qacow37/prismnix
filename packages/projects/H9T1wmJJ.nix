@@ -41,6 +41,16 @@ let
             "file" = "drop-stacker-neoforge-1.5.0.jar";
             "hash" = "sha512-QXRMQtoIupX8u4HgbBUdMdlTR7ReCLQgmhQR72JImU6xN4/7IYOATpvWLKQeuUeNsoR2qH/cZhuDOywmiVwZww==";
         };
+        _IAZn84cL = {
+            "id" = "IAZn84cL";
+            "file" = "drop-stacker-1.6.0.jar";
+            "hash" = "sha512-pDZbaXBvrWSZt7KlJgmNVZ+CVVDPzFfVQKATudxwGJRYhx6pZETN4R7AD5ATGy9GqeV63aiTB+r946T4vMVaWQ==";
+        };
+        _fKCmHqG0 = {
+            "id" = "fKCmHqG0";
+            "file" = "drop-stacker-neoforge-1.6.0.jar";
+            "hash" = "sha512-zxA9lHasnzTmt2B29H4kZRQ72Va3bGoN3Dlqq6/eUPwQ376U4LLDDAESbMg2ObaeTxwANoNx6AL3TfGXEaM90g==";
+        };
     in {
         "a2WaVPmD" = _a2WaVPmD;
         "dtIofTJO" = _dtIofTJO;
@@ -50,6 +60,8 @@ let
         "SDebPNKc" = _SDebPNKc;
         "YpmZbj0l" = _YpmZbj0l;
         "vUrIPiK1" = _vUrIPiK1;
+        "IAZn84cL" = _IAZn84cL;
+        "fKCmHqG0" = _fKCmHqG0;
         "fabric-26.1.2" = _dtIofTJO;
         "fabric-26.2" = _8FeUVekV;
         "fabric-26.3" = _SDebPNKc;
@@ -64,8 +76,10 @@ let
         "fabric-1.21.9" = _5h2IcwQa;
         "fabric-1.21.10" = _5h2IcwQa;
         "fabric-1.21.11" = _5h2IcwQa;
-        "fabric-26.4" = _YpmZbj0l;
-        "neoforge-26.4" = _vUrIPiK1;
+        "fabric-26.4" = _IAZn84cL;
+        "fabric-26.4.1" = _IAZn84cL;
+        "neoforge-26.4" = _fKCmHqG0;
+        "neoforge-26.4.1" = _fKCmHqG0;
         "pkg-1.0.0" = _a2WaVPmD;
         "pkg-1.0.1" = _dtIofTJO;
         "pkg-1.1.0" = _8FeUVekV;
@@ -74,7 +88,9 @@ let
         "pkg-1.3.0" = _SDebPNKc;
         "pkg-1.4.0" = _YpmZbj0l;
         "pkg-1.5.0" = _vUrIPiK1;
-        "default" = _vUrIPiK1;
+        "pkg-1.6.0+26.4-fabric" = _IAZn84cL;
+        "pkg-1.6.0+26.4-neoforge" = _fKCmHqG0;
+        "default" = _fKCmHqG0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "drop-stacker";

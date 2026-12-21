@@ -11,18 +11,24 @@ let
             "file" = "IllagerGirlsxFreshAnimations_1.21x.zip";
             "hash" = "sha512-GaWg2Z9GWMGHBlEL4LKvZAf8tJRzjWuLwlwgcTHV8KanqF+9zHOhICRi1ADlfMbov3gZ/Qai8N+/+/d7bQVAsA==";
         };
+        _lE0Z1WLc = {
+            "id" = "lE0Z1WLc";
+            "file" = "Illager_Girls_V2.1_26.x.zip";
+            "hash" = "sha512-+madkedv1B9O0k60dqSbyDrh4F6zKtm9V/HwEMaJ+cIjDhD9bkWWBxg7s00ux6YmoXRTbY3/8uc4dWU2vezK5Q==";
+        };
     in {
         "m9ADGyN4" = _m9ADGyN4;
         "P9y7jOoQ" = _P9y7jOoQ;
-        "minecraft-26.1" = _m9ADGyN4;
-        "minecraft-26.1.1" = _m9ADGyN4;
-        "minecraft-26.1.2" = _m9ADGyN4;
-        "minecraft-26.2" = _m9ADGyN4;
-        "minecraft-26.3" = _m9ADGyN4;
+        "lE0Z1WLc" = _lE0Z1WLc;
+        "minecraft-26.1" = _lE0Z1WLc;
+        "minecraft-26.1.1" = _lE0Z1WLc;
+        "minecraft-26.1.2" = _lE0Z1WLc;
+        "minecraft-26.2" = _lE0Z1WLc;
+        "minecraft-26.3" = _lE0Z1WLc;
         "minecraft-1.21" = _P9y7jOoQ;
         "minecraft-1.21.1" = _P9y7jOoQ;
-        "minecraft-1.21.10" = _P9y7jOoQ;
-        "minecraft-1.21.11" = _P9y7jOoQ;
+        "minecraft-1.21.10" = _lE0Z1WLc;
+        "minecraft-1.21.11" = _lE0Z1WLc;
         "minecraft-1.21.2" = _P9y7jOoQ;
         "minecraft-1.21.3" = _P9y7jOoQ;
         "minecraft-1.21.4" = _P9y7jOoQ;
@@ -30,10 +36,13 @@ let
         "minecraft-1.21.6" = _P9y7jOoQ;
         "minecraft-1.21.7" = _P9y7jOoQ;
         "minecraft-1.21.8" = _P9y7jOoQ;
-        "minecraft-1.21.9" = _P9y7jOoQ;
+        "minecraft-1.21.9" = _lE0Z1WLc;
+        "minecraft-26.4.1" = _lE0Z1WLc;
+        "minecraft-26.4" = _lE0Z1WLc;
         "pkg-V1" = _m9ADGyN4;
         "pkg-v1" = _P9y7jOoQ;
-        "default" = _P9y7jOoQ;
+        "pkg-V2.1" = _lE0Z1WLc;
+        "default" = _lE0Z1WLc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "illager-girls-x-fresh-animations";

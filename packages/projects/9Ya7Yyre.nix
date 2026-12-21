@@ -256,6 +256,16 @@ let
             "file" = "strawberrylib-fabric-26.3-r2.jar";
             "hash" = "sha512-UCV3DnrDtdjaIEmUSWIhvd6uNJe/C1ZVvzdzpaYwt+0fb+Tw+KQeg42kWvSxyOc7RiYHWMhJ6KrcXIMNO+z9jQ==";
         };
+        _VyL53jgQ = {
+            "id" = "VyL53jgQ";
+            "file" = "strawberrylib-fabric-26.4-r1.jar";
+            "hash" = "sha512-WKJ9iY5D8pLaJFe84CMVdlg12I6oqImgcfeyVLoRf94N+P7UVma6iHqoAOrb0BlMowzy983Jzn7oFghMLE9y7g==";
+        };
+        _wtSLjhi6 = {
+            "id" = "wtSLjhi6";
+            "file" = "strawberrylib-fabric-26.4-r2.jar";
+            "hash" = "sha512-GC+28yqGtKidMCgSe/nISAs8sYiCEMI3LYM+46cFMtdlY3wPn52LvcSx6wbFGxaKirSDImlPBB7+V+GLN0uJWQ==";
+        };
     in {
         "gft6zi8K" = _gft6zi8K;
         "5cOl5T6B" = _5cOl5T6B;
@@ -308,6 +318,8 @@ let
         "OoMuF3O2" = _OoMuF3O2;
         "F44Y13Eq" = _F44Y13Eq;
         "fNvDDkHX" = _fNvDDkHX;
+        "VyL53jgQ" = _VyL53jgQ;
+        "wtSLjhi6" = _wtSLjhi6;
         "fabric-1.21.5" = _bxhsoJlz;
         "fabric-1.21.6" = _JK612l1x;
         "fabric-1.21.7" = _KL2Fd7qF;
@@ -320,6 +332,8 @@ let
         "fabric-26.1.2" = _Ir202gxM;
         "fabric-26.2" = _taWe52SL;
         "fabric-26.3" = _fNvDDkHX;
+        "fabric-26.4" = _wtSLjhi6;
+        "fabric-26.4.1" = _wtSLjhi6;
         "quilt-1.21.5" = _bxhsoJlz;
         "quilt-1.21.6" = _JK612l1x;
         "quilt-1.21.7" = _KL2Fd7qF;
@@ -382,7 +396,9 @@ let
         "pkg-26.1-r11" = _9cn8abyl;
         "pkg-26.3-r1" = _OoMuF3O2;
         "pkg-26.3-r2" = _fNvDDkHX;
-        "default" = _fNvDDkHX;
+        "pkg-26.4-r1" = _VyL53jgQ;
+        "pkg-26.4-r2" = _wtSLjhi6;
+        "default" = _wtSLjhi6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "strawberrylib";

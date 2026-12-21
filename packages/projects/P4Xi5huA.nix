@@ -626,6 +626,16 @@ let
             "file" = "Runelic-neoforge-MC26.3-26.3.0.1.jar";
             "hash" = "sha512-u+zJOJNVu99JlsDgl7S98vXCf708b3po0s9kedf72eVm5rByMe32WURsRpSCXqfwcGtrXscU6c/rGMVkw+j7nA==";
         };
+        _WsJkmGrU = {
+            "id" = "WsJkmGrU";
+            "file" = "Runelic-fabric-MC26.4.1-26.4.1.1.jar";
+            "hash" = "sha512-H28wuyuT74swi1YaQtH/sXUUXcP9utvHfzt4S/ZwYh2B52Yd6svqcxlAP6WZ0oH007RDSlt0OgbYTrM8gUK84g==";
+        };
+        _QEP8lK2V = {
+            "id" = "QEP8lK2V";
+            "file" = "Runelic-neoforge-MC26.4.1-26.4.1.1.jar";
+            "hash" = "sha512-2r8QL/bDJleP+GK9EWlCS9FQTJkL/3cqd0Up1n4zcIHV+8al10d8kTUEoYFIiB9G170GxSqYO7zwNZZaE+2fUw==";
+        };
     in {
         "lCqkEgTn" = _lCqkEgTn;
         "5UdpY4dz" = _5UdpY4dz;
@@ -752,6 +762,8 @@ let
         "pWfq8W9r" = _pWfq8W9r;
         "95HQyd9x" = _95HQyd9x;
         "mKs3m4Me" = _mKs3m4Me;
+        "WsJkmGrU" = _WsJkmGrU;
+        "QEP8lK2V" = _QEP8lK2V;
         "forge-1.16.1" = _WV1khilU;
         "forge-1.16.2" = _TE7gv9Th;
         "forge-1.16.3" = _tdV1R9bo;
@@ -797,6 +809,8 @@ let
         "fabric-26.1.2" = _5edK7giY;
         "fabric-26.2" = _pWfq8W9r;
         "fabric-26.3" = _95HQyd9x;
+        "fabric-26.4.1" = _WsJkmGrU;
+        "fabric-26.4" = _WsJkmGrU;
         "quilt-1.17.1" = _xprQ9DAC;
         "quilt-1.18" = _zS9LlSH7;
         "quilt-1.18.1" = _yqCPefuS;
@@ -816,6 +830,8 @@ let
         "neoforge-26.1.2" = _nJmcA6Sr;
         "neoforge-26.2" = _3xH38LDN;
         "neoforge-26.3" = _mKs3m4Me;
+        "neoforge-26.4.1" = _QEP8lK2V;
+        "neoforge-26.4" = _QEP8lK2V;
         "pkg-1.0.2" = _UJMHI35w;
         "pkg-1.0.3" = _5UdpY4dz;
         "pkg-1.0.4" = _cPrItQAp;
@@ -881,7 +897,8 @@ let
         "pkg-26.1.2.3" = _5edK7giY;
         "pkg-26.2.0.1" = _pWfq8W9r;
         "pkg-26.3.0.1" = _mKs3m4Me;
-        "default" = _mKs3m4Me;
+        "pkg-26.4.1.1" = _QEP8lK2V;
+        "default" = _QEP8lK2V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "runelic";

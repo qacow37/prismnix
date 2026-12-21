@@ -11,10 +11,16 @@ let
             "file" = "babel_core-2.0.0.jar";
             "hash" = "sha512-ujA2K4NitoCgfb7lgT9YRnifvpNdpnnuF10SenRVsiEzhgDc/YbdTrDV4bjg55Tbt7sYhNGMJ2F7po8lSh5khg==";
         };
+        _pZ88MRY2 = {
+            "id" = "pZ88MRY2";
+            "file" = "babel_core-3.0.0.jar";
+            "hash" = "sha512-TYOvtWGZXANZv6PuBLblyvjDnP+xIjf8AwX2AQsF/AKoVFqXphV7Doph4lRTzgqJk1sG0+GIEzP1XhZ1y30xqg==";
+        };
     in {
         "RdMHoKYm" = _RdMHoKYm;
         "ViFuKzgF" = _ViFuKzgF;
-        "forge-1.20.1" = _ViFuKzgF;
+        "pZ88MRY2" = _pZ88MRY2;
+        "forge-1.20.1" = _pZ88MRY2;
         "forge-1.20.2" = _RdMHoKYm;
         "forge-1.20.3" = _RdMHoKYm;
         "forge-1.20.4" = _RdMHoKYm;
@@ -22,7 +28,8 @@ let
         "forge-1.20.6" = _RdMHoKYm;
         "pkg-1.0.0" = _RdMHoKYm;
         "pkg-2.0.0" = _ViFuKzgF;
-        "default" = _ViFuKzgF;
+        "pkg-3.0.0" = _pZ88MRY2;
+        "default" = _pZ88MRY2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "babel-core";

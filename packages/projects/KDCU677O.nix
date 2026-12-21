@@ -131,6 +131,11 @@ let
             "file" = "dmnr-3.2.15.jar";
             "hash" = "sha512-fQJG4XqBprl9yw4dSvFW+NcOGsUN8g2V6vu8NuOHcSVfxIWP8Bo+zTzK2S4cDRViL4L7EXvOHPc7eXt9imUG+w==";
         };
+        _VEc0UZ5y = {
+            "id" = "VEc0UZ5y";
+            "file" = "dmnr-3.2.16.jar";
+            "hash" = "sha512-N+3YNzwqbGZBftrBpoFDqH80cK1Fnh7Jbh13/CNy4UY12h1fOuSPkM2HYqVKjzC3yR5bOnXIFbzOdvI11kXM9A==";
+        };
     in {
         "ty4FMxjw" = _ty4FMxjw;
         "p0p8IHrK" = _p0p8IHrK;
@@ -158,10 +163,11 @@ let
         "gy8RxJw2" = _gy8RxJw2;
         "syQ0Ldyb" = _syQ0Ldyb;
         "9jIj4VsU" = _9jIj4VsU;
+        "VEc0UZ5y" = _VEc0UZ5y;
         "forge-1.18.2" = _8Mj9Pl6I;
         "forge-1.19.2" = _kSgXEaHW;
-        "forge-1.20.1" = _9jIj4VsU;
-        "neoforge-1.20.1" = _9jIj4VsU;
+        "forge-1.20.1" = _VEc0UZ5y;
+        "neoforge-1.20.1" = _VEc0UZ5y;
         "pkg-2.1.25" = _ty4FMxjw;
         "pkg-2.1.28" = _p0p8IHrK;
         "pkg-2.1.32" = _opfU2oiz;
@@ -188,7 +194,8 @@ let
         "pkg-3.2.11" = _gy8RxJw2;
         "pkg-3.2.14" = _syQ0Ldyb;
         "pkg-3.2.15" = _9jIj4VsU;
-        "default" = _9jIj4VsU;
+        "pkg-3.2.16" = _VEc0UZ5y;
+        "default" = _VEc0UZ5y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dragon-magic-and-relics";

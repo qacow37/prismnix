@@ -251,6 +251,16 @@ let
             "file" = "shroomcraft-v26.4.1-mc26.4.x+fabric.jar";
             "hash" = "sha512-2rITSVo028LnnuyjLi9/S3jUDcTEI177de1QcFI+VXA2d1pd2gFlMc+gLv5a5bX+a/AYMA4rsoMAHreU/43ONA==";
         };
+        _1usEbbNL = {
+            "id" = "1usEbbNL";
+            "file" = "shroomcraft-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-QABR+Sam01yBlzhd96v3wIukBTJ20/snCz0tbge4t87PalUamgnA1IfRyqbJy85dmvXgy+6a0V1syrs9CF4pyA==";
+        };
+        _lbH7rOfo = {
+            "id" = "lbH7rOfo";
+            "file" = "shroomcraft-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-zBXghUhSGWcDdJ1IUQ8MTnVW2m63LC45J4kGJbhyeW4jMl2nSwHS3Gy7TQe/m/W3x1lUn3bUCukHDJb/pfFPPA==";
+        };
     in {
         "91v60Neg" = _91v60Neg;
         "F5x8Zx4n" = _F5x8Zx4n;
@@ -302,6 +312,8 @@ let
         "rAPe0R9g" = _rAPe0R9g;
         "xvV4H90J" = _xvV4H90J;
         "JNU8qDhf" = _JNU8qDhf;
+        "1usEbbNL" = _1usEbbNL;
+        "lbH7rOfo" = _lbH7rOfo;
         "fabric-1.21.10" = _SOA8ojHt;
         "fabric-1.21.3" = _xajpQDWm;
         "fabric-1.21.4" = _ewfu8lJy;
@@ -314,7 +326,8 @@ let
         "fabric-1.21.1" = _x4p99Vi2;
         "fabric-26.2" = _l5psk3GD;
         "fabric-26.3" = _nZ2Vynwd;
-        "fabric-26.4" = _JNU8qDhf;
+        "fabric-26.4" = _lbH7rOfo;
+        "fabric-26.4.1" = _lbH7rOfo;
         "neoforge-1.21.10" = _zB5qadPo;
         "neoforge-1.21.3" = _ZEgavBcC;
         "neoforge-1.21.5" = _CXNvwMxo;
@@ -327,7 +340,8 @@ let
         "neoforge-1.21.1" = _fbsq8GCO;
         "neoforge-26.2" = _cWUDXyrS;
         "neoforge-26.3" = _OJInu1my;
-        "neoforge-26.4" = _xvV4H90J;
+        "neoforge-26.4" = _1usEbbNL;
+        "neoforge-26.4.1" = _1usEbbNL;
         "pkg-21.10.0" = _F5x8Zx4n;
         "pkg-v21.3.0-1.21.3-Fabric" = _z9FIz63H;
         "pkg-v21.3.0-1.21.3-NeoForge" = _Z0K5wnwP;
@@ -363,7 +377,8 @@ let
         "pkg-26.3.1" = _nZ2Vynwd;
         "pkg-26.4.0" = _rAPe0R9g;
         "pkg-26.4.1" = _JNU8qDhf;
-        "default" = _JNU8qDhf;
+        "pkg-26.4.2" = _lbH7rOfo;
+        "default" = _lbH7rOfo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shroomcraft";

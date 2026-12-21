@@ -186,6 +186,11 @@ let
             "file" = "visuality-3.0.0.jar";
             "hash" = "sha512-YNNv8dD5yd3Pk1gugQd8GDnotar7jGr4pINCXbk/DQ5FuTtHVlRfhLZTcub69Qh/SkTnbNyLtdiPnSKXA2/5Dg==";
         };
+        _1fbJi8Ke = {
+            "id" = "1fbJi8Ke";
+            "file" = "visuality-3.0.0.jar";
+            "hash" = "sha512-IVuoYyyU284D57tLcSUEg5v/GgsdYB/Rs/MQnDetEhSV4NhO5MiMydT8otZg7/8f0VeyJ7EYlhiOPCyuowet7w==";
+        };
     in {
         "rAVdtpDn" = _rAVdtpDn;
         "E1TEIsPu" = _E1TEIsPu;
@@ -224,6 +229,7 @@ let
         "mouK8ZkV" = _mouK8ZkV;
         "9dXZfZ5O" = _9dXZfZ5O;
         "LedDF3on" = _LedDF3on;
+        "1fbJi8Ke" = _1fbJi8Ke;
         "forge-1.19" = _H3rcn5c0;
         "forge-1.19.1" = _H3rcn5c0;
         "forge-1.19.2" = _H3rcn5c0;
@@ -250,6 +256,7 @@ let
         "neoforge-26.2" = _mouK8ZkV;
         "neoforge-1.21.11" = _9dXZfZ5O;
         "neoforge-26.3" = _LedDF3on;
+        "neoforge-26.4.1" = _1fbJi8Ke;
         "pkg-0.6" = _E1TEIsPu;
         "pkg-1.0" = _V86m03RC;
         "pkg-2.0" = _PUk1VPy8;
@@ -263,8 +270,8 @@ let
         "pkg-2.1.0" = _ZBidwV02;
         "pkg-2.1.1" = _Twlr5hJn;
         "pkg-2.2.0" = _XuoohJcp;
-        "pkg-3.0.0" = _LedDF3on;
-        "default" = _LedDF3on;
+        "pkg-3.0.0" = _1fbJi8Ke;
+        "default" = _1fbJi8Ke;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "visuality-forge";

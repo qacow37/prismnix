@@ -66,6 +66,11 @@ let
             "file" = "[21alpha_0.0.2]Gardenia's Fancy Punchy.zip";
             "hash" = "sha512-c0P8Q1lATUS4Ghh81NZJi7N8aYj2DWPKD3WA4yIVaqHkt5XUTkEbxryM98sqpEN2Op5bxTUDglPrj/PjP9XmNA==";
         };
+        _99TEyoCC = {
+            "id" = "99TEyoCC";
+            "file" = "[alpha_0.4]Gardenia's Fancy Punchy.zip";
+            "hash" = "sha512-GuEsdEXawlIqSmfr2vU/YJGzuoKvAtJDO3B8OdLTq/S5/aLF94S2G7X25oCNjAZBwnjwsWgdsKyn8gOw9RUMdw==";
+        };
     in {
         "fQUfwzS4" = _fQUfwzS4;
         "ebEPPax3" = _ebEPPax3;
@@ -80,21 +85,25 @@ let
         "xzEDGqKw" = _xzEDGqKw;
         "gJjABGwQ" = _gJjABGwQ;
         "5cs6tNTJ" = _5cs6tNTJ;
+        "99TEyoCC" = _99TEyoCC;
         "minecraft-1.21.1" = _5cs6tNTJ;
         "minecraft-1.20.1" = _5cs6tNTJ;
         "minecraft-1.21" = _5cs6tNTJ;
-        "minecraft-26.3" = _gJjABGwQ;
-        "minecraft-1.21.11" = _5cs6tNTJ;
-        "minecraft-1.21.10" = _5cs6tNTJ;
-        "minecraft-1.21.9" = _5cs6tNTJ;
-        "minecraft-1.21.8" = _5cs6tNTJ;
-        "minecraft-1.21.7" = _5cs6tNTJ;
-        "minecraft-1.21.6" = _5cs6tNTJ;
-        "minecraft-1.21.5" = _5cs6tNTJ;
-        "minecraft-1.21.4" = _5cs6tNTJ;
+        "minecraft-26.3" = _99TEyoCC;
+        "minecraft-1.21.11" = _99TEyoCC;
+        "minecraft-1.21.10" = _99TEyoCC;
+        "minecraft-1.21.9" = _99TEyoCC;
+        "minecraft-1.21.8" = _99TEyoCC;
+        "minecraft-1.21.7" = _99TEyoCC;
+        "minecraft-1.21.6" = _99TEyoCC;
+        "minecraft-1.21.5" = _99TEyoCC;
+        "minecraft-1.21.4" = _99TEyoCC;
         "minecraft-1.21.3" = _5cs6tNTJ;
         "minecraft-1.21.2" = _5cs6tNTJ;
         "minecraft-1.20" = _5cs6tNTJ;
+        "minecraft-26.4" = _99TEyoCC;
+        "minecraft-26.2" = _99TEyoCC;
+        "minecraft-26.1" = _99TEyoCC;
         "pkg-1.0.1_alpha" = _fQUfwzS4;
         "pkg-1.0.1-hotfix_1" = _ebEPPax3;
         "pkg-1.0.1-hotfix_2" = _QSABgqDX;
@@ -108,7 +117,8 @@ let
         "pkg-alpha_0.0.2" = _xzEDGqKw;
         "pkg-alpha.0.0.2-hotfix" = _gJjABGwQ;
         "pkg-21-0.0.2-alpha" = _5cs6tNTJ;
-        "default" = _5cs6tNTJ;
+        "pkg-test1" = _99TEyoCC;
+        "default" = _99TEyoCC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gardeias-kaleidoscope-pucnhy-addon1.0";
