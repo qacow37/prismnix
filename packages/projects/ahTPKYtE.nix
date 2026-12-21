@@ -161,6 +161,26 @@ let
             "file" = "armoredfoes-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-kKMaR2gqX0hG+Nxyc3C/PUdbJonXCw5GDzVXvif39qQ7Gqc9UVWWpQSKhc4LKNrv85qsTzDZcqB5nz8AGb0oMg==";
         };
+        _tZWZWQbk = {
+            "id" = "tZWZWQbk";
+            "file" = "armoredfoes-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-FYON8YVGbOxKwRRrY7QtqZ4FJndtl0tf755X92bKkIc7h5BEPv5uiHLaJUAZeiTRAaCDEPKbVnidfatU65HxIg==";
+        };
+        _x68NzhKp = {
+            "id" = "x68NzhKp";
+            "file" = "armoredfoes-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-MUuGkB+1ermzb6ssNLv4Kk9mKIE8ouWBEahDb9C2gD7w90Trzhkszk44qiZ3dNqexpnDv5WVIdvSb3Z68fab7w==";
+        };
+        _fGTVQye5 = {
+            "id" = "fGTVQye5";
+            "file" = "armoredfoes-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-NhY7dmrXmJrr4VpYa+AiYOd08XzmM8Yw5jD+YJrU4Q383UIeAI4rDpJ+IUH2upFXcK0OmFSavankbuz4hjxaGQ==";
+        };
+        _TQHLizH3 = {
+            "id" = "TQHLizH3";
+            "file" = "armoredfoes-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-phHuG8c2i0LjonI42LFAJncvYjItUT8gtq/rFkx5vK6My4+5qm6qcdwFfyJf2NbQh5dFOKI6mmqnAyE5SFKXJQ==";
+        };
     in {
         "NF2yh3hF" = _NF2yh3hF;
         "xB8U6bLi" = _xB8U6bLi;
@@ -194,6 +214,10 @@ let
         "PEU7vsJj" = _PEU7vsJj;
         "TZr1IvUa" = _TZr1IvUa;
         "lWJPxq5R" = _lWJPxq5R;
+        "tZWZWQbk" = _tZWZWQbk;
+        "x68NzhKp" = _x68NzhKp;
+        "fGTVQye5" = _fGTVQye5;
+        "TQHLizH3" = _TQHLizH3;
         "fabric-1.21.10" = _2WmXpetr;
         "fabric-1.21.8" = _G5bFO0Uy;
         "fabric-1.21.11" = _lDgTIEk5;
@@ -203,7 +227,8 @@ let
         "fabric-1.21.1" = _HyCslMiW;
         "fabric-26.2" = _7agsNcDI;
         "fabric-26.3" = _PEU7vsJj;
-        "fabric-26.4" = _TZr1IvUa;
+        "fabric-26.4" = _TQHLizH3;
+        "fabric-26.4.1" = _TQHLizH3;
         "neoforge-1.21.10" = _Q2C6f6Kp;
         "neoforge-1.21.8" = _jkaAI4e9;
         "neoforge-1.21.11" = _Ze3MuxVu;
@@ -213,7 +238,8 @@ let
         "neoforge-1.21.1" = _Vtib7s2F;
         "neoforge-26.2" = _8xEmNCwB;
         "neoforge-26.3" = _Bt9Maxjw;
-        "neoforge-26.4" = _lWJPxq5R;
+        "neoforge-26.4" = _fGTVQye5;
+        "neoforge-26.4.1" = _fGTVQye5;
         "pkg-21.10.0" = _xB8U6bLi;
         "pkg-v21.8.0-1.21.8-Fabric" = _OYnklnO7;
         "pkg-v21.8.0-1.21.8-NeoForge" = _YZVnFSVo;
@@ -233,7 +259,9 @@ let
         "pkg-26.2.0" = _8xEmNCwB;
         "pkg-26.3.0" = _PEU7vsJj;
         "pkg-26.4.0" = _lWJPxq5R;
-        "default" = _lWJPxq5R;
+        "pkg-26.4.1" = _x68NzhKp;
+        "pkg-26.4.2" = _TQHLizH3;
+        "default" = _TQHLizH3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armored-foes";

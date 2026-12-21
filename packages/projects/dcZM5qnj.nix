@@ -66,6 +66,11 @@ let
             "file" = "golemmagicka-1.1.2.jar";
             "hash" = "sha512-MPGp3RxjHAS/5yPIzv3LiG/jhmqb+5Kf78h+tzYz5LI50dVXsJ/NrfaYH82QHuKS+/C+AbG2n8p91oTiQPvPOA==";
         };
+        _IqHMrtOz = {
+            "id" = "IqHMrtOz";
+            "file" = "golemmagicka-0.2.2.jar";
+            "hash" = "sha512-trAhSmS0D+AAtzUsat2TLP5FYrjumW1viUdHC4E5uo0enA96EuiprR11AIfBubCHBT+cEVTIbZEAD7XE3m+ybQ==";
+        };
     in {
         "xXZo1MdM" = _xXZo1MdM;
         "MhtdnHUu" = _MhtdnHUu;
@@ -80,8 +85,9 @@ let
         "2TdKNnXE" = _2TdKNnXE;
         "dgiayLA0" = _dgiayLA0;
         "oN8r4GZF" = _oN8r4GZF;
-        "forge-1.20.1" = _dgiayLA0;
-        "neoforge-1.20.1" = _dgiayLA0;
+        "IqHMrtOz" = _IqHMrtOz;
+        "forge-1.20.1" = _IqHMrtOz;
+        "neoforge-1.20.1" = _IqHMrtOz;
         "neoforge-1.21.1" = _oN8r4GZF;
         "pkg-0.1.2" = _xXZo1MdM;
         "pkg-1.0.0" = _MhtdnHUu;
@@ -96,7 +102,8 @@ let
         "pkg-1.1.1" = _2TdKNnXE;
         "pkg-0.2.1" = _dgiayLA0;
         "pkg-1.1.2" = _oN8r4GZF;
-        "default" = _oN8r4GZF;
+        "pkg-0.2.2" = _IqHMrtOz;
+        "default" = _IqHMrtOz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "golem-magicka";

@@ -106,6 +106,16 @@ let
             "file" = "smithing-skeletons-V1.2.6-data.jar";
             "hash" = "sha512-TFGcbD7V5u15tMgVGyl/LbW9U14AVQcPlj/1zmkzdMhIl6F1A4jHEqRj1Yj4AT/bgfG3qSG/iTg6ii9Bp/MKLA==";
         };
+        _PJJJ5pE0 = {
+            "id" = "PJJJ5pE0";
+            "file" = "Smithing Skeletons V1.2.7.zip";
+            "hash" = "sha512-TMsc0PqWAt2gbXR/0V1BfaLzhX59X0cCO6P0Lr4BOnMT7lOHByQQy2yF8TjGkJ+cvUei4se46oajuXhR3Ew24w==";
+        };
+        _efjBYyOx = {
+            "id" = "efjBYyOx";
+            "file" = "smithing-skeletons-V1.2.7-data.jar";
+            "hash" = "sha512-VR7tLnLMm3uKWmWa3AFOIK6U9eianFs2zyaWWusUR4cPCC7iwatVCqlVFN+GWBsDBCqkuVb9D/N0Z+O+4A2Iyg==";
+        };
     in {
         "cnAdPu6M" = _cnAdPu6M;
         "lU54qScX" = _lU54qScX;
@@ -128,6 +138,8 @@ let
         "7KWtIxzQ" = _7KWtIxzQ;
         "DIbgbhk5" = _DIbgbhk5;
         "bpsSvbA5" = _bpsSvbA5;
+        "PJJJ5pE0" = _PJJJ5pE0;
+        "efjBYyOx" = _efjBYyOx;
         "datapack-1.20.2" = _cnAdPu6M;
         "datapack-1.20.4" = _lU54qScX;
         "datapack-1.20.6" = _urz112nw;
@@ -145,6 +157,8 @@ let
         "datapack-26.1.2" = _EFMi2bd6;
         "datapack-26.2" = _hECDdrDl;
         "datapack-26.3" = _DIbgbhk5;
+        "datapack-26.4.1" = _PJJJ5pE0;
+        "datapack-26.4" = _PJJJ5pE0;
         "fabric-1.21" = _Z2nTcQ0I;
         "fabric-1.21.4" = _NiP44Qn1;
         "fabric-1.21.5" = _cShvxMh1;
@@ -159,6 +173,8 @@ let
         "fabric-26.1.2" = _HF9qajGn;
         "fabric-26.2" = _7KWtIxzQ;
         "fabric-26.3" = _bpsSvbA5;
+        "fabric-26.4.1" = _efjBYyOx;
+        "fabric-26.4" = _efjBYyOx;
         "forge-1.21" = _Z2nTcQ0I;
         "forge-1.21.4" = _NiP44Qn1;
         "forge-1.21.5" = _cShvxMh1;
@@ -173,6 +189,8 @@ let
         "forge-26.1.2" = _HF9qajGn;
         "forge-26.2" = _7KWtIxzQ;
         "forge-26.3" = _bpsSvbA5;
+        "forge-26.4.1" = _efjBYyOx;
+        "forge-26.4" = _efjBYyOx;
         "neoforge-1.21" = _Z2nTcQ0I;
         "neoforge-1.21.4" = _NiP44Qn1;
         "neoforge-1.21.5" = _cShvxMh1;
@@ -187,6 +205,8 @@ let
         "neoforge-26.1.2" = _HF9qajGn;
         "neoforge-26.2" = _7KWtIxzQ;
         "neoforge-26.3" = _bpsSvbA5;
+        "neoforge-26.4.1" = _efjBYyOx;
+        "neoforge-26.4" = _efjBYyOx;
         "quilt-1.21" = _Z2nTcQ0I;
         "quilt-1.21.4" = _NiP44Qn1;
         "quilt-1.21.5" = _cShvxMh1;
@@ -201,6 +221,8 @@ let
         "quilt-26.1.2" = _HF9qajGn;
         "quilt-26.2" = _7KWtIxzQ;
         "quilt-26.3" = _bpsSvbA5;
+        "quilt-26.4.1" = _efjBYyOx;
+        "quilt-26.4" = _efjBYyOx;
         "pkg-V1.1.2" = _cnAdPu6M;
         "pkg-V1.1.3" = _lU54qScX;
         "pkg-V1.1.4" = _urz112nw;
@@ -222,7 +244,9 @@ let
         "pkg-V1.2.5-mod" = _7KWtIxzQ;
         "pkg-V1.2.6-data" = _DIbgbhk5;
         "pkg-V1.2.6-mod" = _bpsSvbA5;
-        "default" = _bpsSvbA5;
+        "pkg-V1.2.7-data" = _PJJJ5pE0;
+        "pkg-V1.2.7-mod" = _efjBYyOx;
+        "default" = _efjBYyOx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smithing-skeletons";

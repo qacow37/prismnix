@@ -31,6 +31,11 @@ let
             "file" = "true-feral-addon-2.0.0.jar";
             "hash" = "sha512-Nf0LvRwYscufEXxLyldRfg1dOUlbsoB09CjpTRQNlMrTXhZ6WYg8RTLBsC7wOZJe5P/xqfOiKLcHYKLO0nb6Bw==";
         };
+        _tmUQd3cD = {
+            "id" = "tmUQd3cD";
+            "file" = "true-feral-addon-2.1.0.jar";
+            "hash" = "sha512-thEte6X3ELgprLL7/eDPAS2nWmXXoiEAQqWp6AQaA+hM8qxqQKhjKJFt6NMbab21r4qV26QTbH14pu2A8RX99g==";
+        };
     in {
         "ddbu43Lz" = _ddbu43Lz;
         "WfvvQSAY" = _WfvvQSAY;
@@ -38,14 +43,16 @@ let
         "ifIMTNDz" = _ifIMTNDz;
         "ouScerv7" = _ouScerv7;
         "fYnjq6DO" = _fYnjq6DO;
-        "fabric-1.20.1" = _fYnjq6DO;
+        "tmUQd3cD" = _tmUQd3cD;
+        "fabric-1.20.1" = _tmUQd3cD;
         "pkg-1.0.0" = _ddbu43Lz;
         "pkg-1.0.1" = _WfvvQSAY;
         "pkg-1.0.2" = _NakNAUdr;
         "pkg-1.0.3" = _ifIMTNDz;
         "pkg-1.1" = _ouScerv7;
         "pkg-2.0.0" = _fYnjq6DO;
-        "default" = _fYnjq6DO;
+        "pkg-2.1.0" = _tmUQd3cD;
+        "default" = _tmUQd3cD;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ssc-true-feral-addon";

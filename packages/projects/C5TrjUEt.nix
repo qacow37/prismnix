@@ -16,19 +16,28 @@ let
             "file" = "pulsenet-1.1.0+26.2.jar";
             "hash" = "sha512-RWaKjNYLx+5pMPP+8sW5Oc2dDXQk5f4/zjUfScyjVwE+qiMlMfGgqSgGL9B7BWYQ5WYN4vR+31qf93dRGDQRCw==";
         };
+        _rHRnf5hS = {
+            "id" = "rHRnf5hS";
+            "file" = "pulsenet-2.0.0+26.4-BETA.jar";
+            "hash" = "sha512-8NY7FxYOrl2GbSsXQkgtRtEAUjpyiukjeoHwU9E6TMkSc2rBcSKugcPK68I1XLhYlPgwNm9/Mzdp1lCv7aX9aA==";
+        };
     in {
         "tvoBVCAz" = _tvoBVCAz;
         "M6MXyE1v" = _M6MXyE1v;
         "OHVWDjQc" = _OHVWDjQc;
+        "rHRnf5hS" = _rHRnf5hS;
         "fabric-26.1" = _tvoBVCAz;
         "fabric-26.1.1" = _tvoBVCAz;
         "fabric-26.1.2" = _tvoBVCAz;
         "fabric-26.2" = _M6MXyE1v;
         "fabric-26.3" = _OHVWDjQc;
+        "fabric-26.4.1" = _rHRnf5hS;
+        "fabric-26.4" = _rHRnf5hS;
         "pkg-1.1.0+26.1-BETA" = _tvoBVCAz;
         "pkg-1.1.0+26.2" = _M6MXyE1v;
         "pkg-1.1.0+26.3" = _OHVWDjQc;
-        "default" = _OHVWDjQc;
+        "pkg-2.0.0+26.4-BETA" = _rHRnf5hS;
+        "default" = _rHRnf5hS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pulsenet";

@@ -51,6 +51,11 @@ let
             "file" = "warband-1.5.1+26.3.jar";
             "hash" = "sha512-oqhvBEOHmGn2Ev9+ENZoMPFmYfnZ3jOKAiIJ4VdeE/nTmY+NxMOm4rbBqjnoxxpq1hfpCaL6smVYPUSxDbK3mw==";
         };
+        _C8qZZVZs = {
+            "id" = "C8qZZVZs";
+            "file" = "warband-1.5.1+26.4.jar";
+            "hash" = "sha512-pIeG/tayk9EStqhXDaA/D4POcdcGbzquVgETaEILTCWoP08T4IyU52G2n6kKz1KEXYcisXoXW0mEOe6jkdi6AQ==";
+        };
     in {
         "mKUTnWZa" = _mKUTnWZa;
         "YtZvzQwy" = _YtZvzQwy;
@@ -62,11 +67,14 @@ let
         "L3ipmf6e" = _L3ipmf6e;
         "Tn92Rn7a" = _Tn92Rn7a;
         "wov0FIEl" = _wov0FIEl;
+        "C8qZZVZs" = _C8qZZVZs;
         "fabric-26.1" = _L3ipmf6e;
         "fabric-26.1.1" = _L3ipmf6e;
         "fabric-26.1.2" = _L3ipmf6e;
         "fabric-26.2" = _Tn92Rn7a;
         "fabric-26.3" = _wov0FIEl;
+        "fabric-26.4.1" = _C8qZZVZs;
+        "fabric-26.4" = _C8qZZVZs;
         "pkg-1.0.0" = _mKUTnWZa;
         "pkg-1.1.0" = _YtZvzQwy;
         "pkg-1.2.0" = _3W8RiMWH;
@@ -77,7 +85,8 @@ let
         "pkg-1.4.0" = _L3ipmf6e;
         "pkg-1.5.0" = _Tn92Rn7a;
         "pkg-1.5.1" = _wov0FIEl;
-        "default" = _wov0FIEl;
+        "pkg-1.5.1+26.4" = _C8qZZVZs;
+        "default" = _C8qZZVZs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "warband";

@@ -56,6 +56,16 @@ let
             "file" = "BellsAndWhistles-0.4.7.1+fly-mc26.3.jar";
             "hash" = "sha512-/DqCsC2zRRFt4O7Vr+itxxSml5izqZt43MQ6sB186fDluO6iX7zd9xUjyPIKRFs4+jwjuSTeRalYrBd0OxMN+A==";
         };
+        _cIBBAntU = {
+            "id" = "cIBBAntU";
+            "file" = "BellsAndWhistles-0.4.7.1+fly-mc26.2.jar";
+            "hash" = "sha512-swfC8xTAHk/mb0G04LR7pZ3lJqFUkfQLPi0f+eVCPctiWboVY3s5uDsZA+7Wes1TGVoCYaZHXwTIzemf1wfbSg==";
+        };
+        _5mquMW6k = {
+            "id" = "5mquMW6k";
+            "file" = "BellsAndWhistles-0.4.7.1+fly-mc26.1.jar";
+            "hash" = "sha512-3t6F1quymEhdHgivU6zD1w9GAS/rV17JsSANxuWhODyHVfQ08xHbLYPU5zFk5/itv1/NHftZAUHdgLRbTCgMdg==";
+        };
     in {
         "amiGf54w" = _amiGf54w;
         "K3miOkfy" = _K3miOkfy;
@@ -68,10 +78,12 @@ let
         "eaW7Mr0u" = _eaW7Mr0u;
         "3sFrs1Vu" = _3sFrs1Vu;
         "Oakqj3Un" = _Oakqj3Un;
-        "fabric-26.2" = _AUhNAUBb;
-        "fabric-26.1.2" = _eaW7Mr0u;
-        "fabric-26.1" = _eaW7Mr0u;
-        "fabric-26.1.1" = _eaW7Mr0u;
+        "cIBBAntU" = _cIBBAntU;
+        "5mquMW6k" = _5mquMW6k;
+        "fabric-26.2" = _cIBBAntU;
+        "fabric-26.1.2" = _5mquMW6k;
+        "fabric-26.1" = _5mquMW6k;
+        "fabric-26.1.1" = _5mquMW6k;
         "fabric-26.3" = _Oakqj3Un;
         "pkg-0.4.7-fly.26.2-beta.2" = _amiGf54w;
         "pkg-0.4.7-fly.26.2-beta.3" = _K3miOkfy;
@@ -84,7 +96,9 @@ let
         "pkg-0.4.7+fly-mc26.1" = _eaW7Mr0u;
         "pkg-0.4.7+fly-mc26.3" = _3sFrs1Vu;
         "pkg-0.4.7.1+fly-mc26.3" = _Oakqj3Un;
-        "default" = _Oakqj3Un;
+        "pkg-0.4.7.1+fly-mc26.2" = _cIBBAntU;
+        "pkg-0.4.7.1+fly-mc26.1" = _5mquMW6k;
+        "default" = _5mquMW6k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-bells-whistles-unofficial-port";

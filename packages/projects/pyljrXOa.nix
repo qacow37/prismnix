@@ -1266,6 +1266,26 @@ let
             "file" = "diegesis-fabric-26.3-1.0.0-beta.28.jar";
             "hash" = "sha512-064w5mwuOC4arXsOxiNlA8tUvQIDMrUdhAiZepoWQhu2iRQEh7v9RNhMGcBVJlkqUcr+/eWdRo0TFYWsQ+/AZA==";
         };
+        _MBcZEaaH = {
+            "id" = "MBcZEaaH";
+            "file" = "diegesis-neoforge-26.4.1-1.0.0-beta.28.jar";
+            "hash" = "sha512-53Ozct8bpkOjfQ7onJCRnHyos0YZvX0XLZXTXneY/0KmnxdgRdv4yN89V8X0anFu/49VAsSadd+snMass5UdDQ==";
+        };
+        _KXaVHNZE = {
+            "id" = "KXaVHNZE";
+            "file" = "diegesis-fabric-26.4.1-1.0.0-beta.28.jar";
+            "hash" = "sha512-BkJsrRIwheCRHq74+GZsXHDKHNBanmuhNWIkRr4j1IEahGSZZVAQ+YT8SqsJSAsJtfyGiptwBAkVTE71ZrCWPg==";
+        };
+        _uLw1QYom = {
+            "id" = "uLw1QYom";
+            "file" = "diegesis-neoforge-26.4.1-1.0.0-beta.29.jar";
+            "hash" = "sha512-9S15smT6tGpKuhL+Ds9eDWHjWsC1lvUEZbmnPCIW4dh9SDbUq2el3TPf362W/P2ukp3XiwQAu/HQXCfVHW+tvw==";
+        };
+        _poxdxT0y = {
+            "id" = "poxdxT0y";
+            "file" = "diegesis-fabric-26.4.1-1.0.0-beta.29.jar";
+            "hash" = "sha512-XfDoE1rvKK9pzn24zkhdHnBh7cCNR9BBq5c2rb33UA2QtOpcI/9l40Vm7ahVt33oDmnqK6uGWd1Lj0xBX51BiQ==";
+        };
     in {
         "6JXKpNpM" = _6JXKpNpM;
         "TeHzPI3A" = _TeHzPI3A;
@@ -1520,18 +1540,26 @@ let
         "dzGhDIKv" = _dzGhDIKv;
         "m14Jjbwu" = _m14Jjbwu;
         "nzPUDKIz" = _nzPUDKIz;
+        "MBcZEaaH" = _MBcZEaaH;
+        "KXaVHNZE" = _KXaVHNZE;
+        "uLw1QYom" = _uLw1QYom;
+        "poxdxT0y" = _poxdxT0y;
         "fabric-1.20.1" = _Trur6Q9Y;
         "fabric-1.21.1" = _3LHA5wWr;
         "fabric-26.3" = _nzPUDKIz;
         "fabric-1.21.11" = _SzQqHkq3;
         "fabric-26.1.2" = _CuSig2HI;
         "fabric-26.2" = _dzGhDIKv;
+        "fabric-26.4.1" = _poxdxT0y;
+        "fabric-26.4" = _poxdxT0y;
         "forge-1.20.1" = _9hg0AXIL;
         "neoforge-1.21.1" = _rU1INjqu;
         "neoforge-1.21.11" = _sD4nqhZw;
         "neoforge-26.1.2" = _pNVoxOAV;
         "neoforge-26.2" = _l6WCbegg;
         "neoforge-26.3" = _m14Jjbwu;
+        "neoforge-26.4.1" = _uLw1QYom;
+        "neoforge-26.4" = _uLw1QYom;
         "pkg-1.0.0-beta.8-fabric" = _6JXKpNpM;
         "pkg-1.0.0-beta.8-forge" = _TeHzPI3A;
         "pkg-1.0.0-beta.8+1.21.1-fabric" = _O8v5ZZBh;
@@ -1785,7 +1813,11 @@ let
         "pkg-1.0.0-beta.28+26.2-fabric" = _dzGhDIKv;
         "pkg-1.0.0-beta.28+26.3-neoforge" = _m14Jjbwu;
         "pkg-1.0.0-beta.28+26.3-fabric" = _nzPUDKIz;
-        "default" = _nzPUDKIz;
+        "pkg-1.0.0-beta.28+26.4.1-neoforge" = _MBcZEaaH;
+        "pkg-1.0.0-beta.28+26.4.1-fabric" = _KXaVHNZE;
+        "pkg-1.0.0-beta.29+26.4.1-neoforge" = _uLw1QYom;
+        "pkg-1.0.0-beta.29+26.4.1-fabric" = _poxdxT0y;
+        "default" = _poxdxT0y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "diegesis-api";

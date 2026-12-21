@@ -181,6 +181,16 @@ let
             "file" = "skeletonaifix-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-D7DsTH9kZBuMFtz70SxU/Ni/dnXA4B7EUNlHoMhYHpiaGZAtGT3FeBXo3Abyc0PIpwQFe2SlRI1H4p4IOU8f8Q==";
         };
+        _EqzW2KDP = {
+            "id" = "EqzW2KDP";
+            "file" = "skeletonaifix-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-/Loze7bvUDlYQvUKQwHEQ+rOro0WD7vdcKjTxpMzSQSd6Inb5YNaFwpH/cfrcEKigk4BWDp9DVtfxEpZhqyDlw==";
+        };
+        _w1yVoAhk = {
+            "id" = "w1yVoAhk";
+            "file" = "skeletonaifix-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-uHMgW3W92KvfVsYg7ypju4t2ogk9+XU/kbGYtTRC1ZN8JZKmxyMNaaOABNm49GicU0XlM47SrapL1qEMD2HsPA==";
+        };
     in {
         "Xgbwm5cs" = _Xgbwm5cs;
         "N09g6CIS" = _N09g6CIS;
@@ -218,6 +228,8 @@ let
         "ojeEps8f" = _ojeEps8f;
         "DVrjgzQy" = _DVrjgzQy;
         "sRJyQppQ" = _sRJyQppQ;
+        "EqzW2KDP" = _EqzW2KDP;
+        "w1yVoAhk" = _w1yVoAhk;
         "fabric-1.21.4" = _Xgbwm5cs;
         "fabric-1.21.5" = _lOf1wsDI;
         "fabric-1.21.1" = _5NhTkmKD;
@@ -233,7 +245,8 @@ let
         "fabric-26.1.2" = _LtSqON3b;
         "fabric-26.2" = _v3akWq27;
         "fabric-26.3" = _NPwALHEv;
-        "fabric-26.4" = _DVrjgzQy;
+        "fabric-26.4" = _w1yVoAhk;
+        "fabric-26.4.1" = _w1yVoAhk;
         "neoforge-1.21.4" = _N09g6CIS;
         "neoforge-1.21.5" = _gahNixe8;
         "neoforge-1.21.1" = _WXSwXmEX;
@@ -248,7 +261,8 @@ let
         "neoforge-26.1.2" = _FXL2p7Kq;
         "neoforge-26.2" = _7zsl5HWe;
         "neoforge-26.3" = _ojeEps8f;
-        "neoforge-26.4" = _sRJyQppQ;
+        "neoforge-26.4" = _EqzW2KDP;
+        "neoforge-26.4.1" = _EqzW2KDP;
         "forge-1.20.1" = _VMGmo5Si;
         "pkg-v21.4.0-1.21.4-Fabric" = _Xgbwm5cs;
         "pkg-v21.4.0-1.21.4-NeoForge" = _N09g6CIS;
@@ -277,7 +291,8 @@ let
         "pkg-26.2.0" = _7zsl5HWe;
         "pkg-26.3.0" = _ojeEps8f;
         "pkg-26.4.0" = _sRJyQppQ;
-        "default" = _sRJyQppQ;
+        "pkg-26.4.1" = _w1yVoAhk;
+        "default" = _w1yVoAhk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skeleton-ai-fix";

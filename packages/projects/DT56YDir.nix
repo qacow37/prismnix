@@ -641,6 +641,16 @@ let
             "file" = "universalenchants-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-KeYoGy3bWmn0matZUaUy46NV5Gs32r33mFhT5LjC3vmpUXK0t8n2U8M+iNAL4cvdMho1yxjdR6T6TCUWuWyYgw==";
         };
+        _d2MhIE0b = {
+            "id" = "d2MhIE0b";
+            "file" = "universalenchants-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-mNotT3PcdZ7HGfvpbsyy2F9pX5HkNt7O33A0y5DDWuhu3B+//VI4sPod0HG4ywLYScoqzPuDq1fvGd3ZGJpUoQ==";
+        };
+        _EZEqs31t = {
+            "id" = "EZEqs31t";
+            "file" = "universalenchants-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-+PrPdHN6d8eKw54vqVEgXfH6Ml8C1HT0fKiRAey6tdtOOOzauXDJEmesOJhYT5GiMLgbj6ekIRKDtTAaMRFrag==";
+        };
     in {
         "Psenknkv" = _Psenknkv;
         "jW5bYxcp" = _jW5bYxcp;
@@ -770,6 +780,8 @@ let
         "5z8ILEpC" = _5z8ILEpC;
         "qA3PmtrT" = _qA3PmtrT;
         "AeJqLgqB" = _AeJqLgqB;
+        "d2MhIE0b" = _d2MhIE0b;
+        "EZEqs31t" = _EZEqs31t;
         "forge-1.19.1" = _26Tz7Yq6;
         "forge-1.19.2" = _N4CkR58u;
         "forge-1.19.3" = _X8afYDno;
@@ -799,7 +811,8 @@ let
         "fabric-26.1.2" = _5mOqjnkG;
         "fabric-26.2" = _9LqYyyKp;
         "fabric-26.3" = _zgjiEZqZ;
-        "fabric-26.4" = _qA3PmtrT;
+        "fabric-26.4" = _EZEqs31t;
+        "fabric-26.4.1" = _EZEqs31t;
         "neoforge-1.21.1" = _J8SAgQe1;
         "neoforge-1.21.3" = _JbsZFdg7;
         "neoforge-1.21.4" = _NJ4eET3Q;
@@ -815,7 +828,8 @@ let
         "neoforge-26.1.2" = _f8fLiVLf;
         "neoforge-26.2" = _IxZdHgve;
         "neoforge-26.3" = _Lca6rYD9;
-        "neoforge-26.4" = _AeJqLgqB;
+        "neoforge-26.4" = _d2MhIE0b;
+        "neoforge-26.4.1" = _d2MhIE0b;
         "pkg-v4.0.0-1.19.1-Forge" = _Psenknkv;
         "pkg-v4.0.0-1.19.1-Fabric" = _jW5bYxcp;
         "pkg-v4.1.0-1.19.1-Forge" = _M7siuL8d;
@@ -922,7 +936,8 @@ let
         "pkg-26.3.2" = _Lca6rYD9;
         "pkg-21.1.9" = _5z8ILEpC;
         "pkg-26.4.0" = _AeJqLgqB;
-        "default" = _AeJqLgqB;
+        "pkg-26.4.1" = _EZEqs31t;
+        "default" = _EZEqs31t;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "universal-enchants";

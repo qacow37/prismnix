@@ -156,6 +156,16 @@ let
             "file" = "hysk_tooltips-2.2.0S+1.21.1+neoforge.jar";
             "hash" = "sha512-eigisRJP1hh1n9aspv8b27Lezfr2PyMkW+2gCMazSR5R0UhNYs48zHmQdG5rWvYepfboqm4pRF4gDq6lg40Tng==";
         };
+        _chyiZouL = {
+            "id" = "chyiZouL";
+            "file" = "hysk-tooltips-2.2.0+26.4.jar";
+            "hash" = "sha512-Ji6PF3Mle9hlmnM4s26MbpXEXY8Lbb4ezTVSPXAA2xoYTXwf6nrfo/J5c5eEy8tiK/R4qyGCbKMf2/DnJ6Kv3A==";
+        };
+        _7joDG0kP = {
+            "id" = "7joDG0kP";
+            "file" = "hysk-tooltips-2.2.0+26.4.1.jar";
+            "hash" = "sha512-OurR47dDcRrnzqHlFmyH67lViWyWvDSe9ZDSFN5UTCC4yXWx02WIVEGtMwicgZzXtjbHv0KecT9gZsqKiq09TA==";
+        };
     in {
         "HGnVv7Ak" = _HGnVv7Ak;
         "EyQUMAXD" = _EyQUMAXD;
@@ -188,6 +198,8 @@ let
         "XEuP98eA" = _XEuP98eA;
         "d0jyypfW" = _d0jyypfW;
         "2dPuzY6t" = _2dPuzY6t;
+        "chyiZouL" = _chyiZouL;
+        "7joDG0kP" = _7joDG0kP;
         "fabric-1.21.11" = _YAplAiYi;
         "fabric-1.21.10" = _qSlLo0zv;
         "fabric-1.21.9" = _fTSultJ8;
@@ -198,6 +210,8 @@ let
         "fabric-26.1.2" = _zPaWNqdc;
         "fabric-26.2" = _t5J8WOEg;
         "fabric-26.3" = _XEuP98eA;
+        "fabric-26.4" = _chyiZouL;
+        "fabric-26.4.1" = _7joDG0kP;
         "forge-1.20.1" = _d0jyypfW;
         "neoforge-1.21.1" = _2dPuzY6t;
         "pkg-1.0.2" = _HGnVv7Ak;
@@ -231,7 +245,9 @@ let
         "pkg-2.2.0+26.3" = _XEuP98eA;
         "pkg-2.2.0F-1.20.1+forge" = _d0jyypfW;
         "pkg-2.2.0S" = _2dPuzY6t;
-        "default" = _2dPuzY6t;
+        "pkg-2.2.0+26.4" = _chyiZouL;
+        "pkg-2.2.0+26.4.1" = _7joDG0kP;
+        "default" = _7joDG0kP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hysk-tooltips";

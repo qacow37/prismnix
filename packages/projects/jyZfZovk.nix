@@ -41,6 +41,11 @@ let
             "file" = "Enhanced Flower Pots V1-9.zip";
             "hash" = "sha512-vUAsNMq4uxfKC1WSJEv+TypJ5pOQVt1yjLzdA9k/pRbNaW9AmZcyfZEerB9PE7cfl7f97c9yRkDDmd/43KFMdA==";
         };
+        _Ovi0K9jB = {
+            "id" = "Ovi0K9jB";
+            "file" = "Enhanced Flower Pots V2-0.zip";
+            "hash" = "sha512-6xjuP+TWIFx6CH3vpUDP7ItYEUbvCRZtwPih/gZuM1NI2rAxnPTNVNGtbD/gGbrRpeqejmMrzvjE3Fw1uKSTAQ==";
+        };
     in {
         "3J7FhMPJ" = _3J7FhMPJ;
         "GCioyrs9" = _GCioyrs9;
@@ -50,6 +55,7 @@ let
         "gqbTkXb9" = _gqbTkXb9;
         "8JNMsuIl" = _8JNMsuIl;
         "7jcsgAVl" = _7jcsgAVl;
+        "Ovi0K9jB" = _Ovi0K9jB;
         "minecraft-1.16.5" = _3J7FhMPJ;
         "minecraft-1.17" = _3J7FhMPJ;
         "minecraft-1.17.1" = _3J7FhMPJ;
@@ -68,8 +74,8 @@ let
         "minecraft-1.20.4" = _k9maSYTW;
         "minecraft-1.20.5" = _k9maSYTW;
         "minecraft-1.20.6" = _k9maSYTW;
-        "minecraft-1.21" = _7jcsgAVl;
-        "minecraft-1.21.1" = _7jcsgAVl;
+        "minecraft-1.21" = _Ovi0K9jB;
+        "minecraft-1.21.1" = _Ovi0K9jB;
         "minecraft-1.6.1" = _GCioyrs9;
         "minecraft-1.6.2" = _GCioyrs9;
         "minecraft-1.6.4" = _GCioyrs9;
@@ -92,17 +98,23 @@ let
         "minecraft-1.8.7" = _GCioyrs9;
         "minecraft-1.8.8" = _GCioyrs9;
         "minecraft-1.8.9" = _GCioyrs9;
-        "minecraft-1.21.2" = _7jcsgAVl;
-        "minecraft-1.21.3" = _7jcsgAVl;
-        "minecraft-1.21.4" = _7jcsgAVl;
-        "minecraft-1.21.5" = _7jcsgAVl;
-        "minecraft-1.21.6" = _7jcsgAVl;
-        "minecraft-1.21.7" = _7jcsgAVl;
-        "minecraft-1.21.8" = _7jcsgAVl;
-        "minecraft-1.21.9" = _7jcsgAVl;
-        "minecraft-1.21.10" = _7jcsgAVl;
-        "minecraft-1.21.11" = _7jcsgAVl;
-        "minecraft-26.1" = _7jcsgAVl;
+        "minecraft-1.21.2" = _Ovi0K9jB;
+        "minecraft-1.21.3" = _Ovi0K9jB;
+        "minecraft-1.21.4" = _Ovi0K9jB;
+        "minecraft-1.21.5" = _Ovi0K9jB;
+        "minecraft-1.21.6" = _Ovi0K9jB;
+        "minecraft-1.21.7" = _Ovi0K9jB;
+        "minecraft-1.21.8" = _Ovi0K9jB;
+        "minecraft-1.21.9" = _Ovi0K9jB;
+        "minecraft-1.21.10" = _Ovi0K9jB;
+        "minecraft-1.21.11" = _Ovi0K9jB;
+        "minecraft-26.1" = _Ovi0K9jB;
+        "minecraft-26.1.1" = _Ovi0K9jB;
+        "minecraft-26.1.2" = _Ovi0K9jB;
+        "minecraft-26.2" = _Ovi0K9jB;
+        "minecraft-26.3" = _Ovi0K9jB;
+        "minecraft-26.4" = _Ovi0K9jB;
+        "minecraft-26.4.1" = _Ovi0K9jB;
         "pkg-1.0" = _3J7FhMPJ;
         "pkg-1.1" = _GCioyrs9;
         "pkg-1.2" = _k9maSYTW;
@@ -111,7 +123,8 @@ let
         "pkg-1.7" = _gqbTkXb9;
         "pkg-1.8" = _8JNMsuIl;
         "pkg-V1.9" = _7jcsgAVl;
-        "default" = _7jcsgAVl;
+        "pkg-V2.0" = _Ovi0K9jB;
+        "default" = _Ovi0K9jB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enhanced-flower-pots";

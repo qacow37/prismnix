@@ -971,6 +971,16 @@ let
             "file" = "Searchables-neoforge-26.4-1.0.1.jar";
             "hash" = "sha512-unc/jpw95T/Q2MigLCJMME/XADK5YI+t9DzCe0e7OCdEb0ImaIqGwxbaXRR1AhB5jtPNyJHnluahzYSyyLmTiQ==";
         };
+        _ttRU5elY = {
+            "id" = "ttRU5elY";
+            "file" = "Searchables-fabric-26.4.1-1.0.1.jar";
+            "hash" = "sha512-bUm+8yMdwPbbtU7i8YuyZCpJblkalz26ExF6HwsDnKq3dsW/1gGdo0yYrojUfhCWhvqsS2dD6vK55B3b4VZ8pg==";
+        };
+        _fA1OdlSL = {
+            "id" = "fA1OdlSL";
+            "file" = "Searchables-neoforge-26.4.1-1.0.1.jar";
+            "hash" = "sha512-AeoxWPHSToHawa5ttUgP4ganyrTseAJQ/cyeEfLXwf9N6W3FjOhadFwaXlJoPw/HTduGHecgAIYZOo4pWVPC3w==";
+        };
     in {
         "iLwmbWLV" = _iLwmbWLV;
         "KeIrnexa" = _KeIrnexa;
@@ -1166,6 +1176,8 @@ let
         "V62qRRhH" = _V62qRRhH;
         "94oAHeMG" = _94oAHeMG;
         "7jUGnXzg" = _7jUGnXzg;
+        "ttRU5elY" = _ttRU5elY;
+        "fA1OdlSL" = _fA1OdlSL;
         "fabric-1.19.4" = _ve9kcBZR;
         "fabric-1.19.3" = _mhqbneQi;
         "fabric-1.19.2" = _YtzPnOQv;
@@ -1198,6 +1210,7 @@ let
         "fabric-26.2" = _bvFby61J;
         "fabric-26.3" = _wV79bLRS;
         "fabric-26.4" = _94oAHeMG;
+        "fabric-26.4.1" = _ttRU5elY;
         "forge-1.19.4" = _erSt9y38;
         "forge-1.19.3" = _hLMrJBAr;
         "forge-1.19.2" = _LuotI0gV;
@@ -1244,10 +1257,11 @@ let
         "neoforge-26.2" = _AUn6wxKQ;
         "neoforge-26.3" = _V62qRRhH;
         "neoforge-26.4" = _7jUGnXzg;
+        "neoforge-26.4.1" = _fA1OdlSL;
         "pkg-1.0.0.1" = _KeIrnexa;
         "pkg-1.0.2" = _lh417ZHC;
         "pkg-1.0.3" = _V62qRRhH;
-        "pkg-1.0.1" = _7jUGnXzg;
+        "pkg-1.0.1" = _fA1OdlSL;
         "pkg-1.0.4" = _eACQm81u;
         "pkg-1.0.5" = _gYDrOD6p;
         "pkg-1.0.6" = _jvJd9WhS;
@@ -1258,7 +1272,7 @@ let
         "pkg-1.0.15" = _HxAXC8Rn;
         "pkg-1.0.7" = _tRemkGX1;
         "pkg-1.0.16" = _gcqBz3gR;
-        "default" = _7jUGnXzg;
+        "default" = _fA1OdlSL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "searchables";

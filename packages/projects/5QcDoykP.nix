@@ -196,6 +196,11 @@ let
             "file" = "modestmining-1.21.1-1.5.0.jar";
             "hash" = "sha512-piOWFGTP/gICYvbxmTMHL9NdS/fe0aGvmcje7EOloz247J391YED8xaJKNM1OE+jPrfmv3qZ/giU21ecAj9fPA==";
         };
+        _K6Xaa2j7 = {
+            "id" = "K6Xaa2j7";
+            "file" = "modestmining-1.21.1-1.6.0.jar";
+            "hash" = "sha512-g1+qnwEhjVv6AdPvOD3fUCgzjUFcnu+kjDZEU/VUVkXv3icdXyIFxodpDZATbOLTpRt0e+fVsSXi5YosBMPDCg==";
+        };
     in {
         "QGmZQOWM" = _QGmZQOWM;
         "s69BM7pO" = _s69BM7pO;
@@ -236,11 +241,12 @@ let
         "GTCRVyzb" = _GTCRVyzb;
         "KpvJ7UqU" = _KpvJ7UqU;
         "90MqjPXB" = _90MqjPXB;
+        "K6Xaa2j7" = _K6Xaa2j7;
         "forge-1.19.2" = _dy1txOdj;
         "forge-1.19.3" = _s69BM7pO;
         "forge-1.19.4" = _s69BM7pO;
         "forge-1.20.1" = _vvPmVKDJ;
-        "neoforge-1.21.1" = _90MqjPXB;
+        "neoforge-1.21.1" = _K6Xaa2j7;
         "pkg-0.2.13" = _QGmZQOWM;
         "pkg-0.2.14" = _s69BM7pO;
         "pkg-0.2.16" = _ocN9Q6Pf;
@@ -280,7 +286,8 @@ let
         "pkg-1.4.6-1.21.1" = _GTCRVyzb;
         "pkg-1.4.7-1.21.1" = _KpvJ7UqU;
         "pkg-1.5.0-1.21.1" = _90MqjPXB;
-        "default" = _90MqjPXB;
+        "pkg-1.6.0-1.21.1" = _K6Xaa2j7;
+        "default" = _K6Xaa2j7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modest-mining";

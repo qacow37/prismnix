@@ -1236,6 +1236,16 @@ let
             "file" = "better_client-12.1.5.jar";
             "hash" = "sha512-3wz/NXRdkj4E/up4sjXA78p9qv7WQSM5xk4ewTJCg0+mR4P+D9rMRdbEJUeQVaP7KkL+/bunWfrayBydFs977A==";
         };
+        _6QLOt7w2 = {
+            "id" = "6QLOt7w2";
+            "file" = "better_client-10.7.0.jar";
+            "hash" = "sha512-WoLfZb8POAC67j9ESRT4Eqz+u14vPFpsJiqWwCBtLNBNubWGnC9G5/eWB4CqP3N8NqdbEs/W2+BT4zE021kasw==";
+        };
+        _GQKciLr5 = {
+            "id" = "GQKciLr5";
+            "file" = "better_client-10.7.0.jar";
+            "hash" = "sha512-BCGqvMEoRDklz6QoLsxByZEvc8qfZ0mvNylNDZVYiMlZ/TG74REnCE0vveRyaA+YN6n1R5xOABdjyfy96zLZjA==";
+        };
     in {
         "Yxegxk7B" = _Yxegxk7B;
         "ocRgVzO9" = _ocRgVzO9;
@@ -1484,6 +1494,8 @@ let
         "lod59XSS" = _lod59XSS;
         "B4FCx37G" = _B4FCx37G;
         "WolFcyMb" = _WolFcyMb;
+        "6QLOt7w2" = _6QLOt7w2;
+        "GQKciLr5" = _GQKciLr5;
         "neoforge-1.21.1" = _lod59XSS;
         "neoforge-1.21.5" = _3jEaf9Qp;
         "neoforge-1.21.6" = _WUd9qlUD;
@@ -1495,7 +1507,7 @@ let
         "neoforge-26.1" = _FxC9BhUW;
         "neoforge-26.1.1" = _FxC9BhUW;
         "neoforge-26.1.2" = _FxC9BhUW;
-        "neoforge-26.2" = _xnMPbpm6;
+        "neoforge-26.2" = _GQKciLr5;
         "neoforge-26.3" = _c389cepD;
         "neoforge-26.4" = _WolFcyMb;
         "fabric-1.21.1" = _VNYNIXhj;
@@ -1509,7 +1521,7 @@ let
         "fabric-26.1" = _jRkd3rQ1;
         "fabric-26.1.1" = _jRkd3rQ1;
         "fabric-26.1.2" = _jRkd3rQ1;
-        "fabric-26.2" = _SEvCKJ2i;
+        "fabric-26.2" = _6QLOt7w2;
         "fabric-26.3" = _nIRBmD5c;
         "fabric-26.4" = _B4FCx37G;
         "pkg-1.0.0+neoforge" = _Yxegxk7B;
@@ -1707,8 +1719,8 @@ let
         "pkg-10.5.0+neoforge" = _KcAy1wNp;
         "pkg-10.6.0+fabric" = _SEvCKJ2i;
         "pkg-10.6.0+neoforge" = _xnMPbpm6;
-        "pkg-10.7.0+fabric" = _qAnB33yq;
-        "pkg-10.7.0+neoforge" = _XTn2zlAA;
+        "pkg-10.7.0+fabric" = _6QLOt7w2;
+        "pkg-10.7.0+neoforge" = _GQKciLr5;
         "pkg-11.0.0+fabric" = _iHQm6iGC;
         "pkg-11.0.0+neoforge" = _9NVSh2bQ;
         "pkg-11.0.1+fabric" = _YgX4CYfx;
@@ -1757,7 +1769,7 @@ let
         "pkg-1.12.2+neoforge" = _lod59XSS;
         "pkg-12.1.5+fabric" = _B4FCx37G;
         "pkg-12.1.5+neoforge" = _WolFcyMb;
-        "default" = _WolFcyMb;
+        "default" = _GQKciLr5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "better-client-enc";

@@ -591,6 +591,16 @@ let
             "file" = "fancytoasts-1.6.1-forge-1.20.1.jar";
             "hash" = "sha512-rrZ3GZrMnw5+U3jqH26VOlbA3jBRcq8M5BphaAZ/MqyGY/lX3hSAiPXa4lMpxMfAJye2D9swrvke10H/QKs8Tw==";
         };
+        _c04nITjz = {
+            "id" = "c04nITjz";
+            "file" = "fancytoasts-1.5.1-fabric-26.4.jar";
+            "hash" = "sha512-Aeapd19+RPDoOijV898KKkSEFll2EN/rLJ3uX2ieWVR+bD+E82doPN7oAx/PB0IBXM72Vg6ArwgwC76YmtSBQg==";
+        };
+        _peN6MMnk = {
+            "id" = "peN6MMnk";
+            "file" = "fancytoasts-1.5.1-neoforge-26.4.jar";
+            "hash" = "sha512-pNZKyw1WZ9VkfJ1V8lgC/RE5rSv9YC3FySrWJRBRlAY7t/pz3IY0AmG6FxHcKksV7waMPX79iZ0V38/iNdYtyA==";
+        };
     in {
         "KBwQX1xY" = _KBwQX1xY;
         "rhWyWDda" = _rhWyWDda;
@@ -710,6 +720,8 @@ let
         "pcB0lYUK" = _pcB0lYUK;
         "zSgJnhyb" = _zSgJnhyb;
         "lax243u4" = _lax243u4;
+        "c04nITjz" = _c04nITjz;
+        "peN6MMnk" = _peN6MMnk;
         "fabric-1.21.8" = _1pEh9DWB;
         "fabric-1.21.6" = _rhWyWDda;
         "fabric-1.21.7" = _rhWyWDda;
@@ -733,6 +745,8 @@ let
         "fabric-26.1.2" = _Bty2jGGE;
         "fabric-26.2" = _Q1wSfyHM;
         "fabric-26.3" = _wG7aMfVG;
+        "fabric-26.4.1" = _c04nITjz;
+        "fabric-26.4" = _c04nITjz;
         "forge-1.21.8" = _pGdzUyb1;
         "forge-1.21" = _FsxwFdOi;
         "forge-1.21.1" = _7kL57kLI;
@@ -755,6 +769,8 @@ let
         "neoforge-26.1.2" = _8M6dYOAC;
         "neoforge-26.2" = _7Ibka4K6;
         "neoforge-26.3" = _kycnTrcq;
+        "neoforge-26.4.1" = _peN6MMnk;
+        "neoforge-26.4" = _peN6MMnk;
         "pkg-1.3.1" = _KBwQX1xY;
         "pkg-1.3.2+1.21.6-8" = _rhWyWDda;
         "pkg-1.3.2+1.20.2-6" = _QFifKsDC;
@@ -828,7 +844,9 @@ let
         "pkg-1.6.1-neoforge-1.21.1" = _pcB0lYUK;
         "pkg-1.6.1-fabric-1.20.1" = _zSgJnhyb;
         "pkg-1.6.1-forge-1.20.1" = _lax243u4;
-        "default" = _lax243u4;
+        "pkg-1.5.1-fabric-26.4.x" = _c04nITjz;
+        "pkg-1.5.1-neoforge-26.4.x" = _peN6MMnk;
+        "default" = _peN6MMnk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fancy-toasts";

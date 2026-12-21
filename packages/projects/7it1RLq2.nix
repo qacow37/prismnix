@@ -656,6 +656,21 @@ let
             "file" = "gankura-7.11.0+26.3.jar";
             "hash" = "sha512-a6vh+gPqNG2uX8+WzKlayzRtF8TbzubPaH35ITIapr6+U63bDkMrOOtbo9DfGgoiRR197c04uOTW3HmrRSi5wg==";
         };
+        _ZKlWJVRN = {
+            "id" = "ZKlWJVRN";
+            "file" = "gankura-7.12.0+26.2.jar";
+            "hash" = "sha512-mxw+ZB7H5IxwETiOphCJukepZYXwNdRiPfZaB5PtbAG62dsjLIwVntajt1NpTEtTKPKCW2rqoSru4L2iEoFGSQ==";
+        };
+        _5uNqT6pV = {
+            "id" = "5uNqT6pV";
+            "file" = "gankura-7.12.0+26.3.jar";
+            "hash" = "sha512-2sbS6tpCtjqg/cqxwZo7XMwOWMEpRtsfJBEFiyLLxqdP6roBSZZNo3sDMAB2UUXGx0HjhEhJv8YHOB1C9zg6KA==";
+        };
+        _6yuIXBDy = {
+            "id" = "6yuIXBDy";
+            "file" = "gankura-7.12.0+26.4.x.jar";
+            "hash" = "sha512-GRwUlZHc7I0YVlnRHJQl4k5YPtgRrZBIrU0ucDoyGCm1LsRVwwSkMgmOHXjnBQCbiWNIlXJq5ZnpjKPl1VCKkQ==";
+        };
     in {
         "r458dNXi" = _r458dNXi;
         "GwleJ7ub" = _GwleJ7ub;
@@ -788,12 +803,17 @@ let
         "olZqySqQ" = _olZqySqQ;
         "2liIZLn6" = _2liIZLn6;
         "y49EoNi4" = _y49EoNi4;
+        "ZKlWJVRN" = _ZKlWJVRN;
+        "5uNqT6pV" = _5uNqT6pV;
+        "6yuIXBDy" = _6yuIXBDy;
         "fabric-1.21.11" = _ZJLm23l4;
         "fabric-26.1" = _2IOKuGb6;
         "fabric-26.1.1" = _2IOKuGb6;
         "fabric-26.1.2" = _2IOKuGb6;
-        "fabric-26.2" = _2liIZLn6;
-        "fabric-26.3" = _y49EoNi4;
+        "fabric-26.2" = _ZKlWJVRN;
+        "fabric-26.3" = _5uNqT6pV;
+        "fabric-26.4.1" = _6yuIXBDy;
+        "fabric-26.4" = _6yuIXBDy;
         "pkg-1.0.0" = _r458dNXi;
         "pkg-1.0.1" = _GwleJ7ub;
         "pkg-1.0.2" = _B8NpR1h2;
@@ -925,7 +945,10 @@ let
         "pkg-7.10.0+26.3" = _olZqySqQ;
         "pkg-7.11.0+26.2" = _2liIZLn6;
         "pkg-7.11.0+26.3" = _y49EoNi4;
-        "default" = _y49EoNi4;
+        "pkg-7.12.0+26.2" = _ZKlWJVRN;
+        "pkg-7.12.0+26.3" = _5uNqT6pV;
+        "pkg-7.12.0+26.4.x" = _6yuIXBDy;
+        "default" = _6yuIXBDy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gankura";

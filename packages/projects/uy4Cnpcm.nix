@@ -6096,6 +6096,16 @@ let
             "file" = "Bookshelf-neoforge-MC26.3-26.3.0.4.jar";
             "hash" = "sha512-z3IbErbxqhDxj07YyjCZx8eXiDEveYGd0hcmch2LbeQZvxx/58pZi/Agd1yr9GLNcSTv6+RX64Bl9Jy16MdbOw==";
         };
+        _O8Da0JkT = {
+            "id" = "O8Da0JkT";
+            "file" = "Bookshelf-fabric-MC26.4.1-26.4.1.1.jar";
+            "hash" = "sha512-D90kG06lCdIbOZD4oesQrHT2gJQAupHP2jOm08SzQNaQrpv2HdTPGE8zZqv+k1GG80Rj+boIHTDIB9f0HMi1Tw==";
+        };
+        _uV7gYap8 = {
+            "id" = "uV7gYap8";
+            "file" = "Bookshelf-neoforge-MC26.4.1-26.4.1.1.jar";
+            "hash" = "sha512-CZQ1jkzSyVsnIhi9Nd10xJuCW5zU86865pW+xdVCCxzIaV4zpV2CDvCjtv0TKQ8vRBiScwEdUYEQ7E/u22py0A==";
+        };
     in {
         "xjeNGLnn" = _xjeNGLnn;
         "56i8eRKh" = _56i8eRKh;
@@ -7316,6 +7326,8 @@ let
         "9MhDZaWw" = _9MhDZaWw;
         "gXFicDKO" = _gXFicDKO;
         "JHg3Kz4E" = _JHg3Kz4E;
+        "O8Da0JkT" = _O8Da0JkT;
+        "uV7gYap8" = _uV7gYap8;
         "forge-1.7.10" = _oRWvMKUU;
         "forge-1.8.9" = _SMSiMuAU;
         "forge-1.9" = _JKJdxQj1;
@@ -7371,6 +7383,8 @@ let
         "fabric-26.1.2" = _QW2ZBrR2;
         "fabric-26.2" = _LCtizH5g;
         "fabric-26.3" = _gXFicDKO;
+        "fabric-26.4.1" = _O8Da0JkT;
+        "fabric-26.4" = _O8Da0JkT;
         "quilt-1.17.1" = _gr256ktZ;
         "quilt-1.18.1" = _LXRWFfNc;
         "quilt-1.18.2" = _eE9qhKqL;
@@ -7391,6 +7405,8 @@ let
         "neoforge-26.1.2" = _YuP6ZYfM;
         "neoforge-26.2" = _qoYtJsvz;
         "neoforge-26.3" = _JHg3Kz4E;
+        "neoforge-26.4.1" = _uV7gYap8;
+        "neoforge-26.4" = _uV7gYap8;
         "pkg-1.0.0.15" = _xjeNGLnn;
         "pkg-1.0.1.0" = _56i8eRKh;
         "pkg-1.0.1.44" = _PZGsWc8g;
@@ -8279,7 +8295,8 @@ let
         "pkg-26.3.0.2" = _a6p5q1uJ;
         "pkg-26.3.0.3" = _9MhDZaWw;
         "pkg-26.3.0.4" = _JHg3Kz4E;
-        "default" = _JHg3Kz4E;
+        "pkg-26.4.1.1" = _uV7gYap8;
+        "default" = _uV7gYap8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bookshelf-lib";

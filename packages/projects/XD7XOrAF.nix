@@ -256,6 +256,16 @@ let
             "file" = "overflowingbars-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-1GjZV2RSAuBBN0UuAr6NtQnVGamvb32OUxaQ/cZwRvKPgIhKjWsdgfUyq7HPnJf8XwZ1Hpwyd3/CK3ZyXnPJtg==";
         };
+        _ei7rfNSx = {
+            "id" = "ei7rfNSx";
+            "file" = "overflowingbars-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-VdEDxlN/jOqSRIAmnrsiIMXw7O2WQlSkQke6QfBjki6+YMtq1iHleY+6iFKsKIDKsZjJDVhTsCWwLVrhNG/F7A==";
+        };
+        _NvqmsRW1 = {
+            "id" = "NvqmsRW1";
+            "file" = "overflowingbars-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-o8n5oqBjAN/zD6y7Z4RCoiyhv3drPWuUVMJKhQ94co13AC5rrlM4L9cjWPLG+s/n6VyPOnrcfxpYMvVn9x4Y3w==";
+        };
     in {
         "mmLDnzD5" = _mmLDnzD5;
         "6Uy7Lavw" = _6Uy7Lavw;
@@ -308,6 +318,8 @@ let
         "bM6ZtP4a" = _bM6ZtP4a;
         "GRlJL2Eh" = _GRlJL2Eh;
         "HZF05IdH" = _HZF05IdH;
+        "ei7rfNSx" = _ei7rfNSx;
+        "NvqmsRW1" = _NvqmsRW1;
         "forge-1.19.2" = _H2znAbYq;
         "forge-1.19.3" = _HZvcjugr;
         "forge-1.19.4" = _ltgfTINx;
@@ -337,7 +349,8 @@ let
         "fabric-26.1.2" = _IxKzb0Hv;
         "fabric-26.2" = _deo5l2dq;
         "fabric-26.3" = _ZHqDQjLH;
-        "fabric-26.4" = _HZF05IdH;
+        "fabric-26.4" = _NvqmsRW1;
+        "fabric-26.4.1" = _NvqmsRW1;
         "neoforge-1.20.4" = _yUsCkozZ;
         "neoforge-1.21.1" = _PYRrjTaY;
         "neoforge-1.21.3" = _Diiv4t6s;
@@ -354,7 +367,8 @@ let
         "neoforge-26.1.2" = _lechTFMr;
         "neoforge-26.2" = _WZzzzt7w;
         "neoforge-26.3" = _bM6ZtP4a;
-        "neoforge-26.4" = _GRlJL2Eh;
+        "neoforge-26.4" = _ei7rfNSx;
+        "neoforge-26.4.1" = _ei7rfNSx;
         "pkg-v4.0.0-1.19.2-Forge" = _mmLDnzD5;
         "pkg-v4.0.0-1.19.2-Fabric" = _6Uy7Lavw;
         "pkg-v4.0.1-1.19.2-Fabric" = _bIhOx8WK;
@@ -398,7 +412,8 @@ let
         "pkg-26.2.0" = _deo5l2dq;
         "pkg-26.3.0" = _bM6ZtP4a;
         "pkg-26.4.0" = _HZF05IdH;
-        "default" = _HZF05IdH;
+        "pkg-26.4.1" = _NvqmsRW1;
+        "default" = _NvqmsRW1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "overflowing-bars";

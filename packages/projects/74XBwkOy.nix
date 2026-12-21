@@ -311,6 +311,16 @@ let
             "file" = "multicount-fabric-1.2.4-26.3.jar";
             "hash" = "sha512-fx46/FazC9D1vnBpWMXPAWu7kD7K4IIY8wKwrf97GbuWv7IAsziVhYuzlB5ZIk4uQZhigBJFW4Gdq/kzqYSxDA==";
         };
+        _AThb6ZVk = {
+            "id" = "AThb6ZVk";
+            "file" = "multicount-neoforge-1.2.5-26.4.jar";
+            "hash" = "sha512-py7590kdY4++y1qkUYmZ5ppkT7hzizxHzGRGtV+EMAw5W3fj68ExFh3vmAntZh74hUX+4FGGgUHzz+MTB4dOUg==";
+        };
+        _iZ8TZqqj = {
+            "id" = "iZ8TZqqj";
+            "file" = "multicount-fabric-1.2.5-26.4.jar";
+            "hash" = "sha512-4UZeIidMaW/FhyM/9N/c/cLmX9yoAq1FGmTuFDNAhxOkoUS8uzyWsMqzzO3JyancidwPIIcxcdOK1nOkpcx2bA==";
+        };
     in {
         "NWos5BAX" = _NWos5BAX;
         "TMgIXfEa" = _TMgIXfEa;
@@ -374,6 +384,8 @@ let
         "bKYKTLL6" = _bKYKTLL6;
         "DjQJPxqR" = _DjQJPxqR;
         "U8YxJpIC" = _U8YxJpIC;
+        "AThb6ZVk" = _AThb6ZVk;
+        "iZ8TZqqj" = _iZ8TZqqj;
         "fabric-1.19" = _KOlyKGcJ;
         "fabric-1.19.1" = _KOlyKGcJ;
         "fabric-1.19.2" = _KOlyKGcJ;
@@ -409,12 +421,16 @@ let
         "fabric-26.1.2" = _LA2YB3uy;
         "fabric-26.2" = _bKYKTLL6;
         "fabric-26.3" = _U8YxJpIC;
+        "fabric-26.4" = _iZ8TZqqj;
+        "fabric-26.4.1" = _iZ8TZqqj;
         "neoforge-1.21.11" = _yq6FVCnU;
         "neoforge-26.1" = _TYfD1ba2;
         "neoforge-26.1.1" = _TYfD1ba2;
         "neoforge-26.1.2" = _TYfD1ba2;
         "neoforge-26.2" = _JR0zEuX1;
         "neoforge-26.3" = _DjQJPxqR;
+        "neoforge-26.4" = _AThb6ZVk;
+        "neoforge-26.4.1" = _AThb6ZVk;
         "pkg-1.0.1" = _NWos5BAX;
         "pkg-1.1.0-1.19.3" = _TMgIXfEa;
         "pkg-1.1.0-1.19.4" = _bI0yBIRm;
@@ -473,7 +489,8 @@ let
         "pkg-1.2.3-26.1" = _LA2YB3uy;
         "pkg-1.2.4-26.2" = _bKYKTLL6;
         "pkg-1.2.4-26.3" = _U8YxJpIC;
-        "default" = _U8YxJpIC;
+        "pkg-1.2.5-26.4" = _iZ8TZqqj;
+        "default" = _iZ8TZqqj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "multicount";

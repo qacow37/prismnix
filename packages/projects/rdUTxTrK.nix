@@ -81,6 +81,11 @@ let
             "file" = "autoskyblockrejoin-2.0.2+26.2-fabric.jar";
             "hash" = "sha512-kUlgGp4jPFpLvSip2AUI3t17qvDyoloWnhVnoK3PJvbzaN5jDFucKoG9TKSwp8F7OSdgIPZZdCVYLt05WqpYmg==";
         };
+        _HD64bf9o = {
+            "id" = "HD64bf9o";
+            "file" = "autoskyblockrejoin-2.0.3+26.4-fabric.jar";
+            "hash" = "sha512-wnPXTupO2qK4v4ZZEAoBNgE+ny8eaH1lwwnnEh7oY4bNKSW7jK/uVHtJBnl5PYsLEmCo3VYYjdSD4YMBNKfqwA==";
+        };
     in {
         "EHIDOcWJ" = _EHIDOcWJ;
         "Xu3aWsUb" = _Xu3aWsUb;
@@ -98,12 +103,16 @@ let
         "q9jJX5FB" = _q9jJX5FB;
         "anFsIaoT" = _anFsIaoT;
         "fGxct9T7" = _fGxct9T7;
+        "HD64bf9o" = _HD64bf9o;
         "forge-1.8.9" = _rTCDkFew;
         "fabric-1.21.10" = _q9jJX5FB;
         "fabric-26.1" = _anFsIaoT;
         "fabric-26.1.1" = _anFsIaoT;
         "fabric-26.1.2" = _anFsIaoT;
         "fabric-26.2" = _fGxct9T7;
+        "fabric-26.3" = _HD64bf9o;
+        "fabric-26.4" = _HD64bf9o;
+        "fabric-26.4.1" = _HD64bf9o;
         "pkg-1.0.0" = _EHIDOcWJ;
         "pkg-1.0.1" = _Xu3aWsUb;
         "pkg-1.0.2" = _SPJ91F0m;
@@ -120,7 +129,8 @@ let
         "pkg-2.0.0" = _q9jJX5FB;
         "pkg-2.0.1" = _anFsIaoT;
         "pkg-2.0.2" = _fGxct9T7;
-        "default" = _fGxct9T7;
+        "pkg-2.0.3" = _HD64bf9o;
+        "default" = _HD64bf9o;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autoskyblockrejoin";

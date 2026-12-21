@@ -331,6 +331,11 @@ let
             "file" = "moreberryuses-2.0.1-for-fabric-26.4.1.jar";
             "hash" = "sha512-K4gmiPIA2KUMFtrLQvi0ZF432bzfMqf32YXDV2MPsPSBFXrDekMebi1v9VVoYM6OhPH/WDuKw3KKjv3mCQVHfw==";
         };
+        _cN3UfWEM = {
+            "id" = "cN3UfWEM";
+            "file" = "moreberryuses-2.0.1-for-neoforge-26.4.1.jar";
+            "hash" = "sha512-vZ8a/hhUvwcszdL8U5aed+4SbSdxbhhyUjecq21DCo5Hr6WpSdTDYJ6eijEfFKEPamDOa2C/9DH+ggj37nhqPQ==";
+        };
     in {
         "FLNZnWe3" = _FLNZnWe3;
         "5FwDgCLj" = _5FwDgCLj;
@@ -398,6 +403,7 @@ let
         "rxRb0Jsk" = _rxRb0Jsk;
         "NhxcyuOO" = _NhxcyuOO;
         "9vXYdVsX" = _9vXYdVsX;
+        "cN3UfWEM" = _cN3UfWEM;
         "fabric-1.21.7" = _uiYkLxMI;
         "fabric-1.21.5" = _4PH2No7z;
         "fabric-1.21.8" = _DScDzxpU;
@@ -431,6 +437,7 @@ let
         "neoforge-26.3" = _hLTt8Fnp;
         "neoforge-26.4" = _9yJ2gWeQ;
         "neoforge-1.21.6" = _NhxcyuOO;
+        "neoforge-26.4.1" = _cN3UfWEM;
         "forge-1.20.1" = _SOzVGDS1;
         "forge-1.20.4" = _L8CCCSxY;
         "forge-1.21.1" = _PMiXIQ3T;
@@ -447,8 +454,8 @@ let
         "pkg-1.0.2" = _iqgqk5WR;
         "pkg-1.0.3" = _JfTcPhGM;
         "pkg-2.0.0" = _sEWLmfbg;
-        "pkg-2.0.1" = _9vXYdVsX;
-        "default" = _9vXYdVsX;
+        "pkg-2.0.1" = _cN3UfWEM;
+        "default" = _cN3UfWEM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mbu-more-berry-uses!";

@@ -3091,6 +3091,16 @@ let
             "file" = "RoughlyEnoughItems-26.3.825.jar";
             "hash" = "sha512-Z0rWJ/sRySak/tsn/zET7gSghLZvxYdJS6uKLhObusmElDJgZvRKGZCqUCfqYPEzV8/uPGLkkUgdw7Hw81UYxA==";
         };
+        _xV4m3YdH = {
+            "id" = "xV4m3YdH";
+            "file" = "RoughlyEnoughItems-26.4.827.jar";
+            "hash" = "sha512-MHRZXZQAFv1k0XKPsy7UR8/GtRj5jGanIDLdg8VIwVL3DkDQqdn2Y0Qrg0Zobk04kD9OBWB9Ijsjd0618DCNrg==";
+        };
+        _sqdaRdMs = {
+            "id" = "sqdaRdMs";
+            "file" = "RoughlyEnoughItems-26.4.827.jar";
+            "hash" = "sha512-bxFVD8TyuC/WAoHga47VzYgFxOORWrHS6qcnVoSmT7X0lqiJPZUvBGNNWk2idIzgoFz8TNfRAjDSRJd5HWp0Ag==";
+        };
     in {
         "DA1iCw5i" = _DA1iCw5i;
         "VvjG778i" = _VvjG778i;
@@ -3710,6 +3720,8 @@ let
         "uwE0PJmc" = _uwE0PJmc;
         "z1eONSUZ" = _z1eONSUZ;
         "I2vNgo07" = _I2vNgo07;
+        "xV4m3YdH" = _xV4m3YdH;
+        "sqdaRdMs" = _sqdaRdMs;
         "rift-1.13" = _DA1iCw5i;
         "rift-1.13.2" = _VvjG778i;
         "fabric-1.14" = _o7mDIfYb;
@@ -3764,6 +3776,8 @@ let
         "fabric-26.1.2" = _EAlqUmgQ;
         "fabric-26.2" = _4o0NSIMj;
         "fabric-26.3" = _z1eONSUZ;
+        "fabric-26.4" = _xV4m3YdH;
+        "fabric-26.4.1" = _xV4m3YdH;
         "forge-1.16.5" = _rH11mKfy;
         "forge-1.17" = _LBM0GUQk;
         "forge-1.17.1" = _LBM0GUQk;
@@ -3796,6 +3810,8 @@ let
         "neoforge-26.1.2" = _isd1MxO2;
         "neoforge-26.2" = _BoY0Dky0;
         "neoforge-26.3" = _I2vNgo07;
+        "neoforge-26.4" = _sqdaRdMs;
+        "neoforge-26.4.1" = _sqdaRdMs;
         "pkg-2.2.0.16" = _DA1iCw5i;
         "pkg-2.10.0" = _VvjG778i;
         "pkg-3.3.0+fabric" = _o7mDIfYb;
@@ -4413,7 +4429,9 @@ let
         "pkg-26.3.824+neoforge" = _uwE0PJmc;
         "pkg-26.3.825+fabric" = _z1eONSUZ;
         "pkg-26.3.825+neoforge" = _I2vNgo07;
-        "default" = _I2vNgo07;
+        "pkg-26.4.827+fabric" = _xV4m3YdH;
+        "pkg-26.4.827+neoforge" = _sqdaRdMs;
+        "default" = _sqdaRdMs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rei";

@@ -1,0 +1,114 @@
+{lib, callPackage, ...}:
+let
+    versions = (let
+        _OfEpHlWP = {
+            "id" = "OfEpHlWP";
+            "file" = "MoogsFortressReimagined-universal-1.20-1.0.0.jar";
+            "hash" = "sha512-CxFnaJCkm8SPAtB6DmETyboKoINf86U0yw5J+NU8NOdCh4vWfddkS59euMU7Typ9Nf5MN1v9k4LKi9j3YZIEGQ==";
+        };
+        _YM5iREcu = {
+            "id" = "YM5iREcu";
+            "file" = "MoogsFortressReimagined-universal-1.21-1.0.0.jar";
+            "hash" = "sha512-IoTBrOGJMOnNR5umhXLA9vhLTIZ9bNo2thSnZaW8NbL+KVFtkqFYAdEYYRCWAib4vmmqGjFTpXy23JfhC/90pQ==";
+        };
+    in {
+        "OfEpHlWP" = _OfEpHlWP;
+        "YM5iREcu" = _YM5iREcu;
+        "fabric-1.20" = _OfEpHlWP;
+        "fabric-1.20.1" = _OfEpHlWP;
+        "fabric-1.20.2" = _OfEpHlWP;
+        "fabric-1.20.3" = _OfEpHlWP;
+        "fabric-1.20.4" = _OfEpHlWP;
+        "fabric-1.20.5" = _OfEpHlWP;
+        "fabric-1.20.6" = _OfEpHlWP;
+        "fabric-1.21" = _YM5iREcu;
+        "fabric-1.21.1" = _YM5iREcu;
+        "fabric-1.21.2" = _YM5iREcu;
+        "fabric-1.21.3" = _YM5iREcu;
+        "fabric-1.21.4" = _YM5iREcu;
+        "fabric-1.21.5" = _YM5iREcu;
+        "fabric-1.21.6" = _YM5iREcu;
+        "fabric-1.21.7" = _YM5iREcu;
+        "fabric-1.21.8" = _YM5iREcu;
+        "fabric-1.21.9" = _YM5iREcu;
+        "fabric-1.21.10" = _YM5iREcu;
+        "fabric-1.21.11" = _YM5iREcu;
+        "fabric-26.1" = _YM5iREcu;
+        "fabric-26.1.1" = _YM5iREcu;
+        "fabric-26.1.2" = _YM5iREcu;
+        "fabric-26.2" = _YM5iREcu;
+        "fabric-26.3" = _YM5iREcu;
+        "fabric-26.4" = _YM5iREcu;
+        "fabric-26.4.1" = _YM5iREcu;
+        "forge-1.20" = _OfEpHlWP;
+        "forge-1.20.1" = _OfEpHlWP;
+        "forge-1.20.2" = _OfEpHlWP;
+        "forge-1.20.3" = _OfEpHlWP;
+        "forge-1.20.4" = _OfEpHlWP;
+        "forge-1.20.5" = _OfEpHlWP;
+        "forge-1.20.6" = _OfEpHlWP;
+        "forge-1.21" = _YM5iREcu;
+        "forge-1.21.1" = _YM5iREcu;
+        "forge-1.21.2" = _YM5iREcu;
+        "forge-1.21.3" = _YM5iREcu;
+        "forge-1.21.4" = _YM5iREcu;
+        "forge-1.21.5" = _YM5iREcu;
+        "forge-1.21.6" = _YM5iREcu;
+        "forge-1.21.7" = _YM5iREcu;
+        "forge-1.21.8" = _YM5iREcu;
+        "forge-1.21.9" = _YM5iREcu;
+        "forge-1.21.10" = _YM5iREcu;
+        "forge-1.21.11" = _YM5iREcu;
+        "forge-26.1" = _YM5iREcu;
+        "forge-26.1.1" = _YM5iREcu;
+        "forge-26.1.2" = _YM5iREcu;
+        "forge-26.2" = _YM5iREcu;
+        "forge-26.3" = _YM5iREcu;
+        "forge-26.4" = _YM5iREcu;
+        "forge-26.4.1" = _YM5iREcu;
+        "neoforge-1.20" = _OfEpHlWP;
+        "neoforge-1.20.1" = _OfEpHlWP;
+        "neoforge-1.20.2" = _OfEpHlWP;
+        "neoforge-1.20.3" = _OfEpHlWP;
+        "neoforge-1.20.4" = _OfEpHlWP;
+        "neoforge-1.20.5" = _OfEpHlWP;
+        "neoforge-1.20.6" = _OfEpHlWP;
+        "neoforge-1.21" = _YM5iREcu;
+        "neoforge-1.21.1" = _YM5iREcu;
+        "neoforge-1.21.2" = _YM5iREcu;
+        "neoforge-1.21.3" = _YM5iREcu;
+        "neoforge-1.21.4" = _YM5iREcu;
+        "neoforge-1.21.5" = _YM5iREcu;
+        "neoforge-1.21.6" = _YM5iREcu;
+        "neoforge-1.21.7" = _YM5iREcu;
+        "neoforge-1.21.8" = _YM5iREcu;
+        "neoforge-1.21.9" = _YM5iREcu;
+        "neoforge-1.21.10" = _YM5iREcu;
+        "neoforge-1.21.11" = _YM5iREcu;
+        "neoforge-26.1" = _YM5iREcu;
+        "neoforge-26.1.1" = _YM5iREcu;
+        "neoforge-26.1.2" = _YM5iREcu;
+        "neoforge-26.2" = _YM5iREcu;
+        "neoforge-26.3" = _YM5iREcu;
+        "neoforge-26.4" = _YM5iREcu;
+        "neoforge-26.4.1" = _YM5iREcu;
+        "pkg-1.0.0" = _YM5iREcu;
+        "default" = _YM5iREcu;
+    });
+    fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
+        name = "mfr-moogs-fortress-reimagined";
+        id = "BKn4wrii";
+        type = "mod";
+        versions = versions;
+        meta = {
+            license = lib.getLicenseFromSpdxIdOr "LGPL-3.0-only" {
+                free = false;
+                deprecated = false;
+                redistributable = false;
+                fullName = "GNU Lesser General Public License v3.0 only";
+                shortName = "LGPL-3.0-only";
+                url = null;
+            };
+        };
+    };
+in callPackage fn {}

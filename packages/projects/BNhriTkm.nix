@@ -51,6 +51,11 @@ let
             "file" = "derenderpatcher-1.20.1-1.3.0-forge.jar";
             "hash" = "sha512-+ljzqMTzqoBoOae3mPIaqLatgtTt0vU97z2DZsFP3ge6pT1F9iINTFQ7z8Rzv3Jt8w8diA2QFz2HmGJjdAvUqQ==";
         };
+        _mkKRrlu4 = {
+            "id" = "mkKRrlu4";
+            "file" = "derenderpatcher-1.21.1-2.1.0-neoforge.jar";
+            "hash" = "sha512-KuvKr+N+FNctxqoxOuTzZTLN8+N27fIdHb344peyMt/SYytseJBRIXEL+RVv+5FslTIqDMsYiE8Qzq1/dS/JIg==";
+        };
     in {
         "ovUUq6Kj" = _ovUUq6Kj;
         "5ncBPjWQ" = _5ncBPjWQ;
@@ -62,7 +67,8 @@ let
         "tmAqSUZ2" = _tmAqSUZ2;
         "wTbshzgp" = _wTbshzgp;
         "p0jmMeaS" = _p0jmMeaS;
-        "neoforge-1.21.1" = _qVGpp8dZ;
+        "mkKRrlu4" = _mkKRrlu4;
+        "neoforge-1.21.1" = _mkKRrlu4;
         "forge-1.20.1" = _p0jmMeaS;
         "pkg-1.0.0" = _VvHZBETx;
         "pkg-1.1.0" = _tmAqSUZ2;
@@ -72,7 +78,8 @@ let
         "pkg-2.0.0" = _qVGpp8dZ;
         "pkg-1.2.0" = _wTbshzgp;
         "pkg-1.3.0" = _p0jmMeaS;
-        "default" = _p0jmMeaS;
+        "pkg-2.1.0" = _mkKRrlu4;
+        "default" = _mkKRrlu4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "draconic-evolution-render-patcher";

@@ -261,6 +261,16 @@ let
             "file" = "michael9r9rs-rpg-loot-modern-port-26.3.jar";
             "hash" = "sha512-3O3njxjxZFxzkLWGxoH2LMSD+DGOjVW+0jS7rpk8rvzzZCvpXwE9BuXN2Z35ohDPIqOkPDTqYtZOOOCt7gO86A==";
         };
+        _P8SbOTx6 = {
+            "id" = "P8SbOTx6";
+            "file" = "26.4.1 RPG Loot v.1.1.zip";
+            "hash" = "sha512-EqYvwG0XRM+2tWTVfVCMsZnpES+MlsUx2k2j+W45OEHSk7No69aPGrr1wOw7cPFLEbvsg6/kysPgo40poRz7KQ==";
+        };
+        _EXhXFnwY = {
+            "id" = "EXhXFnwY";
+            "file" = "michael9r9rs-rpg-loot-modern-port-26.4.1.jar";
+            "hash" = "sha512-EMh2cy0rWmSoVL5BuhBPKr8qajAcObDPBBbKcu6or2VJXNpKQ/qmWKUzJGedsGoS7wtpYzRW1k67u43J08Chuw==";
+        };
     in {
         "oP9Z8pue" = _oP9Z8pue;
         "dotjI9tZ" = _dotjI9tZ;
@@ -314,6 +324,8 @@ let
         "H72t89lw" = _H72t89lw;
         "K6OxJYA4" = _K6OxJYA4;
         "b0mYoHWu" = _b0mYoHWu;
+        "P8SbOTx6" = _P8SbOTx6;
+        "EXhXFnwY" = _EXhXFnwY;
         "datapack-1.21.11" = _VBatLC5R;
         "datapack-26.1" = _sVGShzbn;
         "datapack-26.1.1" = _sVGShzbn;
@@ -322,6 +334,8 @@ let
         "datapack-1.21.10" = _GDgmsCxD;
         "datapack-26.2" = _RJfwnIDy;
         "datapack-26.3" = _K6OxJYA4;
+        "datapack-26.4" = _P8SbOTx6;
+        "datapack-26.4.1" = _P8SbOTx6;
         "fabric-26.2" = _mMk0oK8X;
         "fabric-1.21.11" = _FKmtuzll;
         "fabric-1.21.9" = _AmnGEG7b;
@@ -330,6 +344,8 @@ let
         "fabric-26.1.1" = _DZwSnLEd;
         "fabric-26.1.2" = _DZwSnLEd;
         "fabric-26.3" = _b0mYoHWu;
+        "fabric-26.4" = _EXhXFnwY;
+        "fabric-26.4.1" = _EXhXFnwY;
         "forge-26.2" = _mMk0oK8X;
         "forge-1.21.11" = _FKmtuzll;
         "forge-1.21.9" = _AmnGEG7b;
@@ -338,6 +354,8 @@ let
         "forge-26.1.1" = _DZwSnLEd;
         "forge-26.1.2" = _DZwSnLEd;
         "forge-26.3" = _b0mYoHWu;
+        "forge-26.4" = _EXhXFnwY;
+        "forge-26.4.1" = _EXhXFnwY;
         "neoforge-26.2" = _mMk0oK8X;
         "neoforge-1.21.11" = _FKmtuzll;
         "neoforge-1.21.9" = _AmnGEG7b;
@@ -346,6 +364,8 @@ let
         "neoforge-26.1.1" = _DZwSnLEd;
         "neoforge-26.1.2" = _DZwSnLEd;
         "neoforge-26.3" = _b0mYoHWu;
+        "neoforge-26.4" = _EXhXFnwY;
+        "neoforge-26.4.1" = _EXhXFnwY;
         "quilt-26.2" = _mMk0oK8X;
         "quilt-1.21.11" = _FKmtuzll;
         "quilt-1.21.9" = _AmnGEG7b;
@@ -354,6 +374,8 @@ let
         "quilt-26.1.1" = _DZwSnLEd;
         "quilt-26.1.2" = _DZwSnLEd;
         "quilt-26.3" = _b0mYoHWu;
+        "quilt-26.4" = _EXhXFnwY;
+        "quilt-26.4.1" = _EXhXFnwY;
         "pkg-1.21.11" = _VBatLC5R;
         "pkg-26.1.2" = _sVGShzbn;
         "pkg-1.21.10" = _GDgmsCxD;
@@ -364,7 +386,9 @@ let
         "pkg-1.21.11+mod" = _FKmtuzll;
         "pkg-26.3" = _K6OxJYA4;
         "pkg-26.3+mod" = _b0mYoHWu;
-        "default" = _b0mYoHWu;
+        "pkg-26.4.1" = _P8SbOTx6;
+        "pkg-26.4.1+mod" = _EXhXFnwY;
+        "default" = _EXhXFnwY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "michael9r9rs-rpg-loot-modern-port";

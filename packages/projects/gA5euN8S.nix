@@ -771,6 +771,16 @@ let
             "file" = "easyshulkerboxes-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-2e/N1zH2+wjUpa8jhP7e6+X0Khu6jsAPcto7SJTSh+w/DLXm0ULObLjWXi/WFItxsgf1T+0iwjwa+XKS8b5yoA==";
         };
+        _Gn9a08yH = {
+            "id" = "Gn9a08yH";
+            "file" = "easyshulkerboxes-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-gzyvVvwez0K1Cxh9FNDCe7YXz8qlzpBHoYEbT2dZUSuOjxZQz13oefYWFJ9tViN8psGfns9MQgMGZjQReqTXpA==";
+        };
+        _RLmy27dN = {
+            "id" = "RLmy27dN";
+            "file" = "easyshulkerboxes-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-7cerxmc98Yszz5X8Qb0Y0VnFkKz8Bl8VkGz+VSMKGTcljw6a9DOQZ3OiI+Rm4KkF5Js4rDUObUPnmaLkh0FrIw==";
+        };
     in {
         "8jnQe4Tz" = _8jnQe4Tz;
         "wMhmceeQ" = _wMhmceeQ;
@@ -926,6 +936,8 @@ let
         "qauAnBpV" = _qauAnBpV;
         "L2aXjAZn" = _L2aXjAZn;
         "JRnfRSpU" = _JRnfRSpU;
+        "Gn9a08yH" = _Gn9a08yH;
+        "RLmy27dN" = _RLmy27dN;
         "fabric-1.19" = _GVuPraYS;
         "fabric-1.19.1" = _wSuTbA20;
         "fabric-1.19.2" = _d45kfEGW;
@@ -950,7 +962,8 @@ let
         "fabric-26.1.2" = _OihQQNlB;
         "fabric-26.2" = _tgTqvgZy;
         "fabric-26.3" = _qauAnBpV;
-        "fabric-26.4" = _JRnfRSpU;
+        "fabric-26.4" = _RLmy27dN;
+        "fabric-26.4.1" = _RLmy27dN;
         "forge-1.19" = _I05JECQq;
         "forge-1.19.1" = _KpPZ2sPv;
         "forge-1.19.2" = _5tmX635q;
@@ -976,7 +989,8 @@ let
         "neoforge-26.1.2" = _M15l5ntU;
         "neoforge-26.2" = _SudCQ8ql;
         "neoforge-26.3" = _B3Aq1QEE;
-        "neoforge-26.4" = _L2aXjAZn;
+        "neoforge-26.4" = _Gn9a08yH;
+        "neoforge-26.4.1" = _Gn9a08yH;
         "pkg-v4.0.1-1.19-Fabric" = _8jnQe4Tz;
         "pkg-v4.0.1-1.19-Forge" = _wMhmceeQ;
         "pkg-v4.0.2-1.19-Fabric" = _XHBzDJqN;
@@ -1107,7 +1121,8 @@ let
         "pkg-26.1.8" = _OihQQNlB;
         "pkg-26.3.4" = _qauAnBpV;
         "pkg-26.4.0" = _JRnfRSpU;
-        "default" = _JRnfRSpU;
+        "pkg-26.4.1" = _RLmy27dN;
+        "default" = _RLmy27dN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easy-shulker-boxes";

@@ -196,6 +196,21 @@ let
             "file" = "Scatha-Pro v2.8 (MC 26.3).jar";
             "hash" = "sha512-tr3ESdeukD0PH4pnRHoGX+ltLyqCHqIGHViBdxxEki6dEouaa+AWkZJAhRvnh2DOgLf46/I7KrEQHh0/xOIbXQ==";
         };
+        _QVbkSmAF = {
+            "id" = "QVbkSmAF";
+            "file" = "Scatha-Pro v2.8.1 [MC 26.2].jar";
+            "hash" = "sha512-DFRax6eDvFqVlrr47YkMkAxsg4onpVwbyrSFJU+8WXLQbKSvNP7tuVzBAJqAgFNCj34Qsfqw9GOcSoOXvedBDg==";
+        };
+        _gkkOsjPu = {
+            "id" = "gkkOsjPu";
+            "file" = "Scatha-Pro v2.8.1 [MC 26.3].jar";
+            "hash" = "sha512-rK9j6wRhO+3ojznkN7YobbyZBg3sqNrIUucbqfwYbH+NLr31hpNdN58XboC9CBqOk78mtHznmDevE+Hk1pG4Dw==";
+        };
+        _sRvVrCgg = {
+            "id" = "sRvVrCgg";
+            "file" = "Scatha-Pro v2.8.1 [MC 26.4.x].jar";
+            "hash" = "sha512-Qk7J5hh80f2aHQJc6n7GTWYS1tOoEVw4OV2Ds3TvPTy3sMgWCl2sA+Jj9CWm8un9aHEO7B7mRpEIFfOEAJW/7A==";
+        };
     in {
         "7Fsj9znk" = _7Fsj9znk;
         "avgfLoHB" = _avgfLoHB;
@@ -236,6 +251,9 @@ let
         "vNNMqXlA" = _vNNMqXlA;
         "rypGLR19" = _rypGLR19;
         "LXmKATdH" = _LXmKATdH;
+        "QVbkSmAF" = _QVbkSmAF;
+        "gkkOsjPu" = _gkkOsjPu;
+        "sRvVrCgg" = _sRvVrCgg;
         "forge-1.8.9" = _YCTI0zxf;
         "fabric-1.21.11" = _SU0LKCmG;
         "fabric-1.21.9" = _T7IBEiH1;
@@ -243,8 +261,10 @@ let
         "fabric-26.1.1" = _3MuAKvNJ;
         "fabric-26.1.2" = _3MuAKvNJ;
         "fabric-26.1" = _3MuAKvNJ;
-        "fabric-26.2" = _rypGLR19;
-        "fabric-26.3" = _LXmKATdH;
+        "fabric-26.2" = _QVbkSmAF;
+        "fabric-26.3" = _gkkOsjPu;
+        "fabric-26.4.1" = _sRvVrCgg;
+        "fabric-26.4" = _sRvVrCgg;
         "pkg-1.2.3.1" = _7Fsj9znk;
         "pkg-1.3" = _avgfLoHB;
         "pkg-1.3.1" = _HrGCDh6y;
@@ -269,7 +289,8 @@ let
         "pkg-2.6.1" = _k0NvyZkF;
         "pkg-2.7" = _vNNMqXlA;
         "pkg-2.8" = _LXmKATdH;
-        "default" = _LXmKATdH;
+        "pkg-2.8.1" = _sRvVrCgg;
+        "default" = _sRvVrCgg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "scatha-pro";

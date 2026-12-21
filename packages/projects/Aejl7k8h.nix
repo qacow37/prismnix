@@ -81,6 +81,21 @@ let
             "file" = "skintotem-neoforge-1.0.1-26.4.jar";
             "hash" = "sha512-Glrf97DqiWTegwLsYh5mfN/cGORYRz5sHGtyMbJEl74KftkiMqbDjONyfqWrGQnTjP/RxyaNMKhU2zdqytVUMg==";
         };
+        _cbAPsFAa = {
+            "id" = "cbAPsFAa";
+            "file" = "skintotem-fabric-1.0.1-26.4.1.jar";
+            "hash" = "sha512-GKb1X1WzWRDlF85eEKT2O7FynFUsJaOPdn4WfvjJEAAJfihlrxIvS8BB+UOs8Aj2pxq559EGVyAFxBfU/af0/A==";
+        };
+        _cVkWfLnB = {
+            "id" = "cVkWfLnB";
+            "file" = "skintotem-forge-1.0.1-26.4.1.jar";
+            "hash" = "sha512-CpouILXw4UIyUWkrzTgclqs4rQ9d0or/mFCVqv3gr0+CItqQIHgSzfFr575qsYd2GqKwIYOuj873qOSsaamQVg==";
+        };
+        _9rfdyEOS = {
+            "id" = "9rfdyEOS";
+            "file" = "skintotem-neoforge-1.0.1-26.4.1.jar";
+            "hash" = "sha512-APllGH/QlVhIjMcNuTbItCSPLjmdOUAabM5zYStcVjnuoEkhEYS9uuknYUnmhqw1XRS3RU+n6He2qIHkozbwVQ==";
+        };
     in {
         "tzPA0qgF" = _tzPA0qgF;
         "1GdT1GKB" = _1GdT1GKB;
@@ -98,27 +113,33 @@ let
         "9xIcrVo4" = _9xIcrVo4;
         "votNsfGK" = _votNsfGK;
         "8bSZoUPv" = _8bSZoUPv;
+        "cbAPsFAa" = _cbAPsFAa;
+        "cVkWfLnB" = _cVkWfLnB;
+        "9rfdyEOS" = _9rfdyEOS;
         "fabric-1.20.1" = _tzPA0qgF;
         "fabric-1.21.11" = _nPE0UUHF;
         "fabric-26.1.2" = _yoVEQRVB;
         "fabric-26.2" = _yoVEQRVB;
         "fabric-26.3" = _cZNe15j7;
         "fabric-26.4" = _9xIcrVo4;
+        "fabric-26.4.1" = _cbAPsFAa;
         "forge-1.20.1" = _1GdT1GKB;
         "forge-1.21.11" = _sDmQDkPv;
         "forge-26.1.2" = _w2ZRixlo;
         "forge-26.2" = _w2ZRixlo;
         "forge-26.3" = _NjEk5lUN;
         "forge-26.4" = _votNsfGK;
+        "forge-26.4.1" = _cVkWfLnB;
         "neoforge-1.21.11" = _QIZiOHDo;
         "neoforge-1.21.1" = _MO4PFBbt;
         "neoforge-26.1.2" = _fnZGAR1D;
         "neoforge-26.2" = _fnZGAR1D;
         "neoforge-26.3" = _t5JOZMkI;
         "neoforge-26.4" = _8bSZoUPv;
+        "neoforge-26.4.1" = _9rfdyEOS;
         "pkg-1.0.0" = _QIZiOHDo;
-        "pkg-1.0.1" = _8bSZoUPv;
-        "default" = _8bSZoUPv;
+        "pkg-1.0.1" = _9rfdyEOS;
+        "default" = _9rfdyEOS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skintotem";

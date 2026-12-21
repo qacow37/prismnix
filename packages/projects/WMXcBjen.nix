@@ -191,6 +191,31 @@ let
             "file" = "howlingwerewolf-1.6.5-fabric-1.21.1.jar";
             "hash" = "sha512-nRNESFXrnKn+TDpJBnb6OJfCTXlu9HBEK2rPUYPFb4kdtBBKgs3+RTy79TzEBH5eyCCG/wamrh+CcglZ03FaFQ==";
         };
+        _vuSjX6PJ = {
+            "id" = "vuSjX6PJ";
+            "file" = "howlingwerewolf-1.7.0-neoforge-26.1.2.jar";
+            "hash" = "sha512-DHpYz2tD9ycWnwslSOUTPZYWOG4WtnNm2ybYnCK9j2QwNlN+ofGY+w5d04g9Eh+X6Nn9yyf+SX526WPCOqsP8w==";
+        };
+        _qOztqKXV = {
+            "id" = "qOztqKXV";
+            "file" = "howlingwerewolf-1.7.0-neoforge.jar";
+            "hash" = "sha512-BYhWBcnYrJ0PVwq36YWbc30WTkPr0Ktgn+pvqSji8PmASsSinxXi/gV0DJc9t3pWlAxfkYLwQ3KhkBj0+7sHTg==";
+        };
+        _w0NKatb2 = {
+            "id" = "w0NKatb2";
+            "file" = "howlingwerewolf-1.7.0-forge.jar";
+            "hash" = "sha512-XJQsWf+E+mPiRW/U2gb9zsYq5pocNcvz/8u4iJnZhpJ9S3stTeRFCEKuqWzJn2XpfWIDLBGyJ4Ln2pQqWXtHHA==";
+        };
+        _Mn5MpPaG = {
+            "id" = "Mn5MpPaG";
+            "file" = "howlingwerewolf-1.7.0-fabric-26.3.jar";
+            "hash" = "sha512-t0My6W+DeGuSyohbnt1MKhfz+Iy+pnfPJ5PnU143rs4l2qylmCtF7x0ieOnka2n4coUpHip8W+RxoTCHm87GnQ==";
+        };
+        _oH8f1L1r = {
+            "id" = "oH8f1L1r";
+            "file" = "howlingwerewolf-1.7.0-fabric-1.21.1.jar";
+            "hash" = "sha512-wNj50jHNnBk7HHF8LJOpydA7yCFH0/Df5kRjuM8hgj4HjZDTrLeWbwqvH0y9iP9KJik04rOC5M0stceIiakdgA==";
+        };
     in {
         "VGyeoXVf" = _VGyeoXVf;
         "RAqqLAEv" = _RAqqLAEv;
@@ -230,12 +255,17 @@ let
         "B2LkQprk" = _B2LkQprk;
         "MZDa8D9t" = _MZDa8D9t;
         "dKl4PBya" = _dKl4PBya;
-        "forge-1.20.1" = _B2LkQprk;
-        "neoforge-1.21.1" = _w92ADsF7;
-        "neoforge-26.1.2" = _DXRdIYlk;
+        "vuSjX6PJ" = _vuSjX6PJ;
+        "qOztqKXV" = _qOztqKXV;
+        "w0NKatb2" = _w0NKatb2;
+        "Mn5MpPaG" = _Mn5MpPaG;
+        "oH8f1L1r" = _oH8f1L1r;
+        "forge-1.20.1" = _w0NKatb2;
+        "neoforge-1.21.1" = _qOztqKXV;
+        "neoforge-26.1.2" = _vuSjX6PJ;
         "fabric-1.21.11" = _Xg8vvTNk;
-        "fabric-1.21.1" = _dKl4PBya;
-        "fabric-26.3" = _MZDa8D9t;
+        "fabric-1.21.1" = _oH8f1L1r;
+        "fabric-26.3" = _Mn5MpPaG;
         "pkg-1.0.0" = _VGyeoXVf;
         "pkg-1.0.4" = _RAqqLAEv;
         "pkg-1.0.7" = _bhPzgUwo;
@@ -249,7 +279,8 @@ let
         "pkg-1.5.0" = _1IztcNiT;
         "pkg-1.6.0" = _lqgTXc5n;
         "pkg-1.6.5" = _dKl4PBya;
-        "default" = _dKl4PBya;
+        "pkg-1.7.0" = _oH8f1L1r;
+        "default" = _oH8f1L1r;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "howling-werewolf";

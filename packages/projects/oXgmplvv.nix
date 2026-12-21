@@ -461,6 +461,11 @@ let
             "file" = "DoggyTalentsNext[Fabric]-1.21.1-1.19.3-beta1.jar";
             "hash" = "sha512-xFtN9RPnD8qgOALvq5Q0q3GAcT8BVIzuDwvTXFVYsdCulcgpXeDuZyXFTXvITY2+2VlzuID0cSlIEJZSYVPTbg==";
         };
+        _rLPNhPkU = {
+            "id" = "rLPNhPkU";
+            "file" = "DoggyTalentsNext-1.20.1-1.19.4-beta1.jar";
+            "hash" = "sha512-Foi/8bbZEOiuaYBkMIULQHoaPzF+uAF0dkuB6A6b+vRrbwt2d98pzZcNIiRls/pfiIJH18xmOEDHDVNQN6aAFA==";
+        };
     in {
         "CtMY2FRi" = _CtMY2FRi;
         "bzwxw3Mm" = _bzwxw3Mm;
@@ -554,10 +559,11 @@ let
         "q5rkuGXe" = _q5rkuGXe;
         "J4yUhlEw" = _J4yUhlEw;
         "JYnQbyOQ" = _JYnQbyOQ;
-        "forge-1.20.1" = _J4yUhlEw;
+        "rLPNhPkU" = _rLPNhPkU;
+        "forge-1.20.1" = _rLPNhPkU;
         "forge-1.19.2" = _eavaasr6;
         "forge-1.18.2" = _s7FUpCNJ;
-        "forge-1.20" = _J4yUhlEw;
+        "forge-1.20" = _rLPNhPkU;
         "forge-1.20.2" = _gElalwuY;
         "fabric-1.20" = _kppF1yGv;
         "fabric-1.20.1" = _kppF1yGv;
@@ -608,7 +614,8 @@ let
         "pkg-1.19.2" = _c4k8mnFD;
         "pkg-1.19.3" = _J4yUhlEw;
         "pkg-1.19.3-beta1" = _JYnQbyOQ;
-        "default" = _JYnQbyOQ;
+        "pkg-1.19.4-beta1" = _rLPNhPkU;
+        "default" = _rLPNhPkU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "doggy-talents-next";

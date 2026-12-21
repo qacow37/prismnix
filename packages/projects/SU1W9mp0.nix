@@ -101,6 +101,11 @@ let
             "file" = "let_me_free-0.8+1.21.11.jar";
             "hash" = "sha512-5H3qfWRMInhmc2gUrhn0SOjjESx4Hx7+5439y62BB01eOF1O+udX4ZzCnEikg0mE+vDZ7eBKejoa/Ol5Jrht/Q==";
         };
+        _IYnYjNSi = {
+            "id" = "IYnYjNSi";
+            "file" = "let_me_free-0.8.1.-goodbye.jar";
+            "hash" = "sha512-SGvmIr0vPm3vk8g9Q3GVLw1TZr6lTRPfFpa/h1tymB9IORPpyBLaMEjZvlMz2Wj9R+eGMKEjKHzpXaHLwdbwWw==";
+        };
     in {
         "iyPGs6dw" = _iyPGs6dw;
         "RLb8QrCp" = _RLb8QrCp;
@@ -122,7 +127,8 @@ let
         "QuuGmEPp" = _QuuGmEPp;
         "Jj2xg8xI" = _Jj2xg8xI;
         "spCb2mbY" = _spCb2mbY;
-        "fabric-1.21.11" = _spCb2mbY;
+        "IYnYjNSi" = _IYnYjNSi;
+        "fabric-1.21.11" = _IYnYjNSi;
         "pkg-0.1" = _iyPGs6dw;
         "pkg-0.1.1" = _RLb8QrCp;
         "pkg-0.1.2" = _7u4e0XPE;
@@ -143,7 +149,8 @@ let
         "pkg-0.7" = _QuuGmEPp;
         "pkg-0.7.1" = _Jj2xg8xI;
         "pkg-0.8" = _spCb2mbY;
-        "default" = _spCb2mbY;
+        "pkg-0.8.1" = _IYnYjNSi;
+        "default" = _IYnYjNSi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "let_me_free.jar";

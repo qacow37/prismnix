@@ -291,6 +291,16 @@ let
             "file" = "moblassos-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-ReLebxv02aEwHrPcN4xjVUJKyi0uiGmUxWxFcSroNLPJmBPhtuIcLQkT8jbfy+C0ZcXcKGs/wnMDYj/t9lmwRw==";
         };
+        _7oodCgv8 = {
+            "id" = "7oodCgv8";
+            "file" = "moblassos-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-adcGAZw8RkqR9WMivugR7n/63z7ea++mCdXf/YAWHDhDgyN15S/F5LyZy6SlajzIICe77tHvzxp7dLmydtrSzw==";
+        };
+        _ovutNFSy = {
+            "id" = "ovutNFSy";
+            "file" = "moblassos-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-alyziwYJmJkP4DGiWD948yee+2cCFUz4Q2dGHp4PcWrrkoEpUfxAdPuk60WDqzt+iniB4Jz8bk5gjNczpsdkDg==";
+        };
     in {
         "bI7XhoOv" = _bI7XhoOv;
         "pxYM3MjB" = _pxYM3MjB;
@@ -350,6 +360,8 @@ let
         "BmG5roWI" = _BmG5roWI;
         "uFzYy4uC" = _uFzYy4uC;
         "GfIN2OuS" = _GfIN2OuS;
+        "7oodCgv8" = _7oodCgv8;
+        "ovutNFSy" = _ovutNFSy;
         "forge-1.19.2" = _bI7XhoOv;
         "forge-1.19.3" = _ZHNPzz2x;
         "forge-1.19.4" = _qWmRaIrT;
@@ -379,7 +391,8 @@ let
         "fabric-26.1.2" = _9DpsmaCN;
         "fabric-26.2" = _I33HI2mn;
         "fabric-26.3" = _ZmE0KjD2;
-        "fabric-26.4" = _uFzYy4uC;
+        "fabric-26.4" = _ovutNFSy;
+        "fabric-26.4.1" = _ovutNFSy;
         "neoforge-1.20.4" = _lTOvxBBA;
         "neoforge-1.21.1" = _Qsj3YEUS;
         "neoforge-1.21.3" = _aIqUS2B5;
@@ -396,7 +409,8 @@ let
         "neoforge-26.1.2" = _QfWRTT8M;
         "neoforge-26.2" = _hPDJZStZ;
         "neoforge-26.3" = _YBQ6sT2C;
-        "neoforge-26.4" = _GfIN2OuS;
+        "neoforge-26.4" = _7oodCgv8;
+        "neoforge-26.4.1" = _7oodCgv8;
         "pkg-v4.0.0-1.19.2-Forge" = _bI7XhoOv;
         "pkg-v4.0.0-1.19.2-Fabric" = _pxYM3MjB;
         "pkg-v5.0.0-1.19.3-Forge" = _ZHNPzz2x;
@@ -445,7 +459,8 @@ let
         "pkg-26.3.0" = _YBQ6sT2C;
         "pkg-8.0.2" = _BmG5roWI;
         "pkg-26.4.0" = _GfIN2OuS;
-        "default" = _GfIN2OuS;
+        "pkg-26.4.1" = _ovutNFSy;
+        "default" = _ovutNFSy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mob-lassos";

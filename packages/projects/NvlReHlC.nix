@@ -271,6 +271,26 @@ let
             "file" = "arcanelanterns-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-h84DVBabO1lIpZ00ma7pjaFBx5g1nYhqn73jZA4hW4nmo1q9INo98dll1+nixaHRa2jTzT4qcUFaGU0YvT1HxQ==";
         };
+        _6hfrxa2n = {
+            "id" = "6hfrxa2n";
+            "file" = "arcanelanterns-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-OTOE7WAJ9BROUCBSbMxb7xku8iswMS7dlbCN9U2lOPl7cHWh2m0sQU6wqqMUEangKNTavp4KyvoXa1Tuzbg+Xg==";
+        };
+        _Q9Mp4mik = {
+            "id" = "Q9Mp4mik";
+            "file" = "arcanelanterns-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-fwnzZIHCtVPfXSyaQeOU+5xweeDGhlJ+Z3yfzKjemUBjAycZxW3jClVtWaNP151CxChvPJZysW+LXy4ZOqnpRA==";
+        };
+        _wXMb4yVh = {
+            "id" = "wXMb4yVh";
+            "file" = "arcanelanterns-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-AXlQs9biA7ImMNIwlQQ+fCc6SnrXoTJ0Zm5DBX8pu9dSwFWfk4RrN5gleyMAGD5dDOi6hq0uf7n9Z3G3EdxVdA==";
+        };
+        _I2vAzmgM = {
+            "id" = "I2vAzmgM";
+            "file" = "arcanelanterns-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-Tllx6HjtR3CTqD4T+pQLuVkFtQ0zyquti6/PL3j3IAVijhV8WhBuad5dp6P7ueQoXEpqeXWMJ6cBR7xk3ni19Q==";
+        };
     in {
         "b9MU8EMD" = _b9MU8EMD;
         "9vQ96dri" = _9vQ96dri;
@@ -326,6 +346,10 @@ let
         "Pq8SSaU0" = _Pq8SSaU0;
         "BCCA3ZwK" = _BCCA3ZwK;
         "HiY30UsC" = _HiY30UsC;
+        "6hfrxa2n" = _6hfrxa2n;
+        "Q9Mp4mik" = _Q9Mp4mik;
+        "wXMb4yVh" = _wXMb4yVh;
+        "I2vAzmgM" = _I2vAzmgM;
         "forge-1.19.2" = _b9MU8EMD;
         "forge-1.19.3" = _7ZgAqAeV;
         "forge-1.19.4" = _MMn2uXQe;
@@ -352,7 +376,8 @@ let
         "fabric-26.1.2" = _LElAN5fG;
         "fabric-26.2" = _j6polruZ;
         "fabric-26.3" = _Pq8SSaU0;
-        "fabric-26.4" = _HiY30UsC;
+        "fabric-26.4" = _wXMb4yVh;
+        "fabric-26.4.1" = _wXMb4yVh;
         "neoforge-1.20.4" = _Y1TZTEDB;
         "neoforge-1.21.1" = _NRXn1TLg;
         "neoforge-1.21.3" = _QvKGf0j0;
@@ -368,7 +393,8 @@ let
         "neoforge-26.1.2" = _guv2ye9z;
         "neoforge-26.2" = _K9ZIcuE6;
         "neoforge-26.3" = _o6pca8ky;
-        "neoforge-26.4" = _BCCA3ZwK;
+        "neoforge-26.4" = _I2vAzmgM;
+        "neoforge-26.4.1" = _I2vAzmgM;
         "pkg-v4.0.0-1.19.2-Forge" = _b9MU8EMD;
         "pkg-v4.0.0-1.19.2-Fabric" = _9vQ96dri;
         "pkg-v5.0.0-1.19.3-Fabric" = _HDzYIADk;
@@ -411,7 +437,9 @@ let
         "pkg-26.3.0" = _CaMkYKXT;
         "pkg-26.3.1" = _Pq8SSaU0;
         "pkg-26.4.0" = _HiY30UsC;
-        "default" = _HiY30UsC;
+        "pkg-26.4.1" = _Q9Mp4mik;
+        "pkg-26.4.2" = _I2vAzmgM;
+        "default" = _I2vAzmgM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arcane-lanterns";

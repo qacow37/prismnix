@@ -226,6 +226,16 @@ let
             "file" = "houseki-neoforge-5.4.2+26.4.jar";
             "hash" = "sha512-ZA72SWk332iYkvykVGMa/7uUgHPD6LwAsUZa/Xk7gSQHzsbkNquMNlSPnT5Y0ilnRNwontH+Z1kduqRGRAKIww==";
         };
+        _5FUC6W8V = {
+            "id" = "5FUC6W8V";
+            "file" = "houseki-fabric-v5.5.0+26.4.1.jar";
+            "hash" = "sha512-U/M+vE7Yx5E1Os3F16Vq0d8E7/eRbEJEGJ5Pedx+lvvG8kuubuACcEK10jqiA7JQYG2eosVYyNU0OF8KMoJsbA==";
+        };
+        _EsMgvvgq = {
+            "id" = "EsMgvvgq";
+            "file" = "houseki-neoforge-5.5.0+26.4.1.jar";
+            "hash" = "sha512-g5MDI1dD2n1h98cBMqSE7wmcvKwE/cqtD+xxWIiOirzpWCv4dlLCL0LUDYrkWZuTX7St918NOtNN/EV+RGeYPA==";
+        };
     in {
         "VqQ8pNEz" = _VqQ8pNEz;
         "lbqTOxb3" = _lbqTOxb3;
@@ -272,6 +282,8 @@ let
         "Ps6Fv4TR" = _Ps6Fv4TR;
         "ZRQAqa8x" = _ZRQAqa8x;
         "hMF2UIvo" = _hMF2UIvo;
+        "5FUC6W8V" = _5FUC6W8V;
+        "EsMgvvgq" = _EsMgvvgq;
         "fabric-1.21.1" = _NqZzQOEP;
         "fabric-1.21.3" = _RcNcUMcN;
         "fabric-1.21.4" = _8vaE4GgY;
@@ -286,11 +298,13 @@ let
         "fabric-26.1.2" = _q043UegW;
         "fabric-26.2" = _XlfjDLNE;
         "fabric-26.3" = _giJj3TOY;
-        "fabric-26.4" = _ZRQAqa8x;
+        "fabric-26.4" = _5FUC6W8V;
+        "fabric-26.4.1" = _5FUC6W8V;
         "neoforge-26.1.2" = _VYR4dGud;
         "neoforge-26.2" = _AKhp2MwB;
         "neoforge-26.3" = _W9f1Z1U5;
-        "neoforge-26.4" = _hMF2UIvo;
+        "neoforge-26.4" = _EsMgvvgq;
+        "neoforge-26.4.1" = _EsMgvvgq;
         "pkg-v1.0.0-1.21.1" = _VqQ8pNEz;
         "pkg-v1.0.1-1.21.3" = _lbqTOxb3;
         "pkg-v1.0.2-1.21.4" = _jD5m9Fyv;
@@ -335,7 +349,9 @@ let
         "pkg-v5.4.1+26.4-neoforge" = _fRSz0s0I;
         "pkg-v5.4.1+26.4" = _Ps6Fv4TR;
         "pkg-v5.4.2+26.4" = _hMF2UIvo;
-        "default" = _hMF2UIvo;
+        "pkg-v5.5.0+26.4.X-fabric" = _5FUC6W8V;
+        "pkg-v5.5.0+26.4.X-neoforge" = _EsMgvvgq;
+        "default" = _EsMgvvgq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "houseki";

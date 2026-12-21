@@ -106,6 +106,66 @@ let
             "file" = "litematica-printer-1.2.0+26.4.jar";
             "hash" = "sha512-oHYrBaOVFTSXdFrIJV2HNnliTFohv9+y/h5GlauLEyPez2eRNq724AwLHYQD4mXUWKe19Go5veNZw4Ur4DSmPg==";
         };
+        _z3iiU7ai = {
+            "id" = "z3iiU7ai";
+            "file" = "litematica-printer-1.2.0+1.21.jar";
+            "hash" = "sha512-v9vcNBZBzj9Z7tMj6Bhfsj0Fugg43mzc9CDMFaJiq0nJtf9GUA53hARUh2WAq/E7g/pb+lKZaVuwS8C6kqmawg==";
+        };
+        _RliWGt8y = {
+            "id" = "RliWGt8y";
+            "file" = "litematica-printer-1.2.0+1.21.1.jar";
+            "hash" = "sha512-/NiWhHYBhDqmfagrxHjr5G2/XnoMjLnz85ArxDaEA2n91iuqJUrZ5dtfU6LcOJfTUr0tnny7dgV+9uzML6eNTA==";
+        };
+        _547jOYMx = {
+            "id" = "547jOYMx";
+            "file" = "litematica-printer-1.2.0+1.21.2.jar";
+            "hash" = "sha512-/Nl/yOSQsCyhPe1+qlu/xt8tyQY3g+i7b61IDurCSaWSQKV2l5XQyI8yzseDJSqAaHhvBRx0QW5tkuX1+Vzdmw==";
+        };
+        _V7OwRmGt = {
+            "id" = "V7OwRmGt";
+            "file" = "litematica-printer-1.2.0+1.21.3.jar";
+            "hash" = "sha512-Hac4ZuDlfFZJ+Z6KD0iupDtEQVIwy5Uo5aw1fLDVJM04bitquGlH21y8WEgqPwLtrntkDTrQcOVO27sn3R0+UA==";
+        };
+        _CmWuy8kN = {
+            "id" = "CmWuy8kN";
+            "file" = "litematica-printer-1.2.0+1.21.4.jar";
+            "hash" = "sha512-Ar0nz/u34oqTDXcP/clFrDAKdgcgIReovh1kH+tvmJvMVy3rV2+9ggczHVWSjRr74SUZHl3hfrnMtW1UP2FSrA==";
+        };
+        _xXpMwzM2 = {
+            "id" = "xXpMwzM2";
+            "file" = "litematica-printer-1.2.0+1.21.5.jar";
+            "hash" = "sha512-yY3jGv1xzlU5nHB0OaGxpBvyVf6taPx3dsyZbhi4LIKfrCbvb0IJQ9jIfa0xG/2/cK8r5i+n1dFvb74BZBf32w==";
+        };
+        _6EFCMTJl = {
+            "id" = "6EFCMTJl";
+            "file" = "litematica-printer-1.2.0+1.21.6.jar";
+            "hash" = "sha512-+6xRyRWGVCb4WS0b9BL/GYaDrtl6d2VCirgBJqiJ7vctNZyTmRdIw7d/lrdxr4TqgzPL+RcUDffc0TEa43/ZpA==";
+        };
+        _CD6VUsNR = {
+            "id" = "CD6VUsNR";
+            "file" = "litematica-printer-1.2.0+1.21.7.jar";
+            "hash" = "sha512-O5AJP43+rbTA4f+Mn2ugAOcRKjCetYE2w1qHQwuotgpUPXudkO0J8ZEOGNdKlqq7uGmC5qlhTwrlhfThkC+Y2Q==";
+        };
+        _Xmybj0rU = {
+            "id" = "Xmybj0rU";
+            "file" = "litematica-printer-1.2.0+1.21.8.jar";
+            "hash" = "sha512-R3SA5nXIh0Dld1V04SBS+yFfoj5Pwq9KkTTcg1Gh1awouQg7yybjnr7XTjhqVuxPqDlxABuYKgLm60sWD3Al6w==";
+        };
+        _b9Y6XUe1 = {
+            "id" = "b9Y6XUe1";
+            "file" = "litematica-printer-1.2.0+1.21.9.jar";
+            "hash" = "sha512-kOywJRBXABGHWq4rQ5IkbN3YeYzQNA4wXt/PDshdHNP+Mt6L0K52L7DRSiFlrJbtWiYOMk+lQCp0sHM9shypoQ==";
+        };
+        _8vT54Fqf = {
+            "id" = "8vT54Fqf";
+            "file" = "litematica-printer-1.2.0+1.21.10.jar";
+            "hash" = "sha512-3Fv+LycUQxxkZWSHlFRmZQf4krSzng5flh/dkHUfQ2bD2P2wDWioXkH9uJrMQlbztFJSjiQaXTa5mNUrwCSCfA==";
+        };
+        _PqqARLjm = {
+            "id" = "PqqARLjm";
+            "file" = "litematica-printer-1.2.0+1.21.11.jar";
+            "hash" = "sha512-wnoq/+YTv3sabRzOiRQdzYdF4X6hGzgGGuhOT5qE8iG8Q9QErY2jcfkxyUNb/+vqO4v9TWyrQ6wYOEcEaGMnjQ==";
+        };
     in {
         "7I59EVjt" = _7I59EVjt;
         "xccJa4CN" = _xccJa4CN;
@@ -128,12 +188,36 @@ let
         "gky3pKDF" = _gky3pKDF;
         "FmL7Xd14" = _FmL7Xd14;
         "SXDpJYUm" = _SXDpJYUm;
+        "z3iiU7ai" = _z3iiU7ai;
+        "RliWGt8y" = _RliWGt8y;
+        "547jOYMx" = _547jOYMx;
+        "V7OwRmGt" = _V7OwRmGt;
+        "CmWuy8kN" = _CmWuy8kN;
+        "xXpMwzM2" = _xXpMwzM2;
+        "6EFCMTJl" = _6EFCMTJl;
+        "CD6VUsNR" = _CD6VUsNR;
+        "Xmybj0rU" = _Xmybj0rU;
+        "b9Y6XUe1" = _b9Y6XUe1;
+        "8vT54Fqf" = _8vT54Fqf;
+        "PqqARLjm" = _PqqARLjm;
         "fabric-26.1" = _WqseV7wg;
         "fabric-26.1.1" = _WqseV7wg;
         "fabric-26.1.2" = _WqseV7wg;
         "fabric-26.2" = _gky3pKDF;
         "fabric-26.3" = _FmL7Xd14;
         "fabric-26.4" = _SXDpJYUm;
+        "fabric-1.21" = _z3iiU7ai;
+        "fabric-1.21.1" = _RliWGt8y;
+        "fabric-1.21.2" = _547jOYMx;
+        "fabric-1.21.3" = _V7OwRmGt;
+        "fabric-1.21.4" = _CmWuy8kN;
+        "fabric-1.21.5" = _xXpMwzM2;
+        "fabric-1.21.6" = _6EFCMTJl;
+        "fabric-1.21.7" = _CD6VUsNR;
+        "fabric-1.21.8" = _Xmybj0rU;
+        "fabric-1.21.9" = _b9Y6XUe1;
+        "fabric-1.21.10" = _8vT54Fqf;
+        "fabric-1.21.11" = _PqqARLjm;
         "pkg-1.0.0+26.1.2" = _7I59EVjt;
         "pkg-1.0.0+26.2" = _xccJa4CN;
         "pkg-1.1.0+26.2" = _pIvCKHAf;
@@ -155,7 +239,19 @@ let
         "pkg-1.2.0+26.2" = _gky3pKDF;
         "pkg-1.2.0+26.3" = _FmL7Xd14;
         "pkg-1.2.0+26.4" = _SXDpJYUm;
-        "default" = _SXDpJYUm;
+        "pkg-1.2.0+1.21" = _z3iiU7ai;
+        "pkg-1.2.0+1.21.1" = _RliWGt8y;
+        "pkg-1.2.0+1.21.2" = _547jOYMx;
+        "pkg-1.2.0+1.21.3" = _V7OwRmGt;
+        "pkg-1.2.0+1.21.4" = _CmWuy8kN;
+        "pkg-1.2.0+1.21.5" = _xXpMwzM2;
+        "pkg-1.2.0+1.21.6" = _6EFCMTJl;
+        "pkg-1.2.0+1.21.7" = _CD6VUsNR;
+        "pkg-1.2.0+1.21.8" = _Xmybj0rU;
+        "pkg-1.2.0+1.21.9" = _b9Y6XUe1;
+        "pkg-1.2.0+1.21.10" = _8vT54Fqf;
+        "pkg-1.2.0+1.21.11" = _PqqARLjm;
+        "default" = _PqqARLjm;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litematica-printer-4th";

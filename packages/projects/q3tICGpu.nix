@@ -76,6 +76,31 @@ let
             "file" = "SVC-Wiretap-1.3.1+26.1.fabric.jar";
             "hash" = "sha512-MD/fsuBE2TrHKHimO73pwMREYlkC1SyJanZRG1qLym53bSdWkrm5eNLbOBwWjH5qtYmnLWUp0QD0JiklbMUTfg==";
         };
+        _EnJyGJYf = {
+            "id" = "EnJyGJYf";
+            "file" = "SVC-Wiretap-1.3.1+26.2.fabric.jar";
+            "hash" = "sha512-FqKCKJylAbsIt/EgGmqHpZuvKfSOT/N4YoCi3dV502RnA7exkNZx+JaRXcQZv0vQ1Uxo4+saZsk0wfhRg1pFhw==";
+        };
+        _hVWTi6i7 = {
+            "id" = "hVWTi6i7";
+            "file" = "SVC-Wiretap-1.3.1+26.2.fabric.jar";
+            "hash" = "sha512-FqKCKJylAbsIt/EgGmqHpZuvKfSOT/N4YoCi3dV502RnA7exkNZx+JaRXcQZv0vQ1Uxo4+saZsk0wfhRg1pFhw==";
+        };
+        _xDlW5Fd0 = {
+            "id" = "xDlW5Fd0";
+            "file" = "SVC-Wiretap-1.3.1+26.3.fabric.jar";
+            "hash" = "sha512-d4DvYKL4nl7YXqj8rudgvE6Pcz1ZzYIWfDZfxe/lTNeZa/7sIOu7TZIWZuQpv55Zyyjp4SITnmm5MIqDofNgiA==";
+        };
+        _i9GPjtdw = {
+            "id" = "i9GPjtdw";
+            "file" = "SVC-Wiretap-1.4.0+26.4.fabric-release.jar";
+            "hash" = "sha512-jZecI5osdEP7CVekt70bSOLn72Kjcz9bwV6gb/3KobBEZajzsSy9PgHup6UYJEXocASOJ0P/KzZIOQDRDYgpyg==";
+        };
+        _1bbfQ5Rs = {
+            "id" = "1bbfQ5Rs";
+            "file" = "SVC-Wiretap-1.4.0+26.4.neoforge-release.jar";
+            "hash" = "sha512-X258OtZ3thcFahtfUPq3Z21DbnZoDZShT2PGTXTfFgABoSOcFiVCNCmbNHv9hdkVaaCso3o331Dys/MJV61aHg==";
+        };
     in {
         "fFDXKNyu" = _fFDXKNyu;
         "4lHbzSGi" = _4lHbzSGi;
@@ -92,6 +117,11 @@ let
         "yul86FSQ" = _yul86FSQ;
         "6tgiHfyj" = _6tgiHfyj;
         "u3QdTT7i" = _u3QdTT7i;
+        "EnJyGJYf" = _EnJyGJYf;
+        "hVWTi6i7" = _hVWTi6i7;
+        "xDlW5Fd0" = _xDlW5Fd0;
+        "i9GPjtdw" = _i9GPjtdw;
+        "1bbfQ5Rs" = _1bbfQ5Rs;
         "fabric-1.20.1" = _yul86FSQ;
         "fabric-1.20.2" = _aFPpEvEK;
         "fabric-1.20.3" = _aFPpEvEK;
@@ -109,6 +139,10 @@ let
         "fabric-26.1" = _u3QdTT7i;
         "fabric-26.1.1" = _u3QdTT7i;
         "fabric-26.1.2" = _u3QdTT7i;
+        "fabric-26.2" = _hVWTi6i7;
+        "fabric-26.3" = _xDlW5Fd0;
+        "fabric-26.4" = _i9GPjtdw;
+        "fabric-26.4.1" = _i9GPjtdw;
         "quilt-1.21.1" = _OzRZBFR5;
         "quilt-1.21.2" = _mYxLMgrF;
         "quilt-1.21.3" = _mYxLMgrF;
@@ -123,6 +157,12 @@ let
         "quilt-26.1" = _u3QdTT7i;
         "quilt-26.1.1" = _u3QdTT7i;
         "quilt-26.1.2" = _u3QdTT7i;
+        "quilt-26.2" = _hVWTi6i7;
+        "quilt-26.3" = _xDlW5Fd0;
+        "quilt-26.4" = _i9GPjtdw;
+        "quilt-26.4.1" = _i9GPjtdw;
+        "neoforge-26.4" = _1bbfQ5Rs;
+        "neoforge-26.4.1" = _1bbfQ5Rs;
         "pkg-fabric-1.20.1-1.0.0" = _fFDXKNyu;
         "pkg-fabric-1.20.1-1.0.1" = _4lHbzSGi;
         "pkg-fabric-1.20.1-1.0.2" = _JbGq2Gym;
@@ -138,7 +178,11 @@ let
         "pkg-1.3.0+1.20.1.fabric" = _yul86FSQ;
         "pkg-1.3.0+1.21.10.fabric" = _6tgiHfyj;
         "pkg-1.3.1+26.1.fabric" = _u3QdTT7i;
-        "default" = _u3QdTT7i;
+        "pkg-1.3.1+26.2.fabric" = _hVWTi6i7;
+        "pkg-1.3.1+26.3.fabric" = _xDlW5Fd0;
+        "pkg-1.4.0+26.4.fabric" = _i9GPjtdw;
+        "pkg-1.4.0+26.4.neoforge" = _1bbfQ5Rs;
+        "default" = _1bbfQ5Rs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wiretap";

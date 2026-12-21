@@ -1591,6 +1591,16 @@ let
             "file" = "wizards-of-lua-neoforge-8.3.0-26.3.jar";
             "hash" = "sha512-c1fm8W7aB6dq7MtYUmhY14rNiIDsa4tuzi0WokD+igvuQF5tbY9ZsP9K9Ua263J6Nw3S0FxBZgtwempB2tk2AQ==";
         };
+        _1fOObOFN = {
+            "id" = "1fOObOFN";
+            "file" = "wizards-of-lua-fabric-8.3.0-26.4.jar";
+            "hash" = "sha512-2dEyLkQ6c3zU8UyAWqbvJVRnNuFgHcK41l2aIUgZ08snW9ZFCh/oTWFUQMURVBs5MJG//e3lmGuORKppGRzupg==";
+        };
+        _abOKD2KJ = {
+            "id" = "abOKD2KJ";
+            "file" = "wizards-of-lua-fabric-8.3.0-26.4.1.jar";
+            "hash" = "sha512-nb/4d+PLonakfWYNCpWnZY4sx65XF/xgMWI++qudrYGLOOLYzcUZAy/DY8OFGGYXatPGpqAC5eMC9vYX9iVNjg==";
+        };
     in {
         "dO2KkJ7U" = _dO2KkJ7U;
         "JNE5ljaO" = _JNE5ljaO;
@@ -1910,6 +1920,8 @@ let
         "aUeuRQMG" = _aUeuRQMG;
         "SQWD1t1A" = _SQWD1t1A;
         "huNSSLNv" = _huNSSLNv;
+        "1fOObOFN" = _1fOObOFN;
+        "abOKD2KJ" = _abOKD2KJ;
         "fabric-1.21.1" = _2k9QcBog;
         "fabric-1.21.2" = _3RGh3XP2;
         "fabric-1.21.4" = _HEYcOkwm;
@@ -1925,6 +1937,8 @@ let
         "fabric-1.21.6" = _6XSiMXa9;
         "fabric-1.21.7" = _xhdbjimL;
         "fabric-26.1.1" = _EFN6L6ix;
+        "fabric-26.4" = _1fOObOFN;
+        "fabric-26.4.1" = _abOKD2KJ;
         "neoforge-1.21.1" = _52sc6824;
         "neoforge-1.21.3" = _QgOPeGVG;
         "neoforge-1.21.4" = _lcXBeBA1;
@@ -2213,7 +2227,9 @@ let
         "pkg-8.3.0-26.1.2" = _xpzu9Dmx;
         "pkg-8.3.0-26.2" = _aUeuRQMG;
         "pkg-8.3.0-26.3" = _huNSSLNv;
-        "default" = _huNSSLNv;
+        "pkg-8.3.0-26.4" = _1fOObOFN;
+        "pkg-8.3.0-26.4.1" = _abOKD2KJ;
+        "default" = _abOKD2KJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wizards-of-lua";

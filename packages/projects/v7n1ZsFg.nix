@@ -166,6 +166,11 @@ let
             "file" = "ViaBackwards-Plus-v2-8.zip";
             "hash" = "sha512-lyzvyt5WmvSma7QJ+5nMeOoXCt16CGNOZaeMs9VDXqjgLt23AJhB2dnYUhRX1G2Z77AP7Ae8k9tDQrJz9BAJcg==";
         };
+        _z0f3nwrg = {
+            "id" = "z0f3nwrg";
+            "file" = "ViaBackwards-Plus-v2-8.1.zip";
+            "hash" = "sha512-dnR4QAoAob4+vVpHtWo8v1HgjIah0fIaAkHJ8sbB6JvV9DYABauEa77dzo8d7Us17OAMeZ+ByZuzsBdew2MqPA==";
+        };
     in {
         "qemPtAeo" = _qemPtAeo;
         "qssZc99f" = _qssZc99f;
@@ -200,6 +205,7 @@ let
         "uKd900hN" = _uKd900hN;
         "nsH1ELIf" = _nsH1ELIf;
         "mstrDyeT" = _mstrDyeT;
+        "z0f3nwrg" = _z0f3nwrg;
         "minecraft-1.16.2" = _Lq8jTbBJ;
         "minecraft-1.16.3" = _Lq8jTbBJ;
         "minecraft-1.16.4" = _nsH1ELIf;
@@ -219,21 +225,22 @@ let
         "minecraft-1.20.2" = _nsH1ELIf;
         "minecraft-1.20.3" = _nsH1ELIf;
         "minecraft-1.20.4" = _nsH1ELIf;
-        "minecraft-1.21.5" = _mstrDyeT;
-        "minecraft-1.21.6" = _mstrDyeT;
-        "minecraft-1.21.7" = _mstrDyeT;
-        "minecraft-1.21.8" = _mstrDyeT;
-        "minecraft-1.21.9" = _mstrDyeT;
-        "minecraft-1.21.10" = _mstrDyeT;
-        "minecraft-1.21.4" = _mstrDyeT;
-        "minecraft-1.21.11" = _mstrDyeT;
+        "minecraft-1.21.5" = _z0f3nwrg;
+        "minecraft-1.21.6" = _z0f3nwrg;
+        "minecraft-1.21.7" = _z0f3nwrg;
+        "minecraft-1.21.8" = _z0f3nwrg;
+        "minecraft-1.21.9" = _z0f3nwrg;
+        "minecraft-1.21.10" = _z0f3nwrg;
+        "minecraft-1.21.4" = _z0f3nwrg;
+        "minecraft-1.21.11" = _z0f3nwrg;
         "minecraft-24w44a" = _wnX98MtF;
         "minecraft-24w45a" = _wnX98MtF;
         "minecraft-24w46a" = _wnX98MtF;
-        "minecraft-26.1" = _mstrDyeT;
-        "minecraft-26.1.1" = _mstrDyeT;
-        "minecraft-26.1.2" = _mstrDyeT;
-        "minecraft-26.2" = _mstrDyeT;
+        "minecraft-26.1" = _z0f3nwrg;
+        "minecraft-26.1.1" = _z0f3nwrg;
+        "minecraft-26.1.2" = _z0f3nwrg;
+        "minecraft-26.2" = _z0f3nwrg;
+        "minecraft-26.3" = _z0f3nwrg;
         "pkg-v1.0" = _qemPtAeo;
         "pkg-v1.0.1" = _qssZc99f;
         "pkg-v1.1" = _b6Bn0bVE;
@@ -267,7 +274,8 @@ let
         "pkg-2.7.1" = _uKd900hN;
         "pkg-1.8" = _nsH1ELIf;
         "pkg-2.8" = _mstrDyeT;
-        "default" = _mstrDyeT;
+        "pkg-2.8.1" = _z0f3nwrg;
+        "default" = _z0f3nwrg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vb+";

@@ -606,6 +606,41 @@ let
             "file" = "bettergamma-2.4.0+26.4.jar";
             "hash" = "sha512-19eCOgihPIXCa3vhWy4ZtUkhSprbNWTbvam1C4k8uIlPD2s/jhzJaeOvU/NNSdZIQ3Hxs/52Bb6LZG3pmdUP7Q==";
         };
+        _DNj4EjCS = {
+            "id" = "DNj4EjCS";
+            "file" = "bettergamma-2.4.1+1.8.9.jar";
+            "hash" = "sha512-23eqPdN2oRic4WiCPrPgrKt6gevn4Hm3+rhevKZbBdzp5Ri2kvb5LwvHNllwmOoHK5WiRAsWnheVc+p7S3nrOg==";
+        };
+        _ZYpukBfN = {
+            "id" = "ZYpukBfN";
+            "file" = "bettergamma-2.4.1+1.21.1.jar";
+            "hash" = "sha512-PYJbx+ms1NJpYk4HJviTWpeVUPmsRP6MNLAa1GMzasKjIkzr2SOg06iEqKHhsFuMvcb+WQd8jqQboOrfu41bjw==";
+        };
+        _FQd71PBu = {
+            "id" = "FQd71PBu";
+            "file" = "bettergamma-2.4.1+1.21.11.jar";
+            "hash" = "sha512-5Em9l1+/7WAw723XtteLld9nQvecqD7mmnGBOgbT1pgOOeRHP39lq25/GBSvjvd8uWa9eSVZIr8GwDF7lw9vGg==";
+        };
+        _w9WxCPXH = {
+            "id" = "w9WxCPXH";
+            "file" = "bettergamma-2.4.1+26.1.jar";
+            "hash" = "sha512-ryGGFsyGB37IJ6e3pGy7yFZBhSSiTRmSONenTYgjlushJd+q5AvkG+AHvU6TL5bUC8fETbuw8ZYpCDhID//lsA==";
+        };
+        _MlWmsNc8 = {
+            "id" = "MlWmsNc8";
+            "file" = "bettergamma-2.4.1+26.2.jar";
+            "hash" = "sha512-tpBZF74K62mNmTnBgx2kE0lt1QrxuV3SINOEf4qIGeIjd05aol0BTKsaEar6GvOU1sGCV9wlA6iY2d8d+lawcw==";
+        };
+        _AQBSBDUZ = {
+            "id" = "AQBSBDUZ";
+            "file" = "bettergamma-2.4.1+26.3.jar";
+            "hash" = "sha512-j1u2GO7YTziefQ3v9P11CCFo/grtwDYoTKndN6tLVFIMMZyHWJ7OFHp1jx+8SBso1+T0tgKlWLFuAm95nA0Evw==";
+        };
+        _o9o4fcp1 = {
+            "id" = "o9o4fcp1";
+            "file" = "bettergamma-2.4.1+26.4.jar";
+            "hash" = "sha512-7DhDrwH7L1xFnKRA8ZR2YB2QDNuoQYUI/ZgP+O8zIRNTE2ACQcXmbFyQvzILJwVRYPFnCL9IF3cEUucOIylEhQ==";
+        };
     in {
         "EAkTWWaB" = _EAkTWWaB;
         "TCa8WXg3" = _TCa8WXg3;
@@ -728,6 +763,13 @@ let
         "P9JC6EoZ" = _P9JC6EoZ;
         "uFTZgPVJ" = _uFTZgPVJ;
         "JNSitSua" = _JNSitSua;
+        "DNj4EjCS" = _DNj4EjCS;
+        "ZYpukBfN" = _ZYpukBfN;
+        "FQd71PBu" = _FQd71PBu;
+        "w9WxCPXH" = _w9WxCPXH;
+        "MlWmsNc8" = _MlWmsNc8;
+        "AQBSBDUZ" = _AQBSBDUZ;
+        "o9o4fcp1" = _o9o4fcp1;
         "fabric-1.19.2" = _Zdnp31xI;
         "fabric-1.18.2" = _NY4VRWjD;
         "fabric-1.19.4" = _WqjyOcbB;
@@ -735,21 +777,21 @@ let
         "fabric-1.20.6" = _ydv36yuW;
         "fabric-1.20.4" = _eJFdKdNI;
         "fabric-1.20.2" = _YU12b0vW;
-        "fabric-1.21" = _Aw41Il5V;
-        "fabric-1.21.1" = _Aw41Il5V;
+        "fabric-1.21" = _ZYpukBfN;
+        "fabric-1.21.1" = _ZYpukBfN;
         "fabric-1.21.4" = _yAd6I7Ia;
         "fabric-1.21.5" = _dwh0QHDX;
         "fabric-1.21.8" = _lZlA5pxS;
         "fabric-1.21.10" = _4hBz40Zy;
-        "fabric-1.21.11" = _tjrVq2A9;
-        "fabric-26.1" = _xmPuFkP1;
-        "fabric-26.1.1" = _xmPuFkP1;
-        "fabric-26.1.2" = _xmPuFkP1;
-        "fabric-26.2" = _P9JC6EoZ;
-        "fabric-26.3" = _uFTZgPVJ;
-        "fabric-26.4" = _JNSitSua;
-        "fabric-26.4.1" = _JNSitSua;
-        "ornithe-1.8.9" = _Gw1jK3bn;
+        "fabric-1.21.11" = _FQd71PBu;
+        "fabric-26.1" = _w9WxCPXH;
+        "fabric-26.1.1" = _w9WxCPXH;
+        "fabric-26.1.2" = _w9WxCPXH;
+        "fabric-26.2" = _MlWmsNc8;
+        "fabric-26.3" = _AQBSBDUZ;
+        "fabric-26.4" = _o9o4fcp1;
+        "fabric-26.4.1" = _o9o4fcp1;
+        "ornithe-1.8.9" = _DNj4EjCS;
         "pkg-1.0.0" = _EAkTWWaB;
         "pkg-1.0.1" = _TCa8WXg3;
         "pkg-1.1.0+1.19.2-fabric" = _qEmnHzJC;
@@ -777,7 +819,14 @@ let
         "pkg-v2.3.4" = _nQDG1V6O;
         "pkg-v2.3.5" = _GLCkneHr;
         "pkg-v2.4.0" = _JNSitSua;
-        "default" = _JNSitSua;
+        "pkg-2.4.1+1.8.9-ornithe" = _DNj4EjCS;
+        "pkg-2.4.1+1.21.1-fabric" = _ZYpukBfN;
+        "pkg-2.4.1+1.21.11-fabric" = _FQd71PBu;
+        "pkg-2.4.1+26.1-fabric" = _w9WxCPXH;
+        "pkg-2.4.1+26.2-fabric" = _MlWmsNc8;
+        "pkg-2.4.1+26.3-fabric" = _AQBSBDUZ;
+        "pkg-2.4.1+26.4-fabric" = _o9o4fcp1;
+        "default" = _o9o4fcp1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bettergamma";

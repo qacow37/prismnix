@@ -96,6 +96,16 @@ let
             "file" = "Crazy Hunters - 3.0.0 Fabric 1.21.1.jar";
             "hash" = "sha512-PeuxrrpRHtfMEa3Xt0KAl0Q99YqmAk4SRkT04TyK4kQbnjEaqcYxuR5Vz69391bTOQw/2d6154mIM2sWchNgtQ==";
         };
+        _JMQtya3L = {
+            "id" = "JMQtya3L";
+            "file" = "Crazy-Hunters-3.1.0-Neoforge-1.21.1.jar";
+            "hash" = "sha512-jG3EMEgWUc51XBbFWm0I+7mLjUXxotofkIFJ3/FI4fk6cbNrJqN1ugxfQDhXtcYGhp9tt5wp2A7cA1JdhgCRBA==";
+        };
+        _5sBsEDf7 = {
+            "id" = "5sBsEDf7";
+            "file" = "Crazy-Hunters-3.1.0-Fabric-1.21.1.jar";
+            "hash" = "sha512-pZDP/mi6dV/Q6KAlOFYIgXIekoCmSNbBtWCfPmaym8VrmJ6xbaZYPCODX0OsmZIFk0vNPQgK3njDB3xyy9Zo1w==";
+        };
     in {
         "fBKfwb3z" = _fBKfwb3z;
         "2SFTxfIW" = _2SFTxfIW;
@@ -116,9 +126,11 @@ let
         "TDIi34g9" = _TDIi34g9;
         "oTQ3KMAe" = _oTQ3KMAe;
         "W4rNp4HM" = _W4rNp4HM;
+        "JMQtya3L" = _JMQtya3L;
+        "5sBsEDf7" = _5sBsEDf7;
         "forge-1.20.1" = _cNFsdSSx;
-        "neoforge-1.21.1" = _oTQ3KMAe;
-        "fabric-1.21.1" = _W4rNp4HM;
+        "neoforge-1.21.1" = _JMQtya3L;
+        "fabric-1.21.1" = _5sBsEDf7;
         "pkg-1.0.0" = _fBKfwb3z;
         "pkg-1.1.0" = _2SFTxfIW;
         "pkg-1.2.0" = _2oYkcpcs;
@@ -136,7 +148,8 @@ let
         "pkg-2.0" = _cNFsdSSx;
         "pkg-3.0.0-beta" = _TDIi34g9;
         "pkg-3.0.0" = _W4rNp4HM;
-        "default" = _W4rNp4HM;
+        "pkg-3.1.0" = _5sBsEDf7;
+        "default" = _5sBsEDf7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crazy-hunters-manhunt-ai";

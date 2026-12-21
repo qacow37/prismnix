@@ -76,6 +76,11 @@ let
             "file" = "ArmorPoser-Plugin-3.0.0.jar";
             "hash" = "sha512-+lRqxVi03CDCc3cVVVMWvTA7YlLsR2/U759rpfxln1xtZFizskinYyGGrtL4iV9CxcRvb0+CzmBRtlBJbWnlHg==";
         };
+        _mEDJnMwo = {
+            "id" = "mEDJnMwo";
+            "file" = "ArmorPoser-Plugin-4.0.0.jar";
+            "hash" = "sha512-miHrnpPfjMLfCPciqsUp+XPE/wN8/mGk66lGIdlWDYMbPWKUqIip2PfOFq2KZpqlFTI4a/tkZ9MteTJ5+Cn4lA==";
+        };
     in {
         "SWOy1QwK" = _SWOy1QwK;
         "GV710ESn" = _GV710ESn;
@@ -92,6 +97,7 @@ let
         "Fu0rOGra" = _Fu0rOGra;
         "rxMXkmFX" = _rxMXkmFX;
         "9pJO8m1d" = _9pJO8m1d;
+        "mEDJnMwo" = _mEDJnMwo;
         "paper-1.21" = _SWOy1QwK;
         "paper-1.21.1" = _SWOy1QwK;
         "paper-1.21.2" = _SWOy1QwK;
@@ -107,6 +113,7 @@ let
         "paper-26.1.2" = _9VDohmU8;
         "paper-26.2" = _rxMXkmFX;
         "paper-26.3" = _9pJO8m1d;
+        "paper-26.4.1" = _mEDJnMwo;
         "folia-1.21.3" = _ZeWTHYEB;
         "folia-1.21.4" = _YxURkmQo;
         "folia-1.21.5" = _lbFtR58l;
@@ -119,9 +126,11 @@ let
         "folia-26.1.2" = _9VDohmU8;
         "folia-26.2" = _rxMXkmFX;
         "folia-26.3" = _9pJO8m1d;
+        "folia-26.4.1" = _mEDJnMwo;
         "purpur-26.1.2" = _9VDohmU8;
         "purpur-26.2" = _rxMXkmFX;
         "purpur-26.3" = _9pJO8m1d;
+        "purpur-26.4.1" = _mEDJnMwo;
         "pkg-1.0.2" = _SWOy1QwK;
         "pkg-1.1.0" = _GV710ESn;
         "pkg-1.2.0" = _oJgAXkwt;
@@ -137,7 +146,8 @@ let
         "pkg-2.1.0" = _Fu0rOGra;
         "pkg-2.1.1" = _rxMXkmFX;
         "pkg-3.0.0" = _9pJO8m1d;
-        "default" = _9pJO8m1d;
+        "pkg-4.0.0" = _mEDJnMwo;
+        "default" = _mEDJnMwo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armor-poser-plugin";

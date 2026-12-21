@@ -921,6 +921,31 @@ let
             "file" = "TARDIS-7.2.0-b47eb08673.jar";
             "hash" = "sha512-m7NmyxQ+RNQwX/5MDmMz2uTCoStcrrtJ/p5usRl6DGzLjXP2bXYNn4OVk8CB2ijeG3qfEFCduoFzyetFMDokjw==";
         };
+        _yAPddJqY = {
+            "id" = "yAPddJqY";
+            "file" = "TARDIS-7.2.0-b978fb2ae8.jar";
+            "hash" = "sha512-B6iKg74TN0vPIz9XzLl1ajNXeV7ABGquO45tZ+dLqY5rlKKxnmSaUyqIc/jsxTq1tsgdq5ZG+FyaVOJgzeiu1w==";
+        };
+        _wkS9oe9E = {
+            "id" = "wkS9oe9E";
+            "file" = "TARDIS-7.2.0-b7e331d282.jar";
+            "hash" = "sha512-wWr6QlKunPVVz9tLttEctFWo99tIpUwr1cTKiQ/P+nWI/hOShV1+f5OhScZ91Bksb8odQw6hZWjxobYiv/0+kA==";
+        };
+        _8f9Wr76P = {
+            "id" = "8f9Wr76P";
+            "file" = "TARDIS-7.2.0-b88224b837.jar";
+            "hash" = "sha512-cOvurTonvNh45Jp5rNsiUmdU3g4+i25ALiRbftvHVOvmIxlclTZxqFnhI9CeGsOsOV8EWmGev+PGd/DLs/XzgA==";
+        };
+        _BtT9kUEn = {
+            "id" = "BtT9kUEn";
+            "file" = "TARDIS-7.2.0-b02459d25d.jar";
+            "hash" = "sha512-Z4Sxb7bDhNvv2W1G83pQFdtQBnLIhu4ZmX5v5R7OFt2AfWV0qOZahhuHYwAMJcVorQaQX0JJEHa6rXsFH27lEg==";
+        };
+        _sv8MSB2j = {
+            "id" = "sv8MSB2j";
+            "file" = "TARDIS-7.2.0-bd70dcc8ca.jar";
+            "hash" = "sha512-/m10f2N2iqNZvsw0e/YutfhEEiFHE3oXYPTMsUQEg1T1iRjA5ZoVrc3uADcVEIdhVE3cMRW+CedzK6x1ftSC5g==";
+        };
     in {
         "xQYwkd3l" = _xQYwkd3l;
         "cdnqF5er" = _cdnqF5er;
@@ -1106,6 +1131,11 @@ let
         "wdadBQgh" = _wdadBQgh;
         "bbHZ6dW4" = _bbHZ6dW4;
         "gW2yynqm" = _gW2yynqm;
+        "yAPddJqY" = _yAPddJqY;
+        "wkS9oe9E" = _wkS9oe9E;
+        "8f9Wr76P" = _8f9Wr76P;
+        "BtT9kUEn" = _BtT9kUEn;
+        "sv8MSB2j" = _sv8MSB2j;
         "paper-1.19.2" = _xQYwkd3l;
         "paper-1.19.3" = _cdnqF5er;
         "paper-1.19.4" = _QhnjXSdv;
@@ -1119,8 +1149,8 @@ let
         "paper-26.1.2" = _auFoDMAu;
         "paper-26.2" = _QY7sIDpt;
         "paper-26.3" = _dfaF39xH;
-        "paper-26.4" = _gW2yynqm;
-        "paper-26.4.1" = _gW2yynqm;
+        "paper-26.4" = _sv8MSB2j;
+        "paper-26.4.1" = _sv8MSB2j;
         "purpur-1.19.2" = _xQYwkd3l;
         "purpur-1.19.3" = _cdnqF5er;
         "purpur-1.19.4" = _QhnjXSdv;
@@ -1315,7 +1345,12 @@ let
         "pkg-7.2.0-b7ee82e915" = _wdadBQgh;
         "pkg-7.2.0-b560a77971" = _bbHZ6dW4;
         "pkg-7.2.0-b47eb08673" = _gW2yynqm;
-        "default" = _gW2yynqm;
+        "pkg-7.2.0-b978fb2ae8" = _yAPddJqY;
+        "pkg-7.2.0-b7e331d282" = _wkS9oe9E;
+        "pkg-7.2.0-b88224b837" = _8f9Wr76P;
+        "pkg-7.2.0-b02459d25d" = _BtT9kUEn;
+        "pkg-7.2.0-bd70dcc8ca" = _sv8MSB2j;
+        "default" = _sv8MSB2j;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tardis";

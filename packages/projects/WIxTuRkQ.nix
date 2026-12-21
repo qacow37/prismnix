@@ -151,6 +151,11 @@ let
             "file" = "Translocators-1.20.4-2.7.0.90.jar";
             "hash" = "sha512-giiuOyU/CjNezBdLL0ZF1GHqN7Vc4B6wjgXpon9+/FRVEo5ody+hqmGivxNbgX1Ke5hBAp+YWW44zDIkgdJxVg==";
         };
+        _MJUc7wZw = {
+            "id" = "MJUc7wZw";
+            "file" = "Translocators-1.21.11-2.9.0.93.jar";
+            "hash" = "sha512-HSYBA02Hqux7d4tQG16nT/tO6TTexB1ZNBbhQkLHlNlmDlB3hYgwUcr/idhKvAmThGnQEOrE+5xPrZUTsaFivg==";
+        };
     in {
         "z2itZTmB" = _z2itZTmB;
         "tYiRLSu7" = _tYiRLSu7;
@@ -182,6 +187,7 @@ let
         "RK1vpN1P" = _RK1vpN1P;
         "PiqAKVGU" = _PiqAKVGU;
         "Dny2JbNR" = _Dny2JbNR;
+        "MJUc7wZw" = _MJUc7wZw;
         "forge-1.5.2" = _lrA9JSy5;
         "forge-1.6.4" = _pkOdOQrp;
         "forge-1.7.10" = _5dSmQf4b;
@@ -194,6 +200,7 @@ let
         "neoforge-1.20.1" = _6UBwF7LA;
         "neoforge-1.20.4" = _Dny2JbNR;
         "neoforge-1.21.1" = _PiqAKVGU;
+        "neoforge-1.21.11" = _MJUc7wZw;
         "pkg-1.1.0.2" = _z2itZTmB;
         "pkg-1.1.0.3" = _tYiRLSu7;
         "pkg-1.1.0.4" = _JTNU6a02;
@@ -224,7 +231,8 @@ let
         "pkg-2.8.0.88" = _RK1vpN1P;
         "pkg-2.8.0.89" = _PiqAKVGU;
         "pkg-2.7.0.90" = _Dny2JbNR;
-        "default" = _Dny2JbNR;
+        "pkg-2.9.0.93" = _MJUc7wZw;
+        "default" = _MJUc7wZw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "translocators";

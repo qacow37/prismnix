@@ -136,6 +136,11 @@ let
             "file" = "TriggerSit-1.0.26.jar";
             "hash" = "sha512-zIiba6Ni5to90L4sJLaiTc7Mu8kih3YY5cW0Akby9zOZ2ofYXRaKoSANMKAkE9Y0ReNgzoKI3G93G1UJFwu1bQ==";
         };
+        _DpwFobAT = {
+            "id" = "DpwFobAT";
+            "file" = "TriggerSit-1.0.27.jar";
+            "hash" = "sha512-YmTHphJzXYGB6imCqdskTj6r7CMWlUrVaGyp2v1yZImFn+f7G/ceQ+hw2vEPtavSpRqrPWwo6JUL7hHLSqIOCw==";
+        };
     in {
         "Qv2OHruT" = _Qv2OHruT;
         "aXfr0fuV" = _aXfr0fuV;
@@ -164,6 +169,7 @@ let
         "WX7l0SE2" = _WX7l0SE2;
         "pE91psME" = _pE91psME;
         "PTnLMROO" = _PTnLMROO;
+        "DpwFobAT" = _DpwFobAT;
         "fabric-1.21.10" = _KfNspZHU;
         "fabric-1.21.11" = _rYHNnYEu;
         "fabric-26.1" = _TJKlokVr;
@@ -182,6 +188,7 @@ let
         "fabric-26.2" = _QN74tAwQ;
         "fabric-26.3" = _pE91psME;
         "fabric-26.4" = _PTnLMROO;
+        "fabric-26.4.1" = _DpwFobAT;
         "pkg-1.0.0" = _Qv2OHruT;
         "pkg-1.0.1" = _aXfr0fuV;
         "pkg-1.0.2" = _KfNspZHU;
@@ -209,7 +216,8 @@ let
         "pkg-1.0.24" = _WX7l0SE2;
         "pkg-1.0.25" = _pE91psME;
         "pkg-1.0.26" = _PTnLMROO;
-        "default" = _PTnLMROO;
+        "pkg-1.0.27" = _DpwFobAT;
+        "default" = _DpwFobAT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trigger-sit";

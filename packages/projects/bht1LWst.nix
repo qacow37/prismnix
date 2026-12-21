@@ -216,6 +216,11 @@ let
             "file" = "DerpWood.zip";
             "hash" = "sha512-xTrkKBVfGRzjKjDZIZpzDYVH1TNNV9mn3oom/h+956haqVpTMuy0fSkelVD1HERasJTorjNJIHOd12/HBikMYw==";
         };
+        _5TAP6yIo = {
+            "id" = "5TAP6yIo";
+            "file" = "DerpWood.zip";
+            "hash" = "sha512-j+/HWP5PABXOMenbpnN6fE3tX/RIowvyhCK/Mz+xeCjB4apjpSQQXp9yVmiq8HcdMslR5xT6ULgDz1HPSxvcJg==";
+        };
     in {
         "YbFtVGJX" = _YbFtVGJX;
         "pogcBv5V" = _pogcBv5V;
@@ -260,9 +265,10 @@ let
         "eAQTirEH" = _eAQTirEH;
         "lJGqO9U1" = _lJGqO9U1;
         "iOAC6xgz" = _iOAC6xgz;
+        "5TAP6yIo" = _5TAP6yIo;
         "minecraft-1.20" = _TvlqiWjt;
         "minecraft-1.20.1" = _TvlqiWjt;
-        "minecraft-1.21.1" = _iOAC6xgz;
+        "minecraft-1.21.1" = _5TAP6yIo;
         "minecraft-1.21" = _TvlqiWjt;
         "pkg-1.0.0" = _YbFtVGJX;
         "pkg-1.0.1" = _pogcBv5V;
@@ -307,7 +313,8 @@ let
         "pkg-1.5.5" = _eAQTirEH;
         "pkg-1.5.6" = _lJGqO9U1;
         "pkg-1.5.7" = _iOAC6xgz;
-        "default" = _iOAC6xgz;
+        "pkg-1.5.8" = _5TAP6yIo;
+        "default" = _5TAP6yIo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "derps-every-compat-texture-changes-that-are-yummy-yum-yum";

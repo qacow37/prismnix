@@ -51,6 +51,11 @@ let
             "file" = "cobblestone_generator-1.0.0-mc26.3-neoforge.jar";
             "hash" = "sha512-7fTN0scgHq9/nH57tylM8B3mWQGvkxiKxvPZr+ElSTqqCAakMTmpgQl4YCSy6EFzWsNCY7GpaQAWJ8QSWmND9Q==";
         };
+        _gP6OIT0d = {
+            "id" = "gP6OIT0d";
+            "file" = "cobblestone_generator-1.0.0-mc26.4.1-neoforge.jar";
+            "hash" = "sha512-TL4JI2oVz5503DIC4P2Su86TeACGNGG3qaps+Xh4c7YzDxkhTIosEVMvsYdLU5t3rByIjguEyEraP4SFA0jkyA==";
+        };
     in {
         "OBr1Y057" = _OBr1Y057;
         "zZaDzIVC" = _zZaDzIVC;
@@ -62,6 +67,7 @@ let
         "WfVTgd90" = _WfVTgd90;
         "j3ABBCqZ" = _j3ABBCqZ;
         "kNFUSpq9" = _kNFUSpq9;
+        "gP6OIT0d" = _gP6OIT0d;
         "neoforge-1.21.1" = _VsDexefs;
         "neoforge-1.21.11" = _2lYqsQoq;
         "neoforge-26.1" = _BPVhRkrA;
@@ -69,6 +75,7 @@ let
         "neoforge-26.1.2" = _WfVTgd90;
         "neoforge-26.2" = _j3ABBCqZ;
         "neoforge-26.3" = _kNFUSpq9;
+        "neoforge-26.4.1" = _gP6OIT0d;
         "pkg-1.2.0-mc1.21.1-neoforge" = _OBr1Y057;
         "pkg-1.1.0-mc1.21.11-neoforge" = _zZaDzIVC;
         "pkg-1.2.0-mc26.1.x-neoforge" = _BPVhRkrA;
@@ -79,7 +86,8 @@ let
         "pkg-1.3.0-mc26.1.2-neoforge" = _WfVTgd90;
         "pkg-1.1.0-mc26.2-neoforge" = _j3ABBCqZ;
         "pkg-1.0.0-mc26.3-neoforge" = _kNFUSpq9;
-        "default" = _kNFUSpq9;
+        "pkg-1.0.0-mc26.4.1-neoforge" = _gP6OIT0d;
+        "default" = _gP6OIT0d;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblestone-generator";

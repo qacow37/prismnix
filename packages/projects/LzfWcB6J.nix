@@ -526,6 +526,11 @@ let
             "file" = "YetAnotherBingo-TeamChest-mc26.3-1.3.3.jar";
             "hash" = "sha512-R43gM/rEst6uhuwGJABCFtcylfGlKMh89296iTyI8Dnr7Xg1iVJMQzJiQ+iNFz/y97CTEOcpvZmeTpItKxmFHQ==";
         };
+        _sivLX0YJ = {
+            "id" = "sivLX0YJ";
+            "file" = "YetAnotherBingo-TeamChest-mc26.4-1.3.4.jar";
+            "hash" = "sha512-y/ZVyzxuaAzy6kpNMmmRSYsVYVZHBUpbF8eHrU2JdOOuFWr5qoiXxG4tel6xnFXDGCYR8+AiX/lSjmGp3j1OEA==";
+        };
     in {
         "Fe6ZEdIi" = _Fe6ZEdIi;
         "rOczZ4w4" = _rOczZ4w4;
@@ -632,6 +637,7 @@ let
         "wqANZlNT" = _wqANZlNT;
         "HZHkW3Sk" = _HZHkW3Sk;
         "FddDAoXg" = _FddDAoXg;
+        "sivLX0YJ" = _sivLX0YJ;
         "fabric-1.20.6" = _cDlQEenu;
         "fabric-1.21" = _Gc50zAZy;
         "fabric-1.21.1" = _YwtuKx3P;
@@ -656,6 +662,8 @@ let
         "fabric-26.1.2" = _wqANZlNT;
         "fabric-26.2" = _HZHkW3Sk;
         "fabric-26.3" = _FddDAoXg;
+        "fabric-26.4.1" = _sivLX0YJ;
+        "fabric-26.4" = _sivLX0YJ;
         "pkg-1.0-SNAPSHOT" = _Fe6ZEdIi;
         "pkg-1.1-SNAPSHOT-mc1.20" = _rOczZ4w4;
         "pkg-1.1-SNAPSHOT-mc1.20.1" = _1T9bzXEv;
@@ -749,7 +757,8 @@ let
         "pkg-v1.3.1-release-mc26.1" = _wqANZlNT;
         "pkg-1.3.2-release-mc26.2" = _HZHkW3Sk;
         "pkg-1.3.3-release-mc26.3" = _FddDAoXg;
-        "default" = _FddDAoXg;
+        "pkg-v1.3.4-release-mc26.4.x" = _sivLX0YJ;
+        "default" = _sivLX0YJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "yab-teamchest";

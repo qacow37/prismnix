@@ -366,6 +366,26 @@ let
             "file" = "blockrunner-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-lCtmyUGpPIA++asF0uRH5wetKQ3/mFvzWzL7BxYFJj9bAdGCz5b1PjbdfUIj3YNrcKcfvq3TfyeXpoQPA7OeQg==";
         };
+        _DhLsbOzp = {
+            "id" = "DhLsbOzp";
+            "file" = "blockrunner-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-I9IpHr1rB6CMts0UmGagYq58EMLbdQbKlqz5v9PNvm6JNRKH0G7h98XyIF523NOB3U7+k+kCgLAmF+bKl0m+Tg==";
+        };
+        _T0GGXjTR = {
+            "id" = "T0GGXjTR";
+            "file" = "blockrunner-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-NQCajQSY1fqvLiYsi1khs8rjbRZv9URBItItaWbS3nxtBVsFN28YbmNFS2RLLw8s8jqt4Qoy18COm/4lTkLA9w==";
+        };
+        _6jH2nV5N = {
+            "id" = "6jH2nV5N";
+            "file" = "blockrunner-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-91vY5z5Cr6BmwpxXDfpQUJ30PQTaltzNAfI6rMvWrSaDQuA/6jZIgWpcAfV+ukuty5LmkdFzIjW63AM1f9Qqxg==";
+        };
+        _KI9pbycY = {
+            "id" = "KI9pbycY";
+            "file" = "blockrunner-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-iL0Uwxo1ubj9i2NN0EBI/FlYvNuxYt4ywQH9irxtPP5yOUJ3IMJEFYzwt3qKuMr9vOhxy24wrozHNX5B9JQtUw==";
+        };
     in {
         "IA3rRwoQ" = _IA3rRwoQ;
         "gXVobCk3" = _gXVobCk3;
@@ -440,6 +460,10 @@ let
         "32WnkvOu" = _32WnkvOu;
         "mQZukt8f" = _mQZukt8f;
         "f7GCALd0" = _f7GCALd0;
+        "DhLsbOzp" = _DhLsbOzp;
+        "T0GGXjTR" = _T0GGXjTR;
+        "6jH2nV5N" = _6jH2nV5N;
+        "KI9pbycY" = _KI9pbycY;
         "forge-1.19" = _QK9knPuq;
         "forge-1.19.1" = _aULGG4lU;
         "forge-1.19.2" = _MxlSUiGV;
@@ -473,7 +497,8 @@ let
         "fabric-26.1.2" = _TBSYGYkr;
         "fabric-26.2" = _U93rJ1m8;
         "fabric-26.3" = _32WnkvOu;
-        "fabric-26.4" = _mQZukt8f;
+        "fabric-26.4" = _KI9pbycY;
+        "fabric-26.4.1" = _KI9pbycY;
         "neoforge-1.20.4" = _xHSSVQ0d;
         "neoforge-1.21" = _6B0SoXxX;
         "neoforge-1.21.1" = _Cb7KF5iF;
@@ -490,7 +515,8 @@ let
         "neoforge-26.1.2" = _zQ6ciLZT;
         "neoforge-26.2" = _VNgfrtBA;
         "neoforge-26.3" = _e6UcN726;
-        "neoforge-26.4" = _f7GCALd0;
+        "neoforge-26.4" = _6jH2nV5N;
+        "neoforge-26.4.1" = _6jH2nV5N;
         "pkg-v4.0.0-1.19-Forge" = _IA3rRwoQ;
         "pkg-v4.0.0-1.19-Fabric" = _gXVobCk3;
         "pkg-v4.0.1-1.19-Forge" = _QK9knPuq;
@@ -556,7 +582,9 @@ let
         "pkg-26.2.0" = _VNgfrtBA;
         "pkg-26.3.0" = _32WnkvOu;
         "pkg-26.4.0" = _f7GCALd0;
-        "default" = _f7GCALd0;
+        "pkg-26.4.1" = _T0GGXjTR;
+        "pkg-26.4.2" = _KI9pbycY;
+        "default" = _KI9pbycY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "block-runner";

@@ -61,6 +61,26 @@ let
             "file" = "deadeye-neoforge-1.1.0+1.21.1.jar";
             "hash" = "sha512-zPc4SXFzFb7uZagx8FiUDqU/J4dpjUBJo/n7v7sf3CwSq/IqVK4cVNADDevbmTDxdmhkG4ETZvKm+emrW4JNKA==";
         };
+        _2FiMJ1IN = {
+            "id" = "2FiMJ1IN";
+            "file" = "deadeye-fabric-1.2.0+1.20.1.jar";
+            "hash" = "sha512-s1aShquOFqpzt78TK/VuaajTlQ/GkwLhkQQo6m1dYrFrByDo6tSv55ioKE0uaq1isYrR4ak2mKz5oxN3UFbbDA==";
+        };
+        _LcJSgupl = {
+            "id" = "LcJSgupl";
+            "file" = "deadeye-forge-1.2.0+1.20.1.jar";
+            "hash" = "sha512-TONFSiOzPWgpHDhrwoCH9c395TmRBC7MyQF4picK/ssqmWqYZ6wbpUUQVDmQQOi2IQ15clVwdkFI48UrrkG8Tw==";
+        };
+        _FqajZcmg = {
+            "id" = "FqajZcmg";
+            "file" = "deadeye-fabric-1.2.0+1.21.1.jar";
+            "hash" = "sha512-IUEy5VlLuL8Q5C6MceEUf26x4Ydce86O3InWO/YWYGVpV8pGpemYWdyhJVa/lwwnWzjPPRLR5BC+ewfZ+4Y8qQ==";
+        };
+        _s6UR0E38 = {
+            "id" = "s6UR0E38";
+            "file" = "deadeye-neoforge-1.2.0+1.21.1.jar";
+            "hash" = "sha512-6XKj+fRgptA0S/S/Etp64s918CvDQQ4pe82WuUXviGEiW+i0DIajUT/aAZ2eHjmb9P5ylYDFumOzVURaxZBkYg==";
+        };
     in {
         "PCtfMr4m" = _PCtfMr4m;
         "ckn7TPQK" = _ckn7TPQK;
@@ -74,17 +94,23 @@ let
         "Mw7gJvjt" = _Mw7gJvjt;
         "eV59HG8k" = _eV59HG8k;
         "J7N0SkJL" = _J7N0SkJL;
-        "fabric-1.20.1" = _NMXivrEv;
-        "fabric-1.21.1" = _eV59HG8k;
-        "forge-1.20.1" = _Mw7gJvjt;
-        "neoforge-1.21.1" = _J7N0SkJL;
+        "2FiMJ1IN" = _2FiMJ1IN;
+        "LcJSgupl" = _LcJSgupl;
+        "FqajZcmg" = _FqajZcmg;
+        "s6UR0E38" = _s6UR0E38;
+        "fabric-1.20.1" = _2FiMJ1IN;
+        "fabric-1.21.1" = _FqajZcmg;
+        "forge-1.20.1" = _LcJSgupl;
+        "neoforge-1.21.1" = _s6UR0E38;
         "pkg-1.0.0+1.20.1" = _ckn7TPQK;
         "pkg-1.0.0+1.21.1" = _DXAXwn8h;
         "pkg-1.0.1+1.20.1" = _ksLQ3VdP;
         "pkg-1.0.1+1.21.1" = _PoTJ4aBS;
         "pkg-1.1.0+1.20.1" = _Mw7gJvjt;
         "pkg-1.1.0+1.21.1" = _J7N0SkJL;
-        "default" = _J7N0SkJL;
+        "pkg-1.2.0+1.20.1" = _LcJSgupl;
+        "pkg-1.2.0+1.21.1" = _s6UR0E38;
+        "default" = _s6UR0E38;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dead-eye";

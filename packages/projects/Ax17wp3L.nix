@@ -241,6 +241,26 @@ let
             "file" = "alltheheads-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-uBS8g/u8z2UIbaM2Y5t24gvXvznXG7I28Yjq9BrNE3NiMLdpan7wjhRK5pcAcmuM/P8981flEuug0Qum6RQZ3A==";
         };
+        _D660VTs0 = {
+            "id" = "D660VTs0";
+            "file" = "alltheheads-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-BMKTdNe77vlLCRkvFUW9gmHYwlOFrc+pwsxIIcQx1OISDHxGPniqlUhCymQBYePq1DIvDK7FKC5/6oIO0KCMow==";
+        };
+        _ITiXXUzo = {
+            "id" = "ITiXXUzo";
+            "file" = "alltheheads-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-0emGXcnVtnTA75giurcOeG43EO87NBLacyxIhA7MKPMPrffRtprHVHYWHFoiML+pQ1zTFjxP4Ks9Ep2wDckSxQ==";
+        };
+        _fZjFbMOk = {
+            "id" = "fZjFbMOk";
+            "file" = "alltheheads-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-jXjaXUG8D/v1wlCXK1y/9VQDTrpndrj5QVe8Fvant37Jm7RP5dui7LOXiXfmooar7FmCeFJo5ES9/kUlTxKOOA==";
+        };
+        _EJqvK6Ab = {
+            "id" = "EJqvK6Ab";
+            "file" = "alltheheads-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-fCFJ2HfK11AmZz2ovfBH7i3IFjOzSvOrH2Y/O2tG67LUCLpn7pne9Yq/DPGSnGED+wJVVK03Qklh13G/boAKLw==";
+        };
     in {
         "Z1NV2UN1" = _Z1NV2UN1;
         "7I4UUtgv" = _7I4UUtgv;
@@ -290,6 +310,10 @@ let
         "1NNVtTi2" = _1NNVtTi2;
         "1rXJ1rhx" = _1rXJ1rhx;
         "oGwzG6k2" = _oGwzG6k2;
+        "D660VTs0" = _D660VTs0;
+        "ITiXXUzo" = _ITiXXUzo;
+        "fZjFbMOk" = _fZjFbMOk;
+        "EJqvK6Ab" = _EJqvK6Ab;
         "fabric-1.21.8" = _j7UdEgjo;
         "fabric-1.21.10" = _A2GEggd3;
         "fabric-1.21.11" = _IdBKfdz4;
@@ -299,7 +323,8 @@ let
         "fabric-1.21.1" = _wEvm9Abo;
         "fabric-26.2" = _bsIRZnLd;
         "fabric-26.3" = _81S4Qaqp;
-        "fabric-26.4" = _1rXJ1rhx;
+        "fabric-26.4" = _EJqvK6Ab;
+        "fabric-26.4.1" = _EJqvK6Ab;
         "neoforge-1.21.8" = _3NzWZfLG;
         "neoforge-1.21.10" = _DzDlJ25S;
         "neoforge-1.21.11" = _Q2QNAudZ;
@@ -309,7 +334,8 @@ let
         "neoforge-1.21.1" = _sqescOYO;
         "neoforge-26.2" = _ZuEvOW4M;
         "neoforge-26.3" = _RWKYCTQt;
-        "neoforge-26.4" = _oGwzG6k2;
+        "neoforge-26.4" = _fZjFbMOk;
+        "neoforge-26.4.1" = _fZjFbMOk;
         "pkg-v21.8.0-1.21.8-Fabric" = _Z1NV2UN1;
         "pkg-v21.8.0-1.21.8-NeoForge" = _7I4UUtgv;
         "pkg-21.10.0" = _s4v6D9dz;
@@ -336,7 +362,9 @@ let
         "pkg-26.1.5" = _ALZdSEul;
         "pkg-26.1.6" = _1NNVtTi2;
         "pkg-26.4.0" = _oGwzG6k2;
-        "default" = _oGwzG6k2;
+        "pkg-26.4.1" = _ITiXXUzo;
+        "pkg-26.4.2" = _EJqvK6Ab;
+        "default" = _EJqvK6Ab;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "all-the-heads";

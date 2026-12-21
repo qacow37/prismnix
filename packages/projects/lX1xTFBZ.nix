@@ -221,6 +221,16 @@ let
             "file" = "distinctpotions-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-uoazDrTYtnULpT4CoU85IWrPTD+rkIpRSB84Cjc4Tz0vzys209H566QWqZEMFvms2qCcG8x7wvMITI6g+u8fnQ==";
         };
+        _a1GFZpGW = {
+            "id" = "a1GFZpGW";
+            "file" = "distinctpotions-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-LVgy9H5DMIm6v3Cpr9ZF7VHCovtUElJYoMaTQ2ryMXH/jN8unStTs4eBqAhClez9oQlNe5/yQ9dkV2fqnw8Zzw==";
+        };
+        _6ZXPVoVC = {
+            "id" = "6ZXPVoVC";
+            "file" = "distinctpotions-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-alqumdPFvyiROfxmWYiCqu4ToH5QJFnhnjsFZqfTHJbeoUu1uH5oD7Na5T1oTmc/qUUw3KIjg0t/ZGmI8f9ozQ==";
+        };
     in {
         "gnVhWfSr" = _gnVhWfSr;
         "KoX8dTl6" = _KoX8dTl6;
@@ -266,6 +276,8 @@ let
         "kSMkBU22" = _kSMkBU22;
         "be2f8lsz" = _be2f8lsz;
         "snOg6d4K" = _snOg6d4K;
+        "a1GFZpGW" = _a1GFZpGW;
+        "6ZXPVoVC" = _6ZXPVoVC;
         "forge-1.19.2" = _YTlnTgRQ;
         "forge-1.19.3" = _OpSW99yr;
         "forge-1.19.4" = _vqKSnmQy;
@@ -288,7 +300,8 @@ let
         "fabric-26.1.2" = _KjrxEqrB;
         "fabric-26.2" = _1saUhOqJ;
         "fabric-26.3" = _TNXA4jTa;
-        "fabric-26.4" = _be2f8lsz;
+        "fabric-26.4" = _6ZXPVoVC;
+        "fabric-26.4.1" = _6ZXPVoVC;
         "neoforge-1.20.4" = _iKM7gUxY;
         "neoforge-1.21.1" = _Jya0J2fp;
         "neoforge-1.21.3" = _saWrB9IS;
@@ -300,7 +313,8 @@ let
         "neoforge-26.1.2" = _A7VNtU9Q;
         "neoforge-26.2" = _Euk3324W;
         "neoforge-26.3" = _kSMkBU22;
-        "neoforge-26.4" = _snOg6d4K;
+        "neoforge-26.4" = _a1GFZpGW;
+        "neoforge-26.4.1" = _a1GFZpGW;
         "pkg-v4.0.0-1.19.2-Forge" = _gnVhWfSr;
         "pkg-v4.0.0-1.19.2-Fabric" = _KoX8dTl6;
         "pkg-v4.0.1-1.19.2-Fabric" = _gqzfzmDn;
@@ -340,7 +354,8 @@ let
         "pkg-26.2.0" = _Euk3324W;
         "pkg-26.3.0" = _kSMkBU22;
         "pkg-26.4.0" = _snOg6d4K;
-        "default" = _snOg6d4K;
+        "pkg-26.4.1" = _6ZXPVoVC;
+        "default" = _6ZXPVoVC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "distinct-potions";

@@ -231,6 +231,11 @@ let
             "file" = "anvilcraft_pigsplus-neoforge-2.17.1.jar";
             "hash" = "sha512-hJA4mSqeKuI5D+JwnUVD1nSVpPuadX+jUnnCtHXQQ50FKXfrXu4du8cC9rJ4yD0FKE1PRIwcHApzd+caMgVLpA==";
         };
+        _mWsNKX5P = {
+            "id" = "mWsNKX5P";
+            "file" = "anvilcraft_pigsplus-neoforge-2.18.0.jar";
+            "hash" = "sha512-dmtp522iS2s5jo9/iWZydSM8lVeRt8YQfYYhI2gRotm9wTCer7cfG3jsGacrbFxhWoKCgWkCYGTaltPpmh3abg==";
+        };
     in {
         "u75ZgTau" = _u75ZgTau;
         "ViJYQrRq" = _ViJYQrRq;
@@ -278,7 +283,8 @@ let
         "GpLlVA9p" = _GpLlVA9p;
         "yB1w986g" = _yB1w986g;
         "Y7dVhsm4" = _Y7dVhsm4;
-        "neoforge-1.21.1" = _Y7dVhsm4;
+        "mWsNKX5P" = _mWsNKX5P;
+        "neoforge-1.21.1" = _mWsNKX5P;
         "pkg-0.1.0" = _u75ZgTau;
         "pkg-0.1.1" = _ViJYQrRq;
         "pkg-0.1.2" = _vNzUmwjk;
@@ -325,7 +331,8 @@ let
         "pkg-2.16.0" = _GpLlVA9p;
         "pkg-2.17.0" = _yB1w986g;
         "pkg-2.17.1" = _Y7dVhsm4;
-        "default" = _Y7dVhsm4;
+        "pkg-2.18.0" = _mWsNKX5P;
+        "default" = _mWsNKX5P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "anvilcraftpigsplus";

@@ -31,6 +31,16 @@ let
             "file" = "plaincars-1.5.1-fabric.jar";
             "hash" = "sha512-4ZsIJlep+J9dpk0hcqovymzeQ/S0N1bheo+2ohKIWdd2i0+tO7kDeofkSY8LXkWID/HI8odVqwnJK+LZLv/UAg==";
         };
+        _iAOmThYE = {
+            "id" = "iAOmThYE";
+            "file" = "plaincars-1.5.2.jar";
+            "hash" = "sha512-vwDuVua5U/krSX7RBha5XZ9WLDh2wCQEkOOQZy2xxwc55oAYA23ultzYkawmfxmxcFySPSWTpbDMT8CBaeIHCQ==";
+        };
+        _cuMMwq6g = {
+            "id" = "cuMMwq6g";
+            "file" = "plaincars-1.5.2-fabric.jar";
+            "hash" = "sha512-KBpCo62BW1tOOhbnKhTSYFSzz+LB+/06bbNNPm+ix4rrnhOtGiBSCiulhpTyOTmnffioykbxniGQvYxYoajAZA==";
+        };
     in {
         "JDv61vO6" = _JDv61vO6;
         "9tG3gWFx" = _9tG3gWFx;
@@ -38,15 +48,19 @@ let
         "pAtX6HVm" = _pAtX6HVm;
         "CEYtjyvO" = _CEYtjyvO;
         "tgwjWQVr" = _tgwjWQVr;
-        "forge-1.12.2" = _CEYtjyvO;
-        "forge-1.20.1" = _CEYtjyvO;
+        "iAOmThYE" = _iAOmThYE;
+        "cuMMwq6g" = _cuMMwq6g;
+        "forge-1.12.2" = _iAOmThYE;
+        "forge-1.20.1" = _iAOmThYE;
         "fabric-26.1" = _tgwjWQVr;
         "fabric-26.1.1" = _tgwjWQVr;
-        "fabric-26.1.2" = _tgwjWQVr;
+        "fabric-26.1.2" = _cuMMwq6g;
+        "fabric-26.4" = _cuMMwq6g;
         "pkg-1.4.0" = _9tG3gWFx;
         "pkg-1.5.0" = _pAtX6HVm;
         "pkg-1.5.1" = _tgwjWQVr;
-        "default" = _tgwjWQVr;
+        "pkg-1.5.2" = _cuMMwq6g;
+        "default" = _cuMMwq6g;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "plaincars";

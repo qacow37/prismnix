@@ -181,6 +181,11 @@ let
             "file" = "RPG_Adventurer-fabric-26.3-0.5.5-beta.jar";
             "hash" = "sha512-bjpOEjq8GMKEoYGw/M2WtLDYkc4TJHtllAN+0oAU/GUkrTpB0CF1b6SLJBx9bRJ5+q8EViNHHtLeoPh1VmF9dA==";
         };
+        _TOHrODm7 = {
+            "id" = "TOHrODm7";
+            "file" = "RPG_Adventurer-fabric-26.3-0.5.6-beta.jar";
+            "hash" = "sha512-9ouPiMAjfF8JwfGnfifpsYric3kBR8iwNvPxPA+gzXuqucOBvjiXWF0El5zV/aQxzZQERjsDE3AxeVo8Xf+NRw==";
+        };
     in {
         "ANcTJjsS" = _ANcTJjsS;
         "VwFtgRyo" = _VwFtgRyo;
@@ -218,8 +223,9 @@ let
         "T5S6QSPU" = _T5S6QSPU;
         "wv4lV1Rh" = _wv4lV1Rh;
         "pvjGuhg4" = _pvjGuhg4;
+        "TOHrODm7" = _TOHrODm7;
         "fabric-26.2" = _L3UgMSFm;
-        "fabric-26.3" = _pvjGuhg4;
+        "fabric-26.3" = _TOHrODm7;
         "pkg-0.0.7.0" = _ANcTJjsS;
         "pkg-0.0.7.5" = _VwFtgRyo;
         "pkg-0.0.7.6" = _LDvOJFbN;
@@ -255,7 +261,8 @@ let
         "pkg-0.5.1" = _T5S6QSPU;
         "pkg-0.5.2" = _wv4lV1Rh;
         "pkg-0.5.5" = _pvjGuhg4;
-        "default" = _pvjGuhg4;
+        "pkg-0.5.6" = _TOHrODm7;
+        "default" = _TOHrODm7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rpg-adventurer";

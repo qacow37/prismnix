@@ -7306,6 +7306,111 @@ let
             "file" = "polyplus-2.7.6+26.4.jar";
             "hash" = "sha512-5U4g7p/Q0WOy8+4D4yAujCQ2QIWQmL2CTLSDEeYD3kGxjDWQXu3XNx4b38m8iIIccLVm953RjA2yXfmBwuftOA==";
         };
+        _qKzmIlb5 = {
+            "id" = "qKzmIlb5";
+            "file" = "polyplus-2.7.7+1.8.9.jar";
+            "hash" = "sha512-SQHHT4gOKed9L0T33S4dn8fB8tOQorpAgSohVHKFSv6vkAaXansW+/NWkLiznYH84KOY/kyV2Upf714z/MTD0A==";
+        };
+        _MSn2WrLq = {
+            "id" = "MSn2WrLq";
+            "file" = "polyplus-2.7.7+1.21.1.jar";
+            "hash" = "sha512-QGLkHAjYlmoqXqFRmlm5MUSF/YZzD9EzT7/zc0ZuaIoELnnuxxK9L+i8uRU6SgiKr6X42pUBG9qCdNpZWS3+fw==";
+        };
+        _wK9fBIJa = {
+            "id" = "wK9fBIJa";
+            "file" = "polyplus-2.7.7+1.21.11.jar";
+            "hash" = "sha512-iJ4geoNfuPL/TP4sabeOcT3bTxxPJIIYh89FjoIKnqSyBQC0iiRKMRMxCONlVhAODvJK3d+WjHRp3hUjsKWB9g==";
+        };
+        _f3J6Igg8 = {
+            "id" = "f3J6Igg8";
+            "file" = "polyplus-2.7.7+26.1.jar";
+            "hash" = "sha512-Wwc39eoSMuSg3I3hkM0arjhHawY1Uks3NOU7neFEkHxv49ciqt88ksfJfp6A2C7BerzKKIxen/KwMylvSjmPZw==";
+        };
+        _iL85duB3 = {
+            "id" = "iL85duB3";
+            "file" = "polyplus-2.7.7+26.2.jar";
+            "hash" = "sha512-FCAImoslFZhS2uJLCZToPR4mC+5fUlD8XQfs4bfUDXpdx+vjo3CfXdHF4T3w+h5KHDqkJXc3yu4+m+FZW3orlg==";
+        };
+        _BXQLLdHj = {
+            "id" = "BXQLLdHj";
+            "file" = "polyplus-2.7.7+26.3.jar";
+            "hash" = "sha512-shtfh9JOm3sCZ0CgvQ5C8+QdusMfrdno8vxel4BL2Y7yB9r2CgqNcRHY8z+ht8kxK1ymWsNS+RdfGvi9VJDIVw==";
+        };
+        _GEFdDoEg = {
+            "id" = "GEFdDoEg";
+            "file" = "polyplus-2.7.7+26.4.jar";
+            "hash" = "sha512-27vIdxi2kvBXWqFAfKJQo2BSlzTWBedVnxn9ybYvlyJpwyiT0t6SumJD4XvIGDtOwx7fEtjmha1nsHRvcVfOXQ==";
+        };
+        _PQe9V9zp = {
+            "id" = "PQe9V9zp";
+            "file" = "polyplus-2.7.8+1.8.9.jar";
+            "hash" = "sha512-d5noQeSElTopzr/CmAAMQWU0ZWL7mK+K1HL5DDAdloByzF8AKSGMn4pDtJVsAlaO/8qeUrbMvmwZbg6e6SIXlA==";
+        };
+        _JUVVOc2m = {
+            "id" = "JUVVOc2m";
+            "file" = "polyplus-2.7.8+1.21.1.jar";
+            "hash" = "sha512-WDzTX98AP7kyR1gd/QtoOTNUVuYDX/yAf48TpXjH/7ZiiPe+IfXjwhBMNdgpyHYOXYm7S0Y99v4Z9nWR2LYSFA==";
+        };
+        _VnNII3JE = {
+            "id" = "VnNII3JE";
+            "file" = "polyplus-2.7.8+1.21.11.jar";
+            "hash" = "sha512-yWl5NGs9l6yNtntUUVXuhg8h7X69vLjZH98OuCcVUreM48/N/PblzifpBdEjiOitw3CmX6w+axVpsxV8BnPQRw==";
+        };
+        _n6SVx3Xd = {
+            "id" = "n6SVx3Xd";
+            "file" = "polyplus-2.7.8+26.1.jar";
+            "hash" = "sha512-vgYq8sQBJUFl4OKfCg+VHIRdti2rO9MDi4eGqp/2TSaawsKq3N5HWf/2bmVYaZqxKsc3/LTcQe/Kiih2MRE/nw==";
+        };
+        _LtRMda9t = {
+            "id" = "LtRMda9t";
+            "file" = "polyplus-2.7.8+26.2.jar";
+            "hash" = "sha512-v65++znPNfAiR26F09nRE8vhH5A0JFONHf6yZEqigYQSVPq9oYqspRjlWvkXWRAU9LF2uZbJ/Pfsd5coMGHj2w==";
+        };
+        _T5662gmh = {
+            "id" = "T5662gmh";
+            "file" = "polyplus-2.7.8+26.3.jar";
+            "hash" = "sha512-sRiEN9T+nvCzSKrmGvcryl4kwky2VU3rQaQ8DK5MCSB5XFjI939Wm+oy1SosexU4edg24nCudDgy6qJbNN8OUw==";
+        };
+        _buWtwgXe = {
+            "id" = "buWtwgXe";
+            "file" = "polyplus-2.7.8+26.4.jar";
+            "hash" = "sha512-BdxFD57PMQa8q/dRN0sQItDXBY6zO+90NXVZ7wwsdUuT/tWlHe3EwbKp8BQiZmd42y2uINC3+Z5Qvt5tuxvhWQ==";
+        };
+        _eReGY2Xk = {
+            "id" = "eReGY2Xk";
+            "file" = "polyplus-2.7.9+1.8.9.jar";
+            "hash" = "sha512-7/Drw+8wUQiYSvbSAs5GER06ngOAw+RTmLqure9gKkZf+JCpsyhn9yo23sJ0JU9TU0zsE0uFBIGsepQICVUeNQ==";
+        };
+        _pQqgYmoL = {
+            "id" = "pQqgYmoL";
+            "file" = "polyplus-2.7.9+1.21.1.jar";
+            "hash" = "sha512-ZyPQa+Bu6bbqgsQh9/IDv3lWtv60TXIUkPeFGzJbOaueCBHic5yIVc2o4h2cS8fPcH/40CtZ8PrXQ3Z2vM4T8g==";
+        };
+        _9E2OgU2s = {
+            "id" = "9E2OgU2s";
+            "file" = "polyplus-2.7.9+1.21.11.jar";
+            "hash" = "sha512-QADWHqa+Z9p9lX2BPowxsMS9AmEJeG2Xa3kxxsYsZnX55ifidJJtZH2qUuYOS4fsX808RQQloEbiif/FGpMNfw==";
+        };
+        _mgoNvjFj = {
+            "id" = "mgoNvjFj";
+            "file" = "polyplus-2.7.9+26.1.jar";
+            "hash" = "sha512-vvT2HgHfT/PeOPIISVq+T4k5U1EQhMF3FZaKEf949YIY7KRQl6SRJ357HzgeuWbY+r4kQi2qd09TnTu6tXiohg==";
+        };
+        _QZvIJ53W = {
+            "id" = "QZvIJ53W";
+            "file" = "polyplus-2.7.9+26.2.jar";
+            "hash" = "sha512-+3q71SJfTtslO6QiME4AsVwSJZG4rRKq2t1JKImdkJsGBxjupX+uKkZ2iYCJWCNSiL044g3v0eXdZF6fg9aBoQ==";
+        };
+        _YQiLYzyX = {
+            "id" = "YQiLYzyX";
+            "file" = "polyplus-2.7.9+26.3.jar";
+            "hash" = "sha512-/vQGoMAh2EIjxtkyp3IwppGIkroqtT9n4jVsZMl8y5I9OjJHeum9JvHP53vAl0VXRigJFoSPGRYSULutwePkjA==";
+        };
+        _gD47ZYR3 = {
+            "id" = "gD47ZYR3";
+            "file" = "polyplus-2.7.9+26.4.jar";
+            "hash" = "sha512-OWRpqiW4tQ81+oC4P18Xc4H5ylkqYFd3ZUbh9xVS4lTVy20AgSeW7bJviw/dxrRygWAp2qKzQJH4/7HQaZAOHQ==";
+        };
     in {
         "u2caSnO9" = _u2caSnO9;
         "I5y7xkJb" = _I5y7xkJb;
@@ -8768,20 +8873,41 @@ let
         "T54yKBaT" = _T54yKBaT;
         "TFp0cyty" = _TFp0cyty;
         "SC9x0GpQ" = _SC9x0GpQ;
+        "qKzmIlb5" = _qKzmIlb5;
+        "MSn2WrLq" = _MSn2WrLq;
+        "wK9fBIJa" = _wK9fBIJa;
+        "f3J6Igg8" = _f3J6Igg8;
+        "iL85duB3" = _iL85duB3;
+        "BXQLLdHj" = _BXQLLdHj;
+        "GEFdDoEg" = _GEFdDoEg;
+        "PQe9V9zp" = _PQe9V9zp;
+        "JUVVOc2m" = _JUVVOc2m;
+        "VnNII3JE" = _VnNII3JE;
+        "n6SVx3Xd" = _n6SVx3Xd;
+        "LtRMda9t" = _LtRMda9t;
+        "T5662gmh" = _T5662gmh;
+        "buWtwgXe" = _buWtwgXe;
+        "eReGY2Xk" = _eReGY2Xk;
+        "pQqgYmoL" = _pQqgYmoL;
+        "9E2OgU2s" = _9E2OgU2s;
+        "mgoNvjFj" = _mgoNvjFj;
+        "QZvIJ53W" = _QZvIJ53W;
+        "YQiLYzyX" = _YQiLYzyX;
+        "gD47ZYR3" = _gD47ZYR3;
         "fabric-1.21.5" = _4nFFPgok;
-        "fabric-26.1" = _fKG3ytu5;
-        "fabric-26.1.1" = _fKG3ytu5;
-        "fabric-26.1.2" = _fKG3ytu5;
-        "fabric-1.21.1" = _MFjDqxKS;
+        "fabric-26.1" = _mgoNvjFj;
+        "fabric-26.1.1" = _mgoNvjFj;
+        "fabric-26.1.2" = _mgoNvjFj;
+        "fabric-1.21.1" = _pQqgYmoL;
         "fabric-1.21.10" = _MTa3dR1x;
         "fabric-1.21.4" = _5irwAUlB;
-        "fabric-1.21.11" = _ATElxxyF;
+        "fabric-1.21.11" = _9E2OgU2s;
         "fabric-1.21.8" = _tjdJOJ1j;
-        "fabric-26.2" = _T54yKBaT;
-        "fabric-26.3" = _TFp0cyty;
-        "fabric-26.4" = _SC9x0GpQ;
-        "fabric-26.4.1" = _SC9x0GpQ;
-        "ornithe-1.8.9" = _vL29pZvJ;
+        "fabric-26.2" = _QZvIJ53W;
+        "fabric-26.3" = _YQiLYzyX;
+        "fabric-26.4" = _gD47ZYR3;
+        "fabric-26.4.1" = _gD47ZYR3;
+        "ornithe-1.8.9" = _eReGY2Xk;
         "pkg-v1.0.0" = _SbINlV8d;
         "pkg-v1.0.1" = _cslIKGKm;
         "pkg-v1.0.2" = _XyyEoDkz;
@@ -8944,7 +9070,10 @@ let
         "pkg-v2.7.4" = _q6T2noVD;
         "pkg-v2.7.5" = _ei0guzbI;
         "pkg-v2.7.6" = _SC9x0GpQ;
-        "default" = _SC9x0GpQ;
+        "pkg-v2.7.7" = _GEFdDoEg;
+        "pkg-v2.7.8" = _buWtwgXe;
+        "pkg-v2.7.9" = _gD47ZYR3;
+        "default" = _gD47ZYR3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "polyplus";

@@ -16,10 +16,16 @@ let
             "file" = "nightvision-1.3.0+26.3.jar";
             "hash" = "sha512-MVJ926h3Nz6as1hxkO8/P3vmnO77AXQY5+M679su8TTs6ZUQ6pa4UACkZ/2AHDdjFQyJBRgd4peNJlOALgX9LQ==";
         };
+        _54JkCqRE = {
+            "id" = "54JkCqRE";
+            "file" = "nightvision-1.3.1+26.4.jar";
+            "hash" = "sha512-uE2rQlYAaQ10Y1ijq7G7lRmvflSuwI4HjRszdxIGcuu+1YQvJlRxQHIBOhfOCDZ8v8nhoI9OUg7XTz/A/I/jvA==";
+        };
     in {
         "40n2lCk7" = _40n2lCk7;
         "mNjJcMMU" = _mNjJcMMU;
         "VxEganJZ" = _VxEganJZ;
+        "54JkCqRE" = _54JkCqRE;
         "fabric-26.1" = _40n2lCk7;
         "fabric-26.1.1" = _40n2lCk7;
         "fabric-26.1.2" = _40n2lCk7;
@@ -32,10 +38,13 @@ let
         "fabric-1.21.8" = _mNjJcMMU;
         "fabric-1.21.9" = _mNjJcMMU;
         "fabric-26.3" = _VxEganJZ;
+        "fabric-26.4.1" = _54JkCqRE;
+        "fabric-26.4" = _54JkCqRE;
         "pkg-1.1.0" = _40n2lCk7;
         "pkg-1.0.0" = _mNjJcMMU;
         "pkg-1.2.0" = _VxEganJZ;
-        "default" = _VxEganJZ;
+        "pkg-1.3.1" = _54JkCqRE;
+        "default" = _54JkCqRE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simply-toggle-night-vision";

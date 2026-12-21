@@ -301,6 +301,21 @@ let
             "file" = "snapshears-neoforge-5.5.0+26.4.jar";
             "hash" = "sha512-KkyF017qh806XPQbsUtgp2C57uW4M1xHhbifadqWTxkEMQ6jb38Bk/P6/y9+3SM9dzeaL+BrKFqoiSoThpmQOw==";
         };
+        _hjmTTd9k = {
+            "id" = "hjmTTd9k";
+            "file" = "snapshears-fabric-5.6.0+26.4.1.jar";
+            "hash" = "sha512-nRzab54fwvicJek4I8VgO1EkZkGlGDa4LGt5hMfmudJTOwUSdJ7P6wQF17m9LSS7ZRIbg8Ko9oJkYVOOafOUqw==";
+        };
+        _T7JlhzXX = {
+            "id" = "T7JlhzXX";
+            "file" = "snapshears-forge-5.6.0+26.4.1.jar";
+            "hash" = "sha512-eBZHeRgQXw5PcMJM1IXlncwa+ATSsESqeC0noaxYHjwN0NrTilKC1NrJiXkdEoyOMnBakzM3UEXrBtkh4qr08g==";
+        };
+        _SCD5s2De = {
+            "id" = "SCD5s2De";
+            "file" = "snapshears-neoforge-5.6.0+26.4.1.jar";
+            "hash" = "sha512-BuTnZ7fzLkacJcIXql15fdjYlwHG3BAAIoHOvTog/OCB0W+mOgBuX1/iBcnDd0fyZ7tFKb8BsF+y1ssQAl+Lgg==";
+        };
     in {
         "NGXgu9bx" = _NGXgu9bx;
         "c9gaOgtb" = _c9gaOgtb;
@@ -362,6 +377,9 @@ let
         "ZrhxVauB" = _ZrhxVauB;
         "bvsnLz8t" = _bvsnLz8t;
         "t1PHG1aN" = _t1PHG1aN;
+        "hjmTTd9k" = _hjmTTd9k;
+        "T7JlhzXX" = _T7JlhzXX;
+        "SCD5s2De" = _SCD5s2De;
         "neoforge-1.21.5" = _OA0tEifq;
         "neoforge-1.21.1" = _L96PK8XL;
         "neoforge-1.21.7" = _a2GGGj7s;
@@ -374,6 +392,7 @@ let
         "neoforge-26.2" = _8hnj7tEN;
         "neoforge-26.3" = _Kbfv6C2s;
         "neoforge-26.4" = _t1PHG1aN;
+        "neoforge-26.4.1" = _SCD5s2De;
         "fabric-1.21.5" = _qxUWCXK9;
         "fabric-1.21.1" = _svmctRWt;
         "fabric-1.21.7" = _MfYANYlj;
@@ -386,6 +405,7 @@ let
         "fabric-26.2" = _GJtVkYew;
         "fabric-26.3" = _HcUgdrI0;
         "fabric-26.4" = _ZrhxVauB;
+        "fabric-26.4.1" = _hjmTTd9k;
         "forge-1.21.1" = _xXZiNLX7;
         "forge-1.21.5" = _P4rJNa61;
         "forge-1.21.7" = _3JU6Yayx;
@@ -398,6 +418,7 @@ let
         "forge-1.21.11" = _eCPuZ5Lq;
         "forge-26.3" = _JwMBUwfM;
         "forge-26.4" = _bvsnLz8t;
+        "forge-26.4.1" = _T7JlhzXX;
         "pkg-1.0.0+1.21.5" = _c9gaOgtb;
         "pkg-1.0.1+1.21.5" = _xYmRyXlF;
         "pkg-1.1.0" = _UWIe7XWr;
@@ -418,7 +439,8 @@ let
         "pkg-5.3.1+1.21.1" = _L96PK8XL;
         "pkg-5.4.0+26.4" = _q1PjvmS7;
         "pkg-5.5.0+26.4" = _t1PHG1aN;
-        "default" = _t1PHG1aN;
+        "pkg-5.6.0+26.4.1" = _SCD5s2De;
+        "default" = _SCD5s2De;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "snapshears";

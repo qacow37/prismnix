@@ -1276,6 +1276,21 @@ let
             "file" = "Safra-forge-1.19.4-3.3.jar";
             "hash" = "sha512-LRoF9byamto1OREdRA1oYnJUlbCiO4dmg/JOR8bNETybS6/vUy2z3H1hWQ+++TQqueJ1dDyjE3vpV+vGJmr39g==";
         };
+        _gO6nFzHe = {
+            "id" = "gO6nFzHe";
+            "file" = "Safra-fabric-26.1-3.3.jar";
+            "hash" = "sha512-UtxtsUlZ/WDVSHuI8nrSeh25knhdDUL2FYVvWWYvTgJQ8nvWq7PQr1kFQLPwVWqptCLZxubzL+YPq/NO/4urMw==";
+        };
+        _gYnXO9yZ = {
+            "id" = "gYnXO9yZ";
+            "file" = "Safra-1.10.2-3.3.jar";
+            "hash" = "sha512-KnnqabrnPvHHpgrIqvKN1J9cozr1W9WvgnSoKAEBGguuzkttQQuintHVwHhOKhGlF22KnwmzhNdRaedxz1cykQ==";
+        };
+        _OgIWqwvz = {
+            "id" = "OgIWqwvz";
+            "file" = "Safra-neoforge-26.1.2-3.3.jar";
+            "hash" = "sha512-dxiGM6x5YpGaa6wyEb23ymxoQAjLCkz/a1TkKmQacXnCpGgDI5nnpFiFi9VCXVkhtnE2NBekeUD9A3Ryy2v4Tg==";
+        };
     in {
         "GwnaEaJ4" = _GwnaEaJ4;
         "OZvU4X1N" = _OZvU4X1N;
@@ -1532,7 +1547,10 @@ let
         "hkuIhzjb" = _hkuIhzjb;
         "HunyTuDR" = _HunyTuDR;
         "sf3wOtH3" = _sf3wOtH3;
-        "fabric-26.1" = _qy5BjA2J;
+        "gO6nFzHe" = _gO6nFzHe;
+        "gYnXO9yZ" = _gYnXO9yZ;
+        "OgIWqwvz" = _OgIWqwvz;
+        "fabric-26.1" = _gO6nFzHe;
         "fabric-1.21.11" = _nC8QPz7m;
         "fabric-26.1.1" = _3L9cpNNS;
         "fabric-26.1.2" = _LPEVCvCu;
@@ -1614,9 +1632,10 @@ let
         "forge-26.4" = _lzL5wpBm;
         "forge-1.7.10" = _13Ggpmpp;
         "forge-1.8.9" = _WMzx5Mnx;
+        "forge-1.10.2" = _gYnXO9yZ;
         "neoforge-26.1" = _SoWSAT6Q;
         "neoforge-1.21.11" = _zePHx37T;
-        "neoforge-26.1.2" = _TxSX9IyQ;
+        "neoforge-26.1.2" = _OgIWqwvz;
         "neoforge-1.21.1" = _tvO7tzfT;
         "neoforge-1.21.7" = _fukjOegW;
         "neoforge-1.21.6" = _tQllyo4j;
@@ -1643,8 +1662,8 @@ let
         "pkg-2.6" = _B0eWzgd2;
         "pkg-3.0" = _zGjuQeFM;
         "pkg-3.2" = _om8UaSTW;
-        "pkg-3.3" = _sf3wOtH3;
-        "default" = _sf3wOtH3;
+        "pkg-3.3" = _OgIWqwvz;
+        "default" = _OgIWqwvz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "safra";

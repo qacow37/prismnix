@@ -376,6 +376,21 @@ let
             "file" = "seamlesssleep-neoforge-26.2-2.6.3.jar";
             "hash" = "sha512-QA+coksupYTVrQJTS0Wry3uVzuK2aMxaYx8Jd4rvb/Lg1yQuIPq+VxF0alrp+rY661gaLHN+5lfvJVGqBFA4qg==";
         };
+        _FeZcylNk = {
+            "id" = "FeZcylNk";
+            "file" = "seamlesssleep-fabric-26.3-2.6.3.jar";
+            "hash" = "sha512-sEC49zZsIG7Z3iHYgQTfaK8zT5gIWf4VdvJWHpXS3RTxVbmeD4UlDzHM/yFji3qcrslm7k96Fa4i5MSsjMzdqw==";
+        };
+        _GKkjOujp = {
+            "id" = "GKkjOujp";
+            "file" = "seamlesssleep-forge-26.3-2.6.3.jar";
+            "hash" = "sha512-z5Fy6koZ+CUk5VRW4A9LgRip8vf3oZKEXdo+zyWLnwVo+Sf82Wxynu5gaPdlsp7NkceyEgRp4KQKGn3rTcfoZQ==";
+        };
+        _2QspyUgt = {
+            "id" = "2QspyUgt";
+            "file" = "seamlesssleep-neoforge-26.3-2.6.3.jar";
+            "hash" = "sha512-gM70Gv3CzkiVukwPaq1zGo12vCx1CtjqfnwKWBBs/Uzx5sOd0I/BytsKJGy4PqJvdCIgIXu//NzRr8dFaTPSLQ==";
+        };
     in {
         "tyKyQTzv" = _tyKyQTzv;
         "JdTSNPyR" = _JdTSNPyR;
@@ -452,6 +467,9 @@ let
         "3nlsEOuO" = _3nlsEOuO;
         "BN84btgA" = _BN84btgA;
         "HJQTpFUd" = _HJQTpFUd;
+        "FeZcylNk" = _FeZcylNk;
+        "GKkjOujp" = _GKkjOujp;
+        "2QspyUgt" = _2QspyUgt;
         "fabric-1.21.5" = _WRerPyU1;
         "fabric-1.21.6" = _KZ6Yhm9C;
         "fabric-1.21.7" = _KZ6Yhm9C;
@@ -473,6 +491,7 @@ let
         "fabric-26.1.1" = _WUFHStq0;
         "fabric-26.2" = _3nlsEOuO;
         "fabric-26.1.2" = _4OcqOpij;
+        "fabric-26.3" = _FeZcylNk;
         "forge-1.21.1" = _rWuHrPFx;
         "forge-1.21.3" = _daYu7hHW;
         "forge-1.21.4" = _daYu7hHW;
@@ -490,6 +509,7 @@ let
         "forge-26.1.1" = _ryB1KlBz;
         "forge-26.2" = _BN84btgA;
         "forge-26.1.2" = _kMf0R8qI;
+        "forge-26.3" = _GKkjOujp;
         "neoforge-1.21.1" = _Lw02ZJke;
         "neoforge-1.21.2" = _E82jRLMN;
         "neoforge-1.21.3" = _uKNOOZpG;
@@ -507,6 +527,7 @@ let
         "neoforge-26.1.1" = _xmgP2EwE;
         "neoforge-26.2" = _HJQTpFUd;
         "neoforge-26.1.2" = _rprTGUtU;
+        "neoforge-26.3" = _2QspyUgt;
         "pkg-2.4.1-1.21.5" = _tyKyQTzv;
         "pkg-2.4.1-1.21.6+" = _JdTSNPyR;
         "pkg-2.4.1-1.21.9+" = _IPv6Vv70;
@@ -582,7 +603,10 @@ let
         "pkg-fabric-26.2-2.6.3" = _3nlsEOuO;
         "pkg-forge-26.2-2.6.3" = _BN84btgA;
         "pkg-neoforge-26.2-2.6.3" = _HJQTpFUd;
-        "default" = _HJQTpFUd;
+        "pkg-fabric-26.3-2.6.3" = _FeZcylNk;
+        "pkg-forge-26.3-2.6.3" = _GKkjOujp;
+        "pkg-neoforge-26.3-2.6.3" = _2QspyUgt;
+        "default" = _2QspyUgt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "seamless-sleep";

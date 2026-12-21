@@ -236,6 +236,11 @@ let
             "file" = "lategamegolems-1.21.1-neoforge-3.4.0.jar";
             "hash" = "sha512-FayFvL89b4184rHS0JAbIm85PV4SNmlEXiMXJFWUkjt27KfCgPQ637g0rINymT08LBoo22vBinL0LOE7YcoXNA==";
         };
+        _cq3iqsIN = {
+            "id" = "cq3iqsIN";
+            "file" = "lategamegolems-1.21.1-neoforge-4.0.0.jar";
+            "hash" = "sha512-pUacsIByWOvGhiiDPXeKZuhREotxNnQWzhjN4aqAMbJ51BmfMit44U8X3HkKTakGqxa20ajeO1Xr52vDQSiL8w==";
+        };
     in {
         "5ikAlMyl" = _5ikAlMyl;
         "bGBH6LWs" = _bGBH6LWs;
@@ -284,6 +289,7 @@ let
         "fthW6CML" = _fthW6CML;
         "ce2ayPl7" = _ce2ayPl7;
         "I3VxSFVK" = _I3VxSFVK;
+        "cq3iqsIN" = _cq3iqsIN;
         "forge-1.21.1" = _3jSVE3So;
         "forge-1.21.2" = _3jSVE3So;
         "forge-1.21.3" = _3jSVE3So;
@@ -298,7 +304,7 @@ let
         "forge-1.20.5" = _k1jK4JkK;
         "forge-1.20.6" = _k1jK4JkK;
         "forge-1.21.4" = _3jSVE3So;
-        "neoforge-1.21.1" = _I3VxSFVK;
+        "neoforge-1.21.1" = _cq3iqsIN;
         "neoforge-1.21.2" = _UNQew1pn;
         "neoforge-1.21.3" = _UNQew1pn;
         "neoforge-1.21.4" = _UNQew1pn;
@@ -324,7 +330,8 @@ let
         "pkg-3.3.4" = _StvxnYlB;
         "pkg-3.3.5" = _ce2ayPl7;
         "pkg-3.4.0" = _I3VxSFVK;
-        "default" = _I3VxSFVK;
+        "pkg-4.0.0" = _cq3iqsIN;
+        "default" = _cq3iqsIN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "late-game-golems";

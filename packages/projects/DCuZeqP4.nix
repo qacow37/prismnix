@@ -331,6 +331,11 @@ let
             "file" = "craft-engine-fabric-mod-26.9+mc26.3.jar";
             "hash" = "sha512-nKqk2yXmI+8iCj0W0c6+yF3XqiLTDzzVRhVcRZF/XTw/oz60Tj2jHa2JEbNlulJ4TQo69NJGhtP0nG69aZDF3A==";
         };
+        _DKGalkVo = {
+            "id" = "DKGalkVo";
+            "file" = "craft-engine-fabric-mod-26.12+mc26.4-26.4.1.jar";
+            "hash" = "sha512-UIA7qGSj4yjjYZDTvoE4lKMCdrvlm3eKrNXlvuPPS4sz0xRk7oalSd2a/T0Wpk/BJ4kmikR8mcG2sXMETl0fbA==";
+        };
     in {
         "um4GZdJT" = _um4GZdJT;
         "kItwUDTb" = _kItwUDTb;
@@ -398,6 +403,7 @@ let
         "V2zT0GJM" = _V2zT0GJM;
         "DEyJcVWh" = _DEyJcVWh;
         "9sNrciYb" = _9sNrciYb;
+        "DKGalkVo" = _DKGalkVo;
         "fabric-1.21.11" = _wvIU379Q;
         "fabric-1.21.6" = _JH171Lkk;
         "fabric-1.21.7" = _JH171Lkk;
@@ -422,6 +428,8 @@ let
         "fabric-1.20" = _DEyJcVWh;
         "fabric-26.2" = _nxlxMHg5;
         "fabric-26.3" = _9sNrciYb;
+        "fabric-26.4.1" = _DKGalkVo;
+        "fabric-26.4" = _DKGalkVo;
         "pkg-0.0.66" = _1MQiuLCl;
         "pkg-0.0.67" = _71Pxm2k7;
         "pkg-26.4" = _Ej4kWn3d;
@@ -430,7 +438,8 @@ let
         "pkg-26.7" = _6jXCQbo8;
         "pkg-26.7.1" = _DEyJcVWh;
         "pkg-26.9" = _9sNrciYb;
-        "default" = _9sNrciYb;
+        "pkg-26.12" = _DKGalkVo;
+        "default" = _DKGalkVo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftengine-client-mod";

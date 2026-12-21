@@ -856,6 +856,16 @@ let
             "file" = "rftoolsdim-fabric-26.3-15.0.2-fabric.jar";
             "hash" = "sha512-OcioQE3kOaWlUArMRNftrjU8wCbyrZqsvRKNz49YXlIFM+tvqN4RGRybMd3WagRYD81VSkaIkSdJGGFyBiy6AQ==";
         };
+        _nFHSG2rJ = {
+            "id" = "nFHSG2rJ";
+            "file" = "rftoolsdim-1.20-11.1.2.jar";
+            "hash" = "sha512-G3qTqv4ahibo7NdMwL41Mj1NR0/WvImS6DCMUBeIotexFtP/9VHPVZbCfMntTplTy5rRiV0gbsIPeC1O21TAuQ==";
+        };
+        _bZ3IQvHt = {
+            "id" = "bZ3IQvHt";
+            "file" = "rftoolsdim-1.21-12.1.2.jar";
+            "hash" = "sha512-Do3mqeZdiVcf1el91qPUa4UtDnruBT/vN0bxtWiMWFqa8vlZljuVC522MTD9SNMbra+851Scb70p/ZDcq2PvDQ==";
+        };
     in {
         "OWChLWQZ" = _OWChLWQZ;
         "Zv4i0o7h" = _Zv4i0o7h;
@@ -1028,6 +1038,8 @@ let
         "6doricxf" = _6doricxf;
         "85Oq28UY" = _85Oq28UY;
         "jKmzjJ5X" = _jKmzjJ5X;
+        "nFHSG2rJ" = _nFHSG2rJ;
+        "bZ3IQvHt" = _bZ3IQvHt;
         "forge-1.8.9" = _QlPCFHjP;
         "forge-1.9" = _XvneCeI2;
         "forge-1.9.4" = _2uHmWGXU;
@@ -1045,8 +1057,8 @@ let
         "forge-1.19.2" = _qhBZfxT2;
         "forge-1.19.3" = _cQi9SnrN;
         "forge-1.19.4" = _sFln5pzA;
-        "forge-1.20.1" = _awvK64d7;
-        "neoforge-1.21.1" = _hVNwerEK;
+        "forge-1.20.1" = _nFHSG2rJ;
+        "neoforge-1.21.1" = _bZ3IQvHt;
         "neoforge-26.1.2" = _RjaRcecS;
         "neoforge-26.2" = _ZtSM1fMr;
         "neoforge-26.3" = _8CzTSyt5;
@@ -1224,7 +1236,9 @@ let
         "pkg-26.1.2-13.0.2-fabric" = _6doricxf;
         "pkg-26.2-14.0.2-fabric" = _85Oq28UY;
         "pkg-26.3-15.0.2-fabric" = _jKmzjJ5X;
-        "default" = _jKmzjJ5X;
+        "pkg-1.20-11.1.2" = _nFHSG2rJ;
+        "pkg-1.21-12.1.2" = _bZ3IQvHt;
+        "default" = _bZ3IQvHt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rftools-dimensions";

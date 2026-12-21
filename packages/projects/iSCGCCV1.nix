@@ -241,6 +241,16 @@ let
             "file" = "completionistsindex-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-qYAdUSC7IkEzZ7mZ4vqJE07kcsuXDfxiFO/j2WbwKCwmhbd/d3BzEbIo+GpmCBF6lsT5U1LzRvMyhpGKyzJzXA==";
         };
+        _YnufUvPK = {
+            "id" = "YnufUvPK";
+            "file" = "completionistsindex-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-/8YdQnl1zIeFC1/ODU7WTAH7usyRlO9p3/+Xi0aCmBsTjlDcL5CGmlalVuTRwqsczQbh43dXQoaX6OhM+9le3w==";
+        };
+        _GwK5uVHh = {
+            "id" = "GwK5uVHh";
+            "file" = "completionistsindex-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-/xprJjpVzaKDgGN7ojA7L8Vf2klniQ2T6K+l9TW6VWI+qA1dXKUgYVAT3WKXibU7Svpmd2MyQehhcO/ATTqfxw==";
+        };
     in {
         "py1eQ7t4" = _py1eQ7t4;
         "6M0oVt8X" = _6M0oVt8X;
@@ -290,6 +300,8 @@ let
         "HjAiJmDB" = _HjAiJmDB;
         "AeGCm6CK" = _AeGCm6CK;
         "EkLTQg8s" = _EkLTQg8s;
+        "YnufUvPK" = _YnufUvPK;
+        "GwK5uVHh" = _GwK5uVHh;
         "forge-1.19.2" = _py1eQ7t4;
         "forge-1.19.3" = _RBdrDOc1;
         "forge-1.19.4" = _LBCXLxEE;
@@ -319,7 +331,8 @@ let
         "fabric-26.1.2" = _KHMex8IR;
         "fabric-26.2" = _ODTjpvrJ;
         "fabric-26.3" = _nIQaauRj;
-        "fabric-26.4" = _AeGCm6CK;
+        "fabric-26.4" = _GwK5uVHh;
+        "fabric-26.4.1" = _GwK5uVHh;
         "neoforge-1.20.4" = _wZVswVoD;
         "neoforge-1.21.1" = _nx3WY9Ju;
         "neoforge-1.21.3" = _UI5DdnaB;
@@ -336,7 +349,8 @@ let
         "neoforge-26.1.2" = _gJvaKAeI;
         "neoforge-26.2" = _oX82yx8K;
         "neoforge-26.3" = _HjAiJmDB;
-        "neoforge-26.4" = _EkLTQg8s;
+        "neoforge-26.4" = _YnufUvPK;
+        "neoforge-26.4.1" = _YnufUvPK;
         "pkg-v4.0.0-1.19.2-Forge" = _py1eQ7t4;
         "pkg-v4.0.0-1.19.2-Fabric" = _6M0oVt8X;
         "pkg-v5.0.0-1.19.3-Forge" = _RBdrDOc1;
@@ -378,7 +392,8 @@ let
         "pkg-26.2.0" = _oX82yx8K;
         "pkg-26.3.0" = _HjAiJmDB;
         "pkg-26.4.0" = _EkLTQg8s;
-        "default" = _EkLTQg8s;
+        "pkg-26.4.1" = _GwK5uVHh;
+        "default" = _GwK5uVHh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "completionists-index";

@@ -4956,6 +4956,21 @@ let
             "file" = "sophisticatedbackpacks-26.3-3.26.29.2294.jar";
             "hash" = "sha512-9O+MPU00kk4txHUmFtJivTNutY/oDtvAOzV/OIB4d/BqnFlHoVyHoWFX7b3E6ETnaGzSNvpv+NGJppASlQf1gw==";
         };
+        _6rLQjwp6 = {
+            "id" = "6rLQjwp6";
+            "file" = "sophisticatedbackpacks-26.2-3.26.28.2301.jar";
+            "hash" = "sha512-Jr008JXnXgp7kX+ztFTW3BLfGbSPrDKBLf5itrP1hA/V1zd0X3n2nr/4Twd/gUdF7rMRD0qoXcp34kYZBmEwKQ==";
+        };
+        _GjA3tUPf = {
+            "id" = "GjA3tUPf";
+            "file" = "sophisticatedbackpacks-26.3-3.26.30.2302.jar";
+            "hash" = "sha512-U5PzNJmcVhu77dMMIAFPSZNi9QL9Qyh/v9Z0iB/AgMdwYuOVWJBGqSqndhfH2Sz1Gq2coY0h+XcYO2ElR+yrEw==";
+        };
+        _JqsmnYth = {
+            "id" = "JqsmnYth";
+            "file" = "sophisticatedbackpacks-26.1.2-3.26.29.2300.jar";
+            "hash" = "sha512-GMD9bRmHyrrnlzcTDCvLSmTZHM4rmZzjaGM8UHoM5Z0iwkpKPFThDn5Jnu9XxeO2sWTmyp8i+Me/qZNhvIyVdw==";
+        };
     in {
         "HNx6YaQC" = _HNx6YaQC;
         "suz8ANPn" = _suz8ANPn;
@@ -5948,6 +5963,9 @@ let
         "WVSWWqHW" = _WVSWWqHW;
         "vhkbiwCN" = _vhkbiwCN;
         "Hcv9im6q" = _Hcv9im6q;
+        "6rLQjwp6" = _6rLQjwp6;
+        "GjA3tUPf" = _GjA3tUPf;
+        "JqsmnYth" = _JqsmnYth;
         "neoforge-1.21" = _q4YzYKAb;
         "neoforge-1.21.1" = _vhkbiwCN;
         "neoforge-1.20.1" = _WVSWWqHW;
@@ -5958,9 +5976,9 @@ let
         "neoforge-1.21.11" = _6S4UWlri;
         "neoforge-26.1" = _7CsDRcYC;
         "neoforge-26.1.1" = _7CsDRcYC;
-        "neoforge-26.1.2" = _wg37huTT;
-        "neoforge-26.2" = _uR1AeE9m;
-        "neoforge-26.3" = _Hcv9im6q;
+        "neoforge-26.1.2" = _JqsmnYth;
+        "neoforge-26.2" = _6rLQjwp6;
+        "neoforge-26.3" = _GjA3tUPf;
         "forge-1.20.1" = _WVSWWqHW;
         "forge-1.19.2" = _1TblkbcZ;
         "forge-1.18.2" = _ySJuJiG9;
@@ -6954,7 +6972,10 @@ let
         "pkg-1.20.1-3.26.27.2293" = _WVSWWqHW;
         "pkg-1.21.1-3.26.27.2292" = _vhkbiwCN;
         "pkg-26.3-3.26.29.2294" = _Hcv9im6q;
-        "default" = _Hcv9im6q;
+        "pkg-26.2-3.26.28.2301" = _6rLQjwp6;
+        "pkg-26.3-3.26.30.2302" = _GjA3tUPf;
+        "pkg-26.1.2-3.26.29.2300" = _JqsmnYth;
+        "default" = _JqsmnYth;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sophisticated-backpacks";

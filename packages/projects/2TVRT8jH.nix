@@ -241,6 +241,26 @@ let
             "file" = "DailyDad-Server-neoforge-26.2-3.1.0.jar";
             "hash" = "sha512-hC1Uia4dosMnHwQMvX8ncmcPT8YYa0yEtC+fQP6oduDWseCqsg2wW1LgGaVzcceL5JUfMPNiX+8RZGSJWtRxWQ==";
         };
+        _pbrD0tCQ = {
+            "id" = "pbrD0tCQ";
+            "file" = "DailyDad-Server-fabric-26.3-4.0.0.jar";
+            "hash" = "sha512-Lcyk4JpJjJwQF6fMY8vA4eSTD7CzGlmdozIfcid1u7cKWxldXi8Wd1FFXacYk1zI4Z8b2GIKCHj+WUU/j/JQOg==";
+        };
+        _x1AIDd0X = {
+            "id" = "x1AIDd0X";
+            "file" = "DailyDad-Server-neoforge-26.3-4.0.0.jar";
+            "hash" = "sha512-DakAYUFpltJBuhnA3x98ZWWt/8v8dZYTY2M2gYj77hzKbzVgWT1BXyaTYklHamcSrCswGsORHDCX9+ww8Sb8wA==";
+        };
+        _LwVQuPb5 = {
+            "id" = "LwVQuPb5";
+            "file" = "DailyDad-Server-fabric-26.4.1-5.0.0.jar";
+            "hash" = "sha512-DrS6hg8iKfd2Dqcy6a7ggj5wtz7ykMM1XQskIx7+pW0ZXt2hrvw7aRRLZEJns+E+wE6sLkySc3xHoWsCfZ3TVQ==";
+        };
+        _pxaXVS7k = {
+            "id" = "pxaXVS7k";
+            "file" = "DailyDad-Server-neoforge-26.4.1-5.0.0.jar";
+            "hash" = "sha512-CPlMeYJgx85tpi7PfCctaV+GTde7HCHwGVDBJPXJ6AvvxOPUmIhn0Au6+rd6jd8CA7EGr7u16jMLz04E4T/RFQ==";
+        };
     in {
         "QBj9IhlM" = _QBj9IhlM;
         "XweFVoNu" = _XweFVoNu;
@@ -290,6 +310,10 @@ let
         "9RZnRcUt" = _9RZnRcUt;
         "QY5iCZCU" = _QY5iCZCU;
         "n5FcRjku" = _n5FcRjku;
+        "pbrD0tCQ" = _pbrD0tCQ;
+        "x1AIDd0X" = _x1AIDd0X;
+        "LwVQuPb5" = _LwVQuPb5;
+        "pxaXVS7k" = _pxaXVS7k;
         "forge-1.18.2" = _QBj9IhlM;
         "forge-1.19.1" = _ZmQ6vDwI;
         "forge-1.19.2" = _DoiaqKDI;
@@ -316,6 +340,8 @@ let
         "fabric-26.1.2" = _9RZnRcUt;
         "fabric-1.21.1" = _Ebymen3w;
         "fabric-26.2" = _QY5iCZCU;
+        "fabric-26.3" = _pbrD0tCQ;
+        "fabric-26.4.1" = _LwVQuPb5;
         "neoforge-1.20.2" = _iSKyd4To;
         "neoforge-1.20.4" = _N29gYBDx;
         "neoforge-1.20.5" = _C91KDjeG;
@@ -329,6 +355,8 @@ let
         "neoforge-26.1.2" = _aqjCpS33;
         "neoforge-1.21.1" = _76MbsL7k;
         "neoforge-26.2" = _n5FcRjku;
+        "neoforge-26.3" = _x1AIDd0X;
+        "neoforge-26.4.1" = _pxaXVS7k;
         "pkg-1.3.1.2" = _QBj9IhlM;
         "pkg-1.3.1.1" = _XweFVoNu;
         "pkg-1.3.3.0" = _yxEfP4na;
@@ -354,7 +382,9 @@ let
         "pkg-2.0.3" = _Ebymen3w;
         "pkg-3.0.1" = _9RZnRcUt;
         "pkg-3.1.0" = _n5FcRjku;
-        "default" = _n5FcRjku;
+        "pkg-4.0.0" = _x1AIDd0X;
+        "pkg-5.0.0" = _pxaXVS7k;
+        "default" = _pxaXVS7k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "daily-dad-server";

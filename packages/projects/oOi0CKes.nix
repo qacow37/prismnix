@@ -351,6 +351,16 @@ let
             "file" = "diagonalwindows-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-RZNqMmuDS2otZOb4TqoLvIFH3QamCezop1b6501SpIQYAINmkObZx0nibkcSVJW7klecJO9oM6esD78cqFiLdQ==";
         };
+        _w92Abn5r = {
+            "id" = "w92Abn5r";
+            "file" = "diagonalwindows-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-2LpF3Mn3PjA1KpOQFn/ozJzXATtW/krRpg63RSWQKtEQUM/sbEfq6UbbbAjbjDHjq9NN4IX3uZKBMIyiBs7sqg==";
+        };
+        _j9lpkAYs = {
+            "id" = "j9lpkAYs";
+            "file" = "diagonalwindows-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-nFSHVKYyAIIHB3hAXLbSkMMCfKLeovmoMu9MRbaTfGCZeMattLaL+KjVewJa7KWPKImYnQ7R5Y8iMUDj0T7tAw==";
+        };
     in {
         "WguEOROv" = _WguEOROv;
         "4GtyI3OY" = _4GtyI3OY;
@@ -422,6 +432,8 @@ let
         "gDyYJAQT" = _gDyYJAQT;
         "bG6vMjoB" = _bG6vMjoB;
         "ktaHuYJ8" = _ktaHuYJ8;
+        "w92Abn5r" = _w92Abn5r;
+        "j9lpkAYs" = _j9lpkAYs;
         "forge-1.20.1" = _IpxUHCn0;
         "forge-1.18.2" = _mZfzmsao;
         "forge-1.19.2" = _RB86wqXd;
@@ -446,7 +458,8 @@ let
         "fabric-26.1.2" = _7nHKJfYC;
         "fabric-26.2" = _6dcXwYY3;
         "fabric-26.3" = _orlnUKLD;
-        "fabric-26.4" = _bG6vMjoB;
+        "fabric-26.4" = _j9lpkAYs;
+        "fabric-26.4.1" = _j9lpkAYs;
         "neoforge-1.20.4" = _D3Majojm;
         "neoforge-1.21" = _tojstCyI;
         "neoforge-1.21.1" = _IwUmOLxe;
@@ -464,7 +477,8 @@ let
         "neoforge-26.1.2" = _VbwbzTrn;
         "neoforge-26.2" = _AJqzp9Ve;
         "neoforge-26.3" = _gDyYJAQT;
-        "neoforge-26.4" = _ktaHuYJ8;
+        "neoforge-26.4" = _w92Abn5r;
+        "neoforge-26.4.1" = _w92Abn5r;
         "pkg-v8.0.0-1.20.1-Forge" = _WguEOROv;
         "pkg-v8.0.0-1.20.1-Fabric" = _4GtyI3OY;
         "pkg-v3.0.0-1.18.2-Fabric" = _d94QREs8;
@@ -527,7 +541,8 @@ let
         "pkg-26.2.0" = _AJqzp9Ve;
         "pkg-26.3.0" = _gDyYJAQT;
         "pkg-26.4.0" = _ktaHuYJ8;
-        "default" = _ktaHuYJ8;
+        "pkg-26.4.1" = _j9lpkAYs;
+        "default" = _j9lpkAYs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "diagonal-windows";

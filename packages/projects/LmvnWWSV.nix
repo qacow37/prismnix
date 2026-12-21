@@ -216,6 +216,11 @@ let
             "file" = "CBMultipart-1.20.1-3.3.0.159-universal.jar";
             "hash" = "sha512-677xtY1nD6jwAMrw5eQ0kOWZH08/tSKqmKDqvr1R9ewBjeXNG41oBgJTWTWx+8oWCuhGPWEe5lrA2GQT324VDg==";
         };
+        _PbFsuuDr = {
+            "id" = "PbFsuuDr";
+            "file" = "CBMultipart-1.21.11-3.6.0.172.jar";
+            "hash" = "sha512-tLBOcdIMBYfvS0cxYqBL9g45VcuCL1jYF/b8BGhx0ZryHDTqrpeAEjg2/NCkqq2pyiebNGlnOO04bZkhf3lGEg==";
+        };
     in {
         "VraICRw9" = _VraICRw9;
         "5OGuyvoC" = _5OGuyvoC;
@@ -260,6 +265,7 @@ let
         "igIW0qtz" = _igIW0qtz;
         "mhteXGK9" = _mhteXGK9;
         "fNgu12bx" = _fNgu12bx;
+        "PbFsuuDr" = _PbFsuuDr;
         "forge-1.5.2" = _VraICRw9;
         "forge-1.6.4" = _5OGuyvoC;
         "forge-1.7.10" = _fl9jer5i;
@@ -274,6 +280,7 @@ let
         "neoforge-1.20.1" = _fNgu12bx;
         "neoforge-1.20.4" = _6cXbMBAA;
         "neoforge-1.21.1" = _mhteXGK9;
+        "neoforge-1.21.11" = _PbFsuuDr;
         "pkg-1.0.0.149" = _VraICRw9;
         "pkg-1.0.1.268" = _5OGuyvoC;
         "pkg-1.1.2.331" = _Z0UNh81L;
@@ -317,7 +324,8 @@ let
         "pkg-3.5.0.151" = _igIW0qtz;
         "pkg-3.5.0.155" = _mhteXGK9;
         "pkg-3.3.0.159" = _fNgu12bx;
-        "default" = _fNgu12bx;
+        "pkg-3.6.0.172" = _PbFsuuDr;
+        "default" = _PbFsuuDr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cb-multipart";

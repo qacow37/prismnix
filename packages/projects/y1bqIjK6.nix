@@ -76,6 +76,11 @@ let
             "file" = "salisarcana-v2.10.0.jar";
             "hash" = "sha512-1tJyMolLstseYKPN13Hbu8/bd6AiNl1/oNSOsijltefARUHY/Tf0AVS4eW6Bf0h3cdK1ZJI1lg/e8uNHp6zF5w==";
         };
+        _g8qU0Qyx = {
+            "id" = "g8qU0Qyx";
+            "file" = "salisarcana-v2.11.0.jar";
+            "hash" = "sha512-Ax+LVd4/wmQq/rpUOcAag5NWRyTGWxPFWlgYlT5Fcfv0DWBbX5YbTfeKghPtT0c2mFdMzG1pFYh8+m0NWiZ/Yw==";
+        };
     in {
         "iQpPHQYs" = _iQpPHQYs;
         "1NQMKQUn" = _1NQMKQUn;
@@ -92,7 +97,8 @@ let
         "d6Krc7Gl" = _d6Krc7Gl;
         "9PsgpJUk" = _9PsgpJUk;
         "k9v1ZXPX" = _k9v1ZXPX;
-        "forge-1.7.10" = _k9v1ZXPX;
+        "g8qU0Qyx" = _g8qU0Qyx;
+        "forge-1.7.10" = _g8qU0Qyx;
         "pkg-v1.0.0" = _iQpPHQYs;
         "pkg-v1.0.1" = _1NQMKQUn;
         "pkg-v1.1.0" = _v643Al05;
@@ -108,7 +114,8 @@ let
         "pkg-2.9.0" = _d6Krc7Gl;
         "pkg-v2.9.1" = _9PsgpJUk;
         "pkg-v2.10.0" = _k9v1ZXPX;
-        "default" = _k9v1ZXPX;
+        "pkg-2.11.0" = _g8qU0Qyx;
+        "default" = _g8qU0Qyx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "salis-arcana";

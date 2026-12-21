@@ -256,6 +256,11 @@ let
             "file" = "splendid_slimes-0.20.5.jar";
             "hash" = "sha512-9l/sV8XJVRnYZw6nT0WynnTehU2DMOx49mDwZWGuOXiAKw8EFA8K3jPf/qygifQhq5d//VwsemUo44c9ej0QvA==";
         };
+        _d1KLL0pq = {
+            "id" = "d1KLL0pq";
+            "file" = "splendid_slimes-0.21.0.jar";
+            "hash" = "sha512-gc+YFNBgaJcxV/TMVWLOUGm4D//272PAdx5i5DYikJg5PKCuSXaZHsfZKQFHo6ZH3aZepHl7E9+sWzgYLKKbZw==";
+        };
     in {
         "rDiCpicQ" = _rDiCpicQ;
         "7QH74qdO" = _7QH74qdO;
@@ -308,7 +313,8 @@ let
         "LfSiCRFi" = _LfSiCRFi;
         "PvwMuZXj" = _PvwMuZXj;
         "wIRK6YDI" = _wIRK6YDI;
-        "forge-1.20.1" = _wIRK6YDI;
+        "d1KLL0pq" = _d1KLL0pq;
+        "forge-1.20.1" = _d1KLL0pq;
         "pkg-0.1.0" = _rDiCpicQ;
         "pkg-0.1.1" = _7QH74qdO;
         "pkg-0.2.0" = _cjWSEDR2;
@@ -360,7 +366,8 @@ let
         "pkg-0.20.3" = _LfSiCRFi;
         "pkg-0.20.4" = _PvwMuZXj;
         "pkg-0.20.5" = _wIRK6YDI;
-        "default" = _wIRK6YDI;
+        "pkg-0.21.0" = _d1KLL0pq;
+        "default" = _d1KLL0pq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "splendid-slimes";

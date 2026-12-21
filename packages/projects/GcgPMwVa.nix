@@ -46,6 +46,26 @@ let
             "file" = "alphabelow-1.0.3-fabric.jar";
             "hash" = "sha512-Iq4DG0pPWAhGXEwooN3LyDk1P2ErvtuDGTSMzjo0Akf6Mz++2OCkLXkWC4uaaKW+y7O77rdrChxuXCVc82lbgQ==";
         };
+        _STZYTTO3 = {
+            "id" = "STZYTTO3";
+            "file" = "alphabelow-1.0.4-forge-1.20.1.jar";
+            "hash" = "sha512-aSYCgOSfVemau5fYhye33/b7g3Pu5O2Dzg5eOYWTY6IuojItcE5bFfgdNfDjXBuf35qKNG4bEUJij4xm5I+fXQ==";
+        };
+        _ISilfB5T = {
+            "id" = "ISilfB5T";
+            "file" = "alphabelow-1.0.4-fabric-1.20.1.jar";
+            "hash" = "sha512-JHjcxWLab87u0YGcZq1NB4AjvqPDwOrlrOagGxrDN8t8OkItpTj59dSUcFYoJR0v/5Ple2mvdIymEWw7l5pCXA==";
+        };
+        _m2I5x6Rq = {
+            "id" = "m2I5x6Rq";
+            "file" = "alphabelow-1.0.4-neoforge-1.21.1.jar";
+            "hash" = "sha512-445jloM+c/cuQEGtbdsV+Y6WIulFUJIjOnYju3dGVMUiC8BfFG4uxOma6fLbD32XdObgpWlqmrvpExw5HIJCHg==";
+        };
+        _Hsz37QFu = {
+            "id" = "Hsz37QFu";
+            "file" = "alphabelow-1.0.4-fabric-1.21.1.jar";
+            "hash" = "sha512-Mx9zGDQImykwOIYxFK7C7Bd1q1xpJgfvmlqKw+tgJn8gy4PyGP3Ds8PzGHSiCJ92sK/RExb2iwg6bJqVCMarRQ==";
+        };
     in {
         "FQNED7YD" = _FQNED7YD;
         "i5yiGo8P" = _i5yiGo8P;
@@ -56,8 +76,14 @@ let
         "2jYQxzUr" = _2jYQxzUr;
         "pLNfbuU5" = _pLNfbuU5;
         "LQHPqU26" = _LQHPqU26;
-        "fabric-1.20.1" = _LQHPqU26;
-        "forge-1.20.1" = _pLNfbuU5;
+        "STZYTTO3" = _STZYTTO3;
+        "ISilfB5T" = _ISilfB5T;
+        "m2I5x6Rq" = _m2I5x6Rq;
+        "Hsz37QFu" = _Hsz37QFu;
+        "fabric-1.20.1" = _ISilfB5T;
+        "fabric-1.21.1" = _Hsz37QFu;
+        "forge-1.20.1" = _STZYTTO3;
+        "neoforge-1.21.1" = _m2I5x6Rq;
         "pkg-1.0.0-beta.1" = _FQNED7YD;
         "pkg-1.0.0-beta.2" = _i5yiGo8P;
         "pkg-1.0.0" = _s7vi1S0p;
@@ -67,7 +93,11 @@ let
         "pkg-1.0.2-fabric" = _2jYQxzUr;
         "pkg-1.0.3-forge" = _pLNfbuU5;
         "pkg-1.0.3-fabric" = _LQHPqU26;
-        "default" = _LQHPqU26;
+        "pkg-1.0.4-forge" = _STZYTTO3;
+        "pkg-1.0.4-fabric" = _ISilfB5T;
+        "pkg-1.0.4-neoforge-1.21.1" = _m2I5x6Rq;
+        "pkg-1.0.4-fabric-1.21.1" = _Hsz37QFu;
+        "default" = _Hsz37QFu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "alpha-below";

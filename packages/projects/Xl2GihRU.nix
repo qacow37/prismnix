@@ -56,6 +56,16 @@ let
             "file" = "ore-vein-miner-3.2.0.jar";
             "hash" = "sha512-jdURncvq8DS8nquxr4oAHB25EUclcJr6/GGQWctUUqyuRzUxpyLrMkaf1+OPKlPbmFBTFv0j+TIGzlutBmmywQ==";
         };
+        _7ymKZJsq = {
+            "id" = "7ymKZJsq";
+            "file" = "OreVeinMiner-26.4.zip";
+            "hash" = "sha512-KEWMtKJACsWRWulHH7dP568Oc4z0VWk+O9UKpVFRy0lk+NQ/02weW84iBJZC72qR+yI7aYXibc1ke7jnoxK6Ag==";
+        };
+        _szXt9idA = {
+            "id" = "szXt9idA";
+            "file" = "ore-vein-miner-26.4.jar";
+            "hash" = "sha512-8KIVsd0CMYWXuFiWKOYlO8PImNOXhx4CgakwdC2hXKJkm3oTZlI4dGLefSN2g3yGW6tujnVnjPVf8BbABL036w==";
+        };
     in {
         "XR7sQrfB" = _XR7sQrfB;
         "j2ZdNHeW" = _j2ZdNHeW;
@@ -68,6 +78,8 @@ let
         "78suV529" = _78suV529;
         "a5M26JUo" = _a5M26JUo;
         "HtmvbbUp" = _HtmvbbUp;
+        "7ymKZJsq" = _7ymKZJsq;
+        "szXt9idA" = _szXt9idA;
         "datapack-1.16" = _XR7sQrfB;
         "datapack-1.16.1" = _XR7sQrfB;
         "datapack-1.16.2" = _XR7sQrfB;
@@ -127,6 +139,8 @@ let
         "datapack-26.2-rc-2" = _qBkPSAEs;
         "datapack-26.2" = _qBkPSAEs;
         "datapack-26.3" = _78suV529;
+        "datapack-26.4" = _7ymKZJsq;
+        "datapack-26.4.1" = _7ymKZJsq;
         "fabric-1.16" = _X8xXf5lO;
         "fabric-1.16.1" = _X8xXf5lO;
         "fabric-1.16.2" = _X8xXf5lO;
@@ -198,6 +212,8 @@ let
         "fabric-26.4-snapshot-10" = _HtmvbbUp;
         "fabric-26.4-pre-1" = _HtmvbbUp;
         "fabric-26.4-pre-2" = _HtmvbbUp;
+        "fabric-26.4" = _szXt9idA;
+        "fabric-26.4.1" = _szXt9idA;
         "forge-1.16" = _X8xXf5lO;
         "forge-1.16.1" = _X8xXf5lO;
         "forge-1.16.2" = _X8xXf5lO;
@@ -269,6 +285,8 @@ let
         "forge-26.4-snapshot-10" = _HtmvbbUp;
         "forge-26.4-pre-1" = _HtmvbbUp;
         "forge-26.4-pre-2" = _HtmvbbUp;
+        "forge-26.4" = _szXt9idA;
+        "forge-26.4.1" = _szXt9idA;
         "neoforge-1.16" = _X8xXf5lO;
         "neoforge-1.16.1" = _X8xXf5lO;
         "neoforge-1.16.2" = _X8xXf5lO;
@@ -340,6 +358,8 @@ let
         "neoforge-26.4-snapshot-10" = _HtmvbbUp;
         "neoforge-26.4-pre-1" = _HtmvbbUp;
         "neoforge-26.4-pre-2" = _HtmvbbUp;
+        "neoforge-26.4" = _szXt9idA;
+        "neoforge-26.4.1" = _szXt9idA;
         "quilt-1.16" = _X8xXf5lO;
         "quilt-1.16.1" = _X8xXf5lO;
         "quilt-1.16.2" = _X8xXf5lO;
@@ -411,6 +431,8 @@ let
         "quilt-26.4-snapshot-10" = _HtmvbbUp;
         "quilt-26.4-pre-1" = _HtmvbbUp;
         "quilt-26.4-pre-2" = _HtmvbbUp;
+        "quilt-26.4" = _szXt9idA;
+        "quilt-26.4.1" = _szXt9idA;
         "pkg-1.16.5" = _XR7sQrfB;
         "pkg-7.01R" = _WoB0ApFU;
         "pkg-26.x" = _qBkPSAEs;
@@ -419,7 +441,9 @@ let
         "pkg-26.x+mod" = _AD37jHuG;
         "pkg-3.2.0" = _78suV529;
         "pkg-3.2.0+mod" = _HtmvbbUp;
-        "default" = _HtmvbbUp;
+        "pkg-26.4" = _7ymKZJsq;
+        "pkg-26.4+mod" = _szXt9idA;
+        "default" = _szXt9idA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ore-vein-miner";

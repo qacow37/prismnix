@@ -86,6 +86,16 @@ let
             "file" = "lockiprefixes-legacy-3.0.5.jar";
             "hash" = "sha512-Vh2N8+Em3cai7S2JfnMJRNOBdKc5etO58aX/TA7Ht1xoP30kx+CtrG5IBFwCU6XTIW4CJQQM2k/OnjVVxHGAoA==";
         };
+        _Sf9lEK6M = {
+            "id" = "Sf9lEK6M";
+            "file" = "lockiprefixes-paper-3.0.6-beta.1.jar";
+            "hash" = "sha512-9vvToO5X5xQT+vsiQJ2JGyUCa8hoZIlAjcH2yDgT58XMwdF3LwNbNSJP0OWDHFnQ069cM8CvYgmv82iQsU/LAg==";
+        };
+        _kFPiFKFg = {
+            "id" = "kFPiFKFg";
+            "file" = "lockiprefixes-spigot-3.0.6-beta.1.jar";
+            "hash" = "sha512-Z6s4/3jBbw1+I4bZpqBqOJnjED9u91dwU0gZZuyWzWfsQQnd+FgkLg49zEi8MkvYMz7ikj84ZOUvUaTpluqfhw==";
+        };
     in {
         "uw6lkboG" = _uw6lkboG;
         "i3ykoCOc" = _i3ykoCOc;
@@ -104,6 +114,8 @@ let
         "uiJ9Zweo" = _uiJ9Zweo;
         "XFlRVK0Z" = _XFlRVK0Z;
         "iZcLRPho" = _iZcLRPho;
+        "Sf9lEK6M" = _Sf9lEK6M;
+        "kFPiFKFg" = _kFPiFKFg;
         "paper-1.17" = _uiJ9Zweo;
         "paper-1.17.1" = _uiJ9Zweo;
         "paper-1.18" = _uiJ9Zweo;
@@ -186,6 +198,7 @@ let
         "paper-26.1" = _9LbGFZGj;
         "paper-26.1.1" = _9LbGFZGj;
         "paper-26.1.2" = _9LbGFZGj;
+        "paper-26.4.1" = _Sf9lEK6M;
         "purpur-1.17" = _uiJ9Zweo;
         "purpur-1.17.1" = _uiJ9Zweo;
         "purpur-1.18" = _uiJ9Zweo;
@@ -235,6 +248,7 @@ let
         "purpur-26.1" = _9LbGFZGj;
         "purpur-26.1.1" = _9LbGFZGj;
         "purpur-26.1.2" = _9LbGFZGj;
+        "purpur-26.4.1" = _Sf9lEK6M;
         "spigot-1.17" = _uiJ9Zweo;
         "spigot-1.17.1" = _uiJ9Zweo;
         "spigot-1.18" = _uiJ9Zweo;
@@ -317,6 +331,7 @@ let
         "spigot-26.1" = _9LbGFZGj;
         "spigot-26.1.1" = _9LbGFZGj;
         "spigot-26.1.2" = _9LbGFZGj;
+        "spigot-26.4.1" = _kFPiFKFg;
         "bukkit-1.7.2" = _ty2mmZ6S;
         "bukkit-1.7.3" = _ty2mmZ6S;
         "bukkit-1.7.4" = _ty2mmZ6S;
@@ -406,7 +421,9 @@ let
         "pkg-3.0.0" = _ty2mmZ6S;
         "pkg-3.0.4" = _61YEMxi6;
         "pkg-3.0.5" = _iZcLRPho;
-        "default" = _iZcLRPho;
+        "pkg-3.0.6-beta.1-paper" = _Sf9lEK6M;
+        "pkg-3.0.6-beta.1-spigot" = _kFPiFKFg;
+        "default" = _kFPiFKFg;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lockiprefixes";

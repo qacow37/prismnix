@@ -181,6 +181,16 @@ let
             "file" = "enchantment-tooltips-11.0.1+26.2.jar";
             "hash" = "sha512-uLh7XuWTm23g8YBLzqaMXDAD0yIz6WkFx1cKm0+D6+eM7PuzFCDlTB/9ms/uhwyXS93ST3UPBVjG3ot7PNP12w==";
         };
+        _psrTFOh3 = {
+            "id" = "psrTFOh3";
+            "file" = "enchantment-tooltips-12.0.0+26.3.jar";
+            "hash" = "sha512-/c3SrHFazbDpcRdas4vP8Hx6K1aLjo5Vuhsa5FPh/1hfaCQv7CNpfBe38gKlbdiXeVzA2aMY/8XplYw/FvF5aA==";
+        };
+        _UokHatnh = {
+            "id" = "UokHatnh";
+            "file" = "enchantment-tooltips-13.0.0+26.4.jar";
+            "hash" = "sha512-nGbX61Gnnk6DVujKE20grP3wKmfLAxwwbMaK3Hg1nOSXjKn7wozWz35izTQPmXu14lRFinYmtNV3X3uI+lzZGA==";
+        };
     in {
         "OZzLAU8i" = _OZzLAU8i;
         "miDff3QC" = _miDff3QC;
@@ -218,6 +228,8 @@ let
         "fWhh0Fib" = _fWhh0Fib;
         "9WY7GFeE" = _9WY7GFeE;
         "rrL2BiZx" = _rrL2BiZx;
+        "psrTFOh3" = _psrTFOh3;
+        "UokHatnh" = _UokHatnh;
         "fabric-1.20" = _SlWraqad;
         "fabric-1.20.1" = _SlWraqad;
         "fabric-1.20.2" = _HNHm3Duj;
@@ -242,6 +254,9 @@ let
         "fabric-26.1.1" = _fWhh0Fib;
         "fabric-26.1.2" = _fWhh0Fib;
         "fabric-26.2" = _rrL2BiZx;
+        "fabric-26.3" = _psrTFOh3;
+        "fabric-26.4" = _UokHatnh;
+        "fabric-26.4.1" = _UokHatnh;
         "pkg-1.0.0" = _PNGk9ah2;
         "pkg-1.1.0" = _Ml7mGo1L;
         "pkg-2.1.0" = _lzjegaVu;
@@ -273,7 +288,9 @@ let
         "pkg-10.0.0+26.1" = _fWhh0Fib;
         "pkg-11.0.0+26.2" = _9WY7GFeE;
         "pkg-11.0.1+26.2" = _rrL2BiZx;
-        "default" = _rrL2BiZx;
+        "pkg-12.0.0+26.3" = _psrTFOh3;
+        "pkg-13.0.0+26.4" = _UokHatnh;
+        "default" = _UokHatnh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantment-tooltips";

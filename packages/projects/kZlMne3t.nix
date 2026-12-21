@@ -111,6 +111,11 @@ let
             "file" = "wanderingtraveler-fabric-2.0.0.jar";
             "hash" = "sha512-4oqEAt9IkawhkymRAHWIVDdXxONui9RhaFbA0iXkED1vb8CLlCYOHx/3OI4i6FyYmQaU7JZhRtvDk7gkzo170A==";
         };
+        _k8Hj1Jd0 = {
+            "id" = "k8Hj1Jd0";
+            "file" = "wanderingtraveler-neoforge-2.0.1.jar";
+            "hash" = "sha512-JJllUk8rhuHwQ+MlLs+0pYjLTV5vesSOFayUWWVhx8Gz1LktrFhc8psxbV/RdNsr/umSoyC7ARZu0xmYGyXDDA==";
+        };
     in {
         "QzzPGAEf" = _QzzPGAEf;
         "alZzRKcW" = _alZzRKcW;
@@ -134,6 +139,7 @@ let
         "DwhOpKFY" = _DwhOpKFY;
         "mEmCTJln" = _mEmCTJln;
         "sAqy46bB" = _sAqy46bB;
+        "k8Hj1Jd0" = _k8Hj1Jd0;
         "fabric-26.1" = _sAqy46bB;
         "fabric-26.1.1" = _sAqy46bB;
         "fabric-26.1.2" = _sAqy46bB;
@@ -174,26 +180,27 @@ let
         "quilt-1.20.1" = _sAqy46bB;
         "quilt-26.3" = _sAqy46bB;
         "quilt-26.4" = _sAqy46bB;
-        "neoforge-26.1" = _mEmCTJln;
-        "neoforge-26.1.1" = _mEmCTJln;
-        "neoforge-26.1.2" = _mEmCTJln;
-        "neoforge-26.2" = _mEmCTJln;
+        "neoforge-26.1" = _k8Hj1Jd0;
+        "neoforge-26.1.1" = _k8Hj1Jd0;
+        "neoforge-26.1.2" = _k8Hj1Jd0;
+        "neoforge-26.2" = _k8Hj1Jd0;
         "neoforge-1.21.6" = _nMy40y1U;
         "neoforge-1.21.7" = _nMy40y1U;
         "neoforge-1.21.8" = _nMy40y1U;
         "neoforge-1.21.9" = _nMy40y1U;
         "neoforge-1.21.10" = _nMy40y1U;
-        "neoforge-1.21.11" = _mEmCTJln;
-        "neoforge-1.21" = _mEmCTJln;
-        "neoforge-1.21.1" = _mEmCTJln;
+        "neoforge-1.21.11" = _k8Hj1Jd0;
+        "neoforge-1.21" = _k8Hj1Jd0;
+        "neoforge-1.21.1" = _k8Hj1Jd0;
         "neoforge-1.21.2" = _nMy40y1U;
         "neoforge-1.21.3" = _nMy40y1U;
         "neoforge-1.21.4" = _nMy40y1U;
         "neoforge-1.21.5" = _nMy40y1U;
         "neoforge-1.20" = _tauYG2YZ;
-        "neoforge-1.20.1" = _mEmCTJln;
-        "neoforge-26.3" = _mEmCTJln;
-        "neoforge-26.4" = _mEmCTJln;
+        "neoforge-1.20.1" = _k8Hj1Jd0;
+        "neoforge-26.3" = _k8Hj1Jd0;
+        "neoforge-26.4" = _k8Hj1Jd0;
+        "neoforge-26.4.1" = _k8Hj1Jd0;
         "forge-1.21.11" = _luUGmMUB;
         "forge-1.21.1" = _luUGmMUB;
         "forge-1.20" = _DwhOpKFY;
@@ -220,7 +227,8 @@ let
         "pkg-2.0.0+forge" = _DwhOpKFY;
         "pkg-2.0.0+neoforge" = _mEmCTJln;
         "pkg-2.0.0+fabric" = _sAqy46bB;
-        "default" = _sAqy46bB;
+        "pkg-2.0.1+neoforge" = _k8Hj1Jd0;
+        "default" = _k8Hj1Jd0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wandering-traveler";

@@ -66,6 +66,11 @@ let
             "file" = "3D_Food v1.12.2.zip";
             "hash" = "sha512-qdcsbp75FuQ4uVP8NYwgov7MYyUQk+GNU3LFvY7tfxyAQKDHNfiV70DOM74Y7InV91WSZHCwF+LIuObS0LT5iw==";
         };
+        _KXUsJwnP = {
+            "id" = "KXUsJwnP";
+            "file" = "3D_Food v1.13.4.zip";
+            "hash" = "sha512-P9+J70ug/Zew2/eZIqLeL/k/R2QK6NGABlFJTIFpMCCF23uBITvcATJLC3iyOV1/8Ca+74kpr4Dxpjx3+/baRw==";
+        };
     in {
         "RDqXH4RK" = _RDqXH4RK;
         "Zec52hjU" = _Zec52hjU;
@@ -80,13 +85,14 @@ let
         "eFwpVHyS" = _eFwpVHyS;
         "cgKHlRxg" = _cgKHlRxg;
         "8AkDwrpS" = _8AkDwrpS;
-        "minecraft-1.21.5" = _8AkDwrpS;
-        "minecraft-1.21.6" = _8AkDwrpS;
-        "minecraft-1.21.7" = _8AkDwrpS;
-        "minecraft-1.21.8" = _8AkDwrpS;
-        "minecraft-1.21.9" = _8AkDwrpS;
-        "minecraft-1.21.10" = _8AkDwrpS;
-        "minecraft-1.21.11" = _8AkDwrpS;
+        "KXUsJwnP" = _KXUsJwnP;
+        "minecraft-1.21.5" = _KXUsJwnP;
+        "minecraft-1.21.6" = _KXUsJwnP;
+        "minecraft-1.21.7" = _KXUsJwnP;
+        "minecraft-1.21.8" = _KXUsJwnP;
+        "minecraft-1.21.9" = _KXUsJwnP;
+        "minecraft-1.21.10" = _KXUsJwnP;
+        "minecraft-1.21.11" = _KXUsJwnP;
         "minecraft-1.20" = _F2hExqhF;
         "minecraft-1.20.1" = _F2hExqhF;
         "minecraft-23w31a" = _F2hExqhF;
@@ -143,12 +149,14 @@ let
         "minecraft-24w44a" = _F2hExqhF;
         "minecraft-24w45a" = _F2hExqhF;
         "minecraft-24w46a" = _F2hExqhF;
-        "minecraft-1.21.4" = _8AkDwrpS;
-        "minecraft-26.1" = _8AkDwrpS;
-        "minecraft-26.1.1" = _8AkDwrpS;
-        "minecraft-26.1.2" = _8AkDwrpS;
-        "minecraft-26.3" = _8AkDwrpS;
-        "minecraft-26.2" = _8AkDwrpS;
+        "minecraft-1.21.4" = _KXUsJwnP;
+        "minecraft-26.1" = _KXUsJwnP;
+        "minecraft-26.1.1" = _KXUsJwnP;
+        "minecraft-26.1.2" = _KXUsJwnP;
+        "minecraft-26.3" = _KXUsJwnP;
+        "minecraft-26.2" = _KXUsJwnP;
+        "minecraft-26.4.1" = _KXUsJwnP;
+        "minecraft-26.4" = _KXUsJwnP;
         "pkg-1.1" = _RDqXH4RK;
         "pkg-1.2" = _Zec52hjU;
         "pkg-1.3" = _EwQeSxCO;
@@ -162,7 +170,8 @@ let
         "pkg-1.11" = _eFwpVHyS;
         "pkg-1.12" = _cgKHlRxg;
         "pkg-1.12.2" = _8AkDwrpS;
-        "default" = _8AkDwrpS;
+        "pkg-1.13.4" = _KXUsJwnP;
+        "default" = _KXUsJwnP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "3d-foods";

@@ -81,6 +81,16 @@ let
             "file" = "villagemasquerade-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-1X1Ntm23QjxK5Ge+kxuYkEHviy98qcdrmeJLew730O51phYo4nvak6nPHbYLgLXeLjy0i/6J/cojcEuMsuLJGw==";
         };
+        _Wg4T5lma = {
+            "id" = "Wg4T5lma";
+            "file" = "villagemasquerade-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-3fYjH1roCxh9JtYye3FS435TeogscbdEBbaQWfW0FB3ydDo2VwHi0LQ5v0W1uBSL1ENnNVUC1h3Fn1Pms/srKw==";
+        };
+        _YP094is0 = {
+            "id" = "YP094is0";
+            "file" = "villagemasquerade-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-/A0wThrlD9g3AIeQynOPZIM//FbV9uejiqyFrDvYzW2cQ0U38l8S/a73Fq8JLCKfKVN8guGQ6B9KQ9fKbQ+GsQ==";
+        };
     in {
         "iOJ8XME2" = _iOJ8XME2;
         "OO5aUk4U" = _OO5aUk4U;
@@ -98,6 +108,8 @@ let
         "2Hj16M4l" = _2Hj16M4l;
         "Hv8Lo7FL" = _Hv8Lo7FL;
         "ZLtgRQkp" = _ZLtgRQkp;
+        "Wg4T5lma" = _Wg4T5lma;
+        "YP094is0" = _YP094is0;
         "fabric-1.21.10" = _iOJ8XME2;
         "fabric-1.21.5" = _gCi8icvQ;
         "fabric-1.21.8" = _kDas7tdK;
@@ -107,7 +119,8 @@ let
         "fabric-26.1.2" = _wT9sFFz2;
         "fabric-26.2" = _XmxfIeqS;
         "fabric-26.3" = _NhCCM1f5;
-        "fabric-26.4" = _Hv8Lo7FL;
+        "fabric-26.4" = _YP094is0;
+        "fabric-26.4.1" = _YP094is0;
         "neoforge-1.21.10" = _OO5aUk4U;
         "neoforge-1.21.5" = _6T3NgUwf;
         "neoforge-1.21.8" = _eNYncZNM;
@@ -117,7 +130,8 @@ let
         "neoforge-26.1.2" = _A85OdENM;
         "neoforge-26.2" = _gTsobukF;
         "neoforge-26.3" = _2Hj16M4l;
-        "neoforge-26.4" = _ZLtgRQkp;
+        "neoforge-26.4" = _Wg4T5lma;
+        "neoforge-26.4.1" = _Wg4T5lma;
         "pkg-21.10.0" = _OO5aUk4U;
         "pkg-v21.5.0-1.21.5-Fabric" = _gCi8icvQ;
         "pkg-v21.8.0-1.21.8-Fabric" = _kDas7tdK;
@@ -128,7 +142,8 @@ let
         "pkg-26.2.0" = _gTsobukF;
         "pkg-26.3.0" = _2Hj16M4l;
         "pkg-26.4.0" = _ZLtgRQkp;
-        "default" = _ZLtgRQkp;
+        "pkg-26.4.1" = _YP094is0;
+        "default" = _YP094is0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "village-masquerade";

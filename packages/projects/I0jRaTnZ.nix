@@ -36,6 +36,11 @@ let
             "file" = "Smooth Field (OwnVerse Edition) 1.20-26x v.05.zip";
             "hash" = "sha512-eoeSyFnLibtSaMf7zWczY4byIrnk6jCAdokJhmRCvr9g7ibVU0Pv+uav4CaiVqOL1oJOIbtTONJoo84NZ0QA6w==";
         };
+        _2Y76Gxu1 = {
+            "id" = "2Y76Gxu1";
+            "file" = "Smooth Field 26.4 v.06.zip";
+            "hash" = "sha512-l1sNM729AsaG8IrE2ZuE77F3Bpcae9c6tMnqbE2kzjKOOELFZBAuPpTgVrw5t9fGqaD+d72Si/UI4OMYPWYrMg==";
+        };
     in {
         "s0xNzB1r" = _s0xNzB1r;
         "bEn6oxqb" = _bEn6oxqb;
@@ -44,6 +49,7 @@ let
         "fGJUd1Q5" = _fGJUd1Q5;
         "8D5Epxfg" = _8D5Epxfg;
         "vlmHb2hI" = _vlmHb2hI;
+        "2Y76Gxu1" = _2Y76Gxu1;
         "minecraft-1.20" = _vlmHb2hI;
         "minecraft-1.20.1" = _vlmHb2hI;
         "minecraft-1.20.2" = _vlmHb2hI;
@@ -173,12 +179,15 @@ let
         "minecraft-26.4-snapshot-7" = _vlmHb2hI;
         "minecraft-26.4-snapshot-6" = _vlmHb2hI;
         "minecraft-26.4-snapshot-5" = _vlmHb2hI;
+        "minecraft-26.4.1" = _2Y76Gxu1;
+        "minecraft-26.4" = _2Y76Gxu1;
         "pkg-1.20-1.21.11" = _s0xNzB1r;
         "pkg-v.02" = _7Vg16XON;
         "pkg-v.03" = _fGJUd1Q5;
         "pkg-v0.4" = _8D5Epxfg;
         "pkg-v.05-(OwnVerse-Edition)" = _vlmHb2hI;
-        "default" = _vlmHb2hI;
+        "pkg-v.06-26.4" = _2Y76Gxu1;
+        "default" = _2Y76Gxu1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fast-grass+fps-boost";

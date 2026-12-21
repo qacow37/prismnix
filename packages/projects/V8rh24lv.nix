@@ -151,6 +151,11 @@ let
             "file" = "spearcore-1.20.1-forge-3.3.0.jar";
             "hash" = "sha512-vBQT56lN0HqzeY0oQ1nftujUzahaCAVu1FKDGRxy018wuA8HYG7Rxl3+rXLgvUpWXK05hLcRtkWURzNIvvOxCA==";
         };
+        _3z8iNYYZ = {
+            "id" = "3z8iNYYZ";
+            "file" = "spearcore-1.21.1-neo-3.3.1.jar";
+            "hash" = "sha512-FyDrWjdoUaf9dPWZsy2eIIGhaDukOlNtwWrPClgV3ZVUhF+0MLNMT4qS9DGDHGSUclNulPVnmHNKPO6s/vW6Ig==";
+        };
     in {
         "XKgNFzEv" = _XKgNFzEv;
         "Nk8Aj7TN" = _Nk8Aj7TN;
@@ -182,7 +187,8 @@ let
         "rL3McWRN" = _rL3McWRN;
         "vLRoVjLY" = _vLRoVjLY;
         "bRhzUuWF" = _bRhzUuWF;
-        "neoforge-1.21.1" = _vLRoVjLY;
+        "3z8iNYYZ" = _3z8iNYYZ;
+        "neoforge-1.21.1" = _3z8iNYYZ;
         "forge-1.20.1" = _bRhzUuWF;
         "pkg-1.0.0" = _XKgNFzEv;
         "pkg-1.1.0" = _Nk8Aj7TN;
@@ -209,7 +215,8 @@ let
         "pkg-3.2.1" = _uKNmsQOg;
         "pkg-3.2.2" = _rL3McWRN;
         "pkg-3.3.0" = _bRhzUuWF;
-        "default" = _bRhzUuWF;
+        "pkg-3.3.1" = _3z8iNYYZ;
+        "default" = _3z8iNYYZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spear-core";

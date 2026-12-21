@@ -141,6 +141,21 @@ let
             "file" = "aerodynamics4mc-compat-create-aeronautics-1.0.0-neoforge+1.21.1.jar";
             "hash" = "sha512-ZiXKob5wjapK9nB1sML8kFkR0DngfAKBKHGEcNau10cKSTklsKgSm+ZQnKbkjFuiGVJGCFA0DRijwwX6AObEWQ==";
         };
+        _4Nwyfv3O = {
+            "id" = "4Nwyfv3O";
+            "file" = "aerodynamics4mc-bundled-1.1.0-fabric+1.21.11.jar";
+            "hash" = "sha512-iBXGe1E+Tops0sBfIOHJ55QTlk+TJUOf/FlGA04LUsFQ1/pVRGeq5Enl4WtVdgOFaCXLsBqzTmr05aicWn5AKQ==";
+        };
+        _AWcsl8ZK = {
+            "id" = "AWcsl8ZK";
+            "file" = "aerodynamics4mc-bundled-1.1.0-neoforge+1.21.1.jar";
+            "hash" = "sha512-M9YA5AIqgWqsrNXVEKwYwclCvASyRv2S9tEG1qe0F8/WstM/mxLHHWJc1l1qbf5cPAQEX0tQNxypz7nPDcwEVg==";
+        };
+        _tOuLLX3X = {
+            "id" = "tOuLLX3X";
+            "file" = "aerodynamics4mc-bundled-1.1.0-neoforge+1.21.11.jar";
+            "hash" = "sha512-w9m8brckWv/GwnFZlQVU+LFPa2R+0iFiUxcG4F3A5yezh95nYhY+/uk1nSTcCgnArGz4io37UHJpdbjFuoVdzA==";
+        };
     in {
         "fGqkrCPs" = _fGqkrCPs;
         "cIysS8uI" = _cIysS8uI;
@@ -170,9 +185,12 @@ let
         "EpEIScr3" = _EpEIScr3;
         "3LZG8lPz" = _3LZG8lPz;
         "pCgSWbEY" = _pCgSWbEY;
-        "fabric-1.21.11" = _uaOvRvnQ;
-        "neoforge-1.21.11" = _3LZG8lPz;
-        "neoforge-1.21.1" = _pCgSWbEY;
+        "4Nwyfv3O" = _4Nwyfv3O;
+        "AWcsl8ZK" = _AWcsl8ZK;
+        "tOuLLX3X" = _tOuLLX3X;
+        "fabric-1.21.11" = _4Nwyfv3O;
+        "neoforge-1.21.11" = _tOuLLX3X;
+        "neoforge-1.21.1" = _AWcsl8ZK;
         "pkg-0.1.0-alpha.1" = _fGqkrCPs;
         "pkg-0.1.1-alpha.1" = _avtXlMmj;
         "pkg-0.2" = _KH5ipOzD;
@@ -185,7 +203,8 @@ let
         "pkg-1.0.0" = _l96tOEOY;
         "pkg-1.0.0-Content" = _3LZG8lPz;
         "pkg-1.0.0-Aeronaustics-Compat" = _pCgSWbEY;
-        "default" = _pCgSWbEY;
+        "pkg-1.1.0" = _tOuLLX3X;
+        "default" = _tOuLLX3X;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aerodynamics4mc";

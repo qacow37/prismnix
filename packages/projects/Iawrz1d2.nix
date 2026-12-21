@@ -511,6 +511,26 @@ let
             "file" = "rustling_leaves-fabric-26.3-2.9.3.jar";
             "hash" = "sha512-OrRldyiD9Y2l/l4XSa94eWiIL/pncgVX3CDTGD4tD6CddZkQOgwlVbo+AdH8so6am5ew6YndB56RdaMK0Kydrg==";
         };
+        _1J0rL89e = {
+            "id" = "1J0rL89e";
+            "file" = "rustling_leaves-neoforge-26.4.1-2.9.3.jar";
+            "hash" = "sha512-IOxeLWFXi84DpRM7jmFY2C3BRJuM799pUCBb3DTsTqh0xnWSQm3dCar+76Zs3ugAQKCvbNElXrde4e+QvkNSrA==";
+        };
+        _4B6hHzA5 = {
+            "id" = "4B6hHzA5";
+            "file" = "rustling_leaves-fabric-26.4.1-2.9.3.jar";
+            "hash" = "sha512-MDQ6X4qt0IhdgwD5kzDs3MZI8wtpsq2pkAoca7vsh2p6QBQfyUTKzVfFOkmEO3IuiHUXebAYxS/xYLGh2QPJUQ==";
+        };
+        _Qqm3H7f3 = {
+            "id" = "Qqm3H7f3";
+            "file" = "rustling_leaves-neoforge-26.4.1-2.9.4.jar";
+            "hash" = "sha512-QhX7+1Wer9XNXhN7+o62o8x+uw74mNzJf58uYhBhO/jNJhjTqHy758i7weSDdPATGKZPxTBBxxWNEYBCu/SvbQ==";
+        };
+        _BJTuEuLB = {
+            "id" = "BJTuEuLB";
+            "file" = "rustling_leaves-fabric-26.4.1-2.9.4.jar";
+            "hash" = "sha512-v+AdzYLD2FX1GvOK1SEYSkNVckmwVP878gif1T5vrWa3Vp/VyYRhNXk+ijoyJNM6GvOFKspjXFNMga5iwaFKAA==";
+        };
     in {
         "WhQCepUZ" = _WhQCepUZ;
         "WG5HiN7V" = _WG5HiN7V;
@@ -614,11 +634,17 @@ let
         "MbP2VSSs" = _MbP2VSSs;
         "NAvOHPWQ" = _NAvOHPWQ;
         "yRT2jpvn" = _yRT2jpvn;
+        "1J0rL89e" = _1J0rL89e;
+        "4B6hHzA5" = _4B6hHzA5;
+        "Qqm3H7f3" = _Qqm3H7f3;
+        "BJTuEuLB" = _BJTuEuLB;
         "neoforge-1.21.1" = _na1uZwnr;
         "neoforge-1.21.11" = _euuJiTMz;
         "neoforge-26.2" = _tjed9IRa;
         "neoforge-26.3" = _NAvOHPWQ;
         "neoforge-26.1.2" = _9bTXgQLZ;
+        "neoforge-26.4.1" = _Qqm3H7f3;
+        "neoforge-26.4" = _Qqm3H7f3;
         "forge-1.20.1" = _79HC66Vh;
         "fabric-1.20.1" = _NeYz5u3F;
         "fabric-1.21.11" = _hirQeazD;
@@ -626,6 +652,8 @@ let
         "fabric-1.21.1" = _UDuNf2X6;
         "fabric-26.1.2" = _g8ZmbEIj;
         "fabric-26.3" = _yRT2jpvn;
+        "fabric-26.4.1" = _BJTuEuLB;
+        "fabric-26.4" = _BJTuEuLB;
         "pkg-2.7.0" = _WhQCepUZ;
         "pkg-2.5.0+1.20.1" = _WG5HiN7V;
         "pkg-2.8.0" = _n2IiPx1M;
@@ -728,7 +756,11 @@ let
         "pkg-2.9.3+26.2-fabric" = _MbP2VSSs;
         "pkg-2.9.3+26.3-neoforge" = _NAvOHPWQ;
         "pkg-2.9.3+26.3-fabric" = _yRT2jpvn;
-        "default" = _yRT2jpvn;
+        "pkg-2.9.3+26.4.1-neoforge" = _1J0rL89e;
+        "pkg-2.9.3+26.4.1-fabric" = _4B6hHzA5;
+        "pkg-2.9.4+26.4.1-neoforge" = _Qqm3H7f3;
+        "pkg-2.9.4+26.4.1-fabric" = _BJTuEuLB;
+        "default" = _BJTuEuLB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rustling-leaves";

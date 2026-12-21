@@ -696,6 +696,11 @@ let
             "file" = "furnitury-4.0.1.jar";
             "hash" = "sha512-ngOuT/GhFoBnkT7zWoelp4e1//jTzSfCeufGb2HQDjeeMafPH58WkEaqUIgVBYIj85wDu0WjbgKIflvsFIJY0Q==";
         };
+        _QJVVlRCa = {
+            "id" = "QJVVlRCa";
+            "file" = "furnitury-4.0.1.jar";
+            "hash" = "sha512-RQKwhlgtJQ7IZyYcJrA4/CJ++Hz3GSZJ2/CM9fYl9ZLpTwa/ErlboE5nbG/DEy6dfu189q8+Gi3IBNGDzO3Asg==";
+        };
     in {
         "eoNxkDeQ" = _eoNxkDeQ;
         "8d71cqMB" = _8d71cqMB;
@@ -836,13 +841,14 @@ let
         "7O7UKmVY" = _7O7UKmVY;
         "ugkNf6Tc" = _ugkNf6Tc;
         "YF1ajTu4" = _YF1ajTu4;
+        "QJVVlRCa" = _QJVVlRCa;
         "forge-1.20.1" = _YF1ajTu4;
         "forge-1.19.2" = _WL624TBr;
         "forge-1.19.4" = _rHNtQzBC;
         "forge-1.18.2" = _7PZH9mYk;
         "forge-1.20.4" = _MYiETUVE;
         "neoforge-1.20.4" = _w0TYMc95;
-        "neoforge-1.21.1" = _7O7UKmVY;
+        "neoforge-1.21.1" = _QJVVlRCa;
         "neoforge-1.21.2" = _p2bI3qc8;
         "neoforge-1.21.3" = _p2bI3qc8;
         "neoforge-1.21.4" = _p2bI3qc8;
@@ -966,8 +972,8 @@ let
         "pkg-3.1110" = _tGFATzAK;
         "pkg-4.0.0.1" = _7O7UKmVY;
         "pkg-4.0.0-neoforge-26.3" = _ugkNf6Tc;
-        "pkg-4.0.1" = _YF1ajTu4;
-        "default" = _YF1ajTu4;
+        "pkg-4.0.1" = _QJVVlRCa;
+        "default" = _QJVVlRCa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "furnitury";

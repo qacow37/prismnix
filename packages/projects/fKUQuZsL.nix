@@ -266,6 +266,21 @@ let
             "file" = "kafhud-neoforge-6.4.0+26.4.jar";
             "hash" = "sha512-GKf+7OiICWOkF86jqM9AjvM2dfuQo8ShS7x1DQxgxNRkDvf2c1OcWtQqm4onWiJK7pbF7pamfDdp9RSW7C1Tew==";
         };
+        _xxsvUduX = {
+            "id" = "xxsvUduX";
+            "file" = "kafhud-fabric-6.5.0+26.4.1.jar";
+            "hash" = "sha512-TlMxtB5CXvnaDEQ3M0aSmFIKrrYGkiwStng8ub6/CEpF5rkA2/eluhNxe3oLWf6wohunRJ2/pqLMam288m5loQ==";
+        };
+        _xhMe8DH4 = {
+            "id" = "xhMe8DH4";
+            "file" = "kafhud-forge-6.5.0+26.4.1.jar";
+            "hash" = "sha512-AiXYAQlrhki4qPV5PZ4yAFUbyez/fGUgDFtse4JP2zxCvp6b2fpb0Ab2cAl43IEJH7OnzUwYNAukIlHCA79bbw==";
+        };
+        _DL65mPjk = {
+            "id" = "DL65mPjk";
+            "file" = "kafhud-neoforge-6.5.0+26.4.1.jar";
+            "hash" = "sha512-KITx9hrwVpQ0XZ7469B3eEiJNppE7RPN2zc/mOF76Gzf5o9b5pHtFACKNz/C5PVXSCgRWmR9qtzWvgg3+cXZrw==";
+        };
     in {
         "jkIlg0dh" = _jkIlg0dh;
         "OeyjRNQC" = _OeyjRNQC;
@@ -320,6 +335,9 @@ let
         "6RZi0qKJ" = _6RZi0qKJ;
         "WZunAQka" = _WZunAQka;
         "BIO8S0um" = _BIO8S0um;
+        "xxsvUduX" = _xxsvUduX;
+        "xhMe8DH4" = _xhMe8DH4;
+        "DL65mPjk" = _DL65mPjk;
         "fabric-1.21" = _e9kwWIBF;
         "fabric-1.21.1" = _e9kwWIBF;
         "fabric-1.21.4" = _HCsiY8tU;
@@ -334,6 +352,7 @@ let
         "fabric-26.2" = _WoiTgjcy;
         "fabric-26.3" = _bPPf3H7Q;
         "fabric-26.4" = _6RZi0qKJ;
+        "fabric-26.4.1" = _xxsvUduX;
         "quilt-1.21" = _e9kwWIBF;
         "quilt-1.21.1" = _e9kwWIBF;
         "quilt-1.21.4" = _HCsiY8tU;
@@ -352,6 +371,7 @@ let
         "neoforge-26.2" = _JC7H2sYA;
         "neoforge-26.3" = _8l86YcQD;
         "neoforge-26.4" = _BIO8S0um;
+        "neoforge-26.4.1" = _DL65mPjk;
         "forge-1.21.7" = _HEWRyO32;
         "forge-1.21.8" = _HEWRyO32;
         "forge-1.21.10" = _6ufB6cpO;
@@ -362,6 +382,7 @@ let
         "forge-1.21.11" = _xYRajEoG;
         "forge-26.3" = _ToFnbOu0;
         "forge-26.4" = _WZunAQka;
+        "forge-26.4.1" = _xhMe8DH4;
         "pkg-kafhud-fabric-1.21.1-1.0.0" = _jkIlg0dh;
         "pkg-kafhud-neoforge-1.21.1-1.0.0" = _OeyjRNQC;
         "pkg-kafhud-fabric-1.21.1-1.0.1" = _uPTPVeU6;
@@ -385,7 +406,8 @@ let
         "pkg-6.2.0+26.3" = _ToFnbOu0;
         "pkg-6.3.0+26.4" = _QOuHN1OQ;
         "pkg-6.4.0+26.4" = _BIO8S0um;
-        "default" = _BIO8S0um;
+        "pkg-6.5.0+26.4.1" = _DL65mPjk;
+        "default" = _DL65mPjk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kaf-hud";

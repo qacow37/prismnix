@@ -11,9 +11,15 @@ let
             "file" = "fluidcam-1.0.0.jar";
             "hash" = "sha512-Adc7fGfUM1LycLu/plBOvbYArdVzgJtnt8bzb4uOMZN62M/hx4tBe/p6x5i0J431sdvM9GgFHxwQzO2Am4ihIA==";
         };
+        _8PV8VrjQ = {
+            "id" = "8PV8VrjQ";
+            "file" = "fluidcam-1.8.9-1.0.0.jar";
+            "hash" = "sha512-YIzOur5U0hrSkiLUOgSXAIPBy2HFXfQC0BiXyaBExJjuSi8QYQutT7nCPniqcY4o7ItjhTuGbvQR464vPOVGcA==";
+        };
     in {
         "71tbQnQ0" = _71tbQnQ0;
         "uV3JuDq6" = _uV3JuDq6;
+        "8PV8VrjQ" = _8PV8VrjQ;
         "fabric-1.21.11" = _uV3JuDq6;
         "fabric-1.21" = _uV3JuDq6;
         "fabric-1.21.1" = _uV3JuDq6;
@@ -31,8 +37,9 @@ let
         "fabric-26.1.2" = _uV3JuDq6;
         "fabric-26.2" = _uV3JuDq6;
         "fabric-26.3" = _uV3JuDq6;
-        "pkg-1.0.0" = _uV3JuDq6;
-        "default" = _uV3JuDq6;
+        "forge-1.8.9" = _8PV8VrjQ;
+        "pkg-1.0.0" = _8PV8VrjQ;
+        "default" = _8PV8VrjQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fluidcam";

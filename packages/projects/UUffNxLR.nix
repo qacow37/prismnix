@@ -91,6 +91,21 @@ let
             "file" = "amethystequipment-v1.0.0-neoforge+26.3.jar";
             "hash" = "sha512-AUeOKSldQ1Gfbw/nybQ3pZxtiOi6YaHyO/G7P0LogLlCmewuOsSG39uclK2XV5I/6I37lhCp4Ubheht91anhoA==";
         };
+        _j8MVzjIT = {
+            "id" = "j8MVzjIT";
+            "file" = "amethystequipment-1.0.7-forge+26.4.1.jar";
+            "hash" = "sha512-xQAXTAK+GlbAn5QA55xUN2kr7cIHoMrw3P3NDZbeTsYzOsxEGEHW/i1fU12alOiB/OHlwSpl3A5n+BKqIMiC1w==";
+        };
+        _8EvfVbWM = {
+            "id" = "8EvfVbWM";
+            "file" = "amethystequipment-1.0.7-neoforge+26.4.1.jar";
+            "hash" = "sha512-aYCM00keuirIzdhBxjJBC+MtvHhT7pYjfdbCrpB3vnKQ5IjDsQHTDW+/lCmN3w6m+LCEPQaF7TIShN+ZMitEnw==";
+        };
+        _FYsUCsPt = {
+            "id" = "FYsUCsPt";
+            "file" = "amethystequipment-1.0.7-fabric+26.4.1.jar";
+            "hash" = "sha512-frzs4qjjeW1tHZc63u/9/SR7M2k5FGFtcoxVxP1bOPqDbuBOVggTRMPsKNnitz3k3VddZeHl7EOkWh7w42IoCg==";
+        };
     in {
         "XXFtYLlt" = _XXFtYLlt;
         "n6VsBb07" = _n6VsBb07;
@@ -110,6 +125,9 @@ let
         "9TAYkj44" = _9TAYkj44;
         "M2Z9wtPf" = _M2Z9wtPf;
         "MouxDVV9" = _MouxDVV9;
+        "j8MVzjIT" = _j8MVzjIT;
+        "8EvfVbWM" = _8EvfVbWM;
+        "FYsUCsPt" = _FYsUCsPt;
         "fabric-1.19.4" = _XXFtYLlt;
         "fabric-1.20.1" = _yqCIhhfw;
         "fabric-1.20.2" = _yqCIhhfw;
@@ -119,12 +137,15 @@ let
         "fabric-1.20" = _yqCIhhfw;
         "fabric-1.20.3" = _yqCIhhfw;
         "fabric-1.21" = _M2Z9wtPf;
+        "fabric-26.4.1" = _FYsUCsPt;
         "quilt-1.20.1" = _n6VsBb07;
         "forge-1.20.1" = _JZDzl19C;
         "forge-1.20" = _uqfK6kTG;
+        "forge-26.4.1" = _j8MVzjIT;
         "neoforge-1.20.2" = _jh1hzFqr;
         "neoforge-1.20.4" = _jh1hzFqr;
         "neoforge-26.3" = _MouxDVV9;
+        "neoforge-26.4.1" = _8EvfVbWM;
         "pkg-1.0.8" = _XXFtYLlt;
         "pkg-1.0.10" = _n6VsBb07;
         "pkg-1.1.0" = _uqfK6kTG;
@@ -138,7 +159,8 @@ let
         "pkg-1.0.2" = _IExmVBYf;
         "pkg-1.0.3" = _9TAYkj44;
         "pkg-1.0.4" = _M2Z9wtPf;
-        "default" = _MouxDVV9;
+        "pkg-1.0.7" = _FYsUCsPt;
+        "default" = _FYsUCsPt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "amethyst-equipment";

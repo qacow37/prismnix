@@ -511,6 +511,11 @@ let
             "file" = "VoluminousEnergy-26.4-0.5 Alpha 4a.jar";
             "hash" = "sha512-FNudaHq+9CFcqOKApaxXn90UIqmZUARMcJvglbSHi+jb6gK9Q/W3/YPd1vrwoJnlGXxfrn1B5KisMpMSfhyc4A==";
         };
+        _oFLYcrbG = {
+            "id" = "oFLYcrbG";
+            "file" = "VoluminousEnergy-26.4-0.5 Alpha 4b.jar";
+            "hash" = "sha512-++vdfIFCdKWjWcfVTOhKN2M5xPZJjLvckPsXvGUaHCzFQAc6OEYD5IHbEgfW1K4v+ko2neOAz06ynVCtLtCnDw==";
+        };
     in {
         "fCkmvLa5" = _fCkmvLa5;
         "pAfzSr7Z" = _pAfzSr7Z;
@@ -614,6 +619,7 @@ let
         "qZyE4iKP" = _qZyE4iKP;
         "3dZqIkaw" = _3dZqIkaw;
         "Zs5LbuEU" = _Zs5LbuEU;
+        "oFLYcrbG" = _oFLYcrbG;
         "forge-1.17.1" = _fCkmvLa5;
         "forge-1.18.2" = _fwyIp0dt;
         "forge-1.19" = _KAL5Pw7l;
@@ -629,7 +635,8 @@ let
         "neoforge-26.1.2" = _AtstPeG6;
         "neoforge-26.2" = _qZyE4iKP;
         "neoforge-26.3" = _3dZqIkaw;
-        "neoforge-26.4" = _Zs5LbuEU;
+        "neoforge-26.4" = _oFLYcrbG;
+        "neoforge-26.4.1" = _oFLYcrbG;
         "pkg-1.17.1-0.2 Alpha 4" = _fCkmvLa5;
         "pkg-1.18.2-0.3.1.0" = _pAfzSr7Z;
         "pkg-1.19-0.3.0.0" = _3vE2bNRT;
@@ -732,7 +739,8 @@ let
         "pkg-26.2-0.5_Alpha_4a" = _qZyE4iKP;
         "pkg-26.3-0.5_Alpha_4a" = _3dZqIkaw;
         "pkg-26.4-0.5_Alpha_4a" = _Zs5LbuEU;
-        "default" = _Zs5LbuEU;
+        "pkg-26.4-0.5_Alpha_4b" = _oFLYcrbG;
+        "default" = _oFLYcrbG;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "voluminous_energy";

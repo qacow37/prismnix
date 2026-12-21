@@ -251,6 +251,36 @@ let
             "file" = "realevents-fabric-1.21.11-1.5.9.jar";
             "hash" = "sha512-BHR8yeiOgAadFhkof2YwQiXy+ziUnvroINc7j/1mhnnmzo7OG1Ny45LJn7TsfQVp38XxTa05k4hOTnPrkkPS5w==";
         };
+        _ei8GJfrv = {
+            "id" = "ei8GJfrv";
+            "file" = "realevents-neoforge-1.21.1-1.6.0.jar";
+            "hash" = "sha512-JWodcLeLLkL3erzYBbv8GNfCiaxfXmnFnZ2RsbByELpKPv7D9yVv0IKMPsrRN9sbKxILa/Ezh5IBPKOKhPDY3g==";
+        };
+        _tCNsCyxR = {
+            "id" = "tCNsCyxR";
+            "file" = "realevents-fabric-1.21.1-1.6.0.jar";
+            "hash" = "sha512-EyR1nCwNLJwtt0fhJPriIeDsksM+yVmGVbUg85HaNe0jcMAMeQDFTLvQnqoWdpI4y0qsZprfqpkJcGLfqzOVCw==";
+        };
+        _9fYmShcp = {
+            "id" = "9fYmShcp";
+            "file" = "realevents-fabric-1.21.4-1.6.0.jar";
+            "hash" = "sha512-cHbKUkqRouA3ZCE3xc0vIqFn722EjnXgiUbJROe+ManFcXCdX2cp3zCHnQTcn1stEAyykdY+/hDnhBiWk3Vf8w==";
+        };
+        _WQB7J5oD = {
+            "id" = "WQB7J5oD";
+            "file" = "realevents-fabric-1.21.8-1.6.0.jar";
+            "hash" = "sha512-QJrNEqo0NP399dQToIqFJrrlpjxYB9NqIIx7Nj8ruVOwRzIClxOwYwbl5NZ0aGYylVGqbsQU6cAbfEcgGD4kSQ==";
+        };
+        _BL2qCDmP = {
+            "id" = "BL2qCDmP";
+            "file" = "realevents-fabric-1.21.10-1.6.0.jar";
+            "hash" = "sha512-NRxWzf2WiyiAuiJglOPZ/V5bkggwzuW7BfvUIVNtHPm0TVsve94S3f0W6I29jF7oTUpUg6m1goycidKaesxA2g==";
+        };
+        _DzBbuhmZ = {
+            "id" = "DzBbuhmZ";
+            "file" = "realevents-fabric-1.21.11-1.6.0.jar";
+            "hash" = "sha512-RsxYDnUT4600UTjNVftL2/zTGhIShC7oLCAUp+UmFnv+BaXPsWDfRKr4TVWvi8T7LOsavJFUq35LgTMbN3uVIg==";
+        };
     in {
         "pyW6hSy3" = _pyW6hSy3;
         "zl3e1VpU" = _zl3e1VpU;
@@ -302,26 +332,32 @@ let
         "UUqgod4z" = _UUqgod4z;
         "VL9RxtFj" = _VL9RxtFj;
         "bJ1XRsOD" = _bJ1XRsOD;
-        "fabric-1.21" = _27dwvC2t;
-        "fabric-1.21.1" = _27dwvC2t;
-        "fabric-1.21.4" = _PBkRvZwL;
-        "fabric-1.21.6" = _UUqgod4z;
-        "fabric-1.21.7" = _UUqgod4z;
-        "fabric-1.21.8" = _UUqgod4z;
-        "fabric-1.21.9" = _VL9RxtFj;
-        "fabric-1.21.10" = _VL9RxtFj;
-        "fabric-1.21.11" = _bJ1XRsOD;
-        "neoforge-1.21" = _P2yGosUo;
-        "neoforge-1.21.1" = _P2yGosUo;
-        "quilt-1.21" = _27dwvC2t;
-        "quilt-1.21.1" = _27dwvC2t;
-        "quilt-1.21.4" = _PBkRvZwL;
-        "quilt-1.21.6" = _UUqgod4z;
-        "quilt-1.21.7" = _UUqgod4z;
-        "quilt-1.21.8" = _UUqgod4z;
-        "quilt-1.21.9" = _VL9RxtFj;
-        "quilt-1.21.10" = _VL9RxtFj;
-        "quilt-1.21.11" = _bJ1XRsOD;
+        "ei8GJfrv" = _ei8GJfrv;
+        "tCNsCyxR" = _tCNsCyxR;
+        "9fYmShcp" = _9fYmShcp;
+        "WQB7J5oD" = _WQB7J5oD;
+        "BL2qCDmP" = _BL2qCDmP;
+        "DzBbuhmZ" = _DzBbuhmZ;
+        "fabric-1.21" = _tCNsCyxR;
+        "fabric-1.21.1" = _tCNsCyxR;
+        "fabric-1.21.4" = _9fYmShcp;
+        "fabric-1.21.6" = _WQB7J5oD;
+        "fabric-1.21.7" = _WQB7J5oD;
+        "fabric-1.21.8" = _WQB7J5oD;
+        "fabric-1.21.9" = _BL2qCDmP;
+        "fabric-1.21.10" = _BL2qCDmP;
+        "fabric-1.21.11" = _DzBbuhmZ;
+        "neoforge-1.21" = _ei8GJfrv;
+        "neoforge-1.21.1" = _ei8GJfrv;
+        "quilt-1.21" = _tCNsCyxR;
+        "quilt-1.21.1" = _tCNsCyxR;
+        "quilt-1.21.4" = _9fYmShcp;
+        "quilt-1.21.6" = _WQB7J5oD;
+        "quilt-1.21.7" = _WQB7J5oD;
+        "quilt-1.21.8" = _WQB7J5oD;
+        "quilt-1.21.9" = _BL2qCDmP;
+        "quilt-1.21.10" = _BL2qCDmP;
+        "quilt-1.21.11" = _DzBbuhmZ;
         "pkg-1.0.0" = _pyW6hSy3;
         "pkg-1.0.1" = _zl3e1VpU;
         "pkg-1.0.2" = _aROxD8uX;
@@ -372,7 +408,13 @@ let
         "pkg-1.5.9-fabric-1.21.8" = _UUqgod4z;
         "pkg-1.5.9-fabric-1.21.10" = _VL9RxtFj;
         "pkg-1.5.9-fabric-1.21.11" = _bJ1XRsOD;
-        "default" = _bJ1XRsOD;
+        "pkg-1.6.0-neoforge-1.21.1" = _ei8GJfrv;
+        "pkg-1.6.0-fabric-1.21.1" = _tCNsCyxR;
+        "pkg-1.6.0-fabric-1.21.4" = _9fYmShcp;
+        "pkg-1.6.0-fabric-1.21.8" = _WQB7J5oD;
+        "pkg-1.6.0-fabric-1.21.10" = _BL2qCDmP;
+        "pkg-1.6.0-fabric-1.21.11" = _DzBbuhmZ;
+        "default" = _DzBbuhmZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "real-events";

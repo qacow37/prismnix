@@ -46,6 +46,11 @@ let
             "file" = "smored-3.0.0-26.3.jar";
             "hash" = "sha512-R2o4aVtwuIx1PGfJITKhHs8/K2T4rVx4jCnx14UiH1t/bcHxjeEiL1Bym7DRvoKQG4vzuCa1qaf65CaVI/AN5g==";
         };
+        _oC2sDBRd = {
+            "id" = "oC2sDBRd";
+            "file" = "smored-3.1.0-26.3.jar";
+            "hash" = "sha512-d7TwEHlRWWZUgdQYsHeqkuCiOBjvBVFAqLn2aikMBsfvqsH219rFcg71Pqyow5sczDdY2HllSUMYi7rNKVhYMw==";
+        };
     in {
         "2BFRfPAm" = _2BFRfPAm;
         "ssTWnXHH" = _ssTWnXHH;
@@ -56,9 +61,10 @@ let
         "xlI2eUYF" = _xlI2eUYF;
         "jwoKDD3K" = _jwoKDD3K;
         "WOQChThE" = _WOQChThE;
+        "oC2sDBRd" = _oC2sDBRd;
         "fabric-1.20.1" = _ssTWnXHH;
         "fabric-1.21.1" = _jwoKDD3K;
-        "fabric-26.3" = _WOQChThE;
+        "fabric-26.3" = _oC2sDBRd;
         "neoforge-1.21.1" = _xlI2eUYF;
         "pkg-1.0.0" = _2BFRfPAm;
         "pkg-1.1.0" = _ssTWnXHH;
@@ -66,7 +72,8 @@ let
         "pkg-2.0.1" = _XDy7IKJN;
         "pkg-2.0.2" = _jwoKDD3K;
         "pkg-3.0.0" = _WOQChThE;
-        "default" = _WOQChThE;
+        "pkg-3.1.0" = _oC2sDBRd;
+        "default" = _oC2sDBRd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "smored";

@@ -211,6 +211,16 @@ let
             "file" = "Perception-FABRIC-0.1.6.1+26.3.jar";
             "hash" = "sha512-NWpMrgIc9PXiezX0+LnFrGHUX/s3LscI+bWPpLRVvMqp+7QOthn0SKozZsQPpNGu4T5QkX5IBaOqbfyRkk2HCQ==";
         };
+        _et8pZeWU = {
+            "id" = "et8pZeWU";
+            "file" = "Perception-FABRIC-0.1.6.1+26.4.1.jar";
+            "hash" = "sha512-6/XFhtwzLPXXjFyKqAWtiJw7MyPhI5cWn2pEAG+G+sQOW0efUktQbm/gaa6a35K+OvLY18q9jHogRDbOvmPK0g==";
+        };
+        _tMGBl57f = {
+            "id" = "tMGBl57f";
+            "file" = "Perception-NEOFORGE-0.1.6.1+26.4.1.jar";
+            "hash" = "sha512-vvj7tkFQbG+ItOcB8sRZaVDAr7h5seo/FlgCHV3sQ+fuU7KQaTmCfzyqfxA6GmP2dJ+eA6GKgOa3SJrwdpa4Gg==";
+        };
     in {
         "8h5xVPQB" = _8h5xVPQB;
         "XwQKkqAV" = _XwQKkqAV;
@@ -254,12 +264,15 @@ let
         "W5IQteYO" = _W5IQteYO;
         "kKUgR3vx" = _kKUgR3vx;
         "VlbpnX5m" = _VlbpnX5m;
+        "et8pZeWU" = _et8pZeWU;
+        "tMGBl57f" = _tMGBl57f;
         "neoforge-1.21.1" = _W5IQteYO;
         "neoforge-1.21.4" = _sgIuLHHW;
         "neoforge-1.21" = _eFzzv5vq;
         "neoforge-1.21.8" = _F60L3Ix8;
         "neoforge-1.21.11" = _TxKg5rhA;
         "neoforge-26.3" = _kKUgR3vx;
+        "neoforge-26.4.1" = _tMGBl57f;
         "fabric-1.21.1" = _F3iQeNPB;
         "fabric-1.20.1" = _Q4dXkeXL;
         "fabric-1.21.4" = _cWLiigH9;
@@ -267,6 +280,7 @@ let
         "fabric-1.21.8" = _H4XnJstV;
         "fabric-1.21.11" = _tP1RyKK6;
         "fabric-26.3" = _VlbpnX5m;
+        "fabric-26.4.1" = _et8pZeWU;
         "forge-1.20.1" = _CucvhaTX;
         "pkg-0.1" = _XwQKkqAV;
         "pkg-0.1.0.1" = _3VKzQOXf;
@@ -283,7 +297,8 @@ let
         "pkg-0.1.6.2" = _tP1RyKK6;
         "pkg-0.2.1" = _W5IQteYO;
         "pkg-0.1.6.1+26.3" = _VlbpnX5m;
-        "default" = _VlbpnX5m;
+        "pkg-0.1.6.1+26.4.1" = _tMGBl57f;
+        "default" = _tMGBl57f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "perception";

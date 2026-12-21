@@ -51,6 +51,11 @@ let
             "file" = "Modify Utils 4.0 1.21.11.jar";
             "hash" = "sha512-chy8oeDmBoKWIVTd58BIqo38viFKNcs9xo1FStujYftYlfixydfdkEbWOcPWNxOpzillAEh4GOCuKeyu2MuDaA==";
         };
+        _d5hnwoxM = {
+            "id" = "d5hnwoxM";
+            "file" = "Modify Utils 4.0 26.2.jar";
+            "hash" = "sha512-Rh1QHvVhfgEBS2OE+A2WqAUD2GCWamixP5X80z6yZ1tVukz928Bwqr74ZfqoVQb8/j4AsKX0wfbUHTHNp4v0Fw==";
+        };
     in {
         "gUSbJeAQ" = _gUSbJeAQ;
         "3seVJsty" = _3seVJsty;
@@ -62,6 +67,7 @@ let
         "5c7yLslI" = _5c7yLslI;
         "5Zp2GIkp" = _5Zp2GIkp;
         "gf2p75ne" = _gf2p75ne;
+        "d5hnwoxM" = _d5hnwoxM;
         "fabric-1.21.4" = _oRkL2nqc;
         "fabric-1.21.11" = _gf2p75ne;
         "fabric-1.21.5" = _oRkL2nqc;
@@ -70,12 +76,12 @@ let
         "fabric-1.21.8" = _oRkL2nqc;
         "fabric-1.21.9" = _oRkL2nqc;
         "fabric-1.21.10" = _oRkL2nqc;
-        "fabric-26.2" = _5Zp2GIkp;
+        "fabric-26.2" = _d5hnwoxM;
         "pkg-1.0.0" = _3seVJsty;
         "pkg-2.0.0" = _6CZEnp9a;
         "pkg-3.0" = _5Zp2GIkp;
-        "pkg-4.0" = _gf2p75ne;
-        "default" = _gf2p75ne;
+        "pkg-4.0" = _d5hnwoxM;
+        "default" = _d5hnwoxM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modify-utils";

@@ -471,6 +471,11 @@ let
             "file" = "CodeChickenLib-1.21.1-4.6.1.529.jar";
             "hash" = "sha512-rMMA2kY2cqQJHg9IJm30pbBwS8I+BE5xykfD1WOQ0J7vNpC6rY+HRNZXusjV4CorSiu3ftBHjbqa2bjDWQFkXw==";
         };
+        _bn8bJkWI = {
+            "id" = "bn8bJkWI";
+            "file" = "CodeChickenLib-1.21.11-4.7.0.536.jar";
+            "hash" = "sha512-QB9lctJdF2fAk2X+hRMC+qFIV9ClR+own1Tvkc1TIPICdEZGLJVFa8mpzrMJ4HgRdO5Bgh0NiHoxhsjyt92IIg==";
+        };
     in {
         "uDwn4Gtx" = _uDwn4Gtx;
         "8SryX70J" = _8SryX70J;
@@ -566,6 +571,7 @@ let
         "lalKl0oa" = _lalKl0oa;
         "5zfJEMhM" = _5zfJEMhM;
         "vLDGhjNJ" = _vLDGhjNJ;
+        "bn8bJkWI" = _bn8bJkWI;
         "forge-1.9" = _jdzwcvcR;
         "forge-1.9.4" = _DuDmR0wP;
         "forge-1.10.2" = _AqzqDL27;
@@ -585,6 +591,7 @@ let
         "neoforge-1.20.1" = _5zfJEMhM;
         "neoforge-1.20.4" = _4xAJvmwX;
         "neoforge-1.21.1" = _vLDGhjNJ;
+        "neoforge-1.21.11" = _bn8bJkWI;
         "pkg-2.0.1.5" = _uDwn4Gtx;
         "pkg-2.0.1.6" = _8SryX70J;
         "pkg-2.0.1.9" = _48F25SKp;
@@ -678,7 +685,8 @@ let
         "pkg-4.6.1.526" = _gQ1srSKh;
         "pkg-4.4.0.528" = _5zfJEMhM;
         "pkg-4.6.1.529" = _vLDGhjNJ;
-        "default" = _vLDGhjNJ;
+        "pkg-4.7.0.536" = _bn8bJkWI;
+        "default" = _bn8bJkWI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "codechicken-lib";

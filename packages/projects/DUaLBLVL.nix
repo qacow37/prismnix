@@ -431,6 +431,16 @@ let
             "file" = "spikyspikes-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-kI8WOkRrzWUxcX6XvCG8aOnGUnaD6I0oJukwuwLIg4vS/E2za0K2DNh3wwb8ad0/UeU48NJdaAAN+KBZnME0wA==";
         };
+        _HijTZHlT = {
+            "id" = "HijTZHlT";
+            "file" = "spikyspikes-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-jb0rcUJZKoVcf36MQvZmLieY2h12685mrBV6VS7yiStHvRgJw5tPOWjo3izHvohkoy11zyBZg/xXjFH+Aet7Ag==";
+        };
+        _63G3s1VB = {
+            "id" = "63G3s1VB";
+            "file" = "spikyspikes-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-pvAiiw7rQkRIKf6BoTnFJLpVzDqmQFC/cp5RSL3BAw1zP5soKZpmrqqow0nTpKk0Sgcrg7CUPV/0Jmd8SZP9bw==";
+        };
     in {
         "nAVBYbsu" = _nAVBYbsu;
         "qP9wUzNP" = _qP9wUzNP;
@@ -518,6 +528,8 @@ let
         "GmL7a1A0" = _GmL7a1A0;
         "gChzhTkI" = _gChzhTkI;
         "1984yAPa" = _1984yAPa;
+        "HijTZHlT" = _HijTZHlT;
+        "63G3s1VB" = _63G3s1VB;
         "forge-1.19.2" = _LtHlXmcy;
         "forge-1.19.3" = _5au5b5qi;
         "forge-1.19.4" = _uPMTx5cK;
@@ -548,7 +560,8 @@ let
         "fabric-26.1.2" = _2vR59aO5;
         "fabric-26.2" = _GzAeiD3v;
         "fabric-26.3" = _xfIbDltH;
-        "fabric-26.4" = _1984yAPa;
+        "fabric-26.4" = _63G3s1VB;
+        "fabric-26.4.1" = _63G3s1VB;
         "neoforge-1.20.4" = _mTGUf8eh;
         "neoforge-1.21" = _7M17ENZQ;
         "neoforge-1.21.1" = _abYjOQe6;
@@ -566,7 +579,8 @@ let
         "neoforge-26.1.2" = _GNFKcj2T;
         "neoforge-26.2" = _iVday6bb;
         "neoforge-26.3" = _GmL7a1A0;
-        "neoforge-26.4" = _gChzhTkI;
+        "neoforge-26.4" = _HijTZHlT;
+        "neoforge-26.4.1" = _HijTZHlT;
         "pkg-v4.0.0-1.19.2-Forge" = _nAVBYbsu;
         "pkg-v4.0.0-1.19.2-Fabric" = _qP9wUzNP;
         "pkg-v4.0.1-1.19.2-Fabric" = _dx0AQtyG;
@@ -643,7 +657,8 @@ let
         "pkg-26.1.1" = _2vR59aO5;
         "pkg-26.3.2" = _GmL7a1A0;
         "pkg-26.4.0" = _1984yAPa;
-        "default" = _1984yAPa;
+        "pkg-26.4.1" = _63G3s1VB;
+        "default" = _63G3s1VB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spiky-spikes";

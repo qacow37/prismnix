@@ -91,6 +91,11 @@ let
             "file" = "SJAP_Resharpened-1.21.1-2.0.0.jar";
             "hash" = "sha512-qazAxf+zjwOMdrwZsxJeFhAD9+UBpgdyIm1fCL9i8d8zZ/1ZRSnHaQzYoMBEwKSylWt/2cEdKMyVZ3WU5qm0rg==";
         };
+        _MrAW1adz = {
+            "id" = "MrAW1adz";
+            "file" = "SJAP_Resharpened-1.21.1-2.0.1.jar";
+            "hash" = "sha512-p7dEKx9CExacZT1XELeETuHdnEjLMCo6RKBlhRh2VLL+NnGQVjFY3ZL/xcNMIS9QKCB7O16b42BLuJhGewpg7A==";
+        };
     in {
         "ODx8Lp3C" = _ODx8Lp3C;
         "ZkDIYZgQ" = _ZkDIYZgQ;
@@ -110,10 +115,11 @@ let
         "I8kFyO9a" = _I8kFyO9a;
         "8sQVFT14" = _8sQVFT14;
         "mdvzVgtS" = _mdvzVgtS;
+        "MrAW1adz" = _MrAW1adz;
         "forge-1.20.1" = _8sQVFT14;
         "forge-1.12.2" = _EjIIGsC3;
         "neoforge-1.20.1" = _8sQVFT14;
-        "neoforge-1.21.1" = _mdvzVgtS;
+        "neoforge-1.21.1" = _MrAW1adz;
         "pkg-1.0.0-1.20.1" = _ODx8Lp3C;
         "pkg-1.6.0-1.12.2" = _ZkDIYZgQ;
         "pkg-1.0.2" = _I2x75S8k;
@@ -132,7 +138,8 @@ let
         "pkg-1.2.15-1.20.1" = _I8kFyO9a;
         "pkg-1.2.16" = _8sQVFT14;
         "pkg-2.0.0" = _mdvzVgtS;
-        "default" = _mdvzVgtS;
+        "pkg-2.0.1" = _MrAW1adz;
+        "default" = _MrAW1adz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sjap";

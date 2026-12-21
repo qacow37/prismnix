@@ -411,6 +411,56 @@ let
             "file" = "taczfixes-3.4.3-neoforge.jar";
             "hash" = "sha512-qxqOn9yjh/gQ+sjdy3BJfaMu60TN/tNPNPFzQ6glBepH0me31tF2EFWHu44mjZT2k3LUZV7DugMgykmCou2Dtw==";
         };
+        _dzufBVwj = {
+            "id" = "dzufBVwj";
+            "file" = "taczfixes-3.4.4-forge.jar";
+            "hash" = "sha512-Y+qXd/R5g3QkNZjZtpe1rnDt1wzy3583U8rBMIGSaLgvnF716pbtVJIwlwPLA4yMMihugeiBfkaVSx+IFkSpTA==";
+        };
+        _MHi834uw = {
+            "id" = "MHi834uw";
+            "file" = "taczfixes-3.4.4-neoforge.jar";
+            "hash" = "sha512-sxoawLZMQmAv0HlGsn+6nfqbwKloNR2Ue9PjyncJJITenlmrTfTJge8A0kBCizoRkjaEBU2SyA4iKipZA3SpZg==";
+        };
+        _hNZBQq0v = {
+            "id" = "hNZBQq0v";
+            "file" = "taczfixes-3.4.5-forge.jar";
+            "hash" = "sha512-/RaYhm9axHGPNQKlx6g7jPRdJ9PykUMVu01pZmxMIkVPXwdHqGao8y+lVQb7p8uY4S/wyn2L1JfDb1eX6y1IkA==";
+        };
+        _fTsYfG6n = {
+            "id" = "fTsYfG6n";
+            "file" = "taczfixes-3.4.5-neoforge.jar";
+            "hash" = "sha512-51Lv9yr2eHhEB7zT4MhSO8Ipd6bLmIzctEwEhoz1F5WcI3qpGh3+h+did5eEu4VUg4u8TP5WMprO0/0FCIteJg==";
+        };
+        _eCn4NLuI = {
+            "id" = "eCn4NLuI";
+            "file" = "taczfixes-3.5.0-neoforge.jar";
+            "hash" = "sha512-4oQRyw49VOYm5qEVoQFaDd+aDJWW4PV2NHTza5XJDl94yrOS6xkxDzYAmtLLY2J4olPrKTH4fFDHXNb0+KZaDQ==";
+        };
+        _znZnBlyH = {
+            "id" = "znZnBlyH";
+            "file" = "taczfixes-3.5.0-forge.jar";
+            "hash" = "sha512-OX+Zm3zSufnb6qhBLHOxAXeiFwjyZnWVjPfJDXjXgrG4o3yYmshRNLyCSTirRfNVkiaUh1WrhACQbl/5wMwkAA==";
+        };
+        _GmNHhNDJ = {
+            "id" = "GmNHhNDJ";
+            "file" = "taczfixes-3.5.1-neoforge.jar";
+            "hash" = "sha512-0i3foB8w9xO4abH03zkVeG1Wvjc0EuC15cJckAZW9i1zOM7n9V/6gq5LoUetpN9x2nVcX+7ASPOO5ou0AD5h8g==";
+        };
+        _stDawfoU = {
+            "id" = "stDawfoU";
+            "file" = "taczfixes-3.5.1-forge.jar";
+            "hash" = "sha512-LkV0M22QhFEebUNYsOMt+FkgoA5BisyNhE5R3bAzQfzVMrH8EG19HhXVOtPi+/Q4qc9WthkN1YhRWlcnQNPZFw==";
+        };
+        _dvKaX2Xs = {
+            "id" = "dvKaX2Xs";
+            "file" = "taczfixes-3.5.3-neoforge.jar";
+            "hash" = "sha512-DBNBI2rOzMKsb7ZSDRzz90sAnV1pqfVnfz1IF04O5IM2dF9ZoV6LBdboD36KDLA6atuO0UY44/k+ENNnILuYkQ==";
+        };
+        _84hSm7fC = {
+            "id" = "84hSm7fC";
+            "file" = "taczfixes-3.5.3-forge.jar";
+            "hash" = "sha512-UqhLwdJr+tghXEOT/DvXKcyOiYk77jiYi71xGv9tuA3/K4A4ROsA6NQs8bwzK0xlb99kLlJhRNQwVq78Xqz9pA==";
+        };
     in {
         "BtrXWP7P" = _BtrXWP7P;
         "ec42WyS6" = _ec42WyS6;
@@ -494,8 +544,18 @@ let
         "qaPo4LMs" = _qaPo4LMs;
         "frWs8k77" = _frWs8k77;
         "zZDjYBxt" = _zZDjYBxt;
-        "forge-1.20.1" = _frWs8k77;
-        "neoforge-1.21.1" = _zZDjYBxt;
+        "dzufBVwj" = _dzufBVwj;
+        "MHi834uw" = _MHi834uw;
+        "hNZBQq0v" = _hNZBQq0v;
+        "fTsYfG6n" = _fTsYfG6n;
+        "eCn4NLuI" = _eCn4NLuI;
+        "znZnBlyH" = _znZnBlyH;
+        "GmNHhNDJ" = _GmNHhNDJ;
+        "stDawfoU" = _stDawfoU;
+        "dvKaX2Xs" = _dvKaX2Xs;
+        "84hSm7fC" = _84hSm7fC;
+        "forge-1.20.1" = _84hSm7fC;
+        "neoforge-1.21.1" = _dvKaX2Xs;
         "pkg-2.0.0" = _BtrXWP7P;
         "pkg-1.9.6" = _ec42WyS6;
         "pkg-2.0.0.2" = _B78oudu8;
@@ -559,7 +619,17 @@ let
         "pkg-3.4.2-release" = _289tGfPI;
         "pkg-3.4.2-hotfix1" = _qaPo4LMs;
         "pkg-3.4.3-release" = _zZDjYBxt;
-        "default" = _zZDjYBxt;
+        "pkg-3.4.4-forge" = _dzufBVwj;
+        "pkg-3.4.4-neoforge" = _MHi834uw;
+        "pkg-3.4.5-forge" = _hNZBQq0v;
+        "pkg-3.4.5-neoforge" = _fTsYfG6n;
+        "pkg-3.5.0-neoforge" = _eCn4NLuI;
+        "pkg-3.5.0-forge" = _znZnBlyH;
+        "pkg-3.5.1-neoforge" = _GmNHhNDJ;
+        "pkg-3.5.1-forge" = _stDawfoU;
+        "pkg-3.5.3-neoforge" = _dvKaX2Xs;
+        "pkg-3.5.3-forge" = _84hSm7fC;
+        "default" = _84hSm7fC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tacz-fixes";

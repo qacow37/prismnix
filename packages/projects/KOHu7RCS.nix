@@ -636,6 +636,16 @@ let
             "file" = "Moonrise-Fabric-1.3.0+359e7c2.jar";
             "hash" = "sha512-yFJt2DokRFX4VNG8YrUrCTp1u3cbY8D4xkyfqpLhJ1I8RP4PKm9sLiSRU1jEAls601aWhdJqBYo0KpLyRktPtw==";
         };
+        _RD9f3yi3 = {
+            "id" = "RD9f3yi3";
+            "file" = "Moonrise-NeoForge-1.4.0+267408d.jar";
+            "hash" = "sha512-R2j2d93Z4iZ0NIbsTysqVtdkaX+rseAe+1i8jRLDa4Xdnah7KJxavlXhLo0Obl+XWM8PJUEPcmei9l6Rt6dgfw==";
+        };
+        _NfMg78PM = {
+            "id" = "NfMg78PM";
+            "file" = "Moonrise-Fabric-1.4.0+267408d.jar";
+            "hash" = "sha512-FsGRgMu/MDfqTIEFbpiFIn7zgG3HycvlXuS7b3qh9l2X07eMizNhCopVKoHd2mJGebrX92I7y1s2qDMoRFlMcQ==";
+        };
     in {
         "VG2n7Ykt" = _VG2n7Ykt;
         "yP5U377b" = _yP5U377b;
@@ -764,6 +774,8 @@ let
         "idadrXt2" = _idadrXt2;
         "Jvo0NoAn" = _Jvo0NoAn;
         "pvg09bRV" = _pvg09bRV;
+        "RD9f3yi3" = _RD9f3yi3;
+        "NfMg78PM" = _NfMg78PM;
         "neoforge-1.21" = _eIaUXSTm;
         "neoforge-1.21.1" = _eIaUXSTm;
         "neoforge-1.21.3" = _BYjUlOhG;
@@ -781,6 +793,7 @@ let
         "neoforge-26.2" = _Qgdb48eq;
         "neoforge-26.3" = _og5kZm31;
         "neoforge-26.4" = _Jvo0NoAn;
+        "neoforge-26.4.1" = _RD9f3yi3;
         "fabric-1.21" = _5IV5gcdA;
         "fabric-1.21.1" = _5IV5gcdA;
         "fabric-1.21.3" = _LMdPX7nZ;
@@ -805,6 +818,7 @@ let
         "fabric-26.4-rc-1" = _m8gX87R7;
         "fabric-26.4-rc-2" = _GF5B3mlf;
         "fabric-26.4" = _pvg09bRV;
+        "fabric-26.4.1" = _NfMg78PM;
         "pkg-0.1.0-beta.1+98e8a08" = _yP5U377b;
         "pkg-0.1.0-beta.2+44f8058" = _Kxy5mXbm;
         "pkg-0.1.0-beta.3+23eddfe" = _jy6zRgXD;
@@ -873,7 +887,8 @@ let
         "pkg-1.3.0-beta.1+78ac3f2" = _YbpXwgz1;
         "pkg-1.0.5+c6f09d6" = _idadrXt2;
         "pkg-1.3.0+359e7c2" = _pvg09bRV;
-        "default" = _pvg09bRV;
+        "pkg-1.4.0+267408d" = _NfMg78PM;
+        "default" = _NfMg78PM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moonrise-opt";

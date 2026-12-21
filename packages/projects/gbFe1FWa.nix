@@ -141,6 +141,11 @@ let
             "file" = "respawnable-pets-neoforge-26.2-r2.jar";
             "hash" = "sha512-Hn0f0Rs39LoYFttOoG+Iy3RvW4r9WULPD01/XTe3frrnC7R9g7MA4Yd3ur/ydBi/IPctfrNNXZR/movl0mVxUw==";
         };
+        _qLrs22vn = {
+            "id" = "qLrs22vn";
+            "file" = "respawnable-pets-fabric-26.4-r1.jar";
+            "hash" = "sha512-FAICqHqftTgRswcUh9glwe+jj1gUwaqA1eogslxpVeMdxIp6aGB4abNeBDrgV0ZxlYkOrVJYsiys5isKK3dORw==";
+        };
     in {
         "bjdE61mQ" = _bjdE61mQ;
         "zSGnj5Sz" = _zSGnj5Sz;
@@ -170,6 +175,7 @@ let
         "t8eNxCmV" = _t8eNxCmV;
         "Ct2tZgSR" = _Ct2tZgSR;
         "dbMrKhQ0" = _dbMrKhQ0;
+        "qLrs22vn" = _qLrs22vn;
         "fabric-1.16.5" = _bjdE61mQ;
         "fabric-1.17" = _zSGnj5Sz;
         "fabric-1.17.1" = _zSGnj5Sz;
@@ -198,6 +204,8 @@ let
         "fabric-26.1.2" = _Oljr7Z7L;
         "fabric-26.2" = _t8eNxCmV;
         "fabric-26.3" = _Ct2tZgSR;
+        "fabric-26.4" = _qLrs22vn;
+        "fabric-26.4.1" = _qLrs22vn;
         "quilt-1.16.5" = _bjdE61mQ;
         "quilt-1.17" = _zSGnj5Sz;
         "quilt-1.17.1" = _zSGnj5Sz;
@@ -255,7 +263,8 @@ let
         "pkg-26.1-r2" = _zKvDBK3H;
         "pkg-26.2-r2" = _dbMrKhQ0;
         "pkg-26.3-r1" = _Ct2tZgSR;
-        "default" = _dbMrKhQ0;
+        "pkg-26.4-r1" = _qLrs22vn;
+        "default" = _qLrs22vn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "respawnable-pets";

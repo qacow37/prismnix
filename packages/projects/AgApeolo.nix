@@ -571,6 +571,26 @@ let
             "file" = "saturation_plus-1.4.0-26.1.jar";
             "hash" = "sha512-HBtdRyDCJj1BLVAf5qYAslDRRiJbwZfXNRy01M4q9rmd97/PGAsg8aGZCWe6+sXVE3nMyVwQcUXYarK9XWfO2Q==";
         };
+        _Q0JMTQ8n = {
+            "id" = "Q0JMTQ8n";
+            "file" = "saturation_plus-1.4.0-1.16.5-1.17.jar";
+            "hash" = "sha512-E0fWJ3W7NGp19vf0WyTV2emRmueemknutMcIA8gwrmloXeriNLYoTZJZay/kYXxi/dX02265A33Bg2M6h9bgtw==";
+        };
+        _zviUDgEP = {
+            "id" = "zviUDgEP";
+            "file" = "saturation_plus-1.4.0-1.16.jar";
+            "hash" = "sha512-dxqayTKX+NX6Jtq4cw6TZXaVDZaIR6Vpg1XQma3mu2KtCG988hnMHxJjxq19XIPyhSHgEmVBFFV24KimHlMnsw==";
+        };
+        _UKOgGcfZ = {
+            "id" = "UKOgGcfZ";
+            "file" = "saturation_plus-1.4.0-1.15.jar";
+            "hash" = "sha512-8HcWKzdkVXfqYmv1mcm4UZ9X1p9k2AFFz2x6+btEVAXwWkjjI08xTg+mnnGRWlXLqwrbMjBV+rZrh/YLsNVycA==";
+        };
+        _B8Cm3QwX = {
+            "id" = "B8Cm3QwX";
+            "file" = "saturation_plus-1.4.0-1.14.4.jar";
+            "hash" = "sha512-hzwAj0HESK45VkqS6Jl7TxT9fDbNYsFA3czMHP0ru6Fdk3wpn01OOFbnmKdB6oOwdx9pXa4N/ZJMeAXwaA8Xqg==";
+        };
     in {
         "Wm188JVi" = _Wm188JVi;
         "TOvM87xE" = _TOvM87xE;
@@ -686,18 +706,22 @@ let
         "d4davqAj" = _d4davqAj;
         "F6iAzQmz" = _F6iAzQmz;
         "6yrSvwRi" = _6yrSvwRi;
-        "fabric-1.14.4" = _ysmoDA0m;
-        "fabric-1.15" = _5tAw4bo4;
-        "fabric-1.15.1" = _5tAw4bo4;
-        "fabric-1.15.2" = _5tAw4bo4;
-        "fabric-1.16" = _JA5cMaoL;
-        "fabric-1.16.1" = _JA5cMaoL;
-        "fabric-1.16.2" = _JA5cMaoL;
-        "fabric-1.16.3" = _JA5cMaoL;
-        "fabric-1.16.4" = _JA5cMaoL;
-        "fabric-1.16.5" = _JA5cMaoL;
-        "fabric-1.17" = _UCGkiZs2;
-        "fabric-1.17.1" = _UCGkiZs2;
+        "Q0JMTQ8n" = _Q0JMTQ8n;
+        "zviUDgEP" = _zviUDgEP;
+        "UKOgGcfZ" = _UKOgGcfZ;
+        "B8Cm3QwX" = _B8Cm3QwX;
+        "fabric-1.14.4" = _B8Cm3QwX;
+        "fabric-1.15" = _UKOgGcfZ;
+        "fabric-1.15.1" = _UKOgGcfZ;
+        "fabric-1.15.2" = _UKOgGcfZ;
+        "fabric-1.16" = _zviUDgEP;
+        "fabric-1.16.1" = _zviUDgEP;
+        "fabric-1.16.2" = _zviUDgEP;
+        "fabric-1.16.3" = _zviUDgEP;
+        "fabric-1.16.4" = _zviUDgEP;
+        "fabric-1.16.5" = _Q0JMTQ8n;
+        "fabric-1.17" = _Q0JMTQ8n;
+        "fabric-1.17.1" = _Q0JMTQ8n;
         "fabric-1.18" = _YhKvVmIt;
         "fabric-1.18.1" = _YhKvVmIt;
         "fabric-1.18.2" = _YhKvVmIt;
@@ -885,7 +909,11 @@ let
         "pkg-1.4.0-1.21.6" = _d4davqAj;
         "pkg-1.4.0-1.21.11" = _F6iAzQmz;
         "pkg-1.4.0-26.1" = _6yrSvwRi;
-        "default" = _6yrSvwRi;
+        "pkg-1.4.0-1.16.5-1.17" = _Q0JMTQ8n;
+        "pkg-1.4.0-1.16" = _zviUDgEP;
+        "pkg-1.4.0-1.15" = _UKOgGcfZ;
+        "pkg-1.4.0-1.14.4" = _B8Cm3QwX;
+        "default" = _B8Cm3QwX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "saturation-plus";

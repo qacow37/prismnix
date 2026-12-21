@@ -171,6 +171,26 @@ let
             "file" = "player-compass-1.10.3.jar";
             "hash" = "sha512-JrEVmxWjSL8dkAUVmGhQqFh9k8tiffZoBSjz4tpu/Ewai78uT/TC9jFkZv27vaUvOHAH16hu9m+BkW8yz+MP3g==";
         };
+        _5QH17dVm = {
+            "id" = "5QH17dVm";
+            "file" = "regameza-tracker-compass-v1.10.3-for-26.4.zip";
+            "hash" = "sha512-AFZr3cHDqQ1FzzuZ2p6bI9uiMxUOw+hpERzAGaiFCU7/W/2NEPsMxL3LZxeAJyVPgVDJTDRJzyZKkLiZPte5Dg==";
+        };
+        _aMynDOLl = {
+            "id" = "aMynDOLl";
+            "file" = "player-compass-1.10.3.jar";
+            "hash" = "sha512-khUCaJWX6uxFQvIkqis9exvb+tqtqFkao8EDx+f/KaUTLTkzVnZEOjUYNS8U5/dwUN40JcX2iW+Ze96/4X424w==";
+        };
+        _4xkZMRfB = {
+            "id" = "4xkZMRfB";
+            "file" = "regameza-tracker-compass-v1.11.zip";
+            "hash" = "sha512-aI+uUNeIzHiGF+9SePbXKLdjjcoYjz8VtPTLgNwzd+FW3a5uUE4p3FkkrQBVuJVQr7gmruwK2fFXTwHbJLiw2A==";
+        };
+        _hm0uVDsE = {
+            "id" = "hm0uVDsE";
+            "file" = "player-compass-1.11.jar";
+            "hash" = "sha512-xJVX4/aWbJEjmU2Xj2ArCDmZY/dZrc+pZ64Sna8m6hozD7t2CalRRUOA4wp3MaLvZGwTso3WDddQKWV62upaMQ==";
+        };
     in {
         "ammXkUey" = _ammXkUey;
         "zr9ns4Pq" = _zr9ns4Pq;
@@ -206,6 +226,10 @@ let
         "Q30eFKae" = _Q30eFKae;
         "4R5bRSiC" = _4R5bRSiC;
         "qjmSQdSR" = _qjmSQdSR;
+        "5QH17dVm" = _5QH17dVm;
+        "aMynDOLl" = _aMynDOLl;
+        "4xkZMRfB" = _4xkZMRfB;
+        "hm0uVDsE" = _hm0uVDsE;
         "datapack-1.21.5" = _PZoNeSwK;
         "datapack-1.21.6" = _PZoNeSwK;
         "datapack-1.21.7" = _PZoNeSwK;
@@ -218,6 +242,8 @@ let
         "datapack-26.1.2" = _MvZnn17f;
         "datapack-26.2" = _MvZnn17f;
         "datapack-26.3" = _4R5bRSiC;
+        "datapack-26.4" = _4xkZMRfB;
+        "datapack-26.4.1" = _4xkZMRfB;
         "fabric-1.21.5" = _6AArsMsE;
         "fabric-1.21.6" = _6AArsMsE;
         "fabric-1.21.7" = _6AArsMsE;
@@ -230,6 +256,8 @@ let
         "fabric-26.1.2" = _Q30eFKae;
         "fabric-26.2" = _Q30eFKae;
         "fabric-26.3" = _qjmSQdSR;
+        "fabric-26.4" = _hm0uVDsE;
+        "fabric-26.4.1" = _hm0uVDsE;
         "forge-1.21.5" = _6AArsMsE;
         "forge-1.21.6" = _6AArsMsE;
         "forge-1.21.7" = _6AArsMsE;
@@ -242,6 +270,8 @@ let
         "forge-26.1.2" = _Q30eFKae;
         "forge-26.2" = _Q30eFKae;
         "forge-26.3" = _qjmSQdSR;
+        "forge-26.4" = _hm0uVDsE;
+        "forge-26.4.1" = _hm0uVDsE;
         "neoforge-1.21.5" = _6AArsMsE;
         "neoforge-1.21.6" = _6AArsMsE;
         "neoforge-1.21.7" = _6AArsMsE;
@@ -254,6 +284,8 @@ let
         "neoforge-26.1.2" = _Q30eFKae;
         "neoforge-26.2" = _Q30eFKae;
         "neoforge-26.3" = _qjmSQdSR;
+        "neoforge-26.4" = _hm0uVDsE;
+        "neoforge-26.4.1" = _hm0uVDsE;
         "quilt-1.21.5" = _6AArsMsE;
         "quilt-1.21.6" = _6AArsMsE;
         "quilt-1.21.7" = _6AArsMsE;
@@ -266,6 +298,8 @@ let
         "quilt-26.1.2" = _Q30eFKae;
         "quilt-26.2" = _Q30eFKae;
         "quilt-26.3" = _qjmSQdSR;
+        "quilt-26.4" = _hm0uVDsE;
+        "quilt-26.4.1" = _hm0uVDsE;
         "pkg-1.0" = _ammXkUey;
         "pkg-1.0+mod" = _zr9ns4Pq;
         "pkg-1.1" = _mO9jTT2n;
@@ -284,8 +318,9 @@ let
         "pkg-1.10" = _On2Eeypn;
         "pkg-1.10.1" = _6AArsMsE;
         "pkg-1.10.2" = _Q30eFKae;
-        "pkg-1.10.3" = _qjmSQdSR;
-        "default" = _qjmSQdSR;
+        "pkg-1.10.3" = _aMynDOLl;
+        "pkg-1.11" = _hm0uVDsE;
+        "default" = _hm0uVDsE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "player-compass";

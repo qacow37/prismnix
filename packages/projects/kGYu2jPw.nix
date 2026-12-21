@@ -176,6 +176,16 @@ let
             "file" = "1.21.1-fabric-gemstones-1.1.6b.jar";
             "hash" = "sha512-ikEOiXqcYq37yKBJ46qPGBKO0Gme2JOr2dgUT1hnmPR8OpyyLTFPimy/ox3qr7FkyPn1RqIdeDYofnyPR3YOmA==";
         };
+        _PLcacWTr = {
+            "id" = "PLcacWTr";
+            "file" = "1.21.1-fabric-gemstones-1.1.6b.jar";
+            "hash" = "sha512-yx+Xbyo+1j6hv7GoxeaQEIFfvo8zZAB+B/+hbbhzC57vvpDN3VXSpSQuMqYzs3x8AOiZSQ64QFK4eXxWAMDfvA==";
+        };
+        _xbymj8ei = {
+            "id" = "xbymj8ei";
+            "file" = "1.21.1-neoforge-gemstones-1.1.6b.jar";
+            "hash" = "sha512-2zLa6zklsEvZ41E0gG2JC+7LsKScKHl8IDvxm+kw9Dd5RivsBCoenuqNNAv0ept4YisLChSP8DsGmunHqz6Utw==";
+        };
     in {
         "kPiLXrcR" = _kPiLXrcR;
         "q9eQpcMR" = _q9eQpcMR;
@@ -212,8 +222,10 @@ let
         "y8T45FWz" = _y8T45FWz;
         "PZJqSOjZ" = _PZJqSOjZ;
         "6fbFWvB7" = _6fbFWvB7;
-        "fabric-1.21.1" = _6fbFWvB7;
-        "neoforge-1.21.1" = _PZJqSOjZ;
+        "PLcacWTr" = _PLcacWTr;
+        "xbymj8ei" = _xbymj8ei;
+        "fabric-1.21.1" = _PLcacWTr;
+        "neoforge-1.21.1" = _xbymj8ei;
         "pkg-1.0.4a" = _kPiLXrcR;
         "pkg-1.0.5" = _q9eQpcMR;
         "pkg-1.0.5a" = _Jzrp7L6J;
@@ -240,7 +252,9 @@ let
         "pkg-1.1.6a+fabric" = _y8T45FWz;
         "pkg-1.1.6b+neoforge" = _PZJqSOjZ;
         "pkg-1.1.6b+fabric" = _6fbFWvB7;
-        "default" = _6fbFWvB7;
+        "pkg-1.1.6c+fabric" = _PLcacWTr;
+        "pkg-1.1.6c+neoforge" = _xbymj8ei;
+        "default" = _xbymj8ei;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "legendary-gemstones";

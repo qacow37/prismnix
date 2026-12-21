@@ -21,21 +21,32 @@ let
             "file" = "immersive-weathering-tweaks-fabric-1.1.0.jar";
             "hash" = "sha512-y+oPW94HG+7zTQGLgRWLZaXmlOBdURW/t+C0UyKUP5ljHlF3FAbN37R5SvsoB/gaTWVrE9Zr//CFaGLhVCYtCg==";
         };
+        _xc0Uhqd1 = {
+            "id" = "xc0Uhqd1";
+            "file" = "immersive-weathering-tweaks-1.3.4.jar";
+            "hash" = "sha512-enalIDPd9ZKag4vX9sthTGYP7V87KAog34gaclI8qeKNFvjM0cnk/IN+cobzN5YEzNwCdqv/v9a+Bge+sIZHgQ==";
+        };
     in {
         "7m4XaqbC" = _7m4XaqbC;
         "luErK3zV" = _luErK3zV;
         "9QeLxAWZ" = _9QeLxAWZ;
         "6BkCUAQd" = _6BkCUAQd;
-        "forge-1.20.1" = _9QeLxAWZ;
+        "xc0Uhqd1" = _xc0Uhqd1;
+        "forge-1.20.1" = _xc0Uhqd1;
         "forge-1.20.2" = _9QeLxAWZ;
         "forge-1.20.3" = _9QeLxAWZ;
         "forge-1.20.4" = _9QeLxAWZ;
         "forge-1.20.5" = _9QeLxAWZ;
         "forge-1.20.6" = _9QeLxAWZ;
-        "fabric-1.20.1" = _6BkCUAQd;
+        "forge-1.21.1" = _xc0Uhqd1;
+        "fabric-1.20.1" = _xc0Uhqd1;
+        "fabric-1.21.1" = _xc0Uhqd1;
+        "neoforge-1.21.1" = _xc0Uhqd1;
+        "neoforge-1.20.1" = _xc0Uhqd1;
         "pkg-1.0.0" = _luErK3zV;
         "pkg-1.1.0" = _6BkCUAQd;
-        "default" = _6BkCUAQd;
+        "pkg-1.3.4" = _xc0Uhqd1;
+        "default" = _xc0Uhqd1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iwt";

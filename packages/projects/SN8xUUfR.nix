@@ -211,6 +211,21 @@ let
             "file" = "adpother-26.4.0.0-forge-build.0108.jar";
             "hash" = "sha512-g1Zeif0Jjww0GhB5+tOTntle5WXRpAEKdppNo2VSjmGZ7OOonyeiwN1lvEGDay4Uljl50suZCz3UcPJivp4hXw==";
         };
+        _SEhkuYci = {
+            "id" = "SEhkuYci";
+            "file" = "adpother-26.4.1.0-fabric-build.0002.jar";
+            "hash" = "sha512-x2DxrfBUiwFJtk3BwEsy5kALV+lDB0tU/yT/AE9y6LkhUSup4/4N9HjFOyImW5KGRid6DeBxq5Ao0vybYPTppg==";
+        };
+        _2rczTOiU = {
+            "id" = "2rczTOiU";
+            "file" = "AdPother-1.21.1-9.1.18.1-NeoForge-build.1522.jar";
+            "hash" = "sha512-PKd8dGAWvoZ9fAb+8QFItAbkK7pJowEM0PITnKz2qXcBHsvJkplhIZAFl35nDifeAgQ9+4C6a0AuZbgsRMuF0w==";
+        };
+        _g3G0qbYh = {
+            "id" = "g3G0qbYh";
+            "file" = "adpother-26.4.1.0-neoforge-build.0005.jar";
+            "hash" = "sha512-xU2UXt1a5q/FL9VH7P1lL58wBSb6u3JdM2vCCzYy+Qd930ZrRpFoDD1ItRsPiQGLPJFaLXEbfnmCP0ODTb37zQ==";
+        };
     in {
         "OhXpN84v" = _OhXpN84v;
         "D2L4WQIM" = _D2L4WQIM;
@@ -254,17 +269,22 @@ let
         "wHgK0Bx5" = _wHgK0Bx5;
         "VeTxuXKK" = _VeTxuXKK;
         "IPBnnEHV" = _IPBnnEHV;
+        "SEhkuYci" = _SEhkuYci;
+        "2rczTOiU" = _2rczTOiU;
+        "g3G0qbYh" = _g3G0qbYh;
         "fabric-26.2" = _s7kB7wTY;
         "fabric-26.3" = _bzioWbum;
         "fabric-26.4" = _wHgK0Bx5;
+        "fabric-26.4.1" = _SEhkuYci;
         "forge-26.2" = _CNQgjjJV;
         "forge-1.20.1" = _Z1CuTmmT;
         "forge-26.3" = _INyAnCyF;
         "forge-26.4" = _IPBnnEHV;
         "neoforge-26.2" = _WfD0R3Lx;
-        "neoforge-1.21.1" = _k3CghXbO;
+        "neoforge-1.21.1" = _2rczTOiU;
         "neoforge-26.3" = _mogBTwaI;
-        "neoforge-26.4" = _VeTxuXKK;
+        "neoforge-26.4" = _g3G0qbYh;
+        "neoforge-26.4.1" = _g3G0qbYh;
         "pkg-26.2.0.0" = _TcTYIqsW;
         "pkg-9.1.8.0" = _tDUTQWaM;
         "pkg-8.1.47.0" = _VxrvUfvB;
@@ -292,7 +312,9 @@ let
         "pkg-9.1.17.0" = _wlhtWml6;
         "pkg-9.1.18.0" = _k3CghXbO;
         "pkg-26.4.0.0" = _IPBnnEHV;
-        "default" = _IPBnnEHV;
+        "pkg-26.4.1.0" = _g3G0qbYh;
+        "pkg-9.1.18.1" = _2rczTOiU;
+        "default" = _g3G0qbYh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pollution-of-the-realms";

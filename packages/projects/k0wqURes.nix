@@ -131,6 +131,16 @@ let
             "file" = "enchantmentswitch-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-pqSoDZR6bm7FrlsW9/ghhUFK8x0QyzvT0fwhoD0Zg78/tmQ8qqYiKngvOOyUF7RRfog6rmI8+E0GStbOKjrhHA==";
         };
+        _bswnXhHI = {
+            "id" = "bswnXhHI";
+            "file" = "enchantmentswitch-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-YBuCvHNhkbqxh7jlEDngqQcTyCJ7McLCa3upxXF/vHeBgOsM6sxzRSvPe3g54zWZcfvz572QOwEQAOoW0DtiWQ==";
+        };
+        _A4hmcP7z = {
+            "id" = "A4hmcP7z";
+            "file" = "enchantmentswitch-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-oS47HT/jJn5L8kLWInWp5ta+35h1rrBUwIP6m9GFt8Kh2kmtTrYe4WudL4flpfvVt7JkFqfqU6ItKX1Aq+ZPGw==";
+        };
     in {
         "qdhV9T5a" = _qdhV9T5a;
         "FBaQXlpn" = _FBaQXlpn;
@@ -158,6 +168,8 @@ let
         "6Uuet7Cl" = _6Uuet7Cl;
         "caQHAI1J" = _caQHAI1J;
         "ABqM6qz6" = _ABqM6qz6;
+        "bswnXhHI" = _bswnXhHI;
+        "A4hmcP7z" = _A4hmcP7z;
         "fabric-1.21.10" = _yo3SaxdZ;
         "fabric-1.21.1" = _dEhVZpVB;
         "fabric-1.21.3" = _osQMd9Te;
@@ -170,7 +182,8 @@ let
         "fabric-26.1.2" = _c5vT9qLa;
         "fabric-26.2" = _FYO4y2BO;
         "fabric-26.3" = _lEX4PgtV;
-        "fabric-26.4" = _ABqM6qz6;
+        "fabric-26.4" = _A4hmcP7z;
+        "fabric-26.4.1" = _A4hmcP7z;
         "neoforge-1.21.10" = _89JP59AL;
         "neoforge-1.21.1" = _G3XYA6Dk;
         "neoforge-1.21.3" = _RhPHjFX7;
@@ -183,7 +196,8 @@ let
         "neoforge-26.1.2" = _AxDJGyxz;
         "neoforge-26.2" = _lrjy4anY;
         "neoforge-26.3" = _6Uuet7Cl;
-        "neoforge-26.4" = _caQHAI1J;
+        "neoforge-26.4" = _bswnXhHI;
+        "neoforge-26.4.1" = _bswnXhHI;
         "pkg-21.10.0" = _FBaQXlpn;
         "pkg-v21.1.0-1.21.1-Fabric" = _dEhVZpVB;
         "pkg-v21.1.0-1.21.1-NeoForge" = _G3XYA6Dk;
@@ -202,7 +216,8 @@ let
         "pkg-26.2.0" = _lrjy4anY;
         "pkg-26.3.0" = _6Uuet7Cl;
         "pkg-26.4.0" = _ABqM6qz6;
-        "default" = _ABqM6qz6;
+        "pkg-26.4.1" = _A4hmcP7z;
+        "default" = _A4hmcP7z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantment-switch";

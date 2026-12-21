@@ -321,6 +321,16 @@ let
             "file" = "mindfuldarkness-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-RKbknw2OKGMOiyi3MjmubAim071ndx14qhRXeJSyYgQxjKlWqMiNFwp9c2m2veaZY4AEj6quA3LTjvy6AL+SIg==";
         };
+        _BdHXxqqm = {
+            "id" = "BdHXxqqm";
+            "file" = "mindfuldarkness-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-q+C+F2hUUKJfoJlxc5ySLs5jA/D2iovjVnrMe/HBxl6RL5yAf62CtxIs+NtguLiFlBENTQuAlmGWkCo+vxRh+w==";
+        };
+        _N3azTYOX = {
+            "id" = "N3azTYOX";
+            "file" = "mindfuldarkness-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-3IarjOvAbaGh0OoObLOGjQWALyQADa0klk9rvfLlHlhGnNdZKOKL8nFqnnFwk+o/B28GbOowO/Hc/n1QIYeIbQ==";
+        };
     in {
         "HtkDyp2n" = _HtkDyp2n;
         "8FeCBhRQ" = _8FeCBhRQ;
@@ -386,6 +396,8 @@ let
         "jld9FC8M" = _jld9FC8M;
         "bxj9m5zH" = _bxj9m5zH;
         "aPJprQct" = _aPJprQct;
+        "BdHXxqqm" = _BdHXxqqm;
+        "N3azTYOX" = _N3azTYOX;
         "forge-1.19.2" = _e9dCKW7d;
         "forge-1.19.3" = _f18LnDAQ;
         "forge-1.19.4" = _SkN0nr9r;
@@ -409,7 +421,8 @@ let
         "fabric-26.1.2" = _PaFsVwE3;
         "fabric-26.2" = _AgnzB7Xb;
         "fabric-26.3" = _WtWyxcXv;
-        "fabric-26.4" = _bxj9m5zH;
+        "fabric-26.4" = _N3azTYOX;
+        "fabric-26.4.1" = _N3azTYOX;
         "neoforge-1.21.7" = _muOiDlm9;
         "neoforge-1.21.1" = _sGVDl8zH;
         "neoforge-1.21.8" = _YEt1yCtb;
@@ -421,7 +434,8 @@ let
         "neoforge-26.1.2" = _RlMYW4I8;
         "neoforge-26.2" = _ef2lXTH3;
         "neoforge-26.3" = _jld9FC8M;
-        "neoforge-26.4" = _aPJprQct;
+        "neoforge-26.4" = _BdHXxqqm;
+        "neoforge-26.4.1" = _BdHXxqqm;
         "pkg-v4.0.0-1.19.2-Forge" = _HtkDyp2n;
         "pkg-v4.0.0-1.19.2-Fabric" = _8FeCBhRQ;
         "pkg-v4.0.1-1.19.2-Fabric" = _YdZ7PrnU;
@@ -479,7 +493,8 @@ let
         "pkg-26.2.0" = _AgnzB7Xb;
         "pkg-26.3.0" = _jld9FC8M;
         "pkg-26.4.0" = _aPJprQct;
-        "default" = _aPJprQct;
+        "pkg-26.4.1" = _N3azTYOX;
+        "default" = _N3azTYOX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mindful-darkness";

@@ -1,0 +1,132 @@
+{lib, callPackage, ...}:
+let
+    versions = (let
+        _7JWJLwRQ = {
+            "id" = "7JWJLwRQ";
+            "file" = "neoshop-1.2.2.jar";
+            "hash" = "sha512-U/JqyclGpM4ZKeAbVg4h9+RpjSJ738cR3Wj4Y/gQYWAS55luVXSeC//0W0B5oDkKH5EiZU8z9UyLyUpaq62JiA==";
+        };
+        _qfDaMsT1 = {
+            "id" = "qfDaMsT1";
+            "file" = "neoshop-1.4.0.jar";
+            "hash" = "sha512-B67JMhBgkDYg+e3sfRvGB0bOZ5++LQvTnxY9+x3IpDruwk8kMeXtJBDjsEA2+XILxck257pGLvRckzCLirj4YA==";
+        };
+        _5n2UrpXr = {
+            "id" = "5n2UrpXr";
+            "file" = "neoshop-2.3.0.jar";
+            "hash" = "sha512-rWMNN0r1Q/BrEeEzXQoTSYYfiz8oVpU9tHSiQuKNbEEc6ANfkOZC/x90yGAXIFsEg5ec44lJYs2QjoClIjGlvg==";
+        };
+        _quZuZ3Ba = {
+            "id" = "quZuZ3Ba";
+            "file" = "NeoShop-5.0.jar";
+            "hash" = "sha512-Ap35YtP70VMk/tEdiwte5DnqN6aAYVIudTVXr9fb7cvWclEOD2NWswOSAIoKrCnN60l6Z1B2hzTrnyJx2tDNQA==";
+        };
+    in {
+        "7JWJLwRQ" = _7JWJLwRQ;
+        "qfDaMsT1" = _qfDaMsT1;
+        "5n2UrpXr" = _5n2UrpXr;
+        "quZuZ3Ba" = _quZuZ3Ba;
+        "bukkit-1.21" = _5n2UrpXr;
+        "bukkit-1.21.1" = _5n2UrpXr;
+        "bukkit-1.21.2" = _5n2UrpXr;
+        "bukkit-1.21.3" = _5n2UrpXr;
+        "bukkit-1.21.4" = _5n2UrpXr;
+        "bukkit-1.21.5" = _5n2UrpXr;
+        "bukkit-1.21.6" = _5n2UrpXr;
+        "bukkit-1.21.7" = _5n2UrpXr;
+        "bukkit-1.21.8" = _5n2UrpXr;
+        "bukkit-1.21.10" = _5n2UrpXr;
+        "bukkit-1.21.11" = _5n2UrpXr;
+        "bukkit-1.21.9" = _5n2UrpXr;
+        "bukkit-26.1" = _quZuZ3Ba;
+        "bukkit-26.3" = _quZuZ3Ba;
+        "bukkit-26.2" = _quZuZ3Ba;
+        "bukkit-26.1.2" = _quZuZ3Ba;
+        "bukkit-26.1.1" = _quZuZ3Ba;
+        "folia-1.21" = _5n2UrpXr;
+        "folia-1.21.1" = _5n2UrpXr;
+        "folia-1.21.2" = _5n2UrpXr;
+        "folia-1.21.3" = _5n2UrpXr;
+        "folia-1.21.4" = _5n2UrpXr;
+        "folia-1.21.5" = _5n2UrpXr;
+        "folia-1.21.6" = _5n2UrpXr;
+        "folia-1.21.7" = _5n2UrpXr;
+        "folia-1.21.8" = _5n2UrpXr;
+        "folia-1.21.10" = _5n2UrpXr;
+        "folia-1.21.11" = _5n2UrpXr;
+        "folia-1.21.9" = _5n2UrpXr;
+        "folia-26.1" = _5n2UrpXr;
+        "paper-1.21" = _5n2UrpXr;
+        "paper-1.21.1" = _5n2UrpXr;
+        "paper-1.21.2" = _5n2UrpXr;
+        "paper-1.21.3" = _5n2UrpXr;
+        "paper-1.21.4" = _5n2UrpXr;
+        "paper-1.21.5" = _5n2UrpXr;
+        "paper-1.21.6" = _5n2UrpXr;
+        "paper-1.21.7" = _5n2UrpXr;
+        "paper-1.21.8" = _5n2UrpXr;
+        "paper-1.21.10" = _5n2UrpXr;
+        "paper-1.21.11" = _5n2UrpXr;
+        "paper-1.21.9" = _5n2UrpXr;
+        "paper-26.1" = _quZuZ3Ba;
+        "paper-26.3" = _quZuZ3Ba;
+        "paper-26.2" = _quZuZ3Ba;
+        "paper-26.1.2" = _quZuZ3Ba;
+        "paper-26.1.1" = _quZuZ3Ba;
+        "purpur-1.21" = _5n2UrpXr;
+        "purpur-1.21.1" = _5n2UrpXr;
+        "purpur-1.21.2" = _5n2UrpXr;
+        "purpur-1.21.3" = _5n2UrpXr;
+        "purpur-1.21.4" = _5n2UrpXr;
+        "purpur-1.21.5" = _5n2UrpXr;
+        "purpur-1.21.6" = _5n2UrpXr;
+        "purpur-1.21.7" = _5n2UrpXr;
+        "purpur-1.21.8" = _5n2UrpXr;
+        "purpur-1.21.10" = _5n2UrpXr;
+        "purpur-1.21.11" = _5n2UrpXr;
+        "purpur-1.21.9" = _5n2UrpXr;
+        "purpur-26.1" = _quZuZ3Ba;
+        "purpur-26.3" = _quZuZ3Ba;
+        "purpur-26.2" = _quZuZ3Ba;
+        "purpur-26.1.2" = _quZuZ3Ba;
+        "purpur-26.1.1" = _quZuZ3Ba;
+        "spigot-1.21" = _5n2UrpXr;
+        "spigot-1.21.1" = _5n2UrpXr;
+        "spigot-1.21.2" = _5n2UrpXr;
+        "spigot-1.21.3" = _5n2UrpXr;
+        "spigot-1.21.4" = _5n2UrpXr;
+        "spigot-1.21.5" = _5n2UrpXr;
+        "spigot-1.21.6" = _5n2UrpXr;
+        "spigot-1.21.7" = _5n2UrpXr;
+        "spigot-1.21.8" = _5n2UrpXr;
+        "spigot-1.21.10" = _5n2UrpXr;
+        "spigot-1.21.11" = _5n2UrpXr;
+        "spigot-1.21.9" = _5n2UrpXr;
+        "spigot-26.1" = _quZuZ3Ba;
+        "spigot-26.3" = _quZuZ3Ba;
+        "spigot-26.2" = _quZuZ3Ba;
+        "spigot-26.1.2" = _quZuZ3Ba;
+        "spigot-26.1.1" = _quZuZ3Ba;
+        "pkg-1.2.2" = _7JWJLwRQ;
+        "pkg-1.4.0" = _qfDaMsT1;
+        "pkg-1.9" = _5n2UrpXr;
+        "pkg-5.0" = _quZuZ3Ba;
+        "default" = _quZuZ3Ba;
+    });
+    fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
+        name = "neoshop";
+        id = "bQUvBXf9";
+        type = "mod";
+        versions = versions;
+        meta = {
+            license = lib.getLicenseFromSpdxIdOr "LicenseRef-All-Rights-Reserved" {
+                free = false;
+                deprecated = false;
+                redistributable = false;
+                fullName = "LicenseRef-All-Rights-Reserved";
+                shortName = "LicenseRef-All-Rights-Reserved";
+                url = null;
+            };
+        };
+    };
+in callPackage fn {}

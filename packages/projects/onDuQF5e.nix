@@ -491,6 +491,16 @@ let
             "file" = "stylisheffects-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-dRx9/5+2uQHEyHIGhqJj4Xs+1eFSN4jyy+UQ6/6Zu22jRC2bF5lleo6d/9mnB7VvjVFtJy/jnOLRuAfFf4QkgA==";
         };
+        _QB9uxAwX = {
+            "id" = "QB9uxAwX";
+            "file" = "stylisheffects-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-CknyRzAap0hh0IN6JyedrYaP+HrLlo7yYB39B4V8mACoGxZ0rzEGRdn8dizATiwsUI4Y7yfsvr4ayl5/36aTLg==";
+        };
+        _9rWYwtTe = {
+            "id" = "9rWYwtTe";
+            "file" = "stylisheffects-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-92XW6n+svkkmBV5Hedw78s+ZWttY1kG6lAL23KJRqjlO+dJDMlMBNKNU1fCGPEP+YSiWajPINuTSyQjUEnEJWg==";
+        };
     in {
         "7EW4IWlP" = _7EW4IWlP;
         "27gRfcBr" = _27gRfcBr;
@@ -590,6 +600,8 @@ let
         "jEvDgemP" = _jEvDgemP;
         "Z7fO1pn1" = _Z7fO1pn1;
         "7WRAAH7X" = _7WRAAH7X;
+        "QB9uxAwX" = _QB9uxAwX;
+        "9rWYwtTe" = _9rWYwtTe;
         "forge-1.19" = _5ZnlgTbk;
         "forge-1.19.1" = _qfWCKyVW;
         "forge-1.19.2" = _4ku3sRk0;
@@ -620,7 +632,8 @@ let
         "fabric-26.1.2" = _UEByOxbh;
         "fabric-26.2" = _4N3i08sB;
         "fabric-26.3" = _bftt6HwB;
-        "fabric-26.4" = _7WRAAH7X;
+        "fabric-26.4" = _QB9uxAwX;
+        "fabric-26.4.1" = _QB9uxAwX;
         "neoforge-1.20.4" = _cFXLM0gf;
         "neoforge-1.21.1" = _MT3yeDds;
         "neoforge-1.21.3" = _oQ6L3ovQ;
@@ -636,7 +649,8 @@ let
         "neoforge-26.1.2" = _IcVIOcJb;
         "neoforge-26.2" = _w2Q5VCal;
         "neoforge-26.3" = _jEvDgemP;
-        "neoforge-26.4" = _Z7fO1pn1;
+        "neoforge-26.4" = _9rWYwtTe;
+        "neoforge-26.4.1" = _9rWYwtTe;
         "pkg-v4.0.0-1.19-Forge" = _7EW4IWlP;
         "pkg-v4.0.0-1.19-Fabric" = _27gRfcBr;
         "pkg-v4.0.1-1.19-Forge" = _5wzAPlqR;
@@ -718,7 +732,8 @@ let
         "pkg-26.3.0" = _JZ7ISBr1;
         "pkg-26.3.1" = _jEvDgemP;
         "pkg-26.4.0" = _7WRAAH7X;
-        "default" = _7WRAAH7X;
+        "pkg-26.4.1" = _9rWYwtTe;
+        "default" = _9rWYwtTe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stylish-effects";

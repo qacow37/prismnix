@@ -61,6 +61,61 @@ let
             "file" = "oldvillagerstatue-1.0.1-fabric-1.21.11.jar";
             "hash" = "sha512-11E7fMz3+CXd5XYZ/pMnfTMv3uZuSjGKif0js0U9uE7GaMRGFGJvlSTw2RWMf4ULWP37bhusq3XcYZi2bTyyiA==";
         };
+        _NZphxmql = {
+            "id" = "NZphxmql";
+            "file" = "oldvillagerstatue-1.0.1-fabric-1.20.1.jar";
+            "hash" = "sha512-kRBXfTea7BR/z+wTrJgvKwPw7FcqRsUgJI4VfgLofULNc3sCuszHotYKhv6/3bpdDEDinjin0GTouMueLgw0bQ==";
+        };
+        _PxK8ZAzJ = {
+            "id" = "PxK8ZAzJ";
+            "file" = "oldvillagerstatue-1.0.1-fabric-1.21.1.jar";
+            "hash" = "sha512-D3xmEeL5Gf46gBIal7D2fTjeA8u+k+29soV++r5LJQl1MMUHmGZFa5mcuGLWbHa9bFxuveAuH2i4DsuUtVCV1w==";
+        };
+        _SJB70fho = {
+            "id" = "SJB70fho";
+            "file" = "oldvillagerstatue-1.0.1-neoforge-1.21.11.jar";
+            "hash" = "sha512-te7yqEpnD8IuR81fWfusdsge9g2wLZnuVkf2FStkIeW9v6vD7adH9PyzFyoCyRX7VTbAGYVswMXc4h0Y59BkvQ==";
+        };
+        _nywcRf5z = {
+            "id" = "nywcRf5z";
+            "file" = "oldvillagerstatue-1.0.1-fabric-26.1.2.jar";
+            "hash" = "sha512-jnSyzgIAVO6ryB35ibUIbxEYr6NE9ewUCW2073b7lUCrGQusMxNBmYAuz/8ctn2K08nyPtACL2IIav27AwhQBw==";
+        };
+        _hmQNg9yQ = {
+            "id" = "hmQNg9yQ";
+            "file" = "oldvillagerstatue-1.0.1-neoforge-26.1.2.jar";
+            "hash" = "sha512-BUDZE/7joBZwkKA18kQBQrZGk2SvWcP2sRhDUmR5htdGye31p46Zo78EJ2wpmgNMwxY2wW7T1eclqwE5rccplA==";
+        };
+        _JPHZcjwT = {
+            "id" = "JPHZcjwT";
+            "file" = "oldvillagerstatue-1.0.1-fabric-26.2.jar";
+            "hash" = "sha512-CAiaYrxzlj4v9kQiE1Rnmj6eY+cWNwB54vQlnnI8BkQr0rMVzGvCutlZlaaHzLsZ9Q2gDQAJ1CYDbOjOLhrkxg==";
+        };
+        _dXqeSYmz = {
+            "id" = "dXqeSYmz";
+            "file" = "oldvillagerstatue-1.0.1-neoforge-26.2.jar";
+            "hash" = "sha512-1Hg2OTeSfloWJ6i3BIBMwfrtk15jSUr/gi8v6KItrrnQJ+xpluPGYvVAhI7Ql4XRXQk76WuzqA/kkXPLtUXZrA==";
+        };
+        _wSbpnMkH = {
+            "id" = "wSbpnMkH";
+            "file" = "oldvillagerstatue-1.0.1-fabric-26.3.jar";
+            "hash" = "sha512-wnk8uwGSmUSMoflq9U/ZQpIPbX6NoFhnV0LRjtvyJJ7EZbGAsd3xpt0wmF1pv3zzlaeMs1plp16WBG0/Zs6hdw==";
+        };
+        _SF5ZDv8H = {
+            "id" = "SF5ZDv8H";
+            "file" = "oldvillagerstatue-1.0.1-neoforge-26.3.jar";
+            "hash" = "sha512-roeGnDF5pSnoScgUJgz0hJ+oGsI0t9shTLQS1wOHFgweH4AOeYTqDyIbqdVVfUtGWctHghQ5nNeZMrizluOJ8g==";
+        };
+        _UwEYNBwU = {
+            "id" = "UwEYNBwU";
+            "file" = "oldvillagerstatue-1.0.1-fabric-26.4.jar";
+            "hash" = "sha512-eXiO2BwaNtnslFEJ9x+KOXE5Do4HGT+4NFicYhiy07LE0WKB3k2+Bdl606xX4pY3s78EafTFQZnpRPVjWx+1/Q==";
+        };
+        _gwBpYGOj = {
+            "id" = "gwBpYGOj";
+            "file" = "oldvillagerstatue-1.0.1-neoforge-26.4.jar";
+            "hash" = "sha512-O4n7mW0rCvz292g2WWa7Xw0Pif5/fOw1ar9sgnfRvJVrlot7Aa2YuHoEuvc2hcLV8xc4fSd3Usf9UbCIEV+aOQ==";
+        };
     in {
         "8J68oZwn" = _8J68oZwn;
         "u0uOpmvr" = _u0uOpmvr;
@@ -74,21 +129,49 @@ let
         "JHstP05V" = _JHstP05V;
         "APDDmoYa" = _APDDmoYa;
         "nA1q6Hg3" = _nA1q6Hg3;
+        "NZphxmql" = _NZphxmql;
+        "PxK8ZAzJ" = _PxK8ZAzJ;
+        "SJB70fho" = _SJB70fho;
+        "nywcRf5z" = _nywcRf5z;
+        "hmQNg9yQ" = _hmQNg9yQ;
+        "JPHZcjwT" = _JPHZcjwT;
+        "dXqeSYmz" = _dXqeSYmz;
+        "wSbpnMkH" = _wSbpnMkH;
+        "SF5ZDv8H" = _SF5ZDv8H;
+        "UwEYNBwU" = _UwEYNBwU;
+        "gwBpYGOj" = _gwBpYGOj;
         "forge-1.16.5" = _8J68oZwn;
         "forge-1.17.1" = _u0uOpmvr;
         "forge-1.18.2" = _PGd2Etdl;
         "forge-1.19.2" = _jBvcZdBZ;
         "forge-1.20.1" = _qHBfxZkv;
-        "fabric-1.20.1" = _QmOlcoQ2;
+        "fabric-1.20.1" = _NZphxmql;
         "fabric-1.21.8" = _kAba1YTI;
         "fabric-1.21.10" = _APDDmoYa;
         "fabric-1.21.11" = _nA1q6Hg3;
+        "fabric-1.21.1" = _PxK8ZAzJ;
+        "fabric-1.21" = _PxK8ZAzJ;
+        "fabric-26.1.2" = _nywcRf5z;
+        "fabric-26.1.1" = _nywcRf5z;
+        "fabric-26.1" = _nywcRf5z;
+        "fabric-26.2" = _JPHZcjwT;
+        "fabric-26.3" = _wSbpnMkH;
+        "fabric-26.4.1" = _UwEYNBwU;
+        "fabric-26.4" = _UwEYNBwU;
         "neoforge-1.21.1" = _EUx6K0SA;
         "neoforge-1.21.4" = _hljF7dhx;
         "neoforge-1.21.8" = _JHstP05V;
-        "pkg-1.0.1" = _nA1q6Hg3;
+        "neoforge-1.21.11" = _SJB70fho;
+        "neoforge-26.1.2" = _hmQNg9yQ;
+        "neoforge-26.1.1" = _hmQNg9yQ;
+        "neoforge-26.1" = _hmQNg9yQ;
+        "neoforge-26.2" = _dXqeSYmz;
+        "neoforge-26.3" = _SF5ZDv8H;
+        "neoforge-26.4.1" = _gwBpYGOj;
+        "neoforge-26.4" = _gwBpYGOj;
+        "pkg-1.0.1" = _gwBpYGOj;
         "pkg-1.0.0" = _QmOlcoQ2;
-        "default" = _nA1q6Hg3;
+        "default" = _gwBpYGOj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "old-villager-statue";

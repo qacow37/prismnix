@@ -156,6 +156,16 @@ let
             "file" = "rpessentials-6.2.0+forge-1.20.1.jar";
             "hash" = "sha512-9YpbzL1ChZNiyJWrmRpdHtSumgpE34NXqujOGt8e2z+z7kGGmI/MMLrlKT+gngHdmmVwfdzn1GqfCO6vEx03aQ==";
         };
+        _D00kAJ9B = {
+            "id" = "D00kAJ9B";
+            "file" = "rpessentials-6.3.0+forge-1.20.1.jar";
+            "hash" = "sha512-tzrAl5MAkxLxlHhCsBpXh0+LqROsnCS1GpPADO62j3/OgzgB4exTCd49crADFuqXm8NkSvtL4EwL7DiVH2ozSA==";
+        };
+        _SvLZpNA8 = {
+            "id" = "SvLZpNA8";
+            "file" = "rpessentials-6.3.0.jar";
+            "hash" = "sha512-5QqnYYrnA5lNRPHdLjh0zWQYngMXqWlg4pzo1mGmsDZBQPxvLPi0aEpiu27gmOP8s4MyndnCPgUArYzlK4cpRQ==";
+        };
     in {
         "AhCP5pMC" = _AhCP5pMC;
         "dmobsawh" = _dmobsawh;
@@ -188,9 +198,11 @@ let
         "w7yPmIg1" = _w7yPmIg1;
         "AEiiOyvO" = _AEiiOyvO;
         "h5gtkJ7O" = _h5gtkJ7O;
-        "neoforge-1.21.1" = _AEiiOyvO;
-        "neoforge-1.20.1" = _h5gtkJ7O;
-        "forge-1.20.1" = _h5gtkJ7O;
+        "D00kAJ9B" = _D00kAJ9B;
+        "SvLZpNA8" = _SvLZpNA8;
+        "neoforge-1.21.1" = _SvLZpNA8;
+        "neoforge-1.20.1" = _D00kAJ9B;
+        "forge-1.20.1" = _D00kAJ9B;
         "pkg-1.1.1" = _AhCP5pMC;
         "pkg-1.1.2" = _dmobsawh;
         "pkg-1.1.3" = _lRPhayzB;
@@ -222,7 +234,9 @@ let
         "pkg-6.1.0" = _w7yPmIg1;
         "pkg-6.2.0" = _AEiiOyvO;
         "pkg-6.2.0+forge-1.20.1" = _h5gtkJ7O;
-        "default" = _h5gtkJ7O;
+        "pkg-6.3.0+forge-1.20.1" = _D00kAJ9B;
+        "pkg-6.3.0" = _SvLZpNA8;
+        "default" = _SvLZpNA8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rp-essentials";

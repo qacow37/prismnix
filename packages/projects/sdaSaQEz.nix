@@ -1156,6 +1156,16 @@ let
             "file" = "almostunified-neoforge-1.21.1-1.4.2.jar";
             "hash" = "sha512-gt37grhty/Yscp67su1XG/KE0xqK1JS34Q2y2iSofniHlp5gkreOeQU+oCecdd5Y3FSNMOymumDCgWqb0+Q2/Q==";
         };
+        _EFuxmU6A = {
+            "id" = "EFuxmU6A";
+            "file" = "almostunified-neoforge-1.21.1-1.5.0.jar";
+            "hash" = "sha512-gLi76z4EoYmceNJ7BnCKQCL5/mllnEMsn5A+7LAisymBrWFZszAixibp7ajBQxfgQO1/sLxijiuPdXMV6PRmqw==";
+        };
+        _fUgWdtKa = {
+            "id" = "fUgWdtKa";
+            "file" = "almostunified-fabric-1.21.1-1.5.0.jar";
+            "hash" = "sha512-jTDn7fqrK3fF3Gh74enCMYnQokSBQq4HrDxpmEQmJ5xGkk0S/5dmTabewa4MGymU/R1dEIfmQETX+Baz5RDsTQ==";
+        };
     in {
         "5i3CDEPU" = _5i3CDEPU;
         "iPLl09Yp" = _iPLl09Yp;
@@ -1388,6 +1398,8 @@ let
         "ZyMk18mo" = _ZyMk18mo;
         "ESuuONwd" = _ESuuONwd;
         "e8iYxxI3" = _e8iYxxI3;
+        "EFuxmU6A" = _EFuxmU6A;
+        "fUgWdtKa" = _fUgWdtKa;
         "fabric-1.18.2" = _8ALuKRsp;
         "fabric-1.19" = _bpU76t3g;
         "fabric-1.19.1" = _bpU76t3g;
@@ -1395,7 +1407,7 @@ let
         "fabric-1.19.3" = _1S0kr114;
         "fabric-1.19.4" = _eaBbozYP;
         "fabric-1.20.1" = _caNOXtur;
-        "fabric-1.21.1" = _ESuuONwd;
+        "fabric-1.21.1" = _fUgWdtKa;
         "forge-1.18.2" = _COPYJEcR;
         "forge-1.19" = _nbWcrGAi;
         "forge-1.19.1" = _nbWcrGAi;
@@ -1407,7 +1419,7 @@ let
         "neoforge-1.19.3" = _EJj6qcep;
         "neoforge-1.20.1" = _9qc7KIeg;
         "neoforge-1.19.4" = _IoeasYuS;
-        "neoforge-1.21.1" = _e8iYxxI3;
+        "neoforge-1.21.1" = _EFuxmU6A;
         "pkg-1.18.2-0.0.1+fabric" = _5i3CDEPU;
         "pkg-1.18.2-0.0.1+forge" = _iPLl09Yp;
         "pkg-1.18.2-0.0.2+fabric" = _HhEJwJjY;
@@ -1639,7 +1651,9 @@ let
         "pkg-1.21.1-1.4.1+fabric" = _ZyMk18mo;
         "pkg-1.21.1-1.4.2+fabric" = _ESuuONwd;
         "pkg-1.21.1-1.4.2+neoforge" = _e8iYxxI3;
-        "default" = _e8iYxxI3;
+        "pkg-1.21.1-1.5.0+neoforge" = _EFuxmU6A;
+        "pkg-1.21.1-1.5.0+fabric" = _fUgWdtKa;
+        "default" = _fUgWdtKa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "almostunified";

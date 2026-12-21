@@ -306,6 +306,16 @@ let
             "file" = "stoneworks-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-B2+A05lxe86ReFL1DVHrdOZGQwBBONIEZJK+fWix8JsmjLlviZ8KEebmhOdMgFRWLQdSmsWrpFbt/doQc3FI0g==";
         };
+        _IK5hjP7w = {
+            "id" = "IK5hjP7w";
+            "file" = "stoneworks-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-mvdKXP2b+Xx+PnhrkwFP6TinmIroAgH8LKQ4eJ5YqiCPTXbXJQFQLvBmUgbac9x2PtR6ady1LIJ46OYg0tD3zg==";
+        };
+        _YzAJM8lI = {
+            "id" = "YzAJM8lI";
+            "file" = "stoneworks-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-hNvQksR6fU441vuCE0vKA+B/Hb8vvxNDb2RTJ5nrZ55/BFh/2cQDq/2rsCeQ8hYsyFS9NIPfzw1GxSUOnQJ4ig==";
+        };
     in {
         "gSykIFo8" = _gSykIFo8;
         "pgYGYeA3" = _pgYGYeA3;
@@ -368,6 +378,8 @@ let
         "DKtiBDft" = _DKtiBDft;
         "r09SFM3Y" = _r09SFM3Y;
         "o9sEk2cC" = _o9sEk2cC;
+        "IK5hjP7w" = _IK5hjP7w;
+        "YzAJM8lI" = _YzAJM8lI;
         "fabric-1.19.2" = _hoKFSyYm;
         "fabric-1.19.3" = _oERVEBxH;
         "fabric-1.19.4" = _FzMp34g3;
@@ -391,7 +403,8 @@ let
         "fabric-26.1.2" = _O5cB5AXO;
         "fabric-26.2" = _c9YWwjPp;
         "fabric-26.3" = _Mtcv9dox;
-        "fabric-26.4" = _o9sEk2cC;
+        "fabric-26.4" = _YzAJM8lI;
+        "fabric-26.4.1" = _YzAJM8lI;
         "forge-1.19.2" = _phitYGlE;
         "forge-1.19.3" = _3q70hr5r;
         "forge-1.19.4" = _66WVSoxZ;
@@ -416,7 +429,8 @@ let
         "neoforge-26.1.2" = _yI3EuefP;
         "neoforge-26.2" = _1S7DNXwa;
         "neoforge-26.3" = _DKtiBDft;
-        "neoforge-26.4" = _r09SFM3Y;
+        "neoforge-26.4" = _IK5hjP7w;
+        "neoforge-26.4.1" = _IK5hjP7w;
         "pkg-v4.0.0-1.19.2-Fabric" = _gSykIFo8;
         "pkg-v4.0.0-1.19.2-Forge" = _pgYGYeA3;
         "pkg-v4.0.1-1.19.2-Fabric" = _DdT1vZOS;
@@ -466,7 +480,8 @@ let
         "pkg-26.3.4" = _WC5MX8kL;
         "pkg-26.3.5" = _DKtiBDft;
         "pkg-26.4.0" = _o9sEk2cC;
-        "default" = _o9sEk2cC;
+        "pkg-26.4.1" = _YzAJM8lI;
+        "default" = _YzAJM8lI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stoneworks";

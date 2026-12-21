@@ -381,6 +381,16 @@ let
             "file" = "netherchested-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-OtRbJPBpIZzcOHEFnapXCYqpEgHc4dUGBnWPwHv7bSF5e76+gTlvlTx7JyzHx6n7JOFsrOi/o3P+KvaVZ0CtVA==";
         };
+        _leGXm7EZ = {
+            "id" = "leGXm7EZ";
+            "file" = "netherchested-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-jXKHA7q33/2B3GLcGzzjv13e5kdz1dDW/d7a0wgz/vwNk7fJJJ7VTtMnnEY1Nu8TCNs+wdevjqTubxm2TsHmEw==";
+        };
+        _XohBkJCk = {
+            "id" = "XohBkJCk";
+            "file" = "netherchested-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-NQz55nAXuIyD7YiXqVQ9q36Qk5oGghiO9Hkj93qKrHsvcd1r6lqiwriZ4Gg9nMHVECYfynHIEt8AN40VsPoQRQ==";
+        };
     in {
         "OoTpwAJr" = _OoTpwAJr;
         "6Ir9s5n8" = _6Ir9s5n8;
@@ -458,6 +468,8 @@ let
         "2TZfPf82" = _2TZfPf82;
         "k3NAr0ou" = _k3NAr0ou;
         "Q4cwawZ0" = _Q4cwawZ0;
+        "leGXm7EZ" = _leGXm7EZ;
+        "XohBkJCk" = _XohBkJCk;
         "forge-1.19.2" = _vpkeaYKc;
         "forge-1.19.3" = _3BEgs0vi;
         "forge-1.19.4" = _G64kJHgK;
@@ -486,7 +498,8 @@ let
         "fabric-26.1.2" = _M6rwmJpG;
         "fabric-26.2" = _FM8m2ljh;
         "fabric-26.3" = _2TZfPf82;
-        "fabric-26.4" = _Q4cwawZ0;
+        "fabric-26.4" = _XohBkJCk;
+        "fabric-26.4.1" = _XohBkJCk;
         "neoforge-1.20.4" = _kJZNMPJT;
         "neoforge-1.21" = _kc7wDJgF;
         "neoforge-1.21.1" = _fII2Ezk6;
@@ -504,7 +517,8 @@ let
         "neoforge-26.1.2" = _e0ZYUkvT;
         "neoforge-26.2" = _9XxkB1Q4;
         "neoforge-26.3" = _WesJu2AZ;
-        "neoforge-26.4" = _k3NAr0ou;
+        "neoforge-26.4" = _leGXm7EZ;
+        "neoforge-26.4.1" = _leGXm7EZ;
         "pkg-v4.0.0-1.19.2-Forge" = _OoTpwAJr;
         "pkg-v4.0.0-1.19.2-Fabric" = _6Ir9s5n8;
         "pkg-v4.0.1-1.19.2-Fabric" = _3zNIiK0y;
@@ -572,7 +586,8 @@ let
         "pkg-26.2.0" = _FM8m2ljh;
         "pkg-26.3.0" = _2TZfPf82;
         "pkg-26.4.0" = _Q4cwawZ0;
-        "default" = _Q4cwawZ0;
+        "pkg-26.4.1" = _XohBkJCk;
+        "default" = _XohBkJCk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "nether-chested";

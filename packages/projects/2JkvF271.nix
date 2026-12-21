@@ -206,6 +206,11 @@ let
             "file" = "ChickenChunks-1.21.1-2.12.0.103.jar";
             "hash" = "sha512-rdvRUwhKEmB/jSnuIdsWIsjGC3htesaPApMYjwGCLAE4IOnbGCJNPMjBoXZSkgkc5gckAyM9ivnUnM3mK2Y+oA==";
         };
+        _YuqEc6EW = {
+            "id" = "YuqEc6EW";
+            "file" = "ChickenChunks-1.21.11-2.13.0.107.jar";
+            "hash" = "sha512-1W5uK/mIsWELHM6E368zUw9fprIyyjqM48h4mqlz4t/7snp4B1IPj9Hh6gXSacSloylShLweJ///iYSJISUINA==";
+        };
     in {
         "6bfbHsrb" = _6bfbHsrb;
         "uW8FFNi1" = _uW8FFNi1;
@@ -248,6 +253,7 @@ let
         "9XYNvXCn" = _9XYNvXCn;
         "8Y7Ceb4r" = _8Y7Ceb4r;
         "qjLycJpg" = _qjLycJpg;
+        "YuqEc6EW" = _YuqEc6EW;
         "forge-1.4.5" = _6bfbHsrb;
         "forge-1.4.6" = _uW8FFNi1;
         "forge-1.5" = _y6e7SPK8;
@@ -271,6 +277,7 @@ let
         "neoforge-1.20.1" = _9XYNvXCn;
         "neoforge-1.20.4" = _8Y7Ceb4r;
         "neoforge-1.21.1" = _qjLycJpg;
+        "neoforge-1.21.11" = _YuqEc6EW;
         "pkg-1.2.0.3" = _6bfbHsrb;
         "pkg-1.3.1.2" = _uW8FFNi1;
         "pkg-1.3.2.0" = _liFJMAJH;
@@ -312,7 +319,8 @@ let
         "pkg-2.10.0.100" = _9XYNvXCn;
         "pkg-2.11.0.102" = _8Y7Ceb4r;
         "pkg-2.12.0.103" = _qjLycJpg;
-        "default" = _qjLycJpg;
+        "pkg-2.13.0.107" = _YuqEc6EW;
+        "default" = _YuqEc6EW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chicken-chunks";

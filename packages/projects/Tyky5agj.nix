@@ -106,6 +106,11 @@ let
             "file" = "create_waterparked-0.2.8-beta-hotfix1-coaster0.1.5.jar";
             "hash" = "sha512-VyYgD3RSDoLriiOy8F8+Riw+f4tibFesSOEexU4nB79cP2OeMSMey6I/FhH7ti4dtkPAgJW66kv4ADednBvWrA==";
         };
+        _RELiN3gO = {
+            "id" = "RELiN3gO";
+            "file" = "create_waterparked-0.3.0-coaster0.1.5.jar";
+            "hash" = "sha512-ZgCAmoGxWCYG01CczcxOdo6iHhW7iJTnd/UJSutvRvQXAsuA9OxM70gTxYbJiOfAYB1VTjghhynC8J2LoVhUMw==";
+        };
     in {
         "neLu9aAE" = _neLu9aAE;
         "1AlzrINX" = _1AlzrINX;
@@ -128,7 +133,8 @@ let
         "EzWPwuPC" = _EzWPwuPC;
         "HJuwPCm8" = _HJuwPCm8;
         "stmCORbD" = _stmCORbD;
-        "neoforge-1.21.1" = _stmCORbD;
+        "RELiN3gO" = _RELiN3gO;
+        "neoforge-1.21.1" = _RELiN3gO;
         "pkg-0.1.0-alpha" = _neLu9aAE;
         "pkg-0.1.1-alpha" = _1AlzrINX;
         "pkg-0.1.2-alpha" = _BcjmB8J1;
@@ -150,7 +156,8 @@ let
         "pkg-0.2.7-beta-hotfix1" = _EzWPwuPC;
         "pkg-0.2.8-beta" = _HJuwPCm8;
         "pkg-0.2.8-beta-hotfix1" = _stmCORbD;
-        "default" = _stmCORbD;
+        "pkg-0.3.0" = _RELiN3gO;
+        "default" = _RELiN3gO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-waterparked";

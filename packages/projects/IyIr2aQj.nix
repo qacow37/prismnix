@@ -21,11 +21,17 @@ let
             "file" = "treecapitatorlite-1.0.2+26.3.jar";
             "hash" = "sha512-g8tsMkAsLjAaLegMyYlYwjQcHb/rSAR9gYtVT8AYQu4X2w00z/na36datk241fixvdWSJ4MlFSA5NuEy/JqLNg==";
         };
+        _p13fcZYF = {
+            "id" = "p13fcZYF";
+            "file" = "treecapitatorlite-1.0.4+26.4.jar";
+            "hash" = "sha512-COdf78CwGZtSDQvhYgeT6sTARlPyshgu+G2dHQla4lV9FdQ7D2rT7meFl9xp4mD90//kTVXYda5aHVLRbSxSwQ==";
+        };
     in {
         "kxpIU4Bi" = _kxpIU4Bi;
         "RZRSETod" = _RZRSETod;
         "5oDVrgFh" = _5oDVrgFh;
         "lVanDHeb" = _lVanDHeb;
+        "p13fcZYF" = _p13fcZYF;
         "fabric-26.1" = _kxpIU4Bi;
         "fabric-26.1.1" = _kxpIU4Bi;
         "fabric-26.1.2" = _kxpIU4Bi;
@@ -42,11 +48,14 @@ let
         "fabric-1.21.10" = _5oDVrgFh;
         "fabric-1.21.11" = _5oDVrgFh;
         "fabric-26.3" = _lVanDHeb;
+        "fabric-26.4.1" = _p13fcZYF;
+        "fabric-26.4" = _p13fcZYF;
         "pkg-1.0.2" = _kxpIU4Bi;
         "pkg-1.0.0" = _RZRSETod;
         "pkg-1.0.1" = _5oDVrgFh;
         "pkg-1.0.3" = _lVanDHeb;
-        "default" = _lVanDHeb;
+        "pkg-1.0.4" = _p13fcZYF;
+        "default" = _p13fcZYF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "treecapitator-lite";

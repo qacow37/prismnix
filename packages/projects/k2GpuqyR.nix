@@ -76,6 +76,11 @@ let
             "file" = "instamine-1.2.14+26.4.jar";
             "hash" = "sha512-l1u2Iy+6C0j28F76XJ91oQdelG1WQvkES6jRo8/AqpKqB0EHl3C+0CcnOof3JSr51xZaQCcyGXdydfX/ZkuwAg==";
         };
+        _FyKdcvdJ = {
+            "id" = "FyKdcvdJ";
+            "file" = "instamine-1.2.15+26.4.1.jar";
+            "hash" = "sha512-5SApm3lkeO861z4uhSxg0Iqyj3FF4a63AyPWsG5xgvpU5D5cvE0btlBHr8U5PH5CIU0ttEqsMHkJciao0qRNPA==";
+        };
     in {
         "dSWjMYze" = _dSWjMYze;
         "Fc2HnFpF" = _Fc2HnFpF;
@@ -92,12 +97,14 @@ let
         "n8ZVxMKB" = _n8ZVxMKB;
         "U95LZTot" = _U95LZTot;
         "RvLlBjHt" = _RvLlBjHt;
+        "FyKdcvdJ" = _FyKdcvdJ;
         "fabric-26.1" = _3wDHP25Y;
         "fabric-26.1.1" = _3wDHP25Y;
         "fabric-26.1.2" = _3wDHP25Y;
         "fabric-26.2" = _TnNs8Ozg;
         "fabric-26.3" = _U95LZTot;
         "fabric-26.4" = _RvLlBjHt;
+        "fabric-26.4.1" = _FyKdcvdJ;
         "pkg-1.2.0+26.1.2-alpha" = _dSWjMYze;
         "pkg-1.2.1+26.1.2-alpha" = _Fc2HnFpF;
         "pkg-1.2.2+26.1.2-alpha" = _oXYTfRgl;
@@ -113,7 +120,8 @@ let
         "pkg-1.2.12+26.3" = _n8ZVxMKB;
         "pkg-1.2.13+26.3" = _U95LZTot;
         "pkg-1.2.14+26.4" = _RvLlBjHt;
-        "default" = _RvLlBjHt;
+        "pkg-1.2.15+26.4.1" = _FyKdcvdJ;
+        "default" = _FyKdcvdJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "instamine";

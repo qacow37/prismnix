@@ -876,6 +876,16 @@ let
             "file" = "advancednetherite-neoforge-2.4.5-26.4.jar";
             "hash" = "sha512-Ar7NUMjMO22A20siiXcxLdGfeZAg8/Bs8+t/gcFU4aws+5+iJXUJYCJ58kI3306R9LiVM/m6Vro2e0zL8/Auyw==";
         };
+        _GvoFAW4c = {
+            "id" = "GvoFAW4c";
+            "file" = "advancednetherite-fabric-2.4.5-26.4.1.jar";
+            "hash" = "sha512-QIKccOaeBfMyQbscv8OaFcRzeKw677jdOo+XEsGdGEe317lf7+SKHY0qKPYSRUjkLUaqbJQhopaiw/t3XE/G/Q==";
+        };
+        _elzLyU0q = {
+            "id" = "elzLyU0q";
+            "file" = "advancednetherite-neoforge-2.4.5-26.4.1.jar";
+            "hash" = "sha512-V++DgRlYxgWbt2lrNbAYykp4NGVxTCC/4kkKdTJVMaqZZ6XtgK7FXS4PSI8kX8R8Eg0GE4v3+Wr1G+8GV03P5Q==";
+        };
     in {
         "CAiwvwIU" = _CAiwvwIU;
         "nH7AsqWn" = _nH7AsqWn;
@@ -1052,6 +1062,8 @@ let
         "9q5gRQfO" = _9q5gRQfO;
         "N4yQHh5t" = _N4yQHh5t;
         "VD9kzsjO" = _VD9kzsjO;
+        "GvoFAW4c" = _GvoFAW4c;
+        "elzLyU0q" = _elzLyU0q;
         "forge-1.17.1" = _CAiwvwIU;
         "forge-1.18.1" = _nH7AsqWn;
         "forge-1.16.5" = _Bi7nYNRv;
@@ -1109,6 +1121,7 @@ let
         "fabric-26.2" = _5lXHbz4w;
         "fabric-26.3" = _B1BwWD6L;
         "fabric-26.4" = _N4yQHh5t;
+        "fabric-26.4.1" = _GvoFAW4c;
         "neoforge-1.20.4" = _Nu8sDOz7;
         "neoforge-1.20.5" = _Pc9NoX06;
         "neoforge-1.20.6" = _Pc9NoX06;
@@ -1127,6 +1140,7 @@ let
         "neoforge-26.2" = _JBg5bHJd;
         "neoforge-26.3" = _oTOE7dCV;
         "neoforge-26.4" = _VD9kzsjO;
+        "neoforge-26.4.1" = _elzLyU0q;
         "pkg-forge-1.10.2-1.17.1" = _CAiwvwIU;
         "pkg-forge-1.10.2-1.18.1" = _nH7AsqWn;
         "pkg-fabric-1.4.1-1.18.x" = _eYDOmycK;
@@ -1302,7 +1316,9 @@ let
         "pkg-neoforge-2.4.4-mc26.4" = _9q5gRQfO;
         "pkg-fabric-2.4.5-mc26.4" = _N4yQHh5t;
         "pkg-neoforge-2.4.5-mc26.4" = _VD9kzsjO;
-        "default" = _VD9kzsjO;
+        "pkg-fabric-2.4.5-mc26.4.1" = _GvoFAW4c;
+        "pkg-neoforge-2.4.5-mc26.4.1" = _elzLyU0q;
+        "default" = _elzLyU0q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "advanced-netherite";

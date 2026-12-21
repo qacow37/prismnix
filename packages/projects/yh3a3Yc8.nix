@@ -341,6 +341,16 @@ let
             "file" = "novoatlas-fabric-1.9.2+26.4.x.jar";
             "hash" = "sha512-7EeQMtG1ZV4n+RisZfDOZ5KUbcinPLvycICaIAN8kXPueBhF1VjolS+jeu2wC53naIXqJXe1+c47qeACws+9cA==";
         };
+        _jsuaUxbq = {
+            "id" = "jsuaUxbq";
+            "file" = "novoatlas-neoforge-1.10.0+26.3.x.jar";
+            "hash" = "sha512-CAO1q4zt3IenF0D2J0O2a+5HrhlaSCKn83rvDD2OKb7KBVIIUEcFTnqcWf1L0Fa/1+tyixWBZGJaKMHafqVvHA==";
+        };
+        _cu7i6W2O = {
+            "id" = "cu7i6W2O";
+            "file" = "novoatlas-fabric-1.10.0+26.3.x.jar";
+            "hash" = "sha512-MZG+iyVxCfFHBpZassxLxKh/0bcIFs3EeP8C+x7y004eiLvM9FIRxUkMyYvpL4AwOtH5TdyycbPCNFDFEknpRg==";
+        };
     in {
         "SZpX9uRC" = _SZpX9uRC;
         "uitAcYtc" = _uitAcYtc;
@@ -410,6 +420,8 @@ let
         "CqYGmjCy" = _CqYGmjCy;
         "T1pUiyYb" = _T1pUiyYb;
         "htuJ4L7Z" = _htuJ4L7Z;
+        "jsuaUxbq" = _jsuaUxbq;
+        "cu7i6W2O" = _cu7i6W2O;
         "fabric-1.21.2" = _kzPjb90g;
         "fabric-1.21.3" = _kzPjb90g;
         "fabric-1.21.4" = _kzPjb90g;
@@ -429,7 +441,7 @@ let
         "fabric-26.1.1" = _GypyiPxF;
         "fabric-26.1.2" = _GypyiPxF;
         "fabric-26.2" = _mbQdDkQa;
-        "fabric-26.3" = _CqYGmjCy;
+        "fabric-26.3" = _cu7i6W2O;
         "fabric-26.4" = _htuJ4L7Z;
         "fabric-26.4.1-rc-1" = _htuJ4L7Z;
         "quilt-1.21.2" = _kzPjb90g;
@@ -451,7 +463,7 @@ let
         "quilt-26.1.1" = _GypyiPxF;
         "quilt-26.1.2" = _GypyiPxF;
         "quilt-26.2" = _mbQdDkQa;
-        "quilt-26.3" = _CqYGmjCy;
+        "quilt-26.3" = _cu7i6W2O;
         "quilt-26.4" = _htuJ4L7Z;
         "quilt-26.4.1-rc-1" = _htuJ4L7Z;
         "neoforge-1.21.4" = _J2r4obFj;
@@ -468,7 +480,7 @@ let
         "neoforge-26.1.1" = _zRL73Mkh;
         "neoforge-26.1.2" = _zRL73Mkh;
         "neoforge-26.2" = _vMYsP3JE;
-        "neoforge-26.3" = _E0aVnC0i;
+        "neoforge-26.3" = _jsuaUxbq;
         "neoforge-26.4" = _T1pUiyYb;
         "neoforge-26.4.1-rc-1" = _T1pUiyYb;
         "forge-1.20" = _utAV0AEA;
@@ -508,7 +520,8 @@ let
         "pkg-1.8.2+1.21.1" = _y7Eknkzh;
         "pkg-1.9.2+26.3.x" = _CqYGmjCy;
         "pkg-1.9.2+26.4.x" = _htuJ4L7Z;
-        "default" = _htuJ4L7Z;
+        "pkg-1.10.0+26.3.x" = _cu7i6W2O;
+        "default" = _cu7i6W2O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "novoatlas";

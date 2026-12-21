@@ -106,6 +106,11 @@ let
             "file" = "alelchemist-0.12.jar";
             "hash" = "sha512-tXUHGfqghAwgW8KIoKGhe21lU25pjFNksMVN/mkf2biHAdhpybv9o1PetsyECWi9ICVeQ0H2IGjxuoJnvkMxHA==";
         };
+        _MkXQqRSC = {
+            "id" = "MkXQqRSC";
+            "file" = "alelchemist-0.12.jar";
+            "hash" = "sha512-qyhRW2dBEilvgHrqQSpQGH66UCW2AiGke9MqL76ykdy1LIVNwPaXqLT3TC/fUOXwffnI4wTa+sM9XvtwPkcDvw==";
+        };
     in {
         "OLGE0Lg7" = _OLGE0Lg7;
         "yN0rPoow" = _yN0rPoow;
@@ -128,6 +133,7 @@ let
         "axwpoNAJ" = _axwpoNAJ;
         "yBCr8KLQ" = _yBCr8KLQ;
         "QzCstMS2" = _QzCstMS2;
+        "MkXQqRSC" = _MkXQqRSC;
         "datapack-1.21.6" = _aTKNEGdo;
         "datapack-1.21.7" = _aTKNEGdo;
         "datapack-1.21.8" = _aTKNEGdo;
@@ -148,7 +154,8 @@ let
         "fabric-1.21.9" = _w5Ukhv27;
         "fabric-26.2" = _7h8CDKvM;
         "fabric-26.3" = _OoDDs8rr;
-        "fabric-26.4" = _QzCstMS2;
+        "fabric-26.4" = _MkXQqRSC;
+        "fabric-26.4.1" = _MkXQqRSC;
         "forge-1.21.6" = _Jc6LaN3F;
         "forge-1.21.7" = _Jc6LaN3F;
         "forge-1.21.8" = _Jc6LaN3F;
@@ -157,7 +164,8 @@ let
         "forge-1.21.9" = _w5Ukhv27;
         "forge-26.2" = _7h8CDKvM;
         "forge-26.3" = _OoDDs8rr;
-        "forge-26.4" = _QzCstMS2;
+        "forge-26.4" = _MkXQqRSC;
+        "forge-26.4.1" = _MkXQqRSC;
         "neoforge-1.21.6" = _Jc6LaN3F;
         "neoforge-1.21.7" = _Jc6LaN3F;
         "neoforge-1.21.8" = _Jc6LaN3F;
@@ -166,7 +174,8 @@ let
         "neoforge-1.21.9" = _w5Ukhv27;
         "neoforge-26.2" = _7h8CDKvM;
         "neoforge-26.3" = _OoDDs8rr;
-        "neoforge-26.4" = _QzCstMS2;
+        "neoforge-26.4" = _MkXQqRSC;
+        "neoforge-26.4.1" = _MkXQqRSC;
         "quilt-1.21.6" = _Jc6LaN3F;
         "quilt-1.21.7" = _Jc6LaN3F;
         "quilt-1.21.8" = _Jc6LaN3F;
@@ -175,7 +184,8 @@ let
         "quilt-1.21.9" = _w5Ukhv27;
         "quilt-26.2" = _7h8CDKvM;
         "quilt-26.3" = _OoDDs8rr;
-        "quilt-26.4" = _QzCstMS2;
+        "quilt-26.4" = _MkXQqRSC;
+        "quilt-26.4.1" = _MkXQqRSC;
         "pkg-0.1" = _OLGE0Lg7;
         "pkg-0.2" = _yN0rPoow;
         "pkg-0.3" = _XyEKIgsr;
@@ -197,7 +207,8 @@ let
         "pkg-0.11_mod" = _axwpoNAJ;
         "pkg-0.12" = _yBCr8KLQ;
         "pkg-0.12_mod" = _QzCstMS2;
-        "default" = _QzCstMS2;
+        "pkg-0.12.1_mod" = _MkXQqRSC;
+        "default" = _MkXQqRSC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "alelchemist";

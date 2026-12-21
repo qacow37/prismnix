@@ -171,6 +171,46 @@ let
             "file" = "lighterend-1.0.9-rc2-0-26.4-all.jar";
             "hash" = "sha512-6gGClHKJXlskhoGtgRgLv7doLVwGQvltJT29LJ2ldxdYDDCerdM8nUaZwrlJ+uGYMpxpj+VtbU3o0LHcPdYdoQ==";
         };
+        _BvRlfX9m = {
+            "id" = "BvRlfX9m";
+            "file" = "lighterend-1.0.9-0-26.4-all.jar";
+            "hash" = "sha512-9hmjtRn1TqLMEzZgitqmEUFWORp92fmO3Dg8sAgUkUYclvpF3Fvjex1EvX81UOdD60StO+F7gPVT4I3LTQfbog==";
+        };
+        _Pv6c8lyG = {
+            "id" = "Pv6c8lyG";
+            "file" = "lighterend-1.0.9-1-9b3d6adc-26.3-all.jar";
+            "hash" = "sha512-qoFvXKDOEKMlrp06EN5p2niqiZN0kqPGR+5AI3jYTrPolgT62dYnckwzYeqDJr2o5CBdKm8d5L+/0qlw8K7nkw==";
+        };
+        _iKFLSW6r = {
+            "id" = "iKFLSW6r";
+            "file" = "lighterend-1.0.9-2-5c4996ba-26.2-all.jar";
+            "hash" = "sha512-2ce3ZKAer28MM376tWz9TATZFukIb6xUf6xGzv+abI3xkWDg9Ewu6E5h2bD1iyuti/8vjaWKrEDp4oT75Y6ARw==";
+        };
+        _dxRObUK4 = {
+            "id" = "dxRObUK4";
+            "file" = "lighterend-1.0.9-3-06c67659-26.1-all.jar";
+            "hash" = "sha512-Dvk9uQbGu+mooQdj9UiW0wI2bbGTE1aVhGzDNDeFBajuNzkTT+2laWudzWD2XC6qVQWFENdNkBSU9kuW//dqQg==";
+        };
+        _bxVEstZs = {
+            "id" = "bxVEstZs";
+            "file" = "lighterend-1.0.9-4-cf390629-1.21.11.jar";
+            "hash" = "sha512-Bc9qQod5Q+fnBYjhvsl5LqGGuUGZGtlbp1hq3kqQ2EpZMmEMmkC2xCn1+Qm+ryuWUfpW+Plrks3eBuWppPFCOw==";
+        };
+        _4qJSM3oU = {
+            "id" = "4qJSM3oU";
+            "file" = "lighterend-1.0.9-5-aae10229-1.21.9.jar";
+            "hash" = "sha512-gSrhDOKkoXR6A2PVThNEE/aiI5/kn5ktLrBgFcYvgFuog8PLsK/pEZnkSPDgWHCDUcyOIfCC3lZdZy/EV7qQVQ==";
+        };
+        _xebmJFzB = {
+            "id" = "xebmJFzB";
+            "file" = "lighterend-1.0.9-6-29da50c5-1.21.8.jar";
+            "hash" = "sha512-1rT28An5eSPmdqY1+DVQwVyiN+/l4VB+mjJOG9wotYh5YLFWx+r1w+sp4DMYWWBedZjpYTExemTL7PDtBT6sEw==";
+        };
+        _DiOXJYxf = {
+            "id" = "DiOXJYxf";
+            "file" = "lighterend-1.0.9-7-b13a49dd-1.21.5.jar";
+            "hash" = "sha512-yQbqi9zT9YtXiqTo1JVOTWc7nBd6NX8LUyyx3Xlg8xDX3mDUr9jh/gTL77xbiQHZbhz1NC2fgdIfuN9Ka/IbTg==";
+        };
     in {
         "jOKDUPrr" = _jOKDUPrr;
         "Hkc6j31z" = _Hkc6j31z;
@@ -206,26 +246,35 @@ let
         "tUfhtTkC" = _tUfhtTkC;
         "hYQdxMZT" = _hYQdxMZT;
         "wyQlOLgf" = _wyQlOLgf;
-        "fabric-1.21.9" = _rSbeJedH;
-        "fabric-1.21.10" = _rSbeJedH;
-        "fabric-1.21.6" = _1q8LeYr2;
-        "fabric-1.21.7" = _1q8LeYr2;
-        "fabric-1.21.8" = _1q8LeYr2;
-        "fabric-1.21.5" = _6y9T4fLF;
-        "fabric-1.21.11" = _f8E3Ty7N;
-        "fabric-26.1" = _b9TkQI8b;
-        "fabric-26.1.1" = _b9TkQI8b;
-        "fabric-26.1.2" = _b9TkQI8b;
-        "fabric-26.2" = _vjplDKKh;
+        "BvRlfX9m" = _BvRlfX9m;
+        "Pv6c8lyG" = _Pv6c8lyG;
+        "iKFLSW6r" = _iKFLSW6r;
+        "dxRObUK4" = _dxRObUK4;
+        "bxVEstZs" = _bxVEstZs;
+        "4qJSM3oU" = _4qJSM3oU;
+        "xebmJFzB" = _xebmJFzB;
+        "DiOXJYxf" = _DiOXJYxf;
+        "fabric-1.21.9" = _4qJSM3oU;
+        "fabric-1.21.10" = _4qJSM3oU;
+        "fabric-1.21.6" = _xebmJFzB;
+        "fabric-1.21.7" = _xebmJFzB;
+        "fabric-1.21.8" = _xebmJFzB;
+        "fabric-1.21.5" = _DiOXJYxf;
+        "fabric-1.21.11" = _bxVEstZs;
+        "fabric-26.1" = _dxRObUK4;
+        "fabric-26.1.1" = _dxRObUK4;
+        "fabric-26.1.2" = _dxRObUK4;
+        "fabric-26.2" = _iKFLSW6r;
         "fabric-26.3-rc-2" = _yJFgJiTf;
         "fabric-26.3-rc-3" = _yJFgJiTf;
-        "fabric-26.3" = _C1LojH4L;
+        "fabric-26.3" = _Pv6c8lyG;
         "fabric-26.4-rc-1" = _tUfhtTkC;
         "fabric-26.4-pre-3" = _tUfhtTkC;
-        "fabric-26.4" = _wyQlOLgf;
+        "fabric-26.4" = _BvRlfX9m;
         "fabric-26.4.1-rc-1" = _wyQlOLgf;
         "fabric-26.4.1-rc-3" = _wyQlOLgf;
         "fabric-26.4.1-rc-2" = _wyQlOLgf;
+        "fabric-26.4.1" = _BvRlfX9m;
         "pkg-1.0.0-0-1.21.9" = _jOKDUPrr;
         "pkg-1.0.0-1-1de1d2e3-1.21.8" = _Hkc6j31z;
         "pkg-1.0.0-2-c0450dc9-1.21.5" = _Cw6XdQgp;
@@ -260,7 +309,15 @@ let
         "pkg-1.0.8-3-4717f157-26.4" = _tUfhtTkC;
         "pkg-1.0.9-rc1-0-26.4" = _hYQdxMZT;
         "pkg-1.0.9-rc2-0-26.4" = _wyQlOLgf;
-        "default" = _wyQlOLgf;
+        "pkg-1.0.9-0-26.4" = _BvRlfX9m;
+        "pkg-1.0.9-1-9b3d6adc-26.3" = _Pv6c8lyG;
+        "pkg-1.0.9-2-6253b0db-26.2" = _iKFLSW6r;
+        "pkg-1.0.9-3-06c67659-26.1" = _dxRObUK4;
+        "pkg-1.0.9-4-cf390629-1.21.11" = _bxVEstZs;
+        "pkg-1.0.9-5-aae10229-1.21.9" = _4qJSM3oU;
+        "pkg-1.0.9-6-29da50c5-1.21.8" = _xebmJFzB;
+        "pkg-1.0.9-7-b13a49dd-1.21.5" = _DiOXJYxf;
+        "default" = _DiOXJYxf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lighterend";

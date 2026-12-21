@@ -241,6 +241,11 @@ let
             "file" = "calcmod-1.6.0+paper.26.3.jar";
             "hash" = "sha512-lLL0w0H91Hyay+WTjgmaLQZLzsnM/ZzjvNkayFGL4mWKRCLuVa+SX3TK/VwmqKPMUUSzbZUKfwuMBnCLhIOYBw==";
         };
+        _tLDCFM6O = {
+            "id" = "tLDCFM6O";
+            "file" = "calcmod-1.6.1+fabric.26.4.jar";
+            "hash" = "sha512-5SKjic5FF1IUBHwOtGEJH4NtOOTo7ezHUrASBDPinSCE7NDIpqsuZ9gmdlhd9IPtpRuSPIwpKSyR1Aqy7Xin2w==";
+        };
     in {
         "wJfKN9v0" = _wJfKN9v0;
         "tNIJLQ0s" = _tNIJLQ0s;
@@ -290,6 +295,7 @@ let
         "9BJsVSBw" = _9BJsVSBw;
         "ZxU2e4jS" = _ZxU2e4jS;
         "ZaI1Ynaa" = _ZaI1Ynaa;
+        "tLDCFM6O" = _tLDCFM6O;
         "fabric-1.19" = _GnWu5MBX;
         "fabric-1.19.1" = _GnWu5MBX;
         "fabric-1.19.2" = _GnWu5MBX;
@@ -338,6 +344,8 @@ let
         "fabric-26.1.2" = _Su5eRdRq;
         "fabric-26.2" = _qyk9ZGgC;
         "fabric-26.3" = _9BJsVSBw;
+        "fabric-26.4" = _tLDCFM6O;
+        "fabric-26.4.1" = _tLDCFM6O;
         "quilt-1.20" = _Ma4inj0t;
         "quilt-1.20.1" = _Ma4inj0t;
         "quilt-1.19" = _hr8mBtxW;
@@ -458,7 +466,8 @@ let
         "pkg-1.6.0+fabric.26.3" = _9BJsVSBw;
         "pkg-1.6.0+forge.26.3" = _ZxU2e4jS;
         "pkg-1.6.0+paper.26.3" = _ZaI1Ynaa;
-        "default" = _ZaI1Ynaa;
+        "pkg-1.6.1+fabric.26.4" = _tLDCFM6O;
+        "default" = _tLDCFM6O;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "calcmod";

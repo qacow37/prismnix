@@ -151,6 +151,16 @@ let
             "file" = "fallingleavesplus-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-uamkumLbkD82Fk2/MsZDdsr+Y2JGbL5jTuTyanZ96f/xuDWMiNOGMc4o2MeZuotyVBfJ7IDlPk0NaQW7nz+Wvw==";
         };
+        _QtTRBple = {
+            "id" = "QtTRBple";
+            "file" = "fallingleavesplus-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-U82L4b9UYyf2Lo71WGttAP4b+mOQzdo+mEISPsROGMy3c8zm+KBF8hYGYJi6CQh1Zw5r15jm5PXEHoNpafKMTQ==";
+        };
+        _dBIBhwXv = {
+            "id" = "dBIBhwXv";
+            "file" = "fallingleavesplus-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-81p3XwLQX0x4Z7Vu+shYoAEE7u0H/3/MYvawxbRZkR/8UViVZBjl3PBojzQupMQnrnz34aRIavpTxTrPTZDLaA==";
+        };
     in {
         "Ph6aNYT5" = _Ph6aNYT5;
         "qlz1QAkn" = _qlz1QAkn;
@@ -182,6 +192,8 @@ let
         "rFZOtCBq" = _rFZOtCBq;
         "HYJBwqHu" = _HYJBwqHu;
         "1xhgLSq2" = _1xhgLSq2;
+        "QtTRBple" = _QtTRBple;
+        "dBIBhwXv" = _dBIBhwXv;
         "neoforge-26.1" = _hV7OYYBx;
         "neoforge-26.1.1" = _hV7OYYBx;
         "neoforge-26.1.2" = _hV7OYYBx;
@@ -190,7 +202,8 @@ let
         "neoforge-1.21.10" = _DytwHLtG;
         "neoforge-1.21.11" = _EGH7A6uY;
         "neoforge-26.3" = _YeFsSxuS;
-        "neoforge-26.4" = _HYJBwqHu;
+        "neoforge-26.4" = _QtTRBple;
+        "neoforge-26.4.1" = _QtTRBple;
         "fabric-26.1" = _iMA6dnhU;
         "fabric-26.1.1" = _iMA6dnhU;
         "fabric-26.1.2" = _iMA6dnhU;
@@ -199,7 +212,8 @@ let
         "fabric-1.21.10" = _3VT70TWu;
         "fabric-1.21.11" = _Ifm4gTJ9;
         "fabric-26.3" = _rFZOtCBq;
-        "fabric-26.4" = _1xhgLSq2;
+        "fabric-26.4" = _dBIBhwXv;
+        "fabric-26.4.1" = _dBIBhwXv;
         "pkg-26.1.0" = _qlz1QAkn;
         "pkg-26.2.0" = _91iXDw5i;
         "pkg-21.1.0" = _LelL1neA;
@@ -215,7 +229,8 @@ let
         "pkg-26.1.2" = _iMA6dnhU;
         "pkg-26.3.2" = _rFZOtCBq;
         "pkg-26.4.0" = _1xhgLSq2;
-        "default" = _1xhgLSq2;
+        "pkg-26.4.1" = _dBIBhwXv;
+        "default" = _dBIBhwXv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "falling-leaves-plus";

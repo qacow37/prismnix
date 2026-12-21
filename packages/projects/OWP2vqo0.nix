@@ -181,6 +181,21 @@ let
             "file" = "MoreDoors-fabric-26.4-1.5.1.jar";
             "hash" = "sha512-dbIyejYHzDIzr7RKb4GgwV/hD8KGbAvsje6DxYACtf2pdsnjyLdhYQs3NQXX+PqI3HQnIhmd64CTk/4OmzL/jg==";
         };
+        _5kyV1k2U = {
+            "id" = "5kyV1k2U";
+            "file" = "MoreDoors-forge-26.4.1-1.5.2.jar";
+            "hash" = "sha512-6iO9DLjTbjbRSUdJ4cX7CT8m/KsYlwb248EegnigCojg1T3bORAGJ9QpL8HFtkusZCrID90oG6qrijjaTkj82Q==";
+        };
+        _DhjO0goL = {
+            "id" = "DhjO0goL";
+            "file" = "MoreDoors-neoforge-26.4.1-1.5.2.jar";
+            "hash" = "sha512-Uzf2eM6/CKIOPAjyUsPSoySGRb4XMsftioodISD0funr/26VJWIiFZkWbmwR6PvgYdfusFoZpPyh+gvOnKwFfQ==";
+        };
+        _HpBz5UB3 = {
+            "id" = "HpBz5UB3";
+            "file" = "MoreDoors-fabric-26.4.1-1.5.2.jar";
+            "hash" = "sha512-BIBd0rzFXPMKabiXoOn/38IEGK4DtAH3WFYy+aTep/bU3C/LlJsKSStLvgCHO7mdoz0vHS5LNIjU0eABMNKhlw==";
+        };
     in {
         "CEMEj45R" = _CEMEj45R;
         "sareXEnx" = _sareXEnx;
@@ -218,6 +233,9 @@ let
         "1bPsKBjO" = _1bPsKBjO;
         "Sry4MqPi" = _Sry4MqPi;
         "2agQTjE0" = _2agQTjE0;
+        "5kyV1k2U" = _5kyV1k2U;
+        "DhjO0goL" = _DhjO0goL;
+        "HpBz5UB3" = _HpBz5UB3;
         "fabric-1.20.1" = _CEMEj45R;
         "fabric-1.20.2" = _clVXS29s;
         "fabric-1.20.4" = _EmLHyphY;
@@ -229,6 +247,7 @@ let
         "fabric-26.1.2" = _Pdr4MZsN;
         "fabric-26.3" = _bSBO2SjE;
         "fabric-26.4" = _2agQTjE0;
+        "fabric-26.4.1" = _HpBz5UB3;
         "forge-1.20.1" = _sareXEnx;
         "forge-1.20.2" = _H3JC4vFT;
         "forge-1.20.4" = _H0uKPIfS;
@@ -241,6 +260,7 @@ let
         "forge-26.1.2" = _RP6qX24v;
         "forge-26.3" = _lcbXiwIS;
         "forge-26.4" = _1bPsKBjO;
+        "forge-26.4.1" = _5kyV1k2U;
         "neoforge-1.20.4" = _sMK2uQV3;
         "neoforge-1.21" = _Gwj3k6BY;
         "neoforge-1.21.1" = _ivIkZ36S;
@@ -250,6 +270,7 @@ let
         "neoforge-26.1.2" = _OCEKvvMj;
         "neoforge-26.3" = _wyXQTaSb;
         "neoforge-26.4" = _Sry4MqPi;
+        "neoforge-26.4.1" = _DhjO0goL;
         "pkg-1.0.4" = _CEMEj45R;
         "pkg-1.2.1" = _sareXEnx;
         "pkg-1.2.2" = _FJIOsaYd;
@@ -274,7 +295,8 @@ let
         "pkg-1.4.0" = _OCEKvvMj;
         "pkg-1.5.0" = _bSBO2SjE;
         "pkg-1.5.1" = _2agQTjE0;
-        "default" = _2agQTjE0;
+        "pkg-1.5.2" = _HpBz5UB3;
+        "default" = _HpBz5UB3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-beautiful-doors";

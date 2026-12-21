@@ -546,6 +546,11 @@ let
             "file" = "enhanced-world-creation-1.3.3+26.4.jar";
             "hash" = "sha512-TmGMqlkc3dtifISpwzWzJDJxk+Qaczu+f4LNwFfL8Z92feqcgi48JumlTi+gSf7XBlD5F7tj7DHAy5WoWKN4qg==";
         };
+        _DGF9jz7A = {
+            "id" = "DGF9jz7A";
+            "file" = "enhanced-world-creation-1.3.4+26.4.jar";
+            "hash" = "sha512-EHdsipVYxlpzA0UjmQb9py5R18tsJ1UgQ1dCl1uoJMqWRDUeyEnTwmQMu6j/yZ4BggB+U+NP4O/FlzWiHeue6Q==";
+        };
     in {
         "l44OcVnu" = _l44OcVnu;
         "fnFCqQuQ" = _fnFCqQuQ;
@@ -656,6 +661,7 @@ let
         "jjKoHGo1" = _jjKoHGo1;
         "RvkvHx6d" = _RvkvHx6d;
         "BsXgNuz4" = _BsXgNuz4;
+        "DGF9jz7A" = _DGF9jz7A;
         "forge-1.20" = _lsAHydNM;
         "forge-1.20.1-rc1" = _lsAHydNM;
         "forge-1.20.1" = _lsAHydNM;
@@ -794,7 +800,8 @@ let
         "forge-26.2" = _BAsj279c;
         "forge-26.3" = _BAsj279c;
         "forge-26.2-snapshot-1" = _mVrC7vIv;
-        "forge-26.4" = _BsXgNuz4;
+        "forge-26.4" = _DGF9jz7A;
+        "forge-26.4.1" = _DGF9jz7A;
         "fabric-1.20" = _uMrVARAu;
         "fabric-1.20.1-rc1" = _uMrVARAu;
         "fabric-1.20.1" = _uMrVARAu;
@@ -936,7 +943,8 @@ let
         "fabric-26.2" = _jjKoHGo1;
         "fabric-26.3" = _jjKoHGo1;
         "fabric-26.2-snapshot-1" = _64EFKOXK;
-        "fabric-26.4" = _BsXgNuz4;
+        "fabric-26.4" = _DGF9jz7A;
+        "fabric-26.4.1" = _DGF9jz7A;
         "quilt-1.20" = _uMrVARAu;
         "quilt-1.20.1-rc1" = _uMrVARAu;
         "quilt-1.20.1" = _uMrVARAu;
@@ -1078,7 +1086,8 @@ let
         "quilt-26.2" = _jjKoHGo1;
         "quilt-26.3" = _jjKoHGo1;
         "quilt-26.2-snapshot-1" = _64EFKOXK;
-        "quilt-26.4" = _BsXgNuz4;
+        "quilt-26.4" = _DGF9jz7A;
+        "quilt-26.4.1" = _DGF9jz7A;
         "neoforge-1.21" = _6bbjKLmX;
         "neoforge-1.21.1-rc1" = _6bbjKLmX;
         "neoforge-1.21.1" = _6bbjKLmX;
@@ -1170,7 +1179,8 @@ let
         "neoforge-26.2" = _RvkvHx6d;
         "neoforge-26.3" = _RvkvHx6d;
         "neoforge-26.2-snapshot-1" = _4ACuYZqA;
-        "neoforge-26.4" = _BsXgNuz4;
+        "neoforge-26.4" = _DGF9jz7A;
+        "neoforge-26.4.1" = _DGF9jz7A;
         "pkg-1.0-forge+1.20" = _l44OcVnu;
         "pkg-1.0-forge+1.20.2" = _fnFCqQuQ;
         "pkg-1.0-fabric+1.20" = _oa6KcGwE;
@@ -1280,7 +1290,8 @@ let
         "pkg-1.3.2-fabric+26.2" = _jjKoHGo1;
         "pkg-1.3.2-neoforge+26.2" = _RvkvHx6d;
         "pkg-1.3.3+26.4" = _BsXgNuz4;
-        "default" = _BsXgNuz4;
+        "pkg-1.3.4+26.4" = _DGF9jz7A;
+        "default" = _DGF9jz7A;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enhanced-world-creation";

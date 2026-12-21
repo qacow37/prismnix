@@ -311,6 +311,21 @@ let
             "file" = "ae2lt-forge-1.20.1-2.2.0-alpha.jar";
             "hash" = "sha512-gWI70fhO5iyQrUkI+HfdgjpW+Iu+VG3k5yQsJ4IM+uEgVQgASZKSA9YqPOdCRnHe9Jl7Ze2cB8jJeInPxYVIag==";
         };
+        _BCo5g1um = {
+            "id" = "BCo5g1um";
+            "file" = "ae2lt-2.2.0-alpha+26.1.2.jar";
+            "hash" = "sha512-qIPFRtv+ezwB3N7jvWYKgLPGjCEYw3Z2TyjaC/ULPXfDXlpk+3hDdxIHP9CiB2jwB1tsEsi7Zhdg+SRXp4thyw==";
+        };
+        _7I6tKoXD = {
+            "id" = "7I6tKoXD";
+            "file" = "ae2lt-2.2.0-alpha+26.3.jar";
+            "hash" = "sha512-UBOleCy3ptyHd+3M+JRjpwv5yKxI/MJRCZsa88kgKxj5rpBiU4l2JPTyOd1zvK5Yo89Avuy4SeKljB68I0qn3g==";
+        };
+        _HTA0b2wZ = {
+            "id" = "HTA0b2wZ";
+            "file" = "ae2lt-forge-1.20.1-2.2.0-alpha.2.jar";
+            "hash" = "sha512-5wtI4ZYsfmubk8+qbAMjhEjhjtpM7CMtItDlPmpPvbOV85YypsTroiH8rKIk6mtwm54YeJLYUn2xVAnhE00qkQ==";
+        };
     in {
         "24sppfGm" = _24sppfGm;
         "OKa8GT9D" = _OKa8GT9D;
@@ -374,9 +389,13 @@ let
         "phRkpLot" = _phRkpLot;
         "zhH2bnif" = _zhH2bnif;
         "nZlfhWn9" = _nZlfhWn9;
+        "BCo5g1um" = _BCo5g1um;
+        "7I6tKoXD" = _7I6tKoXD;
+        "HTA0b2wZ" = _HTA0b2wZ;
         "neoforge-1.21.1" = _zhH2bnif;
-        "neoforge-26.1.2" = _3kMh6U7h;
-        "forge-1.20.1" = _nZlfhWn9;
+        "neoforge-26.1.2" = _BCo5g1um;
+        "neoforge-26.3" = _7I6tKoXD;
+        "forge-1.20.1" = _HTA0b2wZ;
         "pkg-1.0.0" = _24sppfGm;
         "pkg-1.0.1" = _OKa8GT9D;
         "pkg-1.0.2" = _9e8yYrKV;
@@ -438,7 +457,10 @@ let
         "pkg-2.1.5" = _phRkpLot;
         "pkg-2.2.0-alpha" = _zhH2bnif;
         "pkg-2.2.0-alpha-forge.1.20.1" = _nZlfhWn9;
-        "default" = _nZlfhWn9;
+        "pkg-2.2.0-alpha+26.1.2" = _BCo5g1um;
+        "pkg-2.2.0-alpha+26.3" = _7I6tKoXD;
+        "pkg-2.2.0-alpha.2-forge.1.20.1" = _HTA0b2wZ;
+        "default" = _HTA0b2wZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ae2-lightning-tech";

@@ -461,6 +461,16 @@ let
             "file" = "autohidehud-26.3-1.3.2.jar";
             "hash" = "sha512-Oc4MOefyiW3mm1wl/CCzFYjHzeYK5K9Z7Lr/Q2ChYGu7SpFDYJPke2VB/7U0QX+3C/FFYRE08VYDd34FBUlw/Q==";
         };
+        _8sUKHz5O = {
+            "id" = "8sUKHz5O";
+            "file" = "autohidehud-26.4-1.3.2.jar";
+            "hash" = "sha512-LO48gCerG8+fK1Dra6JSvuBUfO1Nd5X4PpKhzjFvqXh13TLOyOUGWO7Y7Ht0dzGJBNP2Djr3zEpYK6Eh9dbAng==";
+        };
+        _VBYqMLIB = {
+            "id" = "VBYqMLIB";
+            "file" = "autohidehud-26.4.1-1.3.2.jar";
+            "hash" = "sha512-hQam+neR4/ZhjfciK6B/bUhR4jfSq9dP6m3JqUzOuDwNYcdO2D4fIz4+f3+oI3WrlSDJrMcI09wZuWV45CyQDA==";
+        };
     in {
         "Rz2k6ZnZ" = _Rz2k6ZnZ;
         "NFQeuSzK" = _NFQeuSzK;
@@ -554,6 +564,8 @@ let
         "tJynEDf0" = _tJynEDf0;
         "kcfQrjwI" = _kcfQrjwI;
         "8krRloyD" = _8krRloyD;
+        "8sUKHz5O" = _8sUKHz5O;
+        "VBYqMLIB" = _VBYqMLIB;
         "neoforge-1.21.11" = _6l0ekHEY;
         "neoforge-1.21" = _6mDeBSbV;
         "neoforge-1.21.1" = _xA0ObEfV;
@@ -570,6 +582,8 @@ let
         "neoforge-26.1" = _3P5dUbtf;
         "neoforge-26.2" = _kcfQrjwI;
         "neoforge-26.3" = _8krRloyD;
+        "neoforge-26.4" = _8sUKHz5O;
+        "neoforge-26.4.1" = _VBYqMLIB;
         "fabric-1.21" = _6mDeBSbV;
         "fabric-1.21.1" = _xA0ObEfV;
         "fabric-1.21.3" = _bYGeIdEE;
@@ -586,6 +600,8 @@ let
         "fabric-26.1.2" = _tJynEDf0;
         "fabric-26.2" = _kcfQrjwI;
         "fabric-26.3" = _8krRloyD;
+        "fabric-26.4" = _8sUKHz5O;
+        "fabric-26.4.1" = _VBYqMLIB;
         "pkg-1.21.11-1.1.5" = _Rz2k6ZnZ;
         "pkg-1.21.0-1.1.4" = _NFQeuSzK;
         "pkg-1.21.1-1.1.4" = _eewMdaza;
@@ -678,7 +694,9 @@ let
         "pkg-26.1.2-1.3.2" = _tJynEDf0;
         "pkg-26.2-1.3.2" = _kcfQrjwI;
         "pkg-26.3-1.3.2" = _8krRloyD;
-        "default" = _8krRloyD;
+        "pkg-26.4-1.3.2" = _8sUKHz5O;
+        "pkg-26.4.1-1.3.2" = _VBYqMLIB;
+        "default" = _VBYqMLIB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto-hide-hud";

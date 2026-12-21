@@ -811,6 +811,26 @@ let
             "file" = "midnightthoughts-1.7+forge.1.20.1.jar";
             "hash" = "sha512-QSV+3wM2U8LI9Kd9Rh9Iy1ylqLK2CytLUeLeh/MYXOPpnSlTCKzDV71zt0ggfigurzbo9nXIKzgGt/lrz1pFEg==";
         };
+        _CXm5T7rp = {
+            "id" = "CXm5T7rp";
+            "file" = "midnightthoughts-1.7.1+forge.1.20.1.jar";
+            "hash" = "sha512-E+btkBD9p5TkkGVPc4t5kPOVhgcV6UX2ID+2Y+usSfnFf2GAbeQDqGflbcAaxaX1L3TpFR5iZWOWRfgyZy9Mdw==";
+        };
+        _JQ6tztc4 = {
+            "id" = "JQ6tztc4";
+            "file" = "midnightthoughts-1.7.1+fabric.1.20.1.jar";
+            "hash" = "sha512-bSWnLNdv3wXu/wiK0DBWeAiVi4Psy9v0IBlHMTcXhix4o28+sdCKqbFOajPbgbtduwSJW3a1VEDHg+w6z4JZlg==";
+        };
+        _fyFhSy6J = {
+            "id" = "fyFhSy6J";
+            "file" = "midnightthoughts-1.7.1+fabric.1.21.1.jar";
+            "hash" = "sha512-1m6piAVNpwgm5jffm0keYDDNhnRvu4vEJiqf55AiPR6ZBmQgCM5IELXShWxWdB/8wUuTX6ZHeKZRQ+eSZP4Gfg==";
+        };
+        _FMNmGBsk = {
+            "id" = "FMNmGBsk";
+            "file" = "midnightthoughts-1.7.1+neoforge.1.21.1.jar";
+            "hash" = "sha512-A4//Tdi/ZwNM1AGEPPkPzJ9CFdEKmKoCYzB3oLKBBPRaP4PBjXdDklc18YTq+Ddmwesp2zXredf+rEZemVAIKA==";
+        };
     in {
         "6JOHlIM5" = _6JOHlIM5;
         "F73hONdH" = _F73hONdH;
@@ -974,12 +994,16 @@ let
         "E2JEyL9v" = _E2JEyL9v;
         "9Dbx7XjW" = _9Dbx7XjW;
         "2ga7SlFd" = _2ga7SlFd;
-        "fabric-1.21.1" = _kv0Pe6DQ;
-        "fabric-1.20.1" = _9Dbx7XjW;
+        "CXm5T7rp" = _CXm5T7rp;
+        "JQ6tztc4" = _JQ6tztc4;
+        "fyFhSy6J" = _fyFhSy6J;
+        "FMNmGBsk" = _FMNmGBsk;
+        "fabric-1.21.1" = _fyFhSy6J;
+        "fabric-1.20.1" = _JQ6tztc4;
         "fabric-1.21.11" = _MPJYwZeG;
         "fabric-26.1.2" = _NapiHS6b;
-        "forge-1.20.1" = _2ga7SlFd;
-        "neoforge-1.21.1" = _M3WidItI;
+        "forge-1.20.1" = _CXm5T7rp;
+        "neoforge-1.21.1" = _FMNmGBsk;
         "neoforge-1.21.11" = _7fFecPkc;
         "neoforge-26.1.2" = _E2JEyL9v;
         "pkg-1.0.1" = _6JOHlIM5;
@@ -1028,7 +1052,8 @@ let
         "pkg-1.6.4" = _8RrkdgNE;
         "pkg-1.6.5" = _E2JEyL9v;
         "pkg-1.7" = _2ga7SlFd;
-        "default" = _2ga7SlFd;
+        "pkg-1.7.1" = _FMNmGBsk;
+        "default" = _FMNmGBsk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "midnight-thoughts";

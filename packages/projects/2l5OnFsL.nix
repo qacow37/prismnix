@@ -56,6 +56,26 @@ let
             "file" = "createloveandwar-1.3.13-1.21.1.jar";
             "hash" = "sha512-1oTzcLmqzgXMLMTwi5B5WYwAsO7jEOkYNRQ8G/6GGPyBpF3gHclsh0o/gWvjSUbCtdFp+69nj4dHrJ476y5vqQ==";
         };
+        _QNExKtbZ = {
+            "id" = "QNExKtbZ";
+            "file" = "createloveandwar-1.4.0-1.21.1.jar";
+            "hash" = "sha512-WwvpAzJry3B4xEJc9LIinvOcSQMr9kkToXbtTeVeBWFW+VH0p6m75cUeonIvOjQyOdgtuu3VBLGEx4FJrR8l0A==";
+        };
+        _iDKsovXx = {
+            "id" = "iDKsovXx";
+            "file" = "createloveandwar-1.4.8-1.21.1.jar";
+            "hash" = "sha512-YwwcHE02WZDCNqrlxqwXPEP4xB6FCQmrBLpwemXF4GdhH1okNwu+LaQa9lasfuBBweQ0206+enbsoilCuKdpRg==";
+        };
+        _oJ9mA69V = {
+            "id" = "oJ9mA69V";
+            "file" = "createloveandwar-1.4.10-1.21.1.jar";
+            "hash" = "sha512-t1fIKgBGLIztfcmq3OQohrh8XJmBXDbwymMwc0HnVgVUVMS3y589qCkqADGP3j7n16zasjQONRQoNgsMKu4hvA==";
+        };
+        _sR2b53QY = {
+            "id" = "sR2b53QY";
+            "file" = "createloveandwar-1.4.13-1.21.1.jar";
+            "hash" = "sha512-UwYGAMT6U3SdrSvzUPwktpvPt2GYfiZhJk5ki9bATc+svXUmdk8YDjAvXA5wN2/cONczQFFr11q5RnWH8NM2Aw==";
+        };
     in {
         "lPa6rkYW" = _lPa6rkYW;
         "P5UAZT1v" = _P5UAZT1v;
@@ -68,7 +88,11 @@ let
         "zBYoBfkE" = _zBYoBfkE;
         "SHMUMSZH" = _SHMUMSZH;
         "H3aDYWzi" = _H3aDYWzi;
-        "neoforge-1.21.1" = _H3aDYWzi;
+        "QNExKtbZ" = _QNExKtbZ;
+        "iDKsovXx" = _iDKsovXx;
+        "oJ9mA69V" = _oJ9mA69V;
+        "sR2b53QY" = _sR2b53QY;
+        "neoforge-1.21.1" = _sR2b53QY;
         "pkg-1.0.0-alpha" = _lPa6rkYW;
         "pkg-1.0.8-alpha" = _P5UAZT1v;
         "pkg-1.0.9-beta" = _DYxeebsd;
@@ -80,7 +104,11 @@ let
         "pkg-1.3.10" = _zBYoBfkE;
         "pkg-1.3.11" = _SHMUMSZH;
         "pkg-1.3.13" = _H3aDYWzi;
-        "default" = _H3aDYWzi;
+        "pkg-1.4.0" = _QNExKtbZ;
+        "pkg-1.4.8" = _iDKsovXx;
+        "pkg-1.4.10" = _oJ9mA69V;
+        "pkg-1.4.13" = _sR2b53QY;
+        "default" = _sR2b53QY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-love-war-neoforge";

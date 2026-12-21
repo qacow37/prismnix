@@ -141,6 +141,16 @@ let
             "file" = "bloomcraft-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-2o3QuENSfQ9mt7x4D/T0Wf3oeDG0BiTvuMpxDR9qiwSqSgdiRVWySbhdsJU30Xks8ZKwJ7Ex5ERGyTQTMBHLQA==";
         };
+        _9iBaOA1X = {
+            "id" = "9iBaOA1X";
+            "file" = "bloomcraft-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-ycWvDiRQ0GBhwUJxKM6/tnDXkfzBMwexKHwGBWXUdLgE+NztC+4CJlyl2kG1S4i6B7GFNZU3NSkBvSZIu/qQgA==";
+        };
+        _l4Rv8KiM = {
+            "id" = "l4Rv8KiM";
+            "file" = "bloomcraft-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-0UfOR7JzrZo811VAJXJlCAfwkV59w8WmtwgU2Yrqpu1OCUgZsQ2cPjDe4rFY4WLBIjETJadsrXZTE6xKH+IO7Q==";
+        };
     in {
         "gNKhsfWP" = _gNKhsfWP;
         "ES5DzXXJ" = _ES5DzXXJ;
@@ -170,6 +180,8 @@ let
         "C2E8eZAN" = _C2E8eZAN;
         "sQyspCj9" = _sQyspCj9;
         "bb6SSEe5" = _bb6SSEe5;
+        "9iBaOA1X" = _9iBaOA1X;
+        "l4Rv8KiM" = _l4Rv8KiM;
         "fabric-1.21.10" = _gNKhsfWP;
         "fabric-1.21.3" = _TgVUeLYU;
         "fabric-1.21.4" = _XcRqJyQf;
@@ -182,7 +194,8 @@ let
         "fabric-1.21.1" = _otwlUMlN;
         "fabric-26.2" = _wYccTVJ6;
         "fabric-26.3" = _C2E8eZAN;
-        "fabric-26.4" = _sQyspCj9;
+        "fabric-26.4" = _l4Rv8KiM;
+        "fabric-26.4.1" = _l4Rv8KiM;
         "neoforge-1.21.10" = _ES5DzXXJ;
         "neoforge-1.21.3" = _a3yItzee;
         "neoforge-1.21.4" = _cji2HmnU;
@@ -195,7 +208,8 @@ let
         "neoforge-1.21.1" = _4dWwUCdi;
         "neoforge-26.2" = _CgqX7XlD;
         "neoforge-26.3" = _EeG3a15W;
-        "neoforge-26.4" = _bb6SSEe5;
+        "neoforge-26.4" = _9iBaOA1X;
+        "neoforge-26.4.1" = _9iBaOA1X;
         "pkg-21.10.0" = _ES5DzXXJ;
         "pkg-v21.3.0-1.21.3-Fabric" = _vPK01vdv;
         "pkg-v21.3.0-1.21.3-NeoForge" = _YTLA1uqH;
@@ -216,7 +230,8 @@ let
         "pkg-26.3.0" = _4lKTxkj7;
         "pkg-26.3.1" = _C2E8eZAN;
         "pkg-26.4.0" = _bb6SSEe5;
-        "default" = _bb6SSEe5;
+        "pkg-26.4.1" = _l4Rv8KiM;
+        "default" = _l4Rv8KiM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bloomcraft";

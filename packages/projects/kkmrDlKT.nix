@@ -2666,6 +2666,21 @@ let
             "file" = "TerraBlender-fabric-26.4-26.3.0.0.10.jar";
             "hash" = "sha512-KIsbdSEHBgUir/dnzmBYXCLHkyybUdwcM8fC4M5/24PLHVupKGaRHJ2sd4Dk8+Irgz8+a5dHm9tChQfQFzrVzw==";
         };
+        _ueuTCkhF = {
+            "id" = "ueuTCkhF";
+            "file" = "TerraBlender-fabric-26.4.1-26.3.0.0.11.jar";
+            "hash" = "sha512-18jU1yTKhUHcQdYvw8xy8fxC3bBpVEYr4UXNMHjw4jJyYwROHGTGHoqkNsHYCUORXYSbsA928nAklXK8kdjADw==";
+        };
+        _CnrSl0JS = {
+            "id" = "CnrSl0JS";
+            "file" = "TerraBlender-forge-26.4.1-26.3.0.0.11.jar";
+            "hash" = "sha512-Od3v4Kki+aaODAwaXdekUsRk78qWh2mGSiFJZaOZWeJTkzKPxifBKOwM6y5+jVaQqqNKFBa5v+02b8LQwzoxBQ==";
+        };
+        _VuGzhysb = {
+            "id" = "VuGzhysb";
+            "file" = "TerraBlender-neoforge-26.4.1-26.3.0.0.11.jar";
+            "hash" = "sha512-/0CaVmf/mS1Ziyd2HcSLaONRy400sUS/rxyC2nwaalws5KFgOH87hGdX96po827zaTzd3EmBJ96r5q3U1FuxHQ==";
+        };
     in {
         "n4oVcavy" = _n4oVcavy;
         "omhliU1A" = _omhliU1A;
@@ -3200,6 +3215,9 @@ let
         "JTtNDW1C" = _JTtNDW1C;
         "lqMVBm2A" = _lqMVBm2A;
         "H1lq3W61" = _H1lq3W61;
+        "ueuTCkhF" = _ueuTCkhF;
+        "CnrSl0JS" = _CnrSl0JS;
+        "VuGzhysb" = _VuGzhysb;
         "forge-1.18.1" = _BVG2UYc8;
         "forge-1.18.2" = _dH8dFULh;
         "forge-1.19" = _tucxIn7D;
@@ -3230,6 +3248,7 @@ let
         "forge-26.2" = _Omet0xYC;
         "forge-26.3" = _Bcyj79gd;
         "forge-26.4" = _JTtNDW1C;
+        "forge-26.4.1" = _CnrSl0JS;
         "fabric-1.18.1" = _LcgBIvC6;
         "fabric-1.18.2" = _YIUL3PEn;
         "fabric-1.19" = _2usds9Ky;
@@ -3261,6 +3280,7 @@ let
         "fabric-26.2" = _KQix25Qc;
         "fabric-26.3" = _xirJYe1V;
         "fabric-26.4" = _H1lq3W61;
+        "fabric-26.4.1" = _ueuTCkhF;
         "neoforge-1.20.2" = _ifr7FJnd;
         "neoforge-1.20.3" = _KF97dJcF;
         "neoforge-1.20.4" = _IPdVGfJl;
@@ -3283,6 +3303,7 @@ let
         "neoforge-26.2" = _TzDe72Nr;
         "neoforge-26.3" = _Vmc9zVfq;
         "neoforge-26.4" = _lqMVBm2A;
+        "neoforge-26.4.1" = _VuGzhysb;
         "quilt-1.20.1" = _kmob8AJ4;
         "pkg-1.0.0" = _n4oVcavy;
         "pkg-1.0.0.11" = _omhliU1A;
@@ -3504,7 +3525,8 @@ let
         "pkg-26.3.0.0.9" = _xirJYe1V;
         "pkg-3.0.1.11" = _kmob8AJ4;
         "pkg-26.3.0.0.10" = _H1lq3W61;
-        "default" = _H1lq3W61;
+        "pkg-26.3.0.0.11" = _VuGzhysb;
+        "default" = _VuGzhysb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "terrablender";

@@ -146,6 +146,11 @@ let
             "file" = "chroma-3.8.0-26.3.jar";
             "hash" = "sha512-WVkXwQUvpgeNR0Glsj36ZfimArgZdW/G35oLwkVCRQ4f2gxXyb88RfXcX/7wvJrijEyCooJEXhWXVK3P4zCD6Q==";
         };
+        _Xi1Crk8v = {
+            "id" = "Xi1Crk8v";
+            "file" = "chroma-3.9.0-26.4.jar";
+            "hash" = "sha512-Wjck4+wD40m6JE2Gd4K5SkGBZXcoVBZ7rws5suCc3JKXUZDKvkMF7c0wVBmU1kZ7UkrvTBbgMLfZsgRCVvbctA==";
+        };
     in {
         "vhnE1Mre" = _vhnE1Mre;
         "rGSzw3DS" = _rGSzw3DS;
@@ -176,6 +181,7 @@ let
         "JXzwxSy4" = _JXzwxSy4;
         "3vC5h8qc" = _3vC5h8qc;
         "tzRWdHUF" = _tzRWdHUF;
+        "Xi1Crk8v" = _Xi1Crk8v;
         "fabric-1.21.4" = _vhnE1Mre;
         "fabric-1.21.5" = _89PVAehV;
         "fabric-1.21.6" = _qNM2ahPE;
@@ -189,6 +195,8 @@ let
         "fabric-26.1.2" = _X2Pcp0Fc;
         "fabric-26.2" = _3vC5h8qc;
         "fabric-26.3" = _tzRWdHUF;
+        "fabric-26.4" = _Xi1Crk8v;
+        "fabric-26.4.1" = _Xi1Crk8v;
         "neoforge-26.1" = _EJSQcc4q;
         "neoforge-26.1.1" = _EJSQcc4q;
         "neoforge-26.1.2" = _EJSQcc4q;
@@ -220,7 +228,8 @@ let
         "pkg-3.6.0" = _JXzwxSy4;
         "pkg-3.7.0" = _3vC5h8qc;
         "pkg-3.8.0" = _tzRWdHUF;
-        "default" = _tzRWdHUF;
+        "pkg-3.9.0" = _Xi1Crk8v;
+        "default" = _Xi1Crk8v;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chromamod";

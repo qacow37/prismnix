@@ -171,6 +171,36 @@ let
             "file" = "antiportals-neoforge-26.3-2.2.1.jar";
             "hash" = "sha512-o0cMUBELl7a9PQWAOyuJI5dCOSgcv8qj/aszZk+i6H8KofYXljeI+YefSbVuE8fLUR6zRZZaJz4mwSOZhy4g0g==";
         };
+        _BlWd505o = {
+            "id" = "BlWd505o";
+            "file" = "antiportals-fabric-26.4-2.2.1.jar";
+            "hash" = "sha512-k4oo8y2fjAJrFM04kN9VJl0JZW6C5NSiFI1CkNKZyWNGeeyLM1plq/f8/HT03UESHAROMuimvqw0i9JNm8EgMg==";
+        };
+        _L7WIIv8b = {
+            "id" = "L7WIIv8b";
+            "file" = "antiportals-forge-26.4-2.2.1.jar";
+            "hash" = "sha512-BcAngGcAYsEg+7N4/8CvJ1+ca+xKGqKuHEJFyn3SkkAYsJapw7gaPQT0FYLeSlCNNue5p0G0ToEbIJGrGlg6mg==";
+        };
+        _tCzHVJAF = {
+            "id" = "tCzHVJAF";
+            "file" = "antiportals-neoforge-26.4-2.2.1.jar";
+            "hash" = "sha512-fqliAk8vyqALCq1YSXks0p7SsqE8kmesdcpgdo38cuoPpG1qho7NLBP8135qQ22HRWPUJgFT23KrBtHFbnN8Ng==";
+        };
+        _IpW7veZh = {
+            "id" = "IpW7veZh";
+            "file" = "antiportals-fabric-26.4.1-2.2.1.jar";
+            "hash" = "sha512-jPpfk8lyGZDVIk58obcfVXlw/S+1XY4gUkNduATvow0tgHAH95jvDDyOgayWl4fL8L6j+ZUSJznZ5HVqL5AeqQ==";
+        };
+        _vVVbBYuF = {
+            "id" = "vVVbBYuF";
+            "file" = "antiportals-forge-26.4.1-2.2.1.jar";
+            "hash" = "sha512-XgbTYBVERKY42X0A/VrCOpwc8obKxPwbwi5aB4+n13OeXFdaX7OhHw5diHPeAx6475Gi73OhatTu38S6lE21ig==";
+        };
+        _M0pTguVi = {
+            "id" = "M0pTguVi";
+            "file" = "antiportals-neoforge-26.4.1-2.2.1.jar";
+            "hash" = "sha512-Sl8QHIo4G7yQnoI1umoHzEGgll212Rwoqban8tBAtaW3Kd9AVzV87TPdSS4VUrZ9273EauJ31CXskILJAhaquA==";
+        };
     in {
         "ZiUpR3x0" = _ZiUpR3x0;
         "PtGFzHCS" = _PtGFzHCS;
@@ -206,6 +236,12 @@ let
         "J4p0Dy8Z" = _J4p0Dy8Z;
         "EDHOaoej" = _EDHOaoej;
         "AiAtBrNY" = _AiAtBrNY;
+        "BlWd505o" = _BlWd505o;
+        "L7WIIv8b" = _L7WIIv8b;
+        "tCzHVJAF" = _tCzHVJAF;
+        "IpW7veZh" = _IpW7veZh;
+        "vVVbBYuF" = _vVVbBYuF;
+        "M0pTguVi" = _M0pTguVi;
         "forge-1.16.5" = _4RLIYP1r;
         "forge-1.18.2" = _1ZsRn89T;
         "forge-1.20.1" = _f9n9JRKj;
@@ -228,6 +264,8 @@ let
         "forge-26.1.2" = _aLjYwOR7;
         "forge-26.2" = _VNp9dx9A;
         "forge-26.3" = _EDHOaoej;
+        "forge-26.4" = _L7WIIv8b;
+        "forge-26.4.1" = _vVVbBYuF;
         "neoforge-1.21" = _35t5OYFd;
         "neoforge-1.21.1" = _UqlZlzXF;
         "neoforge-1.21.2" = _F1HHuPGr;
@@ -239,6 +277,8 @@ let
         "neoforge-26.1.2" = _66zPyYBs;
         "neoforge-26.2" = _pikmpKHU;
         "neoforge-26.3" = _AiAtBrNY;
+        "neoforge-26.4" = _tCzHVJAF;
+        "neoforge-26.4.1" = _M0pTguVi;
         "fabric-1.21" = _7rdWCVMO;
         "fabric-1.21.1" = _jYiUrdUV;
         "fabric-26.1" = _C4q1Vl7R;
@@ -246,6 +286,8 @@ let
         "fabric-26.1.2" = _oIdiG5Gc;
         "fabric-26.2" = _NgN2ED3p;
         "fabric-26.3" = _J4p0Dy8Z;
+        "fabric-26.4" = _BlWd505o;
+        "fabric-26.4.1" = _IpW7veZh;
         "pkg-2.0" = _ZiUpR3x0;
         "pkg-1.0" = _PtGFzHCS;
         "pkg-1.1" = _624fGoEl;
@@ -257,7 +299,9 @@ let
         "pkg-26.1.2-2.2.1" = _66zPyYBs;
         "pkg-26.2-2.2.1" = _pikmpKHU;
         "pkg-26.3-2.2.1" = _AiAtBrNY;
-        "default" = _AiAtBrNY;
+        "pkg-26.4-2.2.1" = _tCzHVJAF;
+        "pkg-26.4.1-2.2.1" = _M0pTguVi;
+        "default" = _M0pTguVi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "antiportals";

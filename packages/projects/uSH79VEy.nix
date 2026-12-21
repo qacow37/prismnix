@@ -96,6 +96,11 @@ let
             "file" = "kaleidoscope_twilight-1.2.0-neoforge+mc1.21.1.jar";
             "hash" = "sha512-41Xzaf85HnIF3Wpo2EdNLn2bQzzRO5+2s2+xg6bYPKIUAemZ4yCNFybFryEj9Fj5XambvAl7R3O3UjHxiG+gIQ==";
         };
+        _zvfyhkTt = {
+            "id" = "zvfyhkTt";
+            "file" = "kaleidoscope_twilight-1.2.1-neoforge+mc1.21.1.jar";
+            "hash" = "sha512-NMrCvoKydWAy/VAx9HqAaFz3L4SrRORzXQW86oxfbq7GaByDt0PdZhbU9JLiPg65ORZhh7s5bK6+WhCSLShUNw==";
+        };
     in {
         "jgjWeer6" = _jgjWeer6;
         "e9i0tFXz" = _e9i0tFXz;
@@ -116,7 +121,8 @@ let
         "Wd1H1J1p" = _Wd1H1J1p;
         "uqI820UK" = _uqI820UK;
         "unZmFXfY" = _unZmFXfY;
-        "neoforge-1.21.1" = _unZmFXfY;
+        "zvfyhkTt" = _zvfyhkTt;
+        "neoforge-1.21.1" = _zvfyhkTt;
         "forge-1.20.1" = _uBI4D5Q9;
         "pkg-1.0.1-neoforge+mc1.21.1" = _jgjWeer6;
         "pkg-1.0.2-neoforge+mc1.21.1" = _e9i0tFXz;
@@ -137,7 +143,8 @@ let
         "pkg-1.1.3-neoforge+mc1.21.1" = _Wd1H1J1p;
         "pkg-1.1.5-neoforge+mc1.21.1" = _uqI820UK;
         "pkg-1.2.0-neoforge+mc1.21.1" = _unZmFXfY;
-        "default" = _unZmFXfY;
+        "pkg-1.2.1-neoforge+mc1.21.1" = _zvfyhkTt;
+        "default" = _zvfyhkTt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kaleidoscope-twilight";

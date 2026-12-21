@@ -81,6 +81,11 @@ let
             "file" = "suomitiertagger-6.9.0+mc26.4.jar";
             "hash" = "sha512-bQlp6o6XtGll/+RtEEu+sxyj3x2tklof5ecibWBCYtQtGs5N7ibvfAWaqM4AhZuvMdEuhr+fs9WtU1Uewl6IRQ==";
         };
+        _QBGDn1HV = {
+            "id" = "QBGDn1HV";
+            "file" = "suomitiertagger-6.9.0+mc26.4.1.jar";
+            "hash" = "sha512-fleMsH9hoCPUB8fQkj9+/9lt8b6DxfH6+Zr1BhNXv+Ok7qhuonsUvClN7iFh3YI80zWj1ILJvdm8SuuGRpAnxw==";
+        };
     in {
         "qLbHNRhe" = _qLbHNRhe;
         "Uljb6A25" = _Uljb6A25;
@@ -98,13 +103,15 @@ let
         "Rc2bBcei" = _Rc2bBcei;
         "nk8Ad5uv" = _nk8Ad5uv;
         "MUt1YVsW" = _MUt1YVsW;
+        "QBGDn1HV" = _QBGDn1HV;
         "fabric-26.2" = _NkY0U926;
         "fabric-1.21.11" = _nk8Ad5uv;
         "fabric-26.1" = _Rc2bBcei;
         "fabric-26.1.1" = _W0eZxDP1;
         "fabric-26.1.2" = _2FOdGC02;
         "fabric-26.3" = _f5QR4QiG;
-        "fabric-26.4" = _MUt1YVsW;
+        "fabric-26.4" = _QBGDn1HV;
+        "fabric-26.4.1" = _QBGDn1HV;
         "pkg-6.7.0+mc26.2" = _qLbHNRhe;
         "pkg-6.7.0+mc1.21.11" = _Uljb6A25;
         "pkg-6.7.0+mc26.1" = _PaWQ705m;
@@ -121,7 +128,8 @@ let
         "pkg-6.9.0+mc26.1" = _Rc2bBcei;
         "pkg-6.9.0+mc1.21.11" = _nk8Ad5uv;
         "pkg-6.9.0+mc26.4" = _MUt1YVsW;
-        "default" = _MUt1YVsW;
+        "pkg-6.9.0+mc26.4.1" = _QBGDn1HV;
+        "default" = _QBGDn1HV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "suomi-tier-tagger";

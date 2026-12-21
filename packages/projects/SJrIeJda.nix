@@ -86,6 +86,16 @@ let
             "file" = "BlocksAndBogies-1.0.8.1+fabric-mc1.20.1.jar";
             "hash" = "sha512-I+CR4FohQ3hQY6+j2SGG6SxJuZk35OgUGZOhCurSOZGuxVCOJSmH/K6irhgAp1DCWCqja6wjW+8c0UUgGy6kfw==";
         };
+        _rf0ynfb2 = {
+            "id" = "rf0ynfb2";
+            "file" = "BlocksAndBogies-1.0.8.4+fly-mc26.2.jar";
+            "hash" = "sha512-HO205Fk8LONcrHqYl0Sz9sLOjd0okqsJq/DFA1z5IERzHWaPvOlqdcj/+FsJrANPlu1MMrjZZJHSMFEwYyZWqQ==";
+        };
+        _udXA92Ql = {
+            "id" = "udXA92Ql";
+            "file" = "BlocksAndBogies-1.0.8.4+fly-mc26.1.jar";
+            "hash" = "sha512-O5QW6jm/iZWKvmY9RGy/hN+uxtJSL7qk8X3fAK7wYpAdU/AjfQTamuBGuVmXD1HnNVzIljJ8RmD6EPjq7aCH0Q==";
+        };
     in {
         "K41zEU6d" = _K41zEU6d;
         "1hGUsgKu" = _1hGUsgKu;
@@ -104,10 +114,12 @@ let
         "BI1IkI6J" = _BI1IkI6J;
         "EaqoeBPP" = _EaqoeBPP;
         "niciwzLG" = _niciwzLG;
-        "fabric-26.2" = _u4mJQkiS;
-        "fabric-26.1.2" = _ICYvsK2Q;
-        "fabric-26.1" = _ICYvsK2Q;
-        "fabric-26.1.1" = _ICYvsK2Q;
+        "rf0ynfb2" = _rf0ynfb2;
+        "udXA92Ql" = _udXA92Ql;
+        "fabric-26.2" = _rf0ynfb2;
+        "fabric-26.1.2" = _udXA92Ql;
+        "fabric-26.1" = _udXA92Ql;
+        "fabric-26.1.1" = _udXA92Ql;
         "fabric-26.3" = _EaqoeBPP;
         "fabric-1.20.1" = _niciwzLG;
         "pkg-1.0.8-fly.26.2-beta.4" = _K41zEU6d;
@@ -127,7 +139,9 @@ let
         "pkg-1.0.8+fabric-mc1.20.1" = _BI1IkI6J;
         "pkg-1.0.8.4+fly-mc26.3" = _EaqoeBPP;
         "pkg-1.0.8.1+fabric-mc1.20.1" = _niciwzLG;
-        "default" = _niciwzLG;
+        "pkg-1.0.8.4+fly-mc26.2" = _rf0ynfb2;
+        "pkg-1.0.8.4+fly-mc26.1" = _udXA92Ql;
+        "default" = _udXA92Ql;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-blocks-bogies-unofficial-port";

@@ -1021,6 +1021,36 @@ let
             "file" = "apexhosting-partner-link-neoforge-26.3-1.1.1.jar";
             "hash" = "sha512-9DhFawQ3jCWjhGTXZE0gEIta/UpG+bFdu6m2vFyhy8rN1mpKT6jo7jQJM5sizkUpKHb9VsLmMB0oy0IyLZF1RA==";
         };
+        _Qm9zv6VJ = {
+            "id" = "Qm9zv6VJ";
+            "file" = "apexhosting-partner-link-neoforge-26.4-1.1.1.jar";
+            "hash" = "sha512-tgwATLO9QOAxJ9Zdj/0LNkcrPtvFH9XcrkhK1L5udj2jEAj8kVB1Zvtpad8foTlhS1ajg3HqzpJSiQOBcW7rMw==";
+        };
+        _RaF8eTgg = {
+            "id" = "RaF8eTgg";
+            "file" = "apexhosting-partner-link-neoforge-26.4.1-1.1.1.jar";
+            "hash" = "sha512-WKEWBedolLUhXqd3HO7YXewjE9aM7gKQLEFZtVXt4Y8c08iVg1q2DjSlGY7g7Tn8AYm6LHFLH/FgBcZjNTP0Aw==";
+        };
+        _VKoC3lBM = {
+            "id" = "VKoC3lBM";
+            "file" = "apexhosting-partner-link-forge-26.4-1.1.1.jar";
+            "hash" = "sha512-qZx7lN3KWDC37JaRP5aiokKCBIytZtmr/clC6FHZmMTj8nqAI4SewjRbokTzww/2/kjUw/pkJKn8gMY5k255sA==";
+        };
+        _rjUkcjZN = {
+            "id" = "rjUkcjZN";
+            "file" = "apexhosting-partner-link-forge-26.4.1-1.1.1.jar";
+            "hash" = "sha512-gGFK/hJ0wVBvb+rQb4JOHEicd8HmfLAa7zaIRbkwxQWboVNPdJQsf1GeN2ZL9LETkWY/LqEXdt1/MJD1lD1O8w==";
+        };
+        _1Pfl3ySe = {
+            "id" = "1Pfl3ySe";
+            "file" = "apexhosting-partner-link-fabric-26.4-1.1.1.jar";
+            "hash" = "sha512-lPZdNlvlD0HuEpj/NDczi2QakGUjPF89rAO1eKlqRSpcGXp7XIUTwgrH5klBBqtelzCH2Z+OUMapv2yIW/i0mA==";
+        };
+        _de8gXAmu = {
+            "id" = "de8gXAmu";
+            "file" = "apexhosting-partner-link-fabric-26.4.1-1.1.1.jar";
+            "hash" = "sha512-BumZ9MNSzq/rmi1G/XQ+eInP4q0cYbT4eqh3FIUU8y0nwWNonjTbKsHdfXI+8S6Ki+92jSDC8EQ54h0UUJVaGw==";
+        };
     in {
         "lHlr4oja" = _lHlr4oja;
         "JSEaVteo" = _JSEaVteo;
@@ -1226,6 +1256,12 @@ let
         "HZ3okeMQ" = _HZ3okeMQ;
         "zg4Y9Frt" = _zg4Y9Frt;
         "5KH5eKAY" = _5KH5eKAY;
+        "Qm9zv6VJ" = _Qm9zv6VJ;
+        "RaF8eTgg" = _RaF8eTgg;
+        "VKoC3lBM" = _VKoC3lBM;
+        "rjUkcjZN" = _rjUkcjZN;
+        "1Pfl3ySe" = _1Pfl3ySe;
+        "de8gXAmu" = _de8gXAmu;
         "forge-1.20" = _dQM8jCEi;
         "forge-1.20.1" = _FujwE7tL;
         "forge-1.20.2" = _mTfqOh7P;
@@ -1248,6 +1284,8 @@ let
         "forge-26.1.2" = _Je4kmEZy;
         "forge-26.2" = _K0hLPlv8;
         "forge-26.3" = _G4GIOh8Q;
+        "forge-26.4" = _VKoC3lBM;
+        "forge-26.4.1" = _rjUkcjZN;
         "fabric-1.20" = _TBm1Glho;
         "fabric-1.20.1" = _3ooRxJPd;
         "fabric-1.20.2" = _QgYunwyo;
@@ -1272,6 +1310,8 @@ let
         "fabric-26.1.2" = _CUIaVZV8;
         "fabric-26.2" = _6p6tJ0fj;
         "fabric-26.3" = _LWl0D3Ys;
+        "fabric-26.4" = _1Pfl3ySe;
+        "fabric-26.4.1" = _de8gXAmu;
         "neoforge-1.20.1" = _stoocvbr;
         "neoforge-1.20.2" = _W6JH4Fad;
         "neoforge-1.20.3" = _wQoSeeNZ;
@@ -1295,10 +1335,12 @@ let
         "neoforge-26.1.2" = _HZ3okeMQ;
         "neoforge-26.2" = _zg4Y9Frt;
         "neoforge-26.3" = _5KH5eKAY;
+        "neoforge-26.4" = _Qm9zv6VJ;
+        "neoforge-26.4.1" = _RaF8eTgg;
         "pkg-1.0.3" = _KdUlc6um;
         "pkg-1.1.0" = _yGmhSLKJ;
-        "pkg-1.1.1" = _5KH5eKAY;
-        "default" = _5KH5eKAY;
+        "pkg-1.1.1" = _de8gXAmu;
+        "default" = _de8gXAmu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "apex-hosting-partner-link";

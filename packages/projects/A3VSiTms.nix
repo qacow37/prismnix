@@ -191,6 +191,16 @@ let
             "file" = "healthbars-v26.4.1-mc26.4.x+fabric.jar";
             "hash" = "sha512-rRunHhGP9eLODprXD0ReZbDEVMZSF1In33yFa6UmMBIROlzVy1nEOoLqW5KlFX+7bIP882DpdTTtKGEly+5iMQ==";
         };
+        _VBCHQGJJ = {
+            "id" = "VBCHQGJJ";
+            "file" = "healthbars-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-GBni2dChOdA/+yfbvqyTpiUD9NUVCeEOxdpE3mPVDb8DraGjIsbpnxxNKUZc3JdNW9UqvhYlga0j/BMnkV5r0w==";
+        };
+        _cRR4zpk9 = {
+            "id" = "cRR4zpk9";
+            "file" = "healthbars-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-kI1Szdl/koDCyttQT0sgaKJr9CHpAOfdCzx9I2v5DU43bOR3iU9FEdtmRtKio2CZpMBPDsmP3ad65CeqYrBu0Q==";
+        };
     in {
         "nqmM2pGZ" = _nqmM2pGZ;
         "VXPztNYG" = _VXPztNYG;
@@ -230,6 +240,8 @@ let
         "tFEwCjRh" = _tFEwCjRh;
         "jWK96WDl" = _jWK96WDl;
         "XdiHXvUx" = _XdiHXvUx;
+        "VBCHQGJJ" = _VBCHQGJJ;
+        "cRR4zpk9" = _cRR4zpk9;
         "fabric-1.21.10" = _nqmM2pGZ;
         "fabric-1.21.1" = _kZ3DKtOB;
         "fabric-1.21.3" = _djz5JFCM;
@@ -242,7 +254,8 @@ let
         "fabric-26.1.2" = _QJ22qt2G;
         "fabric-26.2" = _8jLxIDkB;
         "fabric-26.3" = _O7mzTdHh;
-        "fabric-26.4" = _XdiHXvUx;
+        "fabric-26.4" = _cRR4zpk9;
+        "fabric-26.4.1" = _cRR4zpk9;
         "neoforge-1.21.10" = _VXPztNYG;
         "neoforge-1.21.1" = _yFF7PsN7;
         "neoforge-1.21.3" = _t0NTEhYY;
@@ -255,7 +268,8 @@ let
         "neoforge-26.1.2" = _9kieVC23;
         "neoforge-26.2" = _gJo9BWzP;
         "neoforge-26.3" = _4w10fIEK;
-        "neoforge-26.4" = _jWK96WDl;
+        "neoforge-26.4" = _VBCHQGJJ;
+        "neoforge-26.4.1" = _VBCHQGJJ;
         "pkg-21.10.0" = _VXPztNYG;
         "pkg-v21.1.0-1.21.1-Fabric" = _GCCpR8oa;
         "pkg-v21.1.0-1.21.1-NeoForge" = _jbGgWqfc;
@@ -280,7 +294,8 @@ let
         "pkg-26.3.2" = _4w10fIEK;
         "pkg-26.4.0" = _tFEwCjRh;
         "pkg-26.4.1" = _XdiHXvUx;
-        "default" = _XdiHXvUx;
+        "pkg-26.4.2" = _cRR4zpk9;
+        "default" = _cRR4zpk9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "new-health-bars";

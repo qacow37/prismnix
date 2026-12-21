@@ -26,21 +26,32 @@ let
             "file" = "Punched J3DS.zip";
             "hash" = "sha512-2egDcyyEL/DX/YJc6pXNITKaieJ+txXe/Zb2ytOEm89a6WYPHtwx/k/V6xXjb5ZUYxrfiO17I+ITBGiQKeEgkw==";
         };
+        _SiS0y0OL = {
+            "id" = "SiS0y0OL";
+            "file" = "Punched J3DS.zip";
+            "hash" = "sha512-fGFbucF4/NCiguTxB4oLoABjVM1P5ROg0zEsxKcs8k8D69pVBmo8QljO9YgKztSn+Jj2Wlbn0883h4OEngyqew==";
+        };
     in {
         "lpbjvFRD" = _lpbjvFRD;
         "p8SAjfLA" = _p8SAjfLA;
         "3KWs5ugO" = _3KWs5ugO;
         "Kspxh4vf" = _Kspxh4vf;
         "pkjMYa2G" = _pkjMYa2G;
-        "minecraft-1.21.11" = _pkjMYa2G;
-        "minecraft-1.21.10" = _pkjMYa2G;
-        "minecraft-1.21.9" = _pkjMYa2G;
+        "SiS0y0OL" = _SiS0y0OL;
+        "minecraft-1.21.11" = _SiS0y0OL;
+        "minecraft-1.21.10" = _SiS0y0OL;
+        "minecraft-1.21.9" = _SiS0y0OL;
+        "minecraft-26.1" = _SiS0y0OL;
+        "minecraft-26.2" = _SiS0y0OL;
+        "minecraft-26.3" = _SiS0y0OL;
+        "minecraft-26.4" = _SiS0y0OL;
         "pkg-1.0" = _lpbjvFRD;
         "pkg-V1.1" = _p8SAjfLA;
         "pkg-V1.2" = _3KWs5ugO;
         "pkg-V2.0" = _Kspxh4vf;
         "pkg-V2.1" = _pkjMYa2G;
-        "default" = _pkjMYa2G;
+        "pkg-V2.2" = _SiS0y0OL;
+        "default" = _SiS0y0OL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "punched-j3ds";

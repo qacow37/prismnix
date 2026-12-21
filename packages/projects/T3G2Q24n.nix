@@ -156,6 +156,11 @@ let
             "file" = "litematic-downloader-1.2.6.jar";
             "hash" = "sha512-lXf9wg3ymV2BkZ5N8ZeH3Ov1Uo1CwAOPYKS/hcBCJw3ylkYRtYEsq3YeFMyduXVOAre/R6MWmrvVbfhMzb/NQQ==";
         };
+        _5k38yvUx = {
+            "id" = "5k38yvUx";
+            "file" = "litematic-downloader-1.2.7.jar";
+            "hash" = "sha512-9Jie0W4a4uWyrrWBgVnrl/oPNUF1Z02eEkwScXwBT/gwbUiwDkcB6AD68qBoNsZfrnHvVOFB6aFikFcwLml0dw==";
+        };
     in {
         "cl0WtiXL" = _cl0WtiXL;
         "igR9dFYU" = _igR9dFYU;
@@ -188,6 +193,7 @@ let
         "VEmTPcER" = _VEmTPcER;
         "Fmu00iF8" = _Fmu00iF8;
         "uHCPMeQ6" = _uHCPMeQ6;
+        "5k38yvUx" = _5k38yvUx;
         "fabric-1.21.6" = _sZpXHAG0;
         "fabric-1.21.7" = _sZpXHAG0;
         "fabric-1.21.8" = _sZpXHAG0;
@@ -202,6 +208,8 @@ let
         "fabric-26.1.2" = _FuX0PfVp;
         "fabric-26.2" = _2TGR7DEX;
         "fabric-26.3" = _uHCPMeQ6;
+        "fabric-26.4" = _5k38yvUx;
+        "fabric-26.4.1" = _5k38yvUx;
         "pkg-1.0.5" = _cl0WtiXL;
         "pkg-1.0.6" = _igR9dFYU;
         "pkg-1.0.7" = _e9aUONyS;
@@ -228,7 +236,8 @@ let
         "pkg-1.2.4" = _VEmTPcER;
         "pkg-1.2.5" = _Fmu00iF8;
         "pkg-1.2.6" = _uHCPMeQ6;
-        "default" = _uHCPMeQ6;
+        "pkg-1.2.7" = _5k38yvUx;
+        "default" = _5k38yvUx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "litematicdownloader";

@@ -101,6 +101,16 @@ let
             "file" = "betternightvision-1.0.7+26.1-fabric.jar";
             "hash" = "sha512-+jdcM8K5/zhTRpwZa01/D2VNlNsWa5jig9iDnwRXwpFRfYxy8/UXKEwKG7oTv+5fL7+OL6yji1RuqqwjgLuMTg==";
         };
+        _YeUNIxHx = {
+            "id" = "YeUNIxHx";
+            "file" = "betternightvision-1.0.8+26.3-fabric.jar";
+            "hash" = "sha512-+RAbN82d5cltZ/4qBwCn/PnyUOwKWZXfaTcuqFUWSP62a3BtPBe8/2pr39lqCP3++suIXhHgMISDCZkF3VX3rg==";
+        };
+        _BrfRX5mh = {
+            "id" = "BrfRX5mh";
+            "file" = "betternightvision-1.0.8+26.1-fabric.jar";
+            "hash" = "sha512-mENBuH3ABpm9vfJhBuyICyJiHg/58Nt/T/UAPr68sTx9EPnzomDjVqgLwHh3n6LwvDV3ZAgRarg4CkY47FUzGQ==";
+        };
     in {
         "rx58K8Ee" = _rx58K8Ee;
         "WLMNCbk8" = _WLMNCbk8;
@@ -122,6 +132,8 @@ let
         "o6Zw4Wkl" = _o6Zw4Wkl;
         "yRezyV2P" = _yRezyV2P;
         "7cotWR5F" = _7cotWR5F;
+        "YeUNIxHx" = _YeUNIxHx;
+        "BrfRX5mh" = _BrfRX5mh;
         "forge-1.8.9" = _rx58K8Ee;
         "forge-1.12.2" = _CnhrijR9;
         "fabric-1.19.4" = _xt84Crgt;
@@ -137,11 +149,13 @@ let
         "fabric-1.21.8" = _q3uVhMcQ;
         "fabric-1.21.10" = _q3uVhMcQ;
         "fabric-1.21.11" = _q3uVhMcQ;
-        "fabric-26.1" = _7cotWR5F;
-        "fabric-26.1.1" = _7cotWR5F;
-        "fabric-26.1.2" = _7cotWR5F;
-        "fabric-26.2" = _yRezyV2P;
-        "fabric-26.3" = _yRezyV2P;
+        "fabric-26.1" = _BrfRX5mh;
+        "fabric-26.1.1" = _BrfRX5mh;
+        "fabric-26.1.2" = _BrfRX5mh;
+        "fabric-26.2" = _YeUNIxHx;
+        "fabric-26.3" = _YeUNIxHx;
+        "fabric-26.4" = _YeUNIxHx;
+        "fabric-26.4.1" = _YeUNIxHx;
         "neoforge-1.21.1" = _TPxKzpQw;
         "neoforge-1.21.3" = _TPxKzpQw;
         "neoforge-1.21.4" = _TPxKzpQw;
@@ -155,7 +169,8 @@ let
         "pkg-1.0.4" = _aUL0OTkN;
         "pkg-1.0.5" = _o6Zw4Wkl;
         "pkg-1.0.7" = _7cotWR5F;
-        "default" = _7cotWR5F;
+        "pkg-1.0.8" = _BrfRX5mh;
+        "default" = _BrfRX5mh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "betternightvision";

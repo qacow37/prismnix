@@ -156,6 +156,11 @@ let
             "file" = "ApolloBridge-v1.3.1.b21-2026-11-06.jar";
             "hash" = "sha512-/rx0DwT/ExIDK9JYlc8R/VSN5otuhuOqh8sDXFxLzY66LWxsvysVTHGgk9nbBgBjQPGCFPHx14nOE/NKucQvNg==";
         };
+        _MRaL8mWq = {
+            "id" = "MRaL8mWq";
+            "file" = "ApolloBridge-v1.3.1.b21-2026-12-19.jar";
+            "hash" = "sha512-SqjmQfwqATUzQH3OC7/l3hBroKBWHR1HKv8L6mQf/UAHORRdEa0K/+G0URcW79ZJs828FSUD15AS9jVd0QKFgQ==";
+        };
     in {
         "xWCqHyj2" = _xWCqHyj2;
         "wPUCilwH" = _wPUCilwH;
@@ -188,7 +193,8 @@ let
         "cx78hKV2" = _cx78hKV2;
         "ulaa5qwf" = _ulaa5qwf;
         "ehZRRGA9" = _ehZRRGA9;
-        "forge-1.7.10" = _ehZRRGA9;
+        "MRaL8mWq" = _MRaL8mWq;
+        "forge-1.7.10" = _MRaL8mWq;
         "pkg-1.2.6b" = _7sNfBiyi;
         "pkg-1.2.7.b50" = _Ake9AdEc;
         "pkg-1.2.7.b51" = _ojgjtC7B;
@@ -211,8 +217,8 @@ let
         "pkg-1.3.1.b18" = _FNP3RBuN;
         "pkg-1.3.1.b19" = _cx78hKV2;
         "pkg-1.3.1.b20" = _ulaa5qwf;
-        "pkg-1.3.1.b21" = _ehZRRGA9;
-        "default" = _ehZRRGA9;
+        "pkg-1.3.1.b21" = _MRaL8mWq;
+        "default" = _MRaL8mWq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "db-apollo-bridge";

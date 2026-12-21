@@ -116,6 +116,11 @@ let
             "file" = "authback-1.10.0.jar";
             "hash" = "sha512-q3UmIsjmPYp+/MV0GETYjgjTMEEWK1j/HXPkYGiL2qUrOagKQJHCMDodQElIP6TlDOIMk7wRy9cUpVGRB7wk9Q==";
         };
+        _AIGKTJB0 = {
+            "id" = "AIGKTJB0";
+            "file" = "authback-2.0.0.jar";
+            "hash" = "sha512-lJUTY/NSjQRPWrD72P8VRQuHJmQwJd7MWaYveOczvWPWI1q1ZchU9Ylb5RPrlAz4DfY6zePJHkn3ZVFGG6EHiw==";
+        };
     in {
         "YKnLvjBN" = _YKnLvjBN;
         "NgNO0s2p" = _NgNO0s2p;
@@ -140,6 +145,7 @@ let
         "3j71gptb" = _3j71gptb;
         "vzuefu1Z" = _vzuefu1Z;
         "HB7j5YqB" = _HB7j5YqB;
+        "AIGKTJB0" = _AIGKTJB0;
         "fabric-1.21.10" = _j6Me5s8j;
         "fabric-1.21.11" = _yqN8Nkho;
         "fabric-26.1" = _bh8ugqb4;
@@ -151,6 +157,7 @@ let
         "fabric-26.3" = _3j71gptb;
         "fabric-26.4-snapshot-10" = _vzuefu1Z;
         "fabric-26.4-rc-1" = _HB7j5YqB;
+        "fabric-26.4.1" = _AIGKTJB0;
         "pkg-0.3.1" = _YKnLvjBN;
         "pkg-0.3.2" = _NgNO0s2p;
         "pkg-0.4.0" = _j6Me5s8j;
@@ -174,7 +181,8 @@ let
         "pkg-1.9.2" = _3j71gptb;
         "pkg-1.10.0-SNAPSHOT" = _vzuefu1Z;
         "pkg-1.10.0" = _HB7j5YqB;
-        "default" = _HB7j5YqB;
+        "pkg-2.0.0" = _AIGKTJB0;
+        "default" = _AIGKTJB0;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "authback";

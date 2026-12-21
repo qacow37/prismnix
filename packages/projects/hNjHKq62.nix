@@ -31,6 +31,11 @@ let
             "file" = "auto-use-totem-1.5.0.jar";
             "hash" = "sha512-harnzV/si0K+RaW7n/JAJl2e8AI/8OuvIyLVWqa4XDXL0PR2nyceWcbeLS1GQfuFaTj9w9LLYjGY5SCz6fF9Rg==";
         };
+        _mBsY1RgE = {
+            "id" = "mBsY1RgE";
+            "file" = "auto-use-totem-1.6.0.jar";
+            "hash" = "sha512-Xdfu7R+cEngObepNUcKuG0z0cn+T5jmjeNYRsNOSNs6OKKgfClvKMd8g9yT6DbotMYlAWdUi6Re10bnem4Hbmg==";
+        };
     in {
         "39kvGkvL" = _39kvGkvL;
         "2PHkRvup" = _2PHkRvup;
@@ -38,6 +43,7 @@ let
         "2DzWPC2W" = _2DzWPC2W;
         "iraoz7TM" = _iraoz7TM;
         "l80U0BOp" = _l80U0BOp;
+        "mBsY1RgE" = _mBsY1RgE;
         "fabric-1.21" = _39kvGkvL;
         "fabric-1.21.1" = _39kvGkvL;
         "fabric-1.21.2" = _39kvGkvL;
@@ -55,13 +61,16 @@ let
         "fabric-26.1.2" = _2DzWPC2W;
         "fabric-26.2" = _iraoz7TM;
         "fabric-26.3" = _l80U0BOp;
+        "fabric-26.4.1" = _mBsY1RgE;
+        "fabric-26.4" = _mBsY1RgE;
         "pkg-1.0.0" = _39kvGkvL;
         "pkg-1.1.0" = _2PHkRvup;
         "pkg-1.2.0" = _GpVZ5c83;
         "pkg-1.3.0" = _2DzWPC2W;
         "pkg-1.4.0" = _iraoz7TM;
         "pkg-1.5.0" = _l80U0BOp;
-        "default" = _l80U0BOp;
+        "pkg-1.6.0" = _mBsY1RgE;
+        "default" = _mBsY1RgE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "auto-use-totem";

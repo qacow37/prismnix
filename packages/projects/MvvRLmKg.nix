@@ -46,6 +46,21 @@ let
             "file" = "obsidianequipment-v1.0.5-fabric-1.21.5.jar";
             "hash" = "sha512-YRNdNOc2Xlb9sIfARSHN6nO6HBpsj7uQ2+nYhUchVKTXV0j0cmkUdX3DJ8nZTApXwX6SpIAaAqPZEPuOWizWfQ==";
         };
+        _awfhYQCa = {
+            "id" = "awfhYQCa";
+            "file" = "obsidianequipment-1.0.6-fabric-26.4.1.jar";
+            "hash" = "sha512-LXb46kDu/k2f06jyE5IhZaq+W4+jX1gGCRd3VslPwuCVYmDhkF00w3AW+cFTjGJXisNL/gsmF2zN9knd64d5AA==";
+        };
+        _kzXkyD0Q = {
+            "id" = "kzXkyD0Q";
+            "file" = "obsidianequipment-1.0.6-forge-26.4.1.jar";
+            "hash" = "sha512-hs6kgwiZBc8rmTnoEl/VEqdwHwbiiDdB8M/zM2NbyupeOygF0nQc3p9ckXLNq17JehA9JvUu2d6fpV3UihWErg==";
+        };
+        _LYoc2vhn = {
+            "id" = "LYoc2vhn";
+            "file" = "obsidianequipment-1.0.6-neoforge-26.4.1.jar";
+            "hash" = "sha512-24FpW4kn/03gXYJVeZnjm8mRalTFWlGxsnkl0qNGv8y/c6rRgYtm1T1cAdxVZ69Ykutb+aQSlu+Wd8YUao/1+w==";
+        };
     in {
         "zoFbj917" = _zoFbj917;
         "kwMkZlFD" = _kwMkZlFD;
@@ -56,6 +71,9 @@ let
         "dfFeiq7P" = _dfFeiq7P;
         "JtbfyCDm" = _JtbfyCDm;
         "Z1iJg9Q6" = _Z1iJg9Q6;
+        "awfhYQCa" = _awfhYQCa;
+        "kzXkyD0Q" = _kzXkyD0Q;
+        "LYoc2vhn" = _LYoc2vhn;
         "fabric-1.19.4" = _zoFbj917;
         "fabric-1.20.1" = _kwMkZlFD;
         "fabric-1.20.2" = _JsjLkyTB;
@@ -64,6 +82,7 @@ let
         "fabric-1.20.6" = _RgxjgbzL;
         "fabric-1.21" = _dfFeiq7P;
         "fabric-1.21.5" = _Z1iJg9Q6;
+        "fabric-26.4.1" = _awfhYQCa;
         "quilt-1.20.1" = _kwMkZlFD;
         "forge-1.20" = _JtbfyCDm;
         "forge-1.20.1" = _JtbfyCDm;
@@ -72,6 +91,8 @@ let
         "forge-1.20.4" = _JtbfyCDm;
         "forge-1.20.5" = _JtbfyCDm;
         "forge-1.20.6" = _JtbfyCDm;
+        "forge-26.4.1" = _kzXkyD0Q;
+        "neoforge-26.4.1" = _LYoc2vhn;
         "pkg-1.0.8" = _kwMkZlFD;
         "pkg-1.0.10" = _JsjLkyTB;
         "pkg-1.0.12" = _93JtAWIY;
@@ -79,7 +100,8 @@ let
         "pkg-1.0.0" = _JtbfyCDm;
         "pkg-1.0.2" = _dfFeiq7P;
         "pkg-1.0.5" = _Z1iJg9Q6;
-        "default" = _Z1iJg9Q6;
+        "pkg-1.0.6" = _LYoc2vhn;
+        "default" = _LYoc2vhn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "obsidian-equipment";

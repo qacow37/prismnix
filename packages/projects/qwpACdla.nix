@@ -1401,6 +1401,21 @@ let
             "file" = "integratedcrafting-26.4.1-neoforge-1.4.7-949.jar";
             "hash" = "sha512-AuYg2/huKi44eBlRVz3lkXTCbxxAYirjENXV0eLM1SxnD8REWveXBYxjztX2AsuvRXZB+JAVUUUM9GblEzQIPg==";
         };
+        _Mp8SHVwH = {
+            "id" = "Mp8SHVwH";
+            "file" = "integratedcrafting-1.21.1-neoforge-1.8.4.jar";
+            "hash" = "sha512-YByGYH1D1WU9+ucdvIjvw85MAefTg/DagV1zESY2KZd+CXzsF7y/AKhbGQDjp/xi0RoVvdpDBjcIkLiUv4kFwg==";
+        };
+        _9xOYjzQD = {
+            "id" = "9xOYjzQD";
+            "file" = "integratedcrafting-26.1.2-neoforge-1.8.5.jar";
+            "hash" = "sha512-6lniHWuBskob11CyDurkrvirL3iQZW0+C8yiWGykLWhf9/L2zVac83iZ+LdfmxLyZxQtZ+PiDzWO+ussxj/HSQ==";
+        };
+        _piOYEwn9 = {
+            "id" = "piOYEwn9";
+            "file" = "integratedcrafting-26.4.1-neoforge-1.4.7-954.jar";
+            "hash" = "sha512-jJaeYA8EnXKYv4gb5aki0aZfD/f3CJzita76BmSXZbccu5JvAbKUVdUKljWtMct4BEhXg4hGXE5A5M0pVqyKCA==";
+        };
     in {
         "fbaeinT1" = _fbaeinT1;
         "TZWaPoLv" = _TZWaPoLv;
@@ -1682,6 +1697,9 @@ let
         "HbG2jkNq" = _HbG2jkNq;
         "NYvDiXaF" = _NYvDiXaF;
         "Dz989CtW" = _Dz989CtW;
+        "Mp8SHVwH" = _Mp8SHVwH;
+        "9xOYjzQD" = _9xOYjzQD;
+        "piOYEwn9" = _piOYEwn9;
         "forge-1.18.2" = _TpaFBmZD;
         "forge-1.19" = _SS6MbHkG;
         "forge-1.19.2" = _xaR1wjdV;
@@ -1690,17 +1708,17 @@ let
         "forge-1.20.1" = _CrB7vElU;
         "neoforge-1.20.4" = _bNPZQyun;
         "neoforge-1.21" = _puykYXfI;
-        "neoforge-1.21.1" = _NYvDiXaF;
+        "neoforge-1.21.1" = _Mp8SHVwH;
         "neoforge-1.21.4" = _i9qa1G48;
         "neoforge-1.21.8" = _VkLEIhHs;
         "neoforge-1.21.10" = _9M6JtNKM;
         "neoforge-1.21.11" = _TGxcOT4Y;
         "neoforge-26.1.1" = _kTYPbm7M;
-        "neoforge-26.1.2" = _hkYNkCpo;
+        "neoforge-26.1.2" = _9xOYjzQD;
         "neoforge-26.2" = _rzCBNzhR;
         "neoforge-26.3" = _kUSKeSuz;
         "neoforge-26.4" = _Mh9r3DQg;
-        "neoforge-26.4.1" = _Dz989CtW;
+        "neoforge-26.4.1" = _piOYEwn9;
         "pkg-1.0.23" = _fbaeinT1;
         "pkg-1.19-1.0.23" = _TZWaPoLv;
         "pkg-1.19-1.0.24" = _SS6MbHkG;
@@ -1981,7 +1999,10 @@ let
         "pkg-1.21.1-1.8.3-942" = _HbG2jkNq;
         "pkg-1.21.1-1.8.3-946" = _NYvDiXaF;
         "pkg-26.4.1-1.4.7-949" = _Dz989CtW;
-        "default" = _Dz989CtW;
+        "pkg-1.21.1-1.8.4" = _Mp8SHVwH;
+        "pkg-26.1.2-1.8.5" = _9xOYjzQD;
+        "pkg-26.4.1-1.4.7-954" = _piOYEwn9;
+        "default" = _piOYEwn9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "integrated-crafting";

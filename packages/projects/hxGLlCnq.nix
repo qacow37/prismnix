@@ -746,6 +746,66 @@ let
             "file" = "jobsplus-forge-2.0.0.jar";
             "hash" = "sha512-CSh8Yd/oa9R3YpbKtGTmcOmuuacKbvOCam68N5aQY5xuISJD9DhQGpDLx6c5PwzcHMkPTkaAFontgw4oJEniaw==";
         };
+        _LiLkJKMt = {
+            "id" = "LiLkJKMt";
+            "file" = "jobsplus-fabric-21.2.6.jar";
+            "hash" = "sha512-UlujZiCr1+HGDcWfciMwJOGrXdtYhMSjuLkzGCpTWlfDGwXdht3hv+TqZCweJWBwA3vDpAqIwqD9yMvA/LFQqQ==";
+        };
+        _GLRx7PDC = {
+            "id" = "GLRx7PDC";
+            "file" = "jobsplus-neoforge-21.2.6.jar";
+            "hash" = "sha512-duR9R8peCpnPQu5xs5uhaaZv647UTz75FX4/U0sP5r+t7gmtadwg4jaJWK2mSNaWjut+TV2OIveOLlMUHXCKXA==";
+        };
+        _Gt0AFbZO = {
+            "id" = "Gt0AFbZO";
+            "file" = "jobsplus-fabric-22.2.1.jar";
+            "hash" = "sha512-Wx1gaYAo7oFp2A50cMsvB+jTV+jJRleJ5MmDuLCZBqBRKfXQxKUg2h8e3NJxgH/8RJpYmX3t00URJ9xoDc4w+Q==";
+        };
+        _TrOJhFjU = {
+            "id" = "TrOJhFjU";
+            "file" = "jobsplus-neoforge-22.2.1.jar";
+            "hash" = "sha512-WssEZXyybcbY8RF5kqKdOHb6rXLikw7IHA+aWQhmvRwSBk0z1pfmbkhqhJleJLALu/hVhM+k1qVLiki6BWDjvg==";
+        };
+        _O4m5thJy = {
+            "id" = "O4m5thJy";
+            "file" = "jobsplus-fabric-20.2.8.jar";
+            "hash" = "sha512-rdiizGNj1I5HDMrqbh+3+jN93eNJwuXgeroEg/9HOePoS4z7PUwIeHdlO6x3War1ufLs131zgSBoW5l3ctOSHQ==";
+        };
+        _1dptNwSd = {
+            "id" = "1dptNwSd";
+            "file" = "jobsplus-neoforge-20.2.8.jar";
+            "hash" = "sha512-wHSCbCP37qo7tNqux44QZumxOBeJaJ8ebXG120mBTz21TdtjdGj2Cb3OiIU1jhtFdrguZ2CGxWHIYeYD2O3HSg==";
+        };
+        _b9ldS8bi = {
+            "id" = "b9ldS8bi";
+            "file" = "jobsplus-fabric-9.2.1.jar";
+            "hash" = "sha512-URph8ExTX6aa2KvBbE3xMuV+49YVtIagIKeT0oPD05RKY9gdBqsppmuTVTFi2sAV2aX6Corr0sQIlktF41JoCw==";
+        };
+        _CVlBoDkr = {
+            "id" = "CVlBoDkr";
+            "file" = "jobsplus-neoforge-9.2.1.jar";
+            "hash" = "sha512-D2xL1GOftS2tdb3IBB8G/lVdY9MdTNbOF44ClFOAOthSbmly++ynPONhH+Fl+4q6DhNfhkktfssgg1P+e8vquw==";
+        };
+        _sHV0B6Oz = {
+            "id" = "sHV0B6Oz";
+            "file" = "jobsplus-fabric-2.0.1.jar";
+            "hash" = "sha512-3RIJw9pYhS2+wmRfjbLRByRMLnfQKHucF/zXTfnU5qWavRi00sxtBrEqQIlPz8k3KkKfRNavj9jBjsRE30/4ug==";
+        };
+        _qgUHd9Wu = {
+            "id" = "qgUHd9Wu";
+            "file" = "jobsplus-forge-2.0.1.jar";
+            "hash" = "sha512-ERpRYWBbUFl714aVHSNpUsGaYe0eU96EIxmfMiwcxV0Mih4Iz5n9byKNnWMY5c6n1aqSY9ZEGjGxLkiurOY5ow==";
+        };
+        _v8Ywe47k = {
+            "id" = "v8Ywe47k";
+            "file" = "jobsplus-fabric-23.2.1.jar";
+            "hash" = "sha512-YtFVxzn83rkDWsoGGOWa2gtMys7TjSQXAYUpPyY72NWx09khEe0tQREk8B/GWKureHmKO5500Mq9QGSwOHh+1Q==";
+        };
+        _ODstRo3d = {
+            "id" = "ODstRo3d";
+            "file" = "jobsplus-neoforge-23.2.1.jar";
+            "hash" = "sha512-uhWR/HDrd6aAbS1USol9KC0NsvTlrP2al0N+gYFcq5Rz3HBQ/ghgzXZZ6XsuALRbUn4H8Z2VF6ikcTH5T3XKkA==";
+        };
     in {
         "HGC4xRKD" = _HGC4xRKD;
         "HzPPbz28" = _HzPPbz28;
@@ -896,9 +956,21 @@ let
         "ef3WrwFp" = _ef3WrwFp;
         "YteelaPB" = _YteelaPB;
         "QG6xWSMw" = _QG6xWSMw;
-        "fabric-1.20.1" = _YteelaPB;
+        "LiLkJKMt" = _LiLkJKMt;
+        "GLRx7PDC" = _GLRx7PDC;
+        "Gt0AFbZO" = _Gt0AFbZO;
+        "TrOJhFjU" = _TrOJhFjU;
+        "O4m5thJy" = _O4m5thJy;
+        "1dptNwSd" = _1dptNwSd;
+        "b9ldS8bi" = _b9ldS8bi;
+        "CVlBoDkr" = _CVlBoDkr;
+        "sHV0B6Oz" = _sHV0B6Oz;
+        "qgUHd9Wu" = _qgUHd9Wu;
+        "v8Ywe47k" = _v8Ywe47k;
+        "ODstRo3d" = _ODstRo3d;
+        "fabric-1.20.1" = _sHV0B6Oz;
         "fabric-1.21" = _vzzpdCl9;
-        "fabric-1.21.1" = _8zo2NZKM;
+        "fabric-1.21.1" = _b9ldS8bi;
         "fabric-1.21.5" = _uNZyjXXZ;
         "fabric-1.21.6" = _ARiLNFGI;
         "fabric-1.21.7" = _ARiLNFGI;
@@ -907,13 +979,13 @@ let
         "fabric-1.21.11" = _OwdOmog1;
         "fabric-26.1" = _M3uT9eBR;
         "fabric-26.1.1" = _M3uT9eBR;
-        "fabric-26.1.2" = _Xl4qxhj0;
-        "fabric-26.2" = _8v0484qJ;
-        "fabric-26.3" = _dzLtmkXi;
-        "fabric-26.4" = _72ZiqZHC;
-        "forge-1.20.1" = _QG6xWSMw;
+        "fabric-26.1.2" = _O4m5thJy;
+        "fabric-26.2" = _LiLkJKMt;
+        "fabric-26.3" = _Gt0AFbZO;
+        "fabric-26.4" = _v8Ywe47k;
+        "forge-1.20.1" = _qgUHd9Wu;
         "neoforge-1.21" = _HHK264G0;
-        "neoforge-1.21.1" = _ef3WrwFp;
+        "neoforge-1.21.1" = _CVlBoDkr;
         "neoforge-1.21.5" = _WlWDFrco;
         "neoforge-1.21.6" = _KcVHROFB;
         "neoforge-1.21.7" = _KcVHROFB;
@@ -922,10 +994,10 @@ let
         "neoforge-1.21.11" = _674rWlAv;
         "neoforge-26.1" = _NmYyEzpB;
         "neoforge-26.1.1" = _NmYyEzpB;
-        "neoforge-26.1.2" = _j8e0bLhO;
-        "neoforge-26.2" = _7IfdEG8v;
-        "neoforge-26.3" = _HY8CYVI7;
-        "neoforge-26.4" = _oB0yEuPe;
+        "neoforge-26.1.2" = _1dptNwSd;
+        "neoforge-26.2" = _GLRx7PDC;
+        "neoforge-26.3" = _TrOJhFjU;
+        "neoforge-26.4" = _ODstRo3d;
         "pkg-1.3" = _HzPPbz28;
         "pkg-1.3.2" = _S1RZqd7U;
         "pkg-1.3.3" = _QWM2Lzxg;
@@ -999,7 +1071,13 @@ let
         "pkg-23.2.0" = _72ZiqZHC;
         "pkg-9.2.0" = _ef3WrwFp;
         "pkg-2.0.0" = _QG6xWSMw;
-        "default" = _QG6xWSMw;
+        "pkg-21.2.6" = _GLRx7PDC;
+        "pkg-22.2.1" = _TrOJhFjU;
+        "pkg-20.2.8" = _1dptNwSd;
+        "pkg-9.2.1" = _CVlBoDkr;
+        "pkg-2.0.1" = _qgUHd9Wu;
+        "pkg-23.2.1" = _ODstRo3d;
+        "default" = _ODstRo3d;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jobsplus";

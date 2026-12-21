@@ -1221,6 +1221,26 @@ let
             "file" = "sounds-2.7.0+26.4-neoforge.jar";
             "hash" = "sha512-B+6XkCspPVE0XRk4nm7E/UPN0Vw9S5MzFWeiyyqRTvoLeKDPEaqCOeuWhrfX2sIyMpVwk/vHtv258yOs0t97Zg==";
         };
+        _qXG4npWS = {
+            "id" = "qXG4npWS";
+            "file" = "sounds-2.7.1+26.2-fabric.jar";
+            "hash" = "sha512-f1yKAMrr/g1VZ+cyt1HJ5k6fjhBhGcO2OQ8YnMUv+cJ47+2FaTUUt716K3h2OyxoPQ5yr447/9tG0sZ5uwTRbw==";
+        };
+        _dQPkrT9p = {
+            "id" = "dQPkrT9p";
+            "file" = "sounds-2.7.1+26.2-neoforge.jar";
+            "hash" = "sha512-4C4dNbGSK9VqEAUgrbyQ6MnZnxa/B5ia77dj2IYDcm3RbRyUx043RYZnZIhOXiKIzdterkdiDRm6yGDUHjbq+w==";
+        };
+        _SrUFUAET = {
+            "id" = "SrUFUAET";
+            "file" = "sounds-2.7.1+26.4-fabric.jar";
+            "hash" = "sha512-tBW936tAUYDH0hDaD2BeaBeH5L406kyNIXDvAICgMx4I1XWwoeTRjH2gqSYdATOLClwPeHdY+VrGXg6zCfGcvg==";
+        };
+        _X4ruyxQC = {
+            "id" = "X4ruyxQC";
+            "file" = "sounds-2.7.1+26.4-neoforge.jar";
+            "hash" = "sha512-06ICoES3ATYwtDhz7iy/GfjbibGvHwcTfNkhFXOpnY0o4YWwLA9lY5R5uOjXu53z7L3Gz+pENrl+uPL613AHuw==";
+        };
     in {
         "wnD4aowf" = _wnD4aowf;
         "gJ6s0U3p" = _gJ6s0U3p;
@@ -1466,6 +1486,10 @@ let
         "dxXpKQSG" = _dxXpKQSG;
         "vNi1Skhc" = _vNi1Skhc;
         "YrlfYRFd" = _YrlfYRFd;
+        "qXG4npWS" = _qXG4npWS;
+        "dQPkrT9p" = _dQPkrT9p;
+        "SrUFUAET" = _SrUFUAET;
+        "X4ruyxQC" = _X4ruyxQC;
         "fabric-1.20" = _EoAqSkiW;
         "fabric-1.20.1" = _EoAqSkiW;
         "fabric-1.20.2" = _fsnwR91d;
@@ -1489,9 +1513,10 @@ let
         "fabric-26.1" = _sEUXwXuq;
         "fabric-26.1.1" = _sEUXwXuq;
         "fabric-26.1.2" = _MapuhewT;
-        "fabric-26.2" = _dxXpKQSG;
+        "fabric-26.2" = _qXG4npWS;
         "fabric-26.3" = _QCFPBvDa;
-        "fabric-26.4" = _vNi1Skhc;
+        "fabric-26.4" = _SrUFUAET;
+        "fabric-26.4.1" = _SrUFUAET;
         "neoforge-1.21" = _2xpUPoMI;
         "neoforge-1.21.1" = _kti7i9SG;
         "neoforge-1.21.2" = _JIWEUss1;
@@ -1502,8 +1527,9 @@ let
         "neoforge-26.1.1" = _2XVj5dBd;
         "neoforge-26.1.2" = _nVKonprD;
         "neoforge-26.3" = _uBdUO13k;
-        "neoforge-26.2" = _fvujFk5X;
-        "neoforge-26.4" = _YrlfYRFd;
+        "neoforge-26.2" = _dQPkrT9p;
+        "neoforge-26.4" = _X4ruyxQC;
+        "neoforge-26.4.1" = _X4ruyxQC;
         "forge-1.20" = _6vE02T1J;
         "forge-1.20.1" = _6vE02T1J;
         "pkg-0.1.0+1.20" = _wnD4aowf;
@@ -1750,7 +1776,11 @@ let
         "pkg-2.7.0+26.2-fabric" = _dxXpKQSG;
         "pkg-2.7.0+26.4-fabric" = _vNi1Skhc;
         "pkg-2.7.0+26.4-neoforge" = _YrlfYRFd;
-        "default" = _YrlfYRFd;
+        "pkg-2.7.1+26.2-fabric" = _qXG4npWS;
+        "pkg-2.7.1+26.2-neoforge" = _dQPkrT9p;
+        "pkg-2.7.1+26.4-fabric" = _SrUFUAET;
+        "pkg-2.7.1+26.4-neoforge" = _X4ruyxQC;
+        "default" = _X4ruyxQC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sound";

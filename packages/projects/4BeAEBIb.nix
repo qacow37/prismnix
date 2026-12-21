@@ -3846,6 +3846,26 @@ let
             "file" = "chunksmith-5.1.2+1.21.11-forge.jar";
             "hash" = "sha512-Ap20RW8JLcCV5/zxE4xu9iWwPk8niOLj/eIqBWacwc7BcKNSbpAJVxk3fQI/fa5clISw6a6a7YJMxl5jzaOC2g==";
         };
+        _pc7k9Jp7 = {
+            "id" = "pc7k9Jp7";
+            "file" = "chunksmith-5.1.5+26.4.jar";
+            "hash" = "sha512-2M7XsXaqFk706JKIPb6pW7OMdvbTyU9SQ3+HkpjsHlpkhaUpAdk8Kq8/OQFexB2mmP+awsqkqlqPGU1yZD3WhQ==";
+        };
+        _b2vavCxn = {
+            "id" = "b2vavCxn";
+            "file" = "chunksmith-5.1.5+26.4-neoforge.jar";
+            "hash" = "sha512-0xNmzkP+Nwq1T3f+vihIGl/zDd2XNu1/cqKc/ctIhVijio5obwP1TG4n+JK6rIF8Vr+yYx6ftLeAiH88au1/7g==";
+        };
+        _8d0GY65I = {
+            "id" = "8d0GY65I";
+            "file" = "chunksmith-5.1.6+26.4-neoforge.jar";
+            "hash" = "sha512-8PQowq8QINjSAx6sgXSTO6wncsFm3UCwdp/6lDNgXP/Kr6+iPy6FUZOaL6+V+Z6Ks6yEi9NxO8Z/sqP5N2Xwzg==";
+        };
+        _d0w8muNF = {
+            "id" = "d0w8muNF";
+            "file" = "chunksmith-5.1.6+26.4.jar";
+            "hash" = "sha512-880Z3O+B3Zt8VPBWybJYXTsiamEGatw1ksBB3Bu83OSi/dT1efsRNMfAtyOVg18uKrIZhRzlIGDTlguzgNVuvg==";
+        };
     in {
         "RIgl4dCB" = _RIgl4dCB;
         "nfKnGf2L" = _nfKnGf2L;
@@ -4616,6 +4636,10 @@ let
         "YcKphD7k" = _YcKphD7k;
         "Yhga0nl8" = _Yhga0nl8;
         "wQlWockX" = _wQlWockX;
+        "pc7k9Jp7" = _pc7k9Jp7;
+        "b2vavCxn" = _b2vavCxn;
+        "8d0GY65I" = _8d0GY65I;
+        "d0w8muNF" = _d0w8muNF;
         "forge-1.20.1" = _7Eb45dwv;
         "forge-1.20.2" = _U2sjxyIr;
         "forge-1.20.3" = _U2sjxyIr;
@@ -4664,7 +4688,8 @@ let
         "fabric-26.3-rc-1" = _IzBl1ZgS;
         "fabric-26.3" = _pu3fLUx4;
         "fabric-26.4-snapshot-8" = _XBaPyXGk;
-        "fabric-26.4" = _FEZzO8uw;
+        "fabric-26.4" = _d0w8muNF;
+        "fabric-26.4.1" = _d0w8muNF;
         "quilt-1.20" = _8URCT2cd;
         "quilt-1.20.1" = _8URCT2cd;
         "quilt-1.20.5" = _yv7ZHwe4;
@@ -4703,7 +4728,8 @@ let
         "neoforge-26.1.2" = _c7l3LAPN;
         "neoforge-26.2" = _7ZTS8x5f;
         "neoforge-26.3" = _QxBPSgbl;
-        "neoforge-26.4" = _oZdGbKzH;
+        "neoforge-26.4" = _8d0GY65I;
+        "neoforge-26.4.1" = _8d0GY65I;
         "bukkit-1.21" = _cfDMShFb;
         "bukkit-1.21.1" = _cfDMShFb;
         "bukkit-1.21.2" = _cfDMShFb;
@@ -5571,7 +5597,11 @@ let
         "pkg-5.1.1+26.2" = _YcKphD7k;
         "pkg-5.1.2+1.21.1-forge" = _Yhga0nl8;
         "pkg-5.1.2+1.21.11-forge" = _wQlWockX;
-        "default" = _wQlWockX;
+        "pkg-5.1.5+26.4" = _pc7k9Jp7;
+        "pkg-5.1.5+26.4-neoforge" = _b2vavCxn;
+        "pkg-5.1.6+26.4-neoforge" = _8d0GY65I;
+        "pkg-5.1.6+26.4" = _d0w8muNF;
+        "default" = _d0w8muNF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "chunksmith";

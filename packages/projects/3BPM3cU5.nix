@@ -1341,6 +1341,21 @@ let
             "file" = "Dark Smooth GUI 26.3.x purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
             "hash" = "sha512-1Xig8o6zJN+U+JeukJKtT+C0YBg1HeVeaw5MyND3V3Clvo562FeeDDeGUuIpLd1s16QeGa72grGnkkIOFMc+hw==";
         };
+        _5W1SHvQy = {
+            "id" = "5W1SHvQy";
+            "file" = "Dark Smooth GUI 26.4.x.zip";
+            "hash" = "sha512-1tWpjcU2yBr5nCxk1Cx83tbwTgrQXKrmJqmgodAS10ttIh6Ms799vR9SFOf1+139eYt2qAwfdVGBEA7KdhxCZQ==";
+        };
+        _GW34luPM = {
+            "id" = "GW34luPM";
+            "file" = "Dark Smooth GUI 26.4.x purple-A986D5-C2A8E1-6C3BA6-4E2A79.zip";
+            "hash" = "sha512-LfiU21BAvm1+aEPFn+UYm/dHA4eB4/2mdlDAuHPfkdX26JQhUrOiDODANiwLAWAZzTOVuZD7HFlG9p+DL3Cnrg==";
+        };
+        _IQU2wkf6 = {
+            "id" = "IQU2wkf6";
+            "file" = "Dark Smooth GUI 26.4.x blue-3D94FF-5EA6FF-0049A3-00316E.zip";
+            "hash" = "sha512-v87yWnCu4c6R3Ksp5dPQDg4FG2KkuzpkwMKoMhJ6AzixU3o8WpBbwOtPfRmOb/5pHZfWgCDkUhDvHZvdejDo2g==";
+        };
     in {
         "nQtfkmmT" = _nQtfkmmT;
         "jpUglfCQ" = _jpUglfCQ;
@@ -1610,6 +1625,9 @@ let
         "x6TwsCSd" = _x6TwsCSd;
         "mzNdktpQ" = _mzNdktpQ;
         "nMpLW7jN" = _nMpLW7jN;
+        "5W1SHvQy" = _5W1SHvQy;
+        "GW34luPM" = _GW34luPM;
+        "IQU2wkf6" = _IQU2wkf6;
         "minecraft-1.17" = _bN3Jp9cv;
         "minecraft-1.17.1" = _bN3Jp9cv;
         "minecraft-1.18" = _fFO5tFKi;
@@ -1644,6 +1662,8 @@ let
         "minecraft-26.1.2" = _uGXBHOX0;
         "minecraft-26.2" = _inPzCYw5;
         "minecraft-26.3" = _nMpLW7jN;
+        "minecraft-26.4" = _IQU2wkf6;
+        "minecraft-26.4.1" = _IQU2wkf6;
         "pkg-0.4.0+1.17.x" = _nQtfkmmT;
         "pkg-0.4.0+1.18.x" = _jpUglfCQ;
         "pkg-0.4.0+1.19.x" = _vLkidZxU;
@@ -1912,7 +1932,10 @@ let
         "pkg-0.15.0+26.3.x" = _x6TwsCSd;
         "pkg-0.15.0+26.3.x-blue" = _mzNdktpQ;
         "pkg-0.15.0+26.3.x-purple" = _nMpLW7jN;
-        "default" = _nMpLW7jN;
+        "pkg-0.15.0+26.4.x" = _5W1SHvQy;
+        "pkg-0.15.0+26.4.x-purple" = _GW34luPM;
+        "pkg-0.15.0+26.4.x-blue" = _IQU2wkf6;
+        "default" = _IQU2wkf6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dark-smooth-gui";

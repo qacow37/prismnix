@@ -81,6 +81,16 @@ let
             "file" = "shape-shifter-curse-fabric-1.10.1.jar";
             "hash" = "sha512-HCJNWCPw2weRqnL+r551dESRGf101KI5SlK8ONze88hZMZXm9UQm/eYg0E5J4KHQeWqfWsA9iedYNSHHdNGTQA==";
         };
+        _rGBQr35W = {
+            "id" = "rGBQr35W";
+            "file" = "shape-shifter-curse-fabric-1.10.2.jar";
+            "hash" = "sha512-fOKx/5hIK62nlzK3tAUt5JqBvpB42uAJsGydja5LBWIOGQ1rJOEAdtiJcuwlgHxHY7Wl4tJPP+KXjHMffyZBng==";
+        };
+        _OE7fWrJ1 = {
+            "id" = "OE7fWrJ1";
+            "file" = "shape-shifter-curse-fabric-1.10.3.jar";
+            "hash" = "sha512-KuMo9J4kepj656cN6jsgzNZXuj5/jmQ6zP5I1wuntaYUCDrHXxyAUEeK5AFWT9XFJz40FLg8JIBQ7fnxPRjqZw==";
+        };
     in {
         "hGto2V9q" = _hGto2V9q;
         "tkkkfg03" = _tkkkfg03;
@@ -98,7 +108,9 @@ let
         "dc9lFGMr" = _dc9lFGMr;
         "x3i6Uppi" = _x3i6Uppi;
         "rvuDnw9V" = _rvuDnw9V;
-        "fabric-1.20.1" = _rvuDnw9V;
+        "rGBQr35W" = _rGBQr35W;
+        "OE7fWrJ1" = _OE7fWrJ1;
+        "fabric-1.20.1" = _OE7fWrJ1;
         "pkg-1.0.7" = _hGto2V9q;
         "pkg-1.0.71" = _tkkkfg03;
         "pkg-1.0.72" = _cWDpZasG;
@@ -115,7 +127,9 @@ let
         "pkg-1.10.0-beta" = _dc9lFGMr;
         "pkg-1.10.0" = _x3i6Uppi;
         "pkg-1.10.1" = _rvuDnw9V;
-        "default" = _rvuDnw9V;
+        "pkg-1.10.2" = _rGBQr35W;
+        "pkg-1.10.3" = _OE7fWrJ1;
+        "default" = _OE7fWrJ1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shape-shifter-curse";

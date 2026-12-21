@@ -111,6 +111,11 @@ let
             "file" = "Smooth 3D Ladder 26.3.zip";
             "hash" = "sha512-5y6hp393A/WKnHWISODoePZ5Co3sXaYv1DLUcYH2+o9VzHqw80rBDV5A4O19ZVoRHeLuDLf3gQhjhavb/PMPfQ==";
         };
+        _NtQn9cn3 = {
+            "id" = "NtQn9cn3";
+            "file" = "Smooth 3D Ladder 26.4.zip";
+            "hash" = "sha512-ZQCcQd35cfGnNw7J4gpKOwwGgNIxCmj6ETsyPlmgfsLK5cLbmifha1ryPHXAnbbRf04QLoxP/9sgQSMkqV2JrA==";
+        };
     in {
         "N0gVJCur" = _N0gVJCur;
         "F5KfzmPd" = _F5KfzmPd;
@@ -134,6 +139,7 @@ let
         "JPRUdO2E" = _JPRUdO2E;
         "Y2LYUWoc" = _Y2LYUWoc;
         "HHhO1Vj8" = _HHhO1Vj8;
+        "NtQn9cn3" = _NtQn9cn3;
         "minecraft-1.19" = _N0gVJCur;
         "minecraft-1.19.1" = _F5KfzmPd;
         "minecraft-1.19.2" = _F5KfzmPd;
@@ -163,6 +169,7 @@ let
         "minecraft-26.1.2" = _JPRUdO2E;
         "minecraft-26.2" = _Y2LYUWoc;
         "minecraft-26.3" = _HHhO1Vj8;
+        "minecraft-26.4" = _NtQn9cn3;
         "pkg-1.19" = _N0gVJCur;
         "pkg-1.19.1-1.19.2" = _F5KfzmPd;
         "pkg-1.19.3-1.19.4" = _o4GoGRdM;
@@ -184,7 +191,8 @@ let
         "pkg-1.21-1.21.11" = _EbqnD9ju;
         "pkg-26.1-26.1.2" = _JPRUdO2E;
         "pkg-26.3" = _HHhO1Vj8;
-        "default" = _HHhO1Vj8;
+        "pkg-26.4" = _NtQn9cn3;
+        "default" = _NtQn9cn3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vanilla-plus-3d-ladders";

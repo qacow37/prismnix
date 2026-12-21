@@ -106,6 +106,11 @@ let
             "file" = "SecondChat-2.1.1.jar";
             "hash" = "sha512-OoFEYuSBj5sFVkTr8Lu3g1Nv3KB1VEMBgqQ7otDi46cKP3cS/qEtndqhPUCv+F5TmAKGqEJH6y0+jLd5JmL8Dw==";
         };
+        _oFKmI8xa = {
+            "id" = "oFKmI8xa";
+            "file" = "SecondChat-2.1.2.jar";
+            "hash" = "sha512-30orm/yEe8OlrqFSyINgLoWZU9tL+Ypvd9aYz9eBcyvoljSskwZcNykMK8DSxAV0HzNXsXJeZG9kK+cyXOgSgA==";
+        };
     in {
         "fCfpfVt3" = _fCfpfVt3;
         "YocgkR2o" = _YocgkR2o;
@@ -128,6 +133,7 @@ let
         "PeQegKc0" = _PeQegKc0;
         "LjCdOrZb" = _LjCdOrZb;
         "OoKw0sGP" = _OoKw0sGP;
+        "oFKmI8xa" = _oFKmI8xa;
         "fabric-1.21.4" = _fCfpfVt3;
         "fabric-1.21.5" = _YocgkR2o;
         "fabric-1.21.6" = _KrLhOogI;
@@ -142,6 +148,7 @@ let
         "fabric-26.2" = _LjCdOrZb;
         "fabric-26.3" = _LjCdOrZb;
         "fabric-26.4" = _OoKw0sGP;
+        "fabric-26.4.1" = _oFKmI8xa;
         "pkg-1.0.0" = _fCfpfVt3;
         "pkg-1.1.0" = _YocgkR2o;
         "pkg-1.2.0" = _X4UgfkUT;
@@ -163,7 +170,8 @@ let
         "pkg-2.0.2" = _PeQegKc0;
         "pkg-2.1.0" = _LjCdOrZb;
         "pkg-2.1.1" = _OoKw0sGP;
-        "default" = _OoKw0sGP;
+        "pkg-2.1.2" = _oFKmI8xa;
+        "default" = _oFKmI8xa;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "secondchat";

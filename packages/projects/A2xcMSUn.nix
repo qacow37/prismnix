@@ -391,6 +391,16 @@ let
             "file" = "tinyskeletons-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-1Ie31+nbEM+tPSrz9A4GkidTwIFos9oCHvJek5bo4HKa/Wsy5G59OMda5cflh7Tx9j33RnNYgm+MOuRuxjeQJA==";
         };
+        _J78VIff4 = {
+            "id" = "J78VIff4";
+            "file" = "tinyskeletons-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-woCqGR89tFED7ZERPf5PX3/36cP9QHeZaS+TGEJ/kNVY0TGR+t8uFmtg4wPre1avuzxH4qokO6acZQ2jmijERg==";
+        };
+        _hQ6XpIdl = {
+            "id" = "hQ6XpIdl";
+            "file" = "tinyskeletons-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-0x6edreCexBDoVvk4oM2pspKrnRHA0ZZTKAyPyC7vstJGZ60luIEpQqJujI8JlQVMKR+fFmKeOXGAJ1fQVnhiw==";
+        };
     in {
         "1Sf5uRii" = _1Sf5uRii;
         "hjxpprGz" = _hjxpprGz;
@@ -470,6 +480,8 @@ let
         "VfCM4oSk" = _VfCM4oSk;
         "wqlciahv" = _wqlciahv;
         "9USvH7Vl" = _9USvH7Vl;
+        "J78VIff4" = _J78VIff4;
+        "hQ6XpIdl" = _hQ6XpIdl;
         "fabric-1.19" = _1Sf5uRii;
         "fabric-1.19.1" = _4ewo2AQq;
         "fabric-1.19.2" = _4ewo2AQq;
@@ -494,7 +506,8 @@ let
         "fabric-26.1.2" = _ObGoQZxV;
         "fabric-26.2" = _TuG5Es0a;
         "fabric-26.3" = _VfCM4oSk;
-        "fabric-26.4" = _9USvH7Vl;
+        "fabric-26.4" = _hQ6XpIdl;
+        "fabric-26.4.1" = _hQ6XpIdl;
         "forge-1.19" = _hjxpprGz;
         "forge-1.19.1" = _sY0Rj3F7;
         "forge-1.19.2" = _sY0Rj3F7;
@@ -520,7 +533,8 @@ let
         "neoforge-26.1.2" = _Mi8CjNTD;
         "neoforge-26.2" = _cqclTcWM;
         "neoforge-26.3" = _ri3FJli1;
-        "neoforge-26.4" = _wqlciahv;
+        "neoforge-26.4" = _J78VIff4;
+        "neoforge-26.4.1" = _J78VIff4;
         "pkg-v4.0.0-1.19-Fabric" = _1Sf5uRii;
         "pkg-v4.0.0-1.19-Forge" = _hjxpprGz;
         "pkg-v4.1.0-1.19.1-Forge" = _hv3Ov4Qe;
@@ -587,7 +601,8 @@ let
         "pkg-26.2.1" = _cqclTcWM;
         "pkg-26.3.0" = _VfCM4oSk;
         "pkg-26.4.0" = _9USvH7Vl;
-        "default" = _9USvH7Vl;
+        "pkg-26.4.1" = _hQ6XpIdl;
+        "default" = _hQ6XpIdl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tiny-skeletons";

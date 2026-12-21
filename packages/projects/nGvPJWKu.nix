@@ -241,6 +241,16 @@ let
             "file" = "gofish-fabric-26.3-2.1.0.jar";
             "hash" = "sha512-yHAtAPWGK9bJpLu6aI3drloOsXFrrBCONXGkepblJmkfKZttyicQrmz+mGVm/TeoRQYz76QZqNzkYLWqGOBfNQ==";
         };
+        _nvXYftRJ = {
+            "id" = "nvXYftRJ";
+            "file" = "gofish-neoforge-26.4-2.1.0.jar";
+            "hash" = "sha512-ll515nIp+OZeGhNFzYus7x3hMjQwEm3vQJhIk5Ptjdb0deXtuHaLQSmkGhgAQ8h2sCkdp+6SE+DDxgg/QJIVQw==";
+        };
+        _aGKIZdf5 = {
+            "id" = "aGKIZdf5";
+            "file" = "gofish-fabric-26.4-2.1.0.jar";
+            "hash" = "sha512-SaaDHZLhmfRz0qCOXmvO1DJI7W0cllFpAG32DJWaL/qMOtfvmsm6zFeq5vKUI6fTwnSU8RjM7RccmXhx5ZMeYQ==";
+        };
     in {
         "WbZiycOd" = _WbZiycOd;
         "KJL7dKEW" = _KJL7dKEW;
@@ -290,6 +300,8 @@ let
         "vS5gYZYb" = _vS5gYZYb;
         "lairHb0D" = _lairHb0D;
         "STRdF0U0" = _STRdF0U0;
+        "nvXYftRJ" = _nvXYftRJ;
+        "aGKIZdf5" = _aGKIZdf5;
         "forge-1.20.2" = _iDVGrX4j;
         "forge-1.20.3" = _iDVGrX4j;
         "forge-1.20.4" = _iDVGrX4j;
@@ -315,6 +327,8 @@ let
         "fabric-26.1.2" = _b3GMyjQ6;
         "fabric-26.2" = _vS5gYZYb;
         "fabric-26.3" = _STRdF0U0;
+        "fabric-26.4.1" = _aGKIZdf5;
+        "fabric-26.4" = _aGKIZdf5;
         "quilt-1.20.2" = _CsprRZ9O;
         "quilt-1.20.3" = _CsprRZ9O;
         "quilt-1.20.4" = _CsprRZ9O;
@@ -337,6 +351,8 @@ let
         "quilt-26.1.2" = _b3GMyjQ6;
         "quilt-26.2" = _vS5gYZYb;
         "quilt-26.3" = _STRdF0U0;
+        "quilt-26.4.1" = _aGKIZdf5;
+        "quilt-26.4" = _aGKIZdf5;
         "neoforge-1.20.2" = _pb4DyGko;
         "neoforge-1.20.3" = _pb4DyGko;
         "neoforge-1.20.4" = _pb4DyGko;
@@ -359,10 +375,12 @@ let
         "neoforge-26.1.2" = _6DUUvgWL;
         "neoforge-26.2" = _i7zWDDdE;
         "neoforge-26.3" = _lairHb0D;
+        "neoforge-26.4.1" = _nvXYftRJ;
+        "neoforge-26.4" = _nvXYftRJ;
         "pkg-2.0.0" = _TaIYue2g;
         "pkg-2.0.1" = _vS5gYZYb;
-        "pkg-2.1.0" = _STRdF0U0;
-        "default" = _STRdF0U0;
+        "pkg-2.1.0" = _aGKIZdf5;
+        "default" = _aGKIZdf5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "go-fish-rehooked";

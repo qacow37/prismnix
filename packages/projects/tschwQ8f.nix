@@ -46,6 +46,11 @@ let
             "file" = "Moszyan Railways Resources.zip";
             "hash" = "sha512-Sdw7bU+j1MPYtjUVsCVMWlbTL+/sss3iQQ1dM6CzIG3/tBT/STYbnMNeTYXN6z1h5ArcTFMIk+vBcluTKXk7iw==";
         };
+        _ojbrUP4W = {
+            "id" = "ojbrUP4W";
+            "file" = "Moszyan Railways Resources.zip";
+            "hash" = "sha512-WGcQBDM/u23WWW46wepe8bJ8l31mmTkqRVizqxL20tFV+pVNdUISVikrx9E09WrZLMqeOOt2wGGIRTV6EmyjOg==";
+        };
     in {
         "9vLI1KY0" = _9vLI1KY0;
         "VsniY6dX" = _VsniY6dX;
@@ -56,16 +61,17 @@ let
         "r6bncFlz" = _r6bncFlz;
         "odTIO3X3" = _odTIO3X3;
         "h3qEo6H2" = _h3qEo6H2;
-        "minecraft-1.17.1" = _h3qEo6H2;
-        "minecraft-1.18.2" = _h3qEo6H2;
-        "minecraft-1.19.2" = _h3qEo6H2;
-        "minecraft-1.19.4" = _h3qEo6H2;
-        "minecraft-1.20.1" = _h3qEo6H2;
-        "minecraft-1.20.4" = _h3qEo6H2;
+        "ojbrUP4W" = _ojbrUP4W;
+        "minecraft-1.17.1" = _ojbrUP4W;
+        "minecraft-1.18.2" = _ojbrUP4W;
+        "minecraft-1.19.2" = _ojbrUP4W;
+        "minecraft-1.19.4" = _ojbrUP4W;
+        "minecraft-1.20.1" = _ojbrUP4W;
+        "minecraft-1.20.4" = _ojbrUP4W;
         "minecraft-1.18.1" = _F9GGivFw;
         "minecraft-1.21" = _QGRCPH9b;
-        "minecraft-1.21.4" = _h3qEo6H2;
-        "minecraft-1.21.1" = _h3qEo6H2;
+        "minecraft-1.21.4" = _ojbrUP4W;
+        "minecraft-1.21.1" = _ojbrUP4W;
         "pkg-1" = _9vLI1KY0;
         "pkg-4.3" = _VsniY6dX;
         "pkg-4.3.1" = _F9GGivFw;
@@ -75,7 +81,8 @@ let
         "pkg-4.6" = _r6bncFlz;
         "pkg-4.7" = _odTIO3X3;
         "pkg-4.7.1" = _h3qEo6H2;
-        "default" = _h3qEo6H2;
+        "pkg-4.8" = _ojbrUP4W;
+        "default" = _ojbrUP4W;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moszyan-railways";

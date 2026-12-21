@@ -271,6 +271,16 @@ let
             "file" = "fantasticwings-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-Ifx1jGzekdx1CFaiHS5WEggwPdE4fHVaw/EEgNEfzgIkSsu7PCHhn7m/ioDTpj7eFftHNgZ34Q39mS8EH03kHg==";
         };
+        _dlY1Am9a = {
+            "id" = "dlY1Am9a";
+            "file" = "fantasticwings-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-Ilynp3onpIAK8K8/ivDh/vwFvKZINVjTxf4xC7S+RgQW+KXxdKpGwhEVqj1Mo19t3eIi20ReeQC+mljuL9/sgQ==";
+        };
+        _ccqdtpWQ = {
+            "id" = "ccqdtpWQ";
+            "file" = "fantasticwings-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-hPGlV8hSO/+1MZYjo4+yPwpW0MtbSsQ94ANZsn04J4ygsGvhLEfDQCkMhtMgtTGY8M6bwEdY3cdGcgAvBAsHZg==";
+        };
     in {
         "Z6Vfcp4d" = _Z6Vfcp4d;
         "gyaMjMVZ" = _gyaMjMVZ;
@@ -326,6 +336,8 @@ let
         "Wl2rt2oL" = _Wl2rt2oL;
         "3OmI5sAU" = _3OmI5sAU;
         "LzgGA7q4" = _LzgGA7q4;
+        "dlY1Am9a" = _dlY1Am9a;
+        "ccqdtpWQ" = _ccqdtpWQ;
         "fabric-1.21.10" = _Z6Vfcp4d;
         "fabric-1.20.4" = _u9lufKqf;
         "fabric-1.21.1" = _Wl2rt2oL;
@@ -340,7 +352,8 @@ let
         "fabric-1.20.1" = _aVaN92u8;
         "fabric-26.2" = _xNHD3I9W;
         "fabric-26.3" = _zWsKiysz;
-        "fabric-26.4" = _3OmI5sAU;
+        "fabric-26.4" = _ccqdtpWQ;
+        "fabric-26.4.1" = _ccqdtpWQ;
         "neoforge-1.21.10" = _gyaMjMVZ;
         "neoforge-1.20.4" = _zxkx0fxU;
         "neoforge-1.21.1" = _HNhND4dc;
@@ -354,7 +367,8 @@ let
         "neoforge-26.1.2" = _oqgbELWw;
         "neoforge-26.2" = _4z1zNjqN;
         "neoforge-26.3" = _4hYTlFFb;
-        "neoforge-26.4" = _LzgGA7q4;
+        "neoforge-26.4" = _dlY1Am9a;
+        "neoforge-26.4.1" = _dlY1Am9a;
         "forge-1.20.4" = _tUq1oX7a;
         "forge-1.20.1" = _Qgx2TOmF;
         "pkg-21.10.0" = _gyaMjMVZ;
@@ -397,7 +411,8 @@ let
         "pkg-26.1.3" = _oqgbELWw;
         "pkg-21.1.3" = _Wl2rt2oL;
         "pkg-26.4.0" = _LzgGA7q4;
-        "default" = _LzgGA7q4;
+        "pkg-26.4.1" = _ccqdtpWQ;
+        "default" = _ccqdtpWQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fantastic-wings";

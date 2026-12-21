@@ -126,6 +126,16 @@ let
             "file" = "FiveHead-26.2-13.0.0.jar";
             "hash" = "sha512-IeEeQDQ70LDs9m2nrSUD4eZf/8LdUt+DIFkXm921iCIYI4g7UbaO78Sv8PhayOpWu0RA27yEvYpK81/ysN6tZQ==";
         };
+        _jt0OBVE5 = {
+            "id" = "jt0OBVE5";
+            "file" = "FiveHead-26.3-14.0.0.jar";
+            "hash" = "sha512-kpYmgDr+Hd7ig5hG5L0BKkCGpZUjtP1QdpHBvryeaanajXx601wSiZkb9q6Td77gfZ2R2O8NBcZsm8ZWKOYifQ==";
+        };
+        _qFuezuJT = {
+            "id" = "qFuezuJT";
+            "file" = "FiveHead-26.4.1-15.0.0.jar";
+            "hash" = "sha512-BCmZm69y0PmWL7JL4ouDuVDEsMEtQYHkA1hm/I11mpHY4vrb65W/l7kkcNo+t3N4Ir3he7GK6F6GljGGzE7UBA==";
+        };
     in {
         "a2nPmOaG" = _a2nPmOaG;
         "nHus4d77" = _nHus4d77;
@@ -152,6 +162,8 @@ let
         "ZFLUjyqg" = _ZFLUjyqg;
         "s8S2jxOi" = _s8S2jxOi;
         "TPNxwFac" = _TPNxwFac;
+        "jt0OBVE5" = _jt0OBVE5;
+        "qFuezuJT" = _qFuezuJT;
         "forge-1.18.2" = _STR5ysXl;
         "forge-1.19" = _f9nRTNOW;
         "forge-1.19.1" = _f9nRTNOW;
@@ -174,6 +186,8 @@ let
         "neoforge-1.21.11" = _ZFLUjyqg;
         "neoforge-26.1" = _s8S2jxOi;
         "neoforge-26.2" = _TPNxwFac;
+        "neoforge-26.3" = _jt0OBVE5;
+        "neoforge-26.4.1" = _qFuezuJT;
         "pkg-1.0.0" = _a2nPmOaG;
         "pkg-1.0.1" = _nHus4d77;
         "pkg-2.0.1" = _f9nRTNOW;
@@ -197,7 +211,9 @@ let
         "pkg-11.0.0" = _ZFLUjyqg;
         "pkg-12.0.0" = _s8S2jxOi;
         "pkg-13.0.0" = _TPNxwFac;
-        "default" = _TPNxwFac;
+        "pkg-14.0.0" = _jt0OBVE5;
+        "pkg-15.0.0" = _qFuezuJT;
+        "default" = _qFuezuJT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "5head";

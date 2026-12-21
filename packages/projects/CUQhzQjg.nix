@@ -371,6 +371,16 @@ let
             "file" = "enderzoology-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-Qnq/1GnW782Mz6QN/KYggoExUQMT1qP65HKkjfgsRKwxJRvlQUejsDhWNYH965tNHrV62Gl1vetce/U1EYJsMg==";
         };
+        _dgQy6ANu = {
+            "id" = "dgQy6ANu";
+            "file" = "enderzoology-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-Wgkx8IAH/4vzXpXIGRHRfP6vvCwQcq6AZa6a/Ow14sg9ZwAd3aXwrH6rtvZhuMsnsaJFNQ41fAL8eWovvg6mHQ==";
+        };
+        _FzcQix2e = {
+            "id" = "FzcQix2e";
+            "file" = "enderzoology-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-8XDvMEg5Xf7t1wuiTnHtw4I9Z4ol0xlOgsjG3aFJw5tKC3pqpjkiYZSBA/0/LgDfk4WQ8mfDBm6M87XJlruGcA==";
+        };
     in {
         "r9d0OlEa" = _r9d0OlEa;
         "FSi8DhqD" = _FSi8DhqD;
@@ -446,6 +456,8 @@ let
         "bMq6DjAa" = _bMq6DjAa;
         "jLvstTQK" = _jLvstTQK;
         "LZJ2zPvm" = _LZJ2zPvm;
+        "dgQy6ANu" = _dgQy6ANu;
+        "FzcQix2e" = _FzcQix2e;
         "forge-1.19.2" = _6IraqXK6;
         "forge-1.19.3" = _3twQFwYi;
         "forge-1.19.4" = _uwOE3NS5;
@@ -472,7 +484,8 @@ let
         "fabric-26.1.2" = _XBuMd0Yd;
         "fabric-26.2" = _ZH7vZ3hL;
         "fabric-26.3" = _bMq6DjAa;
-        "fabric-26.4" = _jLvstTQK;
+        "fabric-26.4" = _FzcQix2e;
+        "fabric-26.4.1" = _FzcQix2e;
         "neoforge-1.20.4" = _eSEFYkgD;
         "neoforge-1.21.1" = _OR1IjCku;
         "neoforge-1.21.3" = _oJIvsVGk;
@@ -488,7 +501,8 @@ let
         "neoforge-26.1.2" = _M2gvL6w0;
         "neoforge-26.2" = _CpDX6kHE;
         "neoforge-26.3" = _3xD32sMJ;
-        "neoforge-26.4" = _LZJ2zPvm;
+        "neoforge-26.4" = _dgQy6ANu;
+        "neoforge-26.4.1" = _dgQy6ANu;
         "pkg-v4.0.0-1.19.2-Forge" = _r9d0OlEa;
         "pkg-v4.0.0-1.19.2-Fabric" = _FSi8DhqD;
         "pkg-v4.0.1-1.19.2-Fabric" = _12an9I3R;
@@ -555,7 +569,8 @@ let
         "pkg-26.3.0" = _OT1xVWfF;
         "pkg-26.3.1" = _bMq6DjAa;
         "pkg-26.4.0" = _LZJ2zPvm;
-        "default" = _LZJ2zPvm;
+        "pkg-26.4.1" = _FzcQix2e;
+        "default" = _FzcQix2e;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ender-zoology";

@@ -106,6 +106,11 @@ let
             "file" = "Mine Life 2.zip";
             "hash" = "sha512-vlc8aGSaSEoOGmJK102WRyyNixgUjkxXnDq0nXkTm5bbxdRRtUWwyGP0wy46CaTXec51DDutRtMVKuMROPuqSA==";
         };
+        _fwzt6lbs = {
+            "id" = "fwzt6lbs";
+            "file" = "Mine Life 2.zip";
+            "hash" = "sha512-wvdlEPvDFl7QCzvaiMEM1jCwhXapoIxxta9rWw3PnTAhOJl0feGt4JYLkbDi3WM918Kyn/SS9W+wha65q8l9jA==";
+        };
     in {
         "E0rPWGZL" = _E0rPWGZL;
         "vPbn2qcX" = _vPbn2qcX;
@@ -128,14 +133,15 @@ let
         "8iP3M0Ny" = _8iP3M0Ny;
         "E5vFK8aF" = _E5vFK8aF;
         "GJ7OsNxb" = _GJ7OsNxb;
-        "minecraft-1.21.5" = _GJ7OsNxb;
-        "minecraft-1.21.6" = _GJ7OsNxb;
-        "minecraft-1.21.7" = _GJ7OsNxb;
-        "minecraft-1.21.8" = _GJ7OsNxb;
-        "minecraft-1.21.4" = _GJ7OsNxb;
-        "minecraft-1.21.9" = _GJ7OsNxb;
-        "minecraft-1.21.10" = _GJ7OsNxb;
-        "minecraft-1.21.11" = _GJ7OsNxb;
+        "fwzt6lbs" = _fwzt6lbs;
+        "minecraft-1.21.5" = _fwzt6lbs;
+        "minecraft-1.21.6" = _fwzt6lbs;
+        "minecraft-1.21.7" = _fwzt6lbs;
+        "minecraft-1.21.8" = _fwzt6lbs;
+        "minecraft-1.21.4" = _fwzt6lbs;
+        "minecraft-1.21.9" = _fwzt6lbs;
+        "minecraft-1.21.10" = _fwzt6lbs;
+        "minecraft-1.21.11" = _fwzt6lbs;
         "minecraft-1.20" = _GJ7OsNxb;
         "minecraft-1.20.1" = _GJ7OsNxb;
         "minecraft-23w31a" = _GJ7OsNxb;
@@ -192,9 +198,9 @@ let
         "minecraft-24w44a" = _GJ7OsNxb;
         "minecraft-24w45a" = _GJ7OsNxb;
         "minecraft-24w46a" = _GJ7OsNxb;
-        "minecraft-26.1" = _GJ7OsNxb;
-        "minecraft-26.1.1" = _GJ7OsNxb;
-        "minecraft-26.1.2" = _GJ7OsNxb;
+        "minecraft-26.1" = _fwzt6lbs;
+        "minecraft-26.1.1" = _fwzt6lbs;
+        "minecraft-26.1.2" = _fwzt6lbs;
         "minecraft-26.2-snapshot-2" = _Yk0k4ElN;
         "minecraft-26.2-snapshot-3" = _Yk0k4ElN;
         "minecraft-26.2-snapshot-4" = _Yk0k4ElN;
@@ -210,9 +216,11 @@ let
         "minecraft-26.2-pre-6" = _Yk0k4ElN;
         "minecraft-26.2-rc-1" = _Yk0k4ElN;
         "minecraft-26.2-rc-2" = _Yk0k4ElN;
-        "minecraft-26.2" = _E5vFK8aF;
+        "minecraft-26.2" = _fwzt6lbs;
         "minecraft-26.3-snapshot-9" = _8iP3M0Ny;
-        "minecraft-26.3" = _GJ7OsNxb;
+        "minecraft-26.3" = _fwzt6lbs;
+        "minecraft-26.4" = _fwzt6lbs;
+        "minecraft-26.4.1" = _fwzt6lbs;
         "pkg-1.0" = _E0rPWGZL;
         "pkg-1.0.1" = _vPbn2qcX;
         "pkg-1.1" = _LWRdw9aX;
@@ -230,7 +238,8 @@ let
         "pkg-1.11" = _8iP3M0Ny;
         "pkg-1.12" = _E5vFK8aF;
         "pkg-1.13" = _GJ7OsNxb;
-        "default" = _GJ7OsNxb;
+        "pkg-1.14" = _fwzt6lbs;
+        "default" = _fwzt6lbs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mine-life-2";

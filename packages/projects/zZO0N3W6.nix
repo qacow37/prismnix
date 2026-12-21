@@ -196,6 +196,11 @@ let
             "file" = "kilagraph-neoforge-1.21.1-21.1.0.19.jar";
             "hash" = "sha512-F1ZOuaT60IL/qVfLwgb1w2tt02yp0Vd10j3GDe/OzTBCnMlssIMx/q022rb9yNlu0s2/ds4GPAluEwmzoMPl2w==";
         };
+        _DqBNvWhB = {
+            "id" = "DqBNvWhB";
+            "file" = "kilagraph-neoforge-1.21.1-21.1.0.20.jar";
+            "hash" = "sha512-tNQ26Ci03j5zbX+CDG4i4PSIxW3VTZ2qK5bkCbfItB/e40uz8C/RVFrjRzJy+dNVNvEVfWGdFW8iMZ5PLPSyBA==";
+        };
     in {
         "TqCArvs6" = _TqCArvs6;
         "Qz2QKlnk" = _Qz2QKlnk;
@@ -236,10 +241,11 @@ let
         "lg1YwllY" = _lg1YwllY;
         "MXiDeELw" = _MXiDeELw;
         "gXy4LNRh" = _gXy4LNRh;
+        "DqBNvWhB" = _DqBNvWhB;
         "neoforge-26.1" = _TqCArvs6;
         "neoforge-26.1.1" = _ffRSMV69;
         "neoforge-26.1.2" = _ffRSMV69;
-        "neoforge-1.21.1" = _gXy4LNRh;
+        "neoforge-1.21.1" = _DqBNvWhB;
         "neoforge-26.2" = _lg1YwllY;
         "neoforge-26.3" = _MXiDeELw;
         "pkg-26.1.0.2" = _TqCArvs6;
@@ -279,7 +285,8 @@ let
         "pkg-mc26.1.x-26.1.0.18-neoforge" = _ffRSMV69;
         "pkg-mc26.2-26.2.0.18-neoforge" = _lg1YwllY;
         "pkg-mc1.21.1-21.1.0.19-neoforge" = _gXy4LNRh;
-        "default" = _gXy4LNRh;
+        "pkg-mc1.21.1-21.1.0.20-neoforge" = _DqBNvWhB;
+        "default" = _DqBNvWhB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "kilagraph";

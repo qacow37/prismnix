@@ -141,6 +141,16 @@ let
             "file" = "inventorytweak-fabric-26.3-4.2.jar";
             "hash" = "sha512-PGC1/kUkLN5k2v1hvXbBUm4dhhPnXYEgIe2kI5mDXC28lhDWJmdQlOCRqYGLBa15BKUTntP/2mULfAj8parDdg==";
         };
+        _ZRQo77tn = {
+            "id" = "ZRQo77tn";
+            "file" = "inventorytweak-neoforge-26.4-4.2.jar";
+            "hash" = "sha512-wss+D0CAgjsHUaih0N1BHjXJUYHYgGiBatfXkv1N8MHgGHZ2MEMYECPPWi+vdD4n57HwmXjnzrgLOhzNYAws1w==";
+        };
+        _1loXQQ8C = {
+            "id" = "1loXQQ8C";
+            "file" = "inventorytweak-fabric-26.4-4.2.jar";
+            "hash" = "sha512-WdSJix5dS24vDTkYdj8IUzOFNC45aI/eK2NRr/u6Gg4iUoEMIO4Kad/qA/XFH8aHzTcKxG637VbPTiz//FFjww==";
+        };
     in {
         "ExmASjhZ" = _ExmASjhZ;
         "PjrfRbd0" = _PjrfRbd0;
@@ -170,6 +180,8 @@ let
         "ounD8MBm" = _ounD8MBm;
         "p2UJ27HY" = _p2UJ27HY;
         "DlpAuIGJ" = _DlpAuIGJ;
+        "ZRQo77tn" = _ZRQo77tn;
+        "1loXQQ8C" = _1loXQQ8C;
         "fabric-1.21" = _HWDaUdVP;
         "fabric-1.21.1" = _HWDaUdVP;
         "fabric-1.21.2" = _HWDaUdVP;
@@ -187,6 +199,8 @@ let
         "fabric-26.1.2" = _5936qnEI;
         "fabric-26.2" = _xiZl7SNE;
         "fabric-26.3" = _DlpAuIGJ;
+        "fabric-26.4.1" = _1loXQQ8C;
+        "fabric-26.4" = _1loXQQ8C;
         "quilt-1.21" = _yctI0sr5;
         "quilt-1.21.1" = _yctI0sr5;
         "quilt-1.21.2" = _yctI0sr5;
@@ -220,6 +234,8 @@ let
         "neoforge-1.21.8" = _ounD8MBm;
         "neoforge-1.21.9" = _ounD8MBm;
         "neoforge-26.3" = _p2UJ27HY;
+        "neoforge-26.4.1" = _ZRQo77tn;
+        "neoforge-26.4" = _ZRQo77tn;
         "pkg-1.0" = _ExmASjhZ;
         "pkg-2.0" = _PjrfRbd0;
         "pkg-2.1" = _hrbwwYQr;
@@ -238,8 +254,8 @@ let
         "pkg-4.0" = _gm8lVYKQ;
         "pkg-4.1" = _xiZl7SNE;
         "pkg-3.7" = _mVh1UpgT;
-        "pkg-4.2" = _DlpAuIGJ;
-        "default" = _DlpAuIGJ;
+        "pkg-4.2" = _1loXQQ8C;
+        "default" = _1loXQQ8C;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "inventorytweak";

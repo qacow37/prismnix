@@ -146,6 +146,16 @@ let
             "file" = "ice_warrior_alpha4.1-mc26.4-snapshot-6.zip";
             "hash" = "sha512-MmpfDkivai8c0zbbWfXzXLRDkQDPli7flpe6kammaKoOFvBYXuk5tvaS5jGYGIBQqjA40cCgf43NWMHgnxBmOQ==";
         };
+        _7YG60A6z = {
+            "id" = "7YG60A6z";
+            "file" = "ice_warrior_beta4-1-mc26.4.1.zip";
+            "hash" = "sha512-pbf80qc8xFEqwmcYX/uLhLwE5LOsQoLM/SVq0tZtVSm8RKGAaty4EZey4Re7qhI56tGcetUNmcBY3xgMJlSX5A==";
+        };
+        _iUinzI9V = {
+            "id" = "iUinzI9V";
+            "file" = "the-ice-warrior-beta4-1-mc26.4.1.jar";
+            "hash" = "sha512-C/VrqxhFt/75OWM/1Mp4K4ecy5SYL1jHWj5B/CdP9178JgD9pFulCEJFJcGVc6lTEYDF2rYTmddwY7kSgaqoVQ==";
+        };
     in {
         "h0wPZIYK" = _h0wPZIYK;
         "trh99HNR" = _trh99HNR;
@@ -176,18 +186,23 @@ let
         "hIyZVz0D" = _hIyZVz0D;
         "I2Xmbvrr" = _I2Xmbvrr;
         "if1xDU4K" = _if1xDU4K;
+        "7YG60A6z" = _7YG60A6z;
+        "iUinzI9V" = _iUinzI9V;
         "datapack-1.21" = _pa0Lro9t;
         "datapack-1.21.1" = _pa0Lro9t;
         "datapack-26.3" = _hIyZVz0D;
         "datapack-26.4-snapshot-3" = _tATfV1pv;
         "datapack-26.4-snapshot-4" = _tATfV1pv;
         "datapack-26.4-snapshot-6" = _if1xDU4K;
+        "datapack-26.4.1" = _7YG60A6z;
         "fabric-1.21.1" = _VYXU34ti;
         "fabric-1.21" = _VYXU34ti;
         "fabric-26.3" = _I2Xmbvrr;
+        "fabric-26.4.1" = _iUinzI9V;
         "neoforge-1.21.1" = _VYXU34ti;
         "neoforge-1.21" = _VYXU34ti;
         "neoforge-26.3" = _I2Xmbvrr;
+        "neoforge-26.4.1" = _iUinzI9V;
         "pkg-beta1-1_mc1.21.1" = _h0wPZIYK;
         "pkg-beta1-2_mc1.21.1" = _trh99HNR;
         "pkg-beta1-2_mc1.21.1+mod" = _N6lJX7eM;
@@ -217,7 +232,9 @@ let
         "pkg-r3.1-mc26.3" = _hIyZVz0D;
         "pkg-r3.1-mc26.3+mod" = _I2Xmbvrr;
         "pkg-alpha4.1-mc26.4-snapshot-6" = _if1xDU4K;
-        "default" = _if1xDU4K;
+        "pkg-beta4-1-mc26.4.1" = _7YG60A6z;
+        "pkg-beta4-1-mc26.4.1+mod" = _iUinzI9V;
+        "default" = _iUinzI9V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-ice-warrior";

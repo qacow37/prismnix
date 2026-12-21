@@ -356,6 +356,16 @@ let
             "file" = "ultimate-sleep-1.6.0+26.4-neoforge.jar";
             "hash" = "sha512-fmkEQzg10YDW9BiGpnVLYaoMF73qRaIKorTnj6sWCgyaPNgDN9GcWgm+hv+o0xFrZYZh+ba4YN6h++sCF+BFhQ==";
         };
+        _lVoJyZjH = {
+            "id" = "lVoJyZjH";
+            "file" = "ultimate-sleep-1.6.1+26.4-fabric.jar";
+            "hash" = "sha512-d+eAdt5spj86BZmqhYJlpOUJdL1AuYPcf62Hq5YX+XFqLm0R9fUr/wkkl8v80il1OcXp1bqYtJdIiSHIVgf84Q==";
+        };
+        _C5suWcyT = {
+            "id" = "C5suWcyT";
+            "file" = "ultimate-sleep-1.6.1+26.4-neoforge.jar";
+            "hash" = "sha512-MocIhNq3QvsBuT+24UDOrDjY39twfOvEYMB197NQoeYoXU/lrUPs00Hs9W6XApf6sftlQCnIXspqZH/seJOj4w==";
+        };
     in {
         "2Sd7sEBa" = _2Sd7sEBa;
         "KH1yNLKo" = _KH1yNLKo;
@@ -428,6 +438,8 @@ let
         "ektIDb6S" = _ektIDb6S;
         "mlaXeQB1" = _mlaXeQB1;
         "MKsX2HNC" = _MKsX2HNC;
+        "lVoJyZjH" = _lVoJyZjH;
+        "C5suWcyT" = _C5suWcyT;
         "bukkit-26.1" = _ektIDb6S;
         "bukkit-26.1.1" = _ektIDb6S;
         "bukkit-26.1.2" = _ektIDb6S;
@@ -560,7 +572,8 @@ let
         "fabric-26.2" = _LOLfGUMr;
         "fabric-26.3-snapshot-7" = _rtrJgFbm;
         "fabric-26.3" = _akn2PWbr;
-        "fabric-26.4" = _mlaXeQB1;
+        "fabric-26.4" = _lVoJyZjH;
+        "fabric-26.4.1" = _lVoJyZjH;
         "quilt-1.20" = _y3qJ8eJi;
         "quilt-1.20.1" = _y3qJ8eJi;
         "quilt-1.20.2" = _y3qJ8eJi;
@@ -610,7 +623,8 @@ let
         "neoforge-26.1.2" = _ssCVsn4X;
         "neoforge-26.2" = _rvllT3nr;
         "neoforge-26.3" = _6RY7JfjC;
-        "neoforge-26.4" = _MKsX2HNC;
+        "neoforge-26.4" = _C5suWcyT;
+        "neoforge-26.4.1" = _C5suWcyT;
         "pkg-1.2.0+26.x-plugin" = _2Sd7sEBa;
         "pkg-1.2.1+26.3" = _KH1yNLKo;
         "pkg-1.2.2+26.3" = _owGGHIe6;
@@ -682,7 +696,9 @@ let
         "pkg-1.4.1+26.x-plugin" = _ektIDb6S;
         "pkg-1.6.0+26.4" = _mlaXeQB1;
         "pkg-1.6.0+26.4-neoforge" = _MKsX2HNC;
-        "default" = _MKsX2HNC;
+        "pkg-1.6.1+26.4" = _lVoJyZjH;
+        "pkg-1.6.1+26.4-neoforge" = _C5suWcyT;
+        "default" = _C5suWcyT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ultimate-sleep";

@@ -291,6 +291,16 @@ let
             "file" = "permanentsponges-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-JBaCnSHGNh+YaoM2B2pVrS1Urujpxi9J+Yxo8qyCu3zhCX+9XFzYPnl5YOSS52IRVekIJSPDWDBYCgbQMwjQDg==";
         };
+        _zrmdmyyy = {
+            "id" = "zrmdmyyy";
+            "file" = "permanentsponges-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-3odjwzV0OeCfl8mk0Hk8RzL9aO5VmnSCb1EeL6Hl+QuQvtOIGcHooUtcBqTZ0PzRqnVrzClGMT5j5Hg92JlXlw==";
+        };
+        _aYhixOep = {
+            "id" = "aYhixOep";
+            "file" = "permanentsponges-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-KapDKQR+HG4ZD7omTafrz4rErRI3CLEx/mm3WIaKAvLTcRJSnNrLx+QPVNBS5UmTpGLFouQK9CC7fQyfq9oGnA==";
+        };
     in {
         "XeeXid43" = _XeeXid43;
         "QW6FICQW" = _QW6FICQW;
@@ -350,6 +360,8 @@ let
         "bqMQ1B3k" = _bqMQ1B3k;
         "e9IrPAas" = _e9IrPAas;
         "y9mrKAJ6" = _y9mrKAJ6;
+        "zrmdmyyy" = _zrmdmyyy;
+        "aYhixOep" = _aYhixOep;
         "forge-1.19.2" = _XeeXid43;
         "forge-1.19.3" = _XqPIf4c1;
         "forge-1.19.4" = _qDMxveL5;
@@ -378,7 +390,8 @@ let
         "fabric-26.1.2" = _ltm0PW1V;
         "fabric-26.2" = _39SdgzdJ;
         "fabric-26.3" = _bqMQ1B3k;
-        "fabric-26.4" = _e9IrPAas;
+        "fabric-26.4" = _aYhixOep;
+        "fabric-26.4.1" = _aYhixOep;
         "neoforge-1.20.4" = _ziO3xJ4h;
         "neoforge-1.21" = _Rc5blTpX;
         "neoforge-1.21.1" = _9EBHr4tP;
@@ -396,7 +409,8 @@ let
         "neoforge-26.1.2" = _uJCW3Wr7;
         "neoforge-26.2" = _ZBrCmbil;
         "neoforge-26.3" = _aSg0RZFF;
-        "neoforge-26.4" = _y9mrKAJ6;
+        "neoforge-26.4" = _zrmdmyyy;
+        "neoforge-26.4.1" = _zrmdmyyy;
         "pkg-v4.0.0-1.19.2-Forge" = _XeeXid43;
         "pkg-v4.0.0-1.19.2-Fabric" = _QW6FICQW;
         "pkg-v5.0.0-1.19.3-Fabric" = _u2qBPs4q;
@@ -448,7 +462,8 @@ let
         "pkg-26.2.0" = _ZBrCmbil;
         "pkg-26.3.0" = _bqMQ1B3k;
         "pkg-26.4.0" = _y9mrKAJ6;
-        "default" = _y9mrKAJ6;
+        "pkg-26.4.1" = _aYhixOep;
+        "default" = _aYhixOep;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "permanent-sponges";

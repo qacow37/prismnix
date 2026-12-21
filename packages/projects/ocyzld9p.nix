@@ -56,6 +56,26 @@ let
             "file" = "tfstorage-1.12.2-0.8.jar";
             "hash" = "sha512-BIYQoUA/5FYRESe1HrZEdUkW3MCnhPbAujyhpFShWmb0+63oSZHVljYKrEkoCSy5UX51VWMNk6maG+iDHtXizQ==";
         };
+        _UWiLa02I = {
+            "id" = "UWiLa02I";
+            "file" = "tfstorage-1.20.1-0.2.0-beta.jar";
+            "hash" = "sha512-NRq03KUYCEURK0Mw3j2DF7GN+hv8dUB3133s7+fxxGRvH24MELFMc0VHfNXtnbmPAVxlwQ9LWSagSkChQ3BgUA==";
+        };
+        _svZY5jIv = {
+            "id" = "svZY5jIv";
+            "file" = "tfstorage-1.21.1-0.2.0-beta.jar";
+            "hash" = "sha512-QqOuxTahPa1tlVDcGoaPMC5vcjfX2eGJ6zBKMqWQL7/F5J2OcwAP4e5B4j4nJMrTLpavP3WL0qQeeTx3139Hxg==";
+        };
+        _WJEPFWFA = {
+            "id" = "WJEPFWFA";
+            "file" = "tfstorage-1.20.1-0.2.1-beta.jar";
+            "hash" = "sha512-VlUtUfhh8F3mEgaRh6NrfVeFqYqPckjS/R/An5z0P50nAg+k+HmyMZTv3hH4y6PHtdvMIUo8YFJqYG2ecn8Zlg==";
+        };
+        _wehXPwCo = {
+            "id" = "wehXPwCo";
+            "file" = "tfstorage-1.21.1-0.2.1-beta.jar";
+            "hash" = "sha512-FhRPNjJ35sR/zd0xIqXMw1CPm2oy1Z0L8ZM3OlRVQMuy0VJR7wYkMNgOdPZbxz1gCmYjPMbJiqKyl4vqf2h+TQ==";
+        };
     in {
         "J8OzzsfO" = _J8OzzsfO;
         "65g5QdL8" = _65g5QdL8;
@@ -68,8 +88,13 @@ let
         "bhZbPZ8J" = _bhZbPZ8J;
         "65BBxAN0" = _65BBxAN0;
         "yO6XOwZm" = _yO6XOwZm;
+        "UWiLa02I" = _UWiLa02I;
+        "svZY5jIv" = _svZY5jIv;
+        "WJEPFWFA" = _WJEPFWFA;
+        "wehXPwCo" = _wehXPwCo;
         "forge-1.12.2" = _yO6XOwZm;
-        "forge-1.20.1" = _65BBxAN0;
+        "forge-1.20.1" = _WJEPFWFA;
+        "neoforge-1.21.1" = _wehXPwCo;
         "pkg-0.1-beta" = _J8OzzsfO;
         "pkg-0.2-beta" = _65g5QdL8;
         "pkg-0.3-beta" = _IMcWcwA0;
@@ -81,7 +106,11 @@ let
         "pkg-1.20.1-0.1.0-beta" = _bhZbPZ8J;
         "pkg-1.20.1-0.1.1-beta" = _65BBxAN0;
         "pkg-1.12.2-0.8" = _yO6XOwZm;
-        "default" = _yO6XOwZm;
+        "pkg-1.20.1-0.2.0-beta" = _UWiLa02I;
+        "pkg-1.21.1-0.2.0-beta" = _svZY5jIv;
+        "pkg-1.20.1-0.2.1-beta" = _WJEPFWFA;
+        "pkg-1.21.1-0.2.1-beta" = _wehXPwCo;
+        "default" = _wehXPwCo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tf-storage";

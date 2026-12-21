@@ -291,6 +291,16 @@ let
             "file" = "ParticleGenerator-FABRIC-26.3-1.2.1.jar";
             "hash" = "sha512-zMYwlAWu9l244qheJqlq3fNGMGnukbpYVAzV5VokigOPuF2eNE/N7aqwXcQHHbnHZYXmE4lcIyrJeMwQjD108w==";
         };
+        _wa5A3uC1 = {
+            "id" = "wa5A3uC1";
+            "file" = "ParticleGenerator-NEOFORGE-26.4.1-1.2.2.jar";
+            "hash" = "sha512-3dTvirEprHI/m2opabrSjQilF455Rtvl0gGRr3aOfds06TbXm4lMJ+hS6quaX3Y8XH2+D6jyQ2hv5uftGpO0ow==";
+        };
+        _65oiqmuu = {
+            "id" = "65oiqmuu";
+            "file" = "ParticleGenerator-FABRIC-26.4.1-1.2.2.jar";
+            "hash" = "sha512-SSyRbFFEVKD8jgk4juUXg1JlyklVDChQMimA9sh6F7WpbZavsKaIU8SZievXDadcpxw8J6pW2YgVyZbv2XDbfQ==";
+        };
     in {
         "mMhzjv4U" = _mMhzjv4U;
         "tjdCr1pc" = _tjdCr1pc;
@@ -350,6 +360,8 @@ let
         "lWS6bnem" = _lWS6bnem;
         "6jEnF0nb" = _6jEnF0nb;
         "GuV2l0Xz" = _GuV2l0Xz;
+        "wa5A3uC1" = _wa5A3uC1;
+        "65oiqmuu" = _65oiqmuu;
         "forge-1.16.5" = _mMhzjv4U;
         "forge-1.18.2" = _onTAxkoW;
         "forge-1.19.2" = _bb1MtvdO;
@@ -395,6 +407,8 @@ let
         "fabric-26.1.2" = _TsGieZmF;
         "fabric-26.2" = _lWS6bnem;
         "fabric-26.3" = _GuV2l0Xz;
+        "fabric-26.4.1" = _65oiqmuu;
+        "fabric-26.4" = _65oiqmuu;
         "neoforge-1.21" = _gGNKHuc2;
         "neoforge-1.21.1" = _gGNKHuc2;
         "neoforge-1.21.2" = _S50yju8l;
@@ -412,6 +426,8 @@ let
         "neoforge-26.1.2" = _5qDjDEFb;
         "neoforge-26.2" = _zeRpjkW1;
         "neoforge-26.3" = _6jEnF0nb;
+        "neoforge-26.4.1" = _wa5A3uC1;
+        "neoforge-26.4" = _wa5A3uC1;
         "pkg-1.0.1" = _VhVDTkvZ;
         "pkg-1.0.2" = _mipe18aI;
         "pkg-1.0.3" = _LAuKeQzC;
@@ -437,7 +453,9 @@ let
         "pkg-1.2-fabric-26.2" = _lWS6bnem;
         "pkg-1.2.1-neoforge-26.3" = _6jEnF0nb;
         "pkg-1.2.1-fabric-26.3" = _GuV2l0Xz;
-        "default" = _GuV2l0Xz;
+        "pkg-1.2.2-neoforge-26.4.1" = _wa5A3uC1;
+        "pkg-1.2.2-fabric-26.4.1" = _65oiqmuu;
+        "default" = _65oiqmuu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "particlegenerator";

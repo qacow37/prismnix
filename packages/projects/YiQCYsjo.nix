@@ -156,6 +156,16 @@ let
             "file" = "partycreepers-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-37o9waQegnnA88TeFW0uPI5fslJ+symeq5/utSmwzEET7K37gdvf1xb4cYWmm25h7fF8n5UOH8TVlSadMVstEA==";
         };
+        _fUhvGads = {
+            "id" = "fUhvGads";
+            "file" = "partycreepers-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-WuwxikHiSUnsdBAPr00CqcVOKRXiGi+VujY89x+mtA/cGL77iGfTPjhoZ3EuLFHscTQW2xU+jr2u1oGI/Dv8YA==";
+        };
+        _aFx7X4jW = {
+            "id" = "aFx7X4jW";
+            "file" = "partycreepers-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-cp+rumt7+maY4il2MbUJzUoyoASn7AWvkUrqj27kLIQXMCmOcLCharmKi2Zw24YRrjUEob19NJkCctYdwPwk8w==";
+        };
     in {
         "iJsDOlAC" = _iJsDOlAC;
         "p2ROxHet" = _p2ROxHet;
@@ -188,6 +198,8 @@ let
         "Ihg0cQWR" = _Ihg0cQWR;
         "wEBWGqFo" = _wEBWGqFo;
         "C8DyXSEi" = _C8DyXSEi;
+        "fUhvGads" = _fUhvGads;
+        "aFx7X4jW" = _aFx7X4jW;
         "neoforge-1.21.10" = _YmKkOln9;
         "neoforge-1.20.4" = _8aSIdj8G;
         "neoforge-1.21.1" = _27FVftjr;
@@ -201,7 +213,8 @@ let
         "neoforge-26.1.2" = _IYhPZl5v;
         "neoforge-26.2" = _nqA4sYAH;
         "neoforge-26.3" = _Ihg0cQWR;
-        "neoforge-26.4" = _C8DyXSEi;
+        "neoforge-26.4" = _fUhvGads;
+        "neoforge-26.4.1" = _fUhvGads;
         "fabric-1.21.10" = _jixRcSxF;
         "fabric-1.20.4" = _QVvjk2GT;
         "fabric-1.21.1" = _JOJ2mX2z;
@@ -216,7 +229,8 @@ let
         "fabric-1.20.1" = _WhxXwkUr;
         "fabric-26.2" = _nC4nDOCL;
         "fabric-26.3" = _nWqk4jBd;
-        "fabric-26.4" = _wEBWGqFo;
+        "fabric-26.4" = _aFx7X4jW;
+        "fabric-26.4.1" = _aFx7X4jW;
         "forge-1.20.4" = _6kk1Xwbm;
         "forge-1.20.1" = _C9A7JIv8;
         "pkg-21.10.0" = _p2ROxHet;
@@ -243,7 +257,8 @@ let
         "pkg-26.2.0" = _nqA4sYAH;
         "pkg-26.3.0" = _Ihg0cQWR;
         "pkg-26.4.0" = _C8DyXSEi;
-        "default" = _C8DyXSEi;
+        "pkg-26.4.1" = _aFx7X4jW;
+        "default" = _aFx7X4jW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "party-creepers";

@@ -46,6 +46,11 @@ let
             "file" = "basichud-3.6.2.jar";
             "hash" = "sha512-cxLSRWBrTWOsZQ9ISedmvgV1Y9sLrSH6id4xqdblrPYfOPwhsUm0fEaCPLdR7BBKabTrigqjiteFgBD2WhyjIQ==";
         };
+        _jAr9yOqb = {
+            "id" = "jAr9yOqb";
+            "file" = "basichud-3.7.0.jar";
+            "hash" = "sha512-FsESJPCm81OC3p9WilUsp3hGPec14CXGsplGqT6hUIi7J6Jof8GAUeHkjJsjioF56gJJqF/2PsD9K340r6y3+w==";
+        };
     in {
         "C2SYrydP" = _C2SYrydP;
         "4vO82H0S" = _4vO82H0S;
@@ -56,7 +61,8 @@ let
         "TG1ZK0mO" = _TG1ZK0mO;
         "YXNlWyby" = _YXNlWyby;
         "YVMonJp8" = _YVMonJp8;
-        "forge-1.8.9" = _YVMonJp8;
+        "jAr9yOqb" = _jAr9yOqb;
+        "forge-1.8.9" = _jAr9yOqb;
         "pkg-2.1.0" = _C2SYrydP;
         "pkg-2.2.0" = _4vO82H0S;
         "pkg-3.0.0" = _aWaYubew;
@@ -66,7 +72,8 @@ let
         "pkg-3.4.0" = _TG1ZK0mO;
         "pkg-3.6.0" = _YXNlWyby;
         "pkg-3.6.2" = _YVMonJp8;
-        "default" = _YVMonJp8;
+        "pkg-3.7.0" = _jAr9yOqb;
+        "default" = _jAr9yOqb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "basichud";

@@ -261,6 +261,16 @@ let
             "file" = "portablehole-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-g1pQ0zogxFLLmq53CeOPSxxHGxhP1xqNPXezmUUnsluN2I5C4opOFBOZrQErKfioVhGkpkcmZc6NQBQom4ApJQ==";
         };
+        _7y1PVH0K = {
+            "id" = "7y1PVH0K";
+            "file" = "portablehole-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-fe5GSOd+L+MEw2CoBgGw4NzCrVdhF5nfFCqQRIOcB44FhKgD21tG947QkKS2iIUhROvaoUKxT8dYNnusC0MJHw==";
+        };
+        _A7bYKrs1 = {
+            "id" = "A7bYKrs1";
+            "file" = "portablehole-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-r09h9zSvlJ7oVR9Au+Jc10uGvkc7/rVwO4azQ9p6fcxhXjZON+9dkKLbvyKKwmRWOIE0ElHSgumRx2egHeuZ/w==";
+        };
     in {
         "iRVxDclw" = _iRVxDclw;
         "lAercYPJ" = _lAercYPJ;
@@ -314,6 +324,8 @@ let
         "BKm0HlsF" = _BKm0HlsF;
         "ayea6pfJ" = _ayea6pfJ;
         "PFMKIqrj" = _PFMKIqrj;
+        "7y1PVH0K" = _7y1PVH0K;
+        "A7bYKrs1" = _A7bYKrs1;
         "forge-1.19.2" = _iRVxDclw;
         "forge-1.19.3" = _cLr9anxf;
         "forge-1.19.4" = _ZmwN9Jay;
@@ -344,7 +356,8 @@ let
         "fabric-26.1.2" = _TCh1bMdZ;
         "fabric-26.2" = _cFVupvo9;
         "fabric-26.3" = _BKm0HlsF;
-        "fabric-26.4" = _PFMKIqrj;
+        "fabric-26.4" = _A7bYKrs1;
+        "fabric-26.4.1" = _A7bYKrs1;
         "neoforge-1.20.4" = _AH8bvJcH;
         "neoforge-1.21" = _XBfRrsUk;
         "neoforge-1.21.1" = _V6PVdKh9;
@@ -362,7 +375,8 @@ let
         "neoforge-26.1.2" = _XzsIWFeT;
         "neoforge-26.2" = _1h71L6mv;
         "neoforge-26.3" = _T2Xt0Kbv;
-        "neoforge-26.4" = _ayea6pfJ;
+        "neoforge-26.4" = _7y1PVH0K;
+        "neoforge-26.4.1" = _7y1PVH0K;
         "pkg-v4.0.0-1.19.2-Forge" = _iRVxDclw;
         "pkg-v4.0.0-1.19.2-Fabric" = _lAercYPJ;
         "pkg-v5.0.0-1.19.3-Fabric" = _tFXeN30n;
@@ -407,7 +421,8 @@ let
         "pkg-26.3.0" = _rsc13Ehq;
         "pkg-26.3.1" = _BKm0HlsF;
         "pkg-26.4.0" = _PFMKIqrj;
-        "default" = _PFMKIqrj;
+        "pkg-26.4.1" = _A7bYKrs1;
+        "default" = _A7bYKrs1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "portable-hole";

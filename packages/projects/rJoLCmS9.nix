@@ -51,6 +51,21 @@ let
             "file" = "CreateDeco-2.1.3.3+fly-mc26.3.jar";
             "hash" = "sha512-Jy/zIFa/UqOPMrGo+0in0D2ltEZoNRKxQimEWsHi0Ruc2KF4D3A9m+fXtI4Oqz6G+2naqJoqtC/Uto3xLSIKag==";
         };
+        _NMGXJf66 = {
+            "id" = "NMGXJf66";
+            "file" = "CreateDeco-2.1.3.4+fly-mc26.2.jar";
+            "hash" = "sha512-LIiRQ5UIqj/NY1ITl/wHUCIdzple/2LvNsM7EB1qY5Fknk7fkbWtp0CdTk9/Fm7uj9baCJELN1BkqT4A1rugzg==";
+        };
+        _bRmF8YyU = {
+            "id" = "bRmF8YyU";
+            "file" = "CreateDeco-2.1.3.4+fly-mc26.1.jar";
+            "hash" = "sha512-3Ju9yjLtdbGGxb+VoV7edRmtnyM/JJcuNkTgplDai2+cjQxqxBIScuavNPmADuSp5SKvhRf26zZiyHv5Fmhlkw==";
+        };
+        _v0oYmXgz = {
+            "id" = "v0oYmXgz";
+            "file" = "CreateDeco-2.1.3.4+fly-mc26.3.jar";
+            "hash" = "sha512-DDM9IwbHAZlialqCImY9vWVAud3BuFARsOYefUU1Virb6iCohEeNp9skogEMQKe5Lyz6ayd94AU74C2KSsY6XQ==";
+        };
     in {
         "u8ZFnUOR" = _u8ZFnUOR;
         "ZnER8sE2" = _ZnER8sE2;
@@ -62,11 +77,14 @@ let
         "ukN6mHtp" = _ukN6mHtp;
         "CahEKSAq" = _CahEKSAq;
         "tROdh4xJ" = _tROdh4xJ;
-        "fabric-26.2" = _p5JlpslG;
-        "fabric-26.1" = _ukN6mHtp;
-        "fabric-26.1.1" = _ukN6mHtp;
-        "fabric-26.1.2" = _ukN6mHtp;
-        "fabric-26.3" = _tROdh4xJ;
+        "NMGXJf66" = _NMGXJf66;
+        "bRmF8YyU" = _bRmF8YyU;
+        "v0oYmXgz" = _v0oYmXgz;
+        "fabric-26.2" = _NMGXJf66;
+        "fabric-26.1" = _bRmF8YyU;
+        "fabric-26.1.1" = _bRmF8YyU;
+        "fabric-26.1.2" = _bRmF8YyU;
+        "fabric-26.3" = _v0oYmXgz;
         "pkg-2.1.3-fly.26.2-beta.5" = _u8ZFnUOR;
         "pkg-2.1.3+fly-mc26.1" = _ZnER8sE2;
         "pkg-2.1.3+fly-mc26.2" = _P0T1w9jX;
@@ -77,7 +95,10 @@ let
         "pkg-2.1.3.2+fly-mc26.1" = _ukN6mHtp;
         "pkg-2.1.3.2+fly-mc26.3" = _CahEKSAq;
         "pkg-2.1.3.3+fly-mc26.3" = _tROdh4xJ;
-        "default" = _tROdh4xJ;
+        "pkg-2.1.3.4+fly-mc26.2" = _NMGXJf66;
+        "pkg-2.1.3.4+fly-mc26.1" = _bRmF8YyU;
+        "pkg-2.1.3.4+fly-mc26.3" = _v0oYmXgz;
+        "default" = _v0oYmXgz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-deco";

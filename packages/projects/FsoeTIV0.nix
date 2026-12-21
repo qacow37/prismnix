@@ -421,6 +421,16 @@ let
             "file" = "fastitemframes-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-9etmRAAUvphndRdday6dx6NK5Unn0QAeN87OFxihVh9I1N3jTnuKYTajOBq5Y11A2caP2wa1vtcbCNEC9RNbBg==";
         };
+        _JgEUyboZ = {
+            "id" = "JgEUyboZ";
+            "file" = "fastitemframes-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-PKJx/UUup6oNrduxk0I4k8vDRiUoEE7K6vMGaaJ39L9XwYfvsXZm/m+kKAQsSCdvpzD82b2pJw+IzDPJ+CQUHQ==";
+        };
+        _H4v5efqO = {
+            "id" = "H4v5efqO";
+            "file" = "fastitemframes-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-h3AoTzFcqUMs5Frlf+HPXbAPd7Tu2ArCXl6G/7OUBz8dneclcX/4cFXsNV508sWpgFd5OLnPi6uf1/zFf7Od5A==";
+        };
     in {
         "NJLiKxew" = _NJLiKxew;
         "6G9jrxDT" = _6G9jrxDT;
@@ -506,6 +516,8 @@ let
         "b7NiMoDi" = _b7NiMoDi;
         "AZjYFKVn" = _AZjYFKVn;
         "bFSXEem5" = _bFSXEem5;
+        "JgEUyboZ" = _JgEUyboZ;
+        "H4v5efqO" = _H4v5efqO;
         "fabric-1.20.4" = _wYQJffl5;
         "fabric-1.21.1" = _drSo3Q2h;
         "fabric-1.21.3" = _sVJuhAns;
@@ -523,7 +535,8 @@ let
         "fabric-26.1.2" = _xZ2NcPtl;
         "fabric-26.2" = _nPlbZt37;
         "fabric-26.3" = _iClvG6J5;
-        "fabric-26.4" = _AZjYFKVn;
+        "fabric-26.4" = _H4v5efqO;
+        "fabric-26.4.1" = _H4v5efqO;
         "forge-1.20.4" = _WFOFkcds;
         "forge-1.20.1" = _R0MOnh2f;
         "neoforge-1.20.4" = _IuAjoIZy;
@@ -542,7 +555,8 @@ let
         "neoforge-26.1.2" = _hLFhJAU8;
         "neoforge-26.2" = _2shHmOHR;
         "neoforge-26.3" = _b7NiMoDi;
-        "neoforge-26.4" = _bFSXEem5;
+        "neoforge-26.4" = _JgEUyboZ;
+        "neoforge-26.4.1" = _JgEUyboZ;
         "pkg-v20.4.0-1.20.4-Fabric" = _NJLiKxew;
         "pkg-v20.4.0-1.20.4-Forge" = _6G9jrxDT;
         "pkg-v20.4.0-1.20.4-NeoForge" = _BImxmIPo;
@@ -617,7 +631,8 @@ let
         "pkg-26.2.1" = _2shHmOHR;
         "pkg-26.3.0" = _b7NiMoDi;
         "pkg-26.4.0" = _bFSXEem5;
-        "default" = _bFSXEem5;
+        "pkg-26.4.1" = _H4v5efqO;
+        "default" = _H4v5efqO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fast-item-frames";

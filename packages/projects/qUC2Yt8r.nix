@@ -511,6 +511,36 @@ let
             "file" = "gravels_extended_battles-neoforge-2.0.0-Alpha.38.jar";
             "hash" = "sha512-e6pI74X4r59a0WBuoGiOOi7zvzUP710oY5skQf2mEhcBAEHqTG0+KGfAVItje+t6dKmA2BLjdGmqgqZ7WIdKrQ==";
         };
+        _epZhHvD5 = {
+            "id" = "epZhHvD5";
+            "file" = "gravels_extended_battles-fabric-2.0.0-Beta.1.jar";
+            "hash" = "sha512-Re4GDfsytK4ATR7QE1iW8Ahbb6g+tY654rnsjN1iB4R4Fs2/bx1Iuxr4d/DqUKULQ6FvvfJxJj53qlujyacIPQ==";
+        };
+        _s9dc1KpS = {
+            "id" = "s9dc1KpS";
+            "file" = "gravels_extended_battles-neoforge-2.0.0-Beta.1.jar";
+            "hash" = "sha512-oiDzVHyjpzHI1atj+2KjrKFNGZpGZeRkcpXg7Kja1mbUigOZ613lBhtHmDqK+ZPuVf8vyvlTAyemR8Q8/ZP2/Q==";
+        };
+        _OZLV9H8l = {
+            "id" = "OZLV9H8l";
+            "file" = "gravels_extended_battles-fabric-2.0.0-Beta.2.jar";
+            "hash" = "sha512-7Ghlx5wFwPrGPp8IrspusiXqH7+NHSRI/BzbWeeas/ba+bKSvSXoxQYKvrzUuxj7fiu7wSA2Z9F0lAgswPcuUw==";
+        };
+        _DXefPNEe = {
+            "id" = "DXefPNEe";
+            "file" = "gravels_extended_battles-neoforge-2.0.0-Beta.2.jar";
+            "hash" = "sha512-MA2Eqpiz5h8femuKVwExJ/0ShzkkBUAe4lZv+MoyNxBPCneSerYQkEtcQItvipFRLtrdLav1fPDoOoUpX2g42w==";
+        };
+        _9irvczhR = {
+            "id" = "9irvczhR";
+            "file" = "gravels_extended_battles-fabric-2.0.0-Beta.3.jar";
+            "hash" = "sha512-w4JUEOTQClwD5Voip5gJwUOG+Bu+iVXiro0yEF7hX5G57yCngJd9kwG2STvLjqZnM1KnjzzTGCa1OCxey/Uruw==";
+        };
+        _ldfrm2jC = {
+            "id" = "ldfrm2jC";
+            "file" = "gravels_extended_battles-neoforge-2.0.0-Beta.3.jar";
+            "hash" = "sha512-2XsXBCC9LSHnLj2MvocbmiKOeQYuZY5FTme5wo8xMNaSLZvh1ewdI/8+JSh2fpezm4HHP0hW1uHuVK1nKsZDTw==";
+        };
     in {
         "JHlPgr3T" = _JHlPgr3T;
         "5SiG7t44" = _5SiG7t44;
@@ -614,10 +644,16 @@ let
         "MktxqzQY" = _MktxqzQY;
         "1EbGQZVb" = _1EbGQZVb;
         "uoAUZrCG" = _uoAUZrCG;
+        "epZhHvD5" = _epZhHvD5;
+        "s9dc1KpS" = _s9dc1KpS;
+        "OZLV9H8l" = _OZLV9H8l;
+        "DXefPNEe" = _DXefPNEe;
+        "9irvczhR" = _9irvczhR;
+        "ldfrm2jC" = _ldfrm2jC;
         "forge-1.20.1" = _Ku3j8ind;
         "fabric-1.20.1" = _Mt56Htbr;
-        "fabric-1.21.1" = _1EbGQZVb;
-        "neoforge-1.21.1" = _uoAUZrCG;
+        "fabric-1.21.1" = _9irvczhR;
+        "neoforge-1.21.1" = _ldfrm2jC;
         "pkg-1.0.0" = _5SiG7t44;
         "pkg-1.0.1" = _hcgMsa6C;
         "pkg-1.2.0" = _twUDiFTT;
@@ -674,7 +710,10 @@ let
         "pkg-2.0.0-Alpha.36" = _pGHHBnmg;
         "pkg-2.0.0-Alpha.37" = _MktxqzQY;
         "pkg-2.0.0-Alpha.38" = _uoAUZrCG;
-        "default" = _uoAUZrCG;
+        "pkg-2.0.0-Beta.1" = _s9dc1KpS;
+        "pkg-2.0.0-Beta.2" = _DXefPNEe;
+        "pkg-2.0.0-Beta.3" = _ldfrm2jC;
+        "default" = _ldfrm2jC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gravels-extended-battles";

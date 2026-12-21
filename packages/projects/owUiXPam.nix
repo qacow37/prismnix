@@ -196,6 +196,16 @@ let
             "file" = "CreeperFirework-fabric-3.0.0.jar";
             "hash" = "sha512-iGZvkEi5EKgY0D7rr7eOcuoP5MSwv53FDc618xZuiWPEQspMj59Aa45Gf4RCWKw72uFPSxoyzh2iouuOguEdVA==";
         };
+        _nC933U1a = {
+            "id" = "nC933U1a";
+            "file" = "CreeperFirework-neoforge-3.0.0.jar";
+            "hash" = "sha512-rqF/7x9H6WhVNDSldR5ihJaApzl3EA2gVCUYfywOs96ZPkkuIdVtFMiJK5GRb32YIT23W2WNraMxlixvZIBabA==";
+        };
+        _nQ20Wkgq = {
+            "id" = "nQ20Wkgq";
+            "file" = "CreeperFirework-fabric-3.0.0.jar";
+            "hash" = "sha512-7yJ1v2W1ch6rG0/rdNwt4KZAvjAD2QxVRvN1YgWOW+wUAjX63mMSTgVNQQf9CKnAXop0t9jB1sKJB0qntNphmA==";
+        };
     in {
         "UgKtfS1e" = _UgKtfS1e;
         "jrq6JT6B" = _jrq6JT6B;
@@ -236,6 +246,8 @@ let
         "jxuAaKfb" = _jxuAaKfb;
         "EXtZjMpn" = _EXtZjMpn;
         "6924t1tM" = _6924t1tM;
+        "nC933U1a" = _nC933U1a;
+        "nQ20Wkgq" = _nQ20Wkgq;
         "forge-1.18.2" = _UgKtfS1e;
         "forge-1.19.2" = _jrq6JT6B;
         "forge-1.19.3" = _L0ASyExp;
@@ -260,6 +272,7 @@ let
         "fabric-26.2" = _6SxVyJU9;
         "fabric-26.1.2" = _jxuAaKfb;
         "fabric-26.3" = _6924t1tM;
+        "fabric-26.4.1" = _nQ20Wkgq;
         "quilt-1.19.2" = _neaoByre;
         "quilt-1.19.3" = _t2agcWoQ;
         "quilt-1.19.4" = _jmMT9hiR;
@@ -278,6 +291,7 @@ let
         "neoforge-26.2" = _uQS1Lmdf;
         "neoforge-26.1.2" = _p6OagA5p;
         "neoforge-26.3" = _EXtZjMpn;
+        "neoforge-26.4.1" = _nC933U1a;
         "pkg-1.0.1" = _UgKtfS1e;
         "pkg-1.2.0" = _jrq6JT6B;
         "pkg-1.2.3" = _UZ1fanRx;
@@ -288,8 +302,8 @@ let
         "pkg-2.1.0" = _q8D6sdtk;
         "pkg-2.1.0.b" = _aRMDViVX;
         "pkg-2.2.0" = _VMfAUEIi;
-        "pkg-3.0.0" = _6924t1tM;
-        "default" = _6924t1tM;
+        "pkg-3.0.0" = _nQ20Wkgq;
+        "default" = _nQ20Wkgq;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "creeper-firework";
