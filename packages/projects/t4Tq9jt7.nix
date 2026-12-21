@@ -81,6 +81,26 @@ let
             "file" = "cleanandclearglass-neoforge-mc26.4.jar";
             "hash" = "sha512-oJZwdjsdiPWqINehsoVAU2ZPaWdtqJWfsOT+VT8ltBYiPimu7XizGeG/trTHPcSzwqE2jVbdhVsuUZwgjZXUFg==";
         };
+        _g5YdMqee = {
+            "id" = "g5YdMqee";
+            "file" = "cleanandclearglass-forge-mc1.8.9.jar";
+            "hash" = "sha512-YhPmXrNPeYpVZANgyKSoWRC34VkQcb8Cf1qQAaPMiyZLMykx6rhEw0XYmpjr/iCkP95QKiN04t1SKm1lxUmJ3A==";
+        };
+        _dWlEOtXG = {
+            "id" = "dWlEOtXG";
+            "file" = "cleanandclearglass-forge-mc1.12.2.jar";
+            "hash" = "sha512-sz6/qZz7FrhyJsbPwtKTJw7TqA8XSzePZvUpEuGe+CSZgsPW9dfW3ruPHDTTRylioEg2R+JnmVC71uP3mLXaCQ==";
+        };
+        _4D0rpSg3 = {
+            "id" = "4D0rpSg3";
+            "file" = "cleanandclearglass-neoforge-mc26.4.1.jar";
+            "hash" = "sha512-CmddNXFPGZDJKmfJOSwJmznmL12cIWeepKbEZVdZeHbsp143SsOy4QwBpv/IedFB/vPHKRZR4l9WPuFLgHtrWw==";
+        };
+        _1dP60xcC = {
+            "id" = "1dP60xcC";
+            "file" = "clean-and-clear-glass-fabric-mc26.4.1.jar";
+            "hash" = "sha512-+u0lgOF/7bPdLs78tv0V5FInjbYNz8hmIxaoJS+IbyfMA4rV8XJKJQYKbjgfbXP7+IkQAnC9Nd48NqV6uA9eMQ==";
+        };
     in {
         "dcP5XM9i" = _dcP5XM9i;
         "Tcg4ea4O" = _Tcg4ea4O;
@@ -98,6 +118,10 @@ let
         "SoWmCRlA" = _SoWmCRlA;
         "SUrJ4dPe" = _SUrJ4dPe;
         "xpr19Pcg" = _xpr19Pcg;
+        "g5YdMqee" = _g5YdMqee;
+        "dWlEOtXG" = _dWlEOtXG;
+        "4D0rpSg3" = _4D0rpSg3;
+        "1dP60xcC" = _1dP60xcC;
         "fabric-1.16.5" = _dcP5XM9i;
         "fabric-1.20.1" = _Tcg4ea4O;
         "fabric-1.21.1" = _D3DBQzv0;
@@ -108,6 +132,7 @@ let
         "fabric-26.2" = _dyXNz1x7;
         "fabric-26.3" = _SoWmCRlA;
         "fabric-26.4" = _SUrJ4dPe;
+        "fabric-26.4.1" = _1dP60xcC;
         "neoforge-1.21.1" = _QxJvSnLm;
         "neoforge-1.21.11" = _48o9wJ6C;
         "neoforge-26.1" = _fzyVAB9y;
@@ -116,6 +141,9 @@ let
         "neoforge-26.2" = _7KCALYeK;
         "neoforge-26.3" = _nylniEjD;
         "neoforge-26.4" = _xpr19Pcg;
+        "neoforge-26.4.1" = _4D0rpSg3;
+        "forge-1.8.9" = _g5YdMqee;
+        "forge-1.12.2" = _dWlEOtXG;
         "pkg-1.16.5" = _dcP5XM9i;
         "pkg-1.20.1" = _Tcg4ea4O;
         "pkg-1.21.1" = _QxJvSnLm;
@@ -127,7 +155,10 @@ let
         "pkg-26.1.2" = _aeogHPgQ;
         "pkg-26.3" = _SoWmCRlA;
         "pkg-26.4" = _xpr19Pcg;
-        "default" = _xpr19Pcg;
+        "pkg-1.8.9" = _g5YdMqee;
+        "pkg-1.12.2" = _dWlEOtXG;
+        "pkg-26.4.1" = _1dP60xcC;
+        "default" = _1dP60xcC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clean-and-clear-glass";

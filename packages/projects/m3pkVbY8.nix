@@ -286,6 +286,16 @@ let
             "file" = "echochest-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-uAlN6OxHXUJzQWdE0uYJyv+wxFNWDCaNOk7zJ9wiG0k9ND5c9JyiKoAI/zmpBqR81Qk90xRzHf8fQJjreXUp5w==";
         };
+        _5fYIwGFl = {
+            "id" = "5fYIwGFl";
+            "file" = "echochest-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-9O35qHQfGolxJpvR5AYoUSzViVKUcXAXskD8rdQRlp1a/I8YWrP+MrqGc/2MbPEPBZ4bkOKGdQY6fUsy5JM5XQ==";
+        };
+        _sPwCVPlT = {
+            "id" = "sPwCVPlT";
+            "file" = "echochest-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-R0zBZHlTYA/0fMpt66uVgD/RZP1jKBWSlRdD0Kytezd02DCAFVtrGGlQdZO15rxUnICkFeuo7dm07OYtsLzDoQ==";
+        };
     in {
         "wJzglWO8" = _wJzglWO8;
         "b087PRUS" = _b087PRUS;
@@ -344,6 +354,8 @@ let
         "jRfahUc1" = _jRfahUc1;
         "Or1e74cI" = _Or1e74cI;
         "4qnLXY17" = _4qnLXY17;
+        "5fYIwGFl" = _5fYIwGFl;
+        "sPwCVPlT" = _sPwCVPlT;
         "forge-1.19.2" = _T0Ez2ktf;
         "forge-1.19.3" = _t5sItqM4;
         "forge-1.19.4" = _1FnEHjuD;
@@ -372,7 +384,8 @@ let
         "fabric-26.1.2" = _2C7gx1bT;
         "fabric-26.2" = _8mMohWkR;
         "fabric-26.3" = _OjnNXGkz;
-        "fabric-26.4" = _Or1e74cI;
+        "fabric-26.4" = _sPwCVPlT;
+        "fabric-26.4.1" = _sPwCVPlT;
         "neoforge-1.20.4" = _sTAgP73Z;
         "neoforge-1.21" = _ZsUylc3Q;
         "neoforge-1.21.1" = _S5sNyRsY;
@@ -390,7 +403,8 @@ let
         "neoforge-26.1.2" = _7xFFn08z;
         "neoforge-26.2" = _47tCOAYh;
         "neoforge-26.3" = _jRfahUc1;
-        "neoforge-26.4" = _4qnLXY17;
+        "neoforge-26.4" = _5fYIwGFl;
+        "neoforge-26.4.1" = _5fYIwGFl;
         "pkg-v4.0.0-1.19.2-Forge" = _wJzglWO8;
         "pkg-v4.0.0-1.19.2-Fabric" = _b087PRUS;
         "pkg-v4.0.1-1.19.2-Fabric" = _TGRfFw6M;
@@ -440,7 +454,8 @@ let
         "pkg-26.2.0" = _47tCOAYh;
         "pkg-26.3.0" = _jRfahUc1;
         "pkg-26.4.0" = _4qnLXY17;
-        "default" = _4qnLXY17;
+        "pkg-26.4.1" = _sPwCVPlT;
+        "default" = _sPwCVPlT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "echo-chest";

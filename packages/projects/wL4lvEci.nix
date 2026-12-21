@@ -151,6 +151,66 @@ let
             "file" = "dynamicwaters-14.1.0-neoforge+1.21.1.jar";
             "hash" = "sha512-tf4l8HQ5c26P0SDIvf8f5XzBOeK9mP+AxeYSLCpg9rACXBs42ps0SvG1BksD0QMT6BXAmX4JmWRf8hU83jAj/Q==";
         };
+        _7RyqziOG = {
+            "id" = "7RyqziOG";
+            "file" = "dynamicwaters-15.0.0-forge+1.20.1.jar";
+            "hash" = "sha512-ZolyQz7L+n9xDRngOQkzyjaiFxwAEZOvC9c8MTTinBmtuP3pLjWccl0Hm0Cdlyh6BhcZEWrKQMtaELRpGtdJyQ==";
+        };
+        _KBQuAg5t = {
+            "id" = "KBQuAg5t";
+            "file" = "dynamicwaters-15.0.0-fabric+1.20.1.jar";
+            "hash" = "sha512-NTixUyrsJ0ALYnxfrfsTign/tjqSI/TN36n6qmL2sH/viNtPhoDd2OKNNzeGr5gL4JBKs2jkEOVL+x/kZq3zzw==";
+        };
+        _GrLOBwTx = {
+            "id" = "GrLOBwTx";
+            "file" = "dynamicwaters-15.0.0-neoforge+1.21.1.jar";
+            "hash" = "sha512-+dMUF6KNeWYdzdga3tguOq4xe3Mi0/yRMJfcYryS22s66hJMM7KdF20mGhUqhW9UGdZQh3cE93AbQQCs/wIZNg==";
+        };
+        _MYK9xITN = {
+            "id" = "MYK9xITN";
+            "file" = "dynamicwaters-15.0.0-fabric+1.21.1.jar";
+            "hash" = "sha512-xFzxpuva4D8r+K7u1rja1YyAxvyPczEenHEsAcUJ6lK3W54yr4FchGo+cUralOx6QipLSetYc/PANjn90P8H+w==";
+        };
+        _GCLwGjQ1 = {
+            "id" = "GCLwGjQ1";
+            "file" = "dynamicwaters-15.0.0-neoforge+26.2.jar";
+            "hash" = "sha512-Bgi3nKMG8df0hBHt3tGr7jjtCNdzQ0pcXHIrggC+oCOttnguB+IBz06MNPlKH2M+/uCWxG+AWyc7qB//0UxQVA==";
+        };
+        _OQ3HMwg8 = {
+            "id" = "OQ3HMwg8";
+            "file" = "dynamicwaters-15.0.0-fabric+26.2.jar";
+            "hash" = "sha512-ZgUPqBlESNtOwmBo6B+mNlt34SJdP1xV6N1UGgkfEKRuWa6CVdjF3fxaS2Hbq+cRRF6WoNFGAWMtoOa//W97iA==";
+        };
+        _TnXrhKl0 = {
+            "id" = "TnXrhKl0";
+            "file" = "dynamicwaters-15.0.1-forge+1.20.1.jar";
+            "hash" = "sha512-+gYPtLFLNcNp4bC9Thh3B/e/cFwDSL7xj22gWdk9Irw/+L3gB846pSP9gsOf/www+8lBVISy3rQwa4RaHOVfVQ==";
+        };
+        _np5n1xBy = {
+            "id" = "np5n1xBy";
+            "file" = "dynamicwaters-15.0.1-fabric+1.20.1.jar";
+            "hash" = "sha512-xyqQh0BNkMAY6N/PUfzJwwd9L0eMfXuUBFsrnB3r/Yna+8W1eVbbJrHJv+1jzl0ayAiFbojafGgpl/8AhR5ftw==";
+        };
+        _jJUtvBYq = {
+            "id" = "jJUtvBYq";
+            "file" = "dynamicwaters-15.0.1-neoforge+1.21.1.jar";
+            "hash" = "sha512-7YTwX6Mso7yhMNVNh7f3rdXFW83lyh2HY5dHdY7BhsdIJmW17uEEXHF7Ikt/TfSHPhUFU2hi5HKS/rTf0vgHnw==";
+        };
+        _4lHbeQ5O = {
+            "id" = "4lHbeQ5O";
+            "file" = "dynamicwaters-15.0.1-fabric+1.21.1.jar";
+            "hash" = "sha512-fVHZmtlOXc/vZG3Qnkx0auEPU+o5XLHgIOUPfHPP6lpJWepn76erz5u61UKI94E5MHgXtbjevR+rzRSXrCUU8Q==";
+        };
+        _k6umWyfG = {
+            "id" = "k6umWyfG";
+            "file" = "dynamicwaters-15.0.1-neoforge+26.2.jar";
+            "hash" = "sha512-yb7yVV4J+63F1BEm3S6tWOXalYF/wTBOvatsGy1d+m6Pn5UG44PNcKhPVgsqirjAa6rt+/mXEUsU2g3GUWcObQ==";
+        };
+        _VDJ1LJfe = {
+            "id" = "VDJ1LJfe";
+            "file" = "dynamicwaters-15.0.1-fabric+26.2.jar";
+            "hash" = "sha512-o8bMQwEB90UifUx6IbQYyinJMEfdtDKmw33ABuW3rn9R/bPN9QSoq5RnOxZgdEuajBYCEt+RERtI/WwjCVgySw==";
+        };
     in {
         "nJyFMhuX" = _nJyFMhuX;
         "H2g5ig6M" = _H2g5ig6M;
@@ -182,9 +242,24 @@ let
         "PqH3SUOJ" = _PqH3SUOJ;
         "4JBAyTIt" = _4JBAyTIt;
         "17rybxlY" = _17rybxlY;
-        "forge-1.20.1" = _PqH3SUOJ;
-        "neoforge-1.21.1" = _17rybxlY;
-        "fabric-1.21.1" = _4JBAyTIt;
+        "7RyqziOG" = _7RyqziOG;
+        "KBQuAg5t" = _KBQuAg5t;
+        "GrLOBwTx" = _GrLOBwTx;
+        "MYK9xITN" = _MYK9xITN;
+        "GCLwGjQ1" = _GCLwGjQ1;
+        "OQ3HMwg8" = _OQ3HMwg8;
+        "TnXrhKl0" = _TnXrhKl0;
+        "np5n1xBy" = _np5n1xBy;
+        "jJUtvBYq" = _jJUtvBYq;
+        "4lHbeQ5O" = _4lHbeQ5O;
+        "k6umWyfG" = _k6umWyfG;
+        "VDJ1LJfe" = _VDJ1LJfe;
+        "forge-1.20.1" = _TnXrhKl0;
+        "neoforge-1.21.1" = _jJUtvBYq;
+        "neoforge-26.2" = _k6umWyfG;
+        "fabric-1.21.1" = _4lHbeQ5O;
+        "fabric-1.20.1" = _np5n1xBy;
+        "fabric-26.2" = _VDJ1LJfe;
         "pkg-8.0.0" = _nJyFMhuX;
         "pkg-9.0.1" = _H2g5ig6M;
         "pkg-9.1.0" = _Tc6KoKAv;
@@ -207,7 +282,19 @@ let
         "pkg-13.1.1" = _r4iJrgbS;
         "pkg-14.0.0" = _26sbIsrg;
         "pkg-14.1.0" = _17rybxlY;
-        "default" = _17rybxlY;
+        "pkg-15.0.0-forge+1.20.1" = _7RyqziOG;
+        "pkg-15.0.0-fabric+1.20.1" = _KBQuAg5t;
+        "pkg-15.0.0-neoforge+1.21.1" = _GrLOBwTx;
+        "pkg-15.0.0-fabric+1.21.1" = _MYK9xITN;
+        "pkg-15.0.0-neoforge+26.2" = _GCLwGjQ1;
+        "pkg-15.0.0-fabric+26.2" = _OQ3HMwg8;
+        "pkg-15.0.1-forge+1.20.1" = _TnXrhKl0;
+        "pkg-15.0.1-fabric+1.20.1" = _np5n1xBy;
+        "pkg-15.0.1-neoforge+1.21.1" = _jJUtvBYq;
+        "pkg-15.0.1-fabric+1.21.1" = _4lHbeQ5O;
+        "pkg-15.0.1-neoforge+26.2" = _k6umWyfG;
+        "pkg-15.0.1-fabric+26.2" = _VDJ1LJfe;
+        "default" = _VDJ1LJfe;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dynamic-waters-realistic-flowing-rivers";

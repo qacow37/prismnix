@@ -641,6 +641,11 @@ let
             "file" = "clearviews-2.1.7+26.3.jar";
             "hash" = "sha512-T7Fj+xkOpwW6VlNZbXJzZIN9rJ4sBIE3yGUYh4JT1auJ8/Oxn8Dhxcp+Bxfq9TUznU/rvCPAhbhir84YasVsqg==";
         };
+        _gWSTzyTf = {
+            "id" = "gWSTzyTf";
+            "file" = "clearviews-2.1.9+26.4.x.jar";
+            "hash" = "sha512-CnYJ+J+s8CbOMyL3ab9pg0VJqzNDouAihE7eVNeXxzbJLwFEnSfoIRuLL9EHSYBpOmEuEZjjSFyw5Wl0yNmUuQ==";
+        };
     in {
         "nKuR3WHI" = _nKuR3WHI;
         "AcvcS9gI" = _AcvcS9gI;
@@ -770,6 +775,7 @@ let
         "mMxbmpfn" = _mMxbmpfn;
         "qpsakkze" = _qpsakkze;
         "gHc7YZ8a" = _gHc7YZ8a;
+        "gWSTzyTf" = _gWSTzyTf;
         "fabric-1.21.2" = _pM3x6ULc;
         "fabric-1.21.3" = _pM3x6ULc;
         "fabric-1.21" = _9XubQfnn;
@@ -789,6 +795,8 @@ let
         "fabric-26.1.2" = _mMxbmpfn;
         "fabric-26.2" = _qpsakkze;
         "fabric-26.3" = _gHc7YZ8a;
+        "fabric-26.4.1" = _gWSTzyTf;
+        "fabric-26.4" = _gWSTzyTf;
         "forge-1.21.3" = _jgvEHaJQ;
         "forge-1.21.4" = _jgvEHaJQ;
         "forge-1.21" = _GXwV3kwF;
@@ -822,7 +830,8 @@ let
         "pkg-2.1.7+26.1.2" = _mMxbmpfn;
         "pkg-2.1.7+26.2" = _qpsakkze;
         "pkg-2.1.7+26.3" = _gHc7YZ8a;
-        "default" = _gHc7YZ8a;
+        "pkg-2.1.9+26.4.x" = _gWSTzyTf;
+        "default" = _gWSTzyTf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "clearviews";

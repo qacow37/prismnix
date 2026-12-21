@@ -101,6 +101,11 @@ let
             "file" = "Water source Sight 26.3.zip";
             "hash" = "sha512-Vre//cUW9hrIw+LrZ+/mR1faLUlpWZfmB7SfhXVllqbExVANSh+/tRhqXDrbi0if89xlecW9GkO+uMVIV05S6w==";
         };
+        _C2THHUm2 = {
+            "id" = "C2THHUm2";
+            "file" = "Water source Sight 26.4.zip";
+            "hash" = "sha512-UJ+w7oGPVVZaPIX5BQnjSZip435d3p5c4INvujbve3LudJmNZJ09WmOiOpcbPrSY/bFEHSQCUVKguoADxYvikA==";
+        };
     in {
         "oHVsGypr" = _oHVsGypr;
         "6czRd5lx" = _6czRd5lx;
@@ -122,6 +127,7 @@ let
         "3LxiUDyq" = _3LxiUDyq;
         "VLRXNnee" = _VLRXNnee;
         "VVWN6i1C" = _VVWN6i1C;
+        "C2THHUm2" = _C2THHUm2;
         "minecraft-1.19" = _oHVsGypr;
         "minecraft-1.19.1" = _6czRd5lx;
         "minecraft-1.19.2" = _6czRd5lx;
@@ -151,6 +157,7 @@ let
         "minecraft-26.1.2" = _Q9wGsjNB;
         "minecraft-26.2" = _VLRXNnee;
         "minecraft-26.3" = _VVWN6i1C;
+        "minecraft-26.4" = _C2THHUm2;
         "pkg-1.19" = _oHVsGypr;
         "pkg-1.19.1-1.19.2" = _6czRd5lx;
         "pkg-1.19.3-1.19.4" = _CN3QewVK;
@@ -171,7 +178,8 @@ let
         "pkg-1.21-1.21.11" = _3LxiUDyq;
         "pkg-26.2" = _VLRXNnee;
         "pkg-26.3" = _VVWN6i1C;
-        "default" = _VVWN6i1C;
+        "pkg-26.4" = _C2THHUm2;
+        "default" = _C2THHUm2;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "water-source-sight";

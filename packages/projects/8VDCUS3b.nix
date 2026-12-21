@@ -1631,6 +1631,51 @@ let
             "file" = "lostcities-fabric-26.4-26.4-13.0.0-fabric.jar";
             "hash" = "sha512-AdxN4vjCYcpeJyJ9q5CV+wmOM1ybMugwxSVJkLgKI5RQkDqBX5Zwqr/KexIxiAGiGIrf8w4/XXGFsYj3vbEXWQ==";
         };
+        _mp9vpRIC = {
+            "id" = "mp9vpRIC";
+            "file" = "lostcities-1.20-7.5.13.jar";
+            "hash" = "sha512-vC024An98XvNTHXrTX6otogMrii1jKEDUp8ssDHK6lwsqNTUiBR00DXQup1Vj2ynM34Uf6xCg8QROGVUI5gB9g==";
+        };
+        _rUEZYuNv = {
+            "id" = "rUEZYuNv";
+            "file" = "lostcities-1.21-8.4.12.jar";
+            "hash" = "sha512-scH5Gtbl4w38JWWuS1c0fG5MK2Un9LyPr/njTo+eUYXswRDpCWFTPT89i1GKdBeWJVu+vP70N3+CcU0I7HSJCw==";
+        };
+        _O2TD7gl0 = {
+            "id" = "O2TD7gl0";
+            "file" = "26.1.2_neo-26.1.2-10.0.12.jar";
+            "hash" = "sha512-dJbiIHSHbs2Z6PJ2K1Sr+sctmO59Fcmy6djqxnAw7PSzZLhS88ElMn6ARhvN72VC2tcetFDfbCH7s8qPaqHBgQ==";
+        };
+        _sNYT0zFS = {
+            "id" = "sNYT0zFS";
+            "file" = "26.2_neo-26.2-11.0.9.jar";
+            "hash" = "sha512-YNbK9W7UBFSnFfAE+kTmfi0OQ63SIDSgxc+Bg6Xc3JJ7F+v7RMP1v1Ak7NDj2kZN7TTK6PA7wd5VnVuco4TJVQ==";
+        };
+        _bsSpvkSR = {
+            "id" = "bsSpvkSR";
+            "file" = "lostcities-fabric-26.2-26.2-11.0.9-fabric.jar";
+            "hash" = "sha512-ssVGq/nzi2v5V7W4DSZFs1sMIveQsmsYiIkUHM/Yv2fJ0w/kIWkOcyvzdHAp+WSWnWN8aAeDNWY0CsAvweCMTQ==";
+        };
+        _rFh48nFf = {
+            "id" = "rFh48nFf";
+            "file" = "26.3_neo-26.3-12.0.6.jar";
+            "hash" = "sha512-KNCos75VVthfDudj+xCI5jc+c7mfoqmxmreH77BV5koxwFQ9PtmmCNCEV9p/XMO53NWdFetP2ec98xdmYP9wVg==";
+        };
+        _P7cE21Os = {
+            "id" = "P7cE21Os";
+            "file" = "lostcities-fabric-26.3-26.3-12.0.6-fabric.jar";
+            "hash" = "sha512-/SjQKabqOJyscrYMzg2Dwv1VGc6ZG3e0K4vYovKgweoUoT23IU3LzHvihUshhHqgzQYd7iwer4FfqlN5aOicXw==";
+        };
+        _oafvhzoE = {
+            "id" = "oafvhzoE";
+            "file" = "26.4_neo-26.4-13.0.1.jar";
+            "hash" = "sha512-Ch9NM2k7GXYTtnJJI/ist8tXYaayTic7+2jIyE0Wtflo4XkxHpei/nflZA7tKD8h+3r7WlhdDnxWNsSQg9viOA==";
+        };
+        _vyy7PJuh = {
+            "id" = "vyy7PJuh";
+            "file" = "lostcities-fabric-26.4-26.4-13.0.1-fabric.jar";
+            "hash" = "sha512-Pq/WQZQXagB6cbzVLPvwCmg7hi895CtjVdTuz0PZcL1oJ/oIm0AkTDULmSqvGkhU4O1p4DmXqL0pffIO7l2BSA==";
+        };
     in {
         "AoqzC7cu" = _AoqzC7cu;
         "ShsObHA2" = _ShsObHA2;
@@ -1958,6 +2003,15 @@ let
         "zeph9PHV" = _zeph9PHV;
         "cx2jBoOs" = _cx2jBoOs;
         "OTTDaCa8" = _OTTDaCa8;
+        "mp9vpRIC" = _mp9vpRIC;
+        "rUEZYuNv" = _rUEZYuNv;
+        "O2TD7gl0" = _O2TD7gl0;
+        "sNYT0zFS" = _sNYT0zFS;
+        "bsSpvkSR" = _bsSpvkSR;
+        "rFh48nFf" = _rFh48nFf;
+        "P7cE21Os" = _P7cE21Os;
+        "oafvhzoE" = _oafvhzoE;
+        "vyy7PJuh" = _vyy7PJuh;
         "forge-1.10.2" = _9Ys8sRgg;
         "forge-1.11.2" = _9Ys8sRgg;
         "forge-1.12" = _JqmPP0Xj;
@@ -1975,17 +2029,17 @@ let
         "forge-1.19.2" = _dDJJO5fh;
         "forge-1.19.3" = _njP2MP1g;
         "forge-1.19.4" = _3c4YooOM;
-        "forge-1.20.1" = _s0oD2yIe;
+        "forge-1.20.1" = _mp9vpRIC;
         "neoforge-1.21" = _rcBuTD4B;
-        "neoforge-1.21.1" = _k28uF4xU;
+        "neoforge-1.21.1" = _rUEZYuNv;
         "neoforge-1.21.11" = _6GiJxBJP;
-        "neoforge-26.1.2" = _2dJm1AdC;
-        "neoforge-26.2" = _RvqtfFeX;
-        "neoforge-26.3" = _j8NQ6P3B;
-        "neoforge-26.4" = _cx2jBoOs;
-        "fabric-26.2" = _LlYyNArU;
-        "fabric-26.3" = _zeph9PHV;
-        "fabric-26.4" = _OTTDaCa8;
+        "neoforge-26.1.2" = _O2TD7gl0;
+        "neoforge-26.2" = _sNYT0zFS;
+        "neoforge-26.3" = _rFh48nFf;
+        "neoforge-26.4" = _oafvhzoE;
+        "fabric-26.2" = _bsSpvkSR;
+        "fabric-26.3" = _P7cE21Os;
+        "fabric-26.4" = _vyy7PJuh;
         "pkg-1.1x-0.0.1beta" = _AoqzC7cu;
         "pkg-1.1x-0.0.2beta" = _ShsObHA2;
         "pkg-1.1x-0.0.3beta" = _gAieoBFb;
@@ -2308,7 +2362,16 @@ let
         "pkg-26.3-12.0.5-fabric" = _zeph9PHV;
         "pkg-26.4-13.0.0" = _cx2jBoOs;
         "pkg-26.4-13.0.0-fabric" = _OTTDaCa8;
-        "default" = _OTTDaCa8;
+        "pkg-1.20-7.5.13" = _mp9vpRIC;
+        "pkg-1.21-8.4.12" = _rUEZYuNv;
+        "pkg-26.1.2-10.0.12" = _O2TD7gl0;
+        "pkg-26.2-11.0.9" = _sNYT0zFS;
+        "pkg-26.2-11.0.9-fabric" = _bsSpvkSR;
+        "pkg-26.3-12.0.6" = _rFh48nFf;
+        "pkg-26.3-12.0.6-fabric" = _P7cE21Os;
+        "pkg-26.4-13.0.1" = _oafvhzoE;
+        "pkg-26.4-13.0.1-fabric" = _vyy7PJuh;
+        "default" = _vyy7PJuh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "the-lost-cities";

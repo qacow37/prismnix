@@ -46,6 +46,61 @@ let
             "file" = "villager_clock_tower-1.0.3-fabric-1.21.11.jar";
             "hash" = "sha512-9p0q7BK9ExlA/h6fqiJv8ogdkqv6F4Ri6beIkpJzloQsj72OoX8fVfXXWANs9rxQ2b/5AjiqEvx6/mHJ3rTzoQ==";
         };
+        _9KVU2BGe = {
+            "id" = "9KVU2BGe";
+            "file" = "villager_clock_tower-1.0.3-fabric-1.20.1.jar";
+            "hash" = "sha512-OGjauLoUOEJOQmo61oxjpoT7C2WcIs8tfPePT/cDRjpPD/bLwCHblDmlFV8nz5egT6UK9pP8JTcbXa5giufiGQ==";
+        };
+        _skFazo4B = {
+            "id" = "skFazo4B";
+            "file" = "villager_clock_tower-1.0.3-fabric-1.21.1.jar";
+            "hash" = "sha512-0mLgJb60ch44pzE9fcm/EY5iS5PJZH5Nkr8ZqJmcCDKJGPYkYOtjOn2SGH0D6olcAXcPz5NYOk/XoeKi80uWQA==";
+        };
+        _tuWzODSM = {
+            "id" = "tuWzODSM";
+            "file" = "villager_clock_tower-1.0.3-neoforge-1.21.11.jar";
+            "hash" = "sha512-WA9Nznfs9Vg0nJGHvBN5oDO5kH4XML1i7tUXe9zcmpLURWjHiaqRAApKr2CRNEr0E0MM5sEpSZQN+tHEje+LKQ==";
+        };
+        _ScfJIvC8 = {
+            "id" = "ScfJIvC8";
+            "file" = "villager_clock_tower-1.0.3-fabric-26.1.2.jar";
+            "hash" = "sha512-sIh5jLzSRpjCahhkg0OYLHcpg/8LbhXerphqjCzlpeVaU7QW17KxIvQchlnetFqao4vhGaE2QdMMq+acwLOSWg==";
+        };
+        _9AE7Z99E = {
+            "id" = "9AE7Z99E";
+            "file" = "villager_clock_tower-1.0.3-neoforge-26.1.2.jar";
+            "hash" = "sha512-RV6ubFpiuDhG9kMiTNnWZ/S3v8btoJMMu9OMTgaSHzB1EYyXKQm4IDC3pN3GdkMt3w12zjM1nK/M0qtmTDJg+A==";
+        };
+        _bXGKb3Rn = {
+            "id" = "bXGKb3Rn";
+            "file" = "villager_clock_tower-1.0.3-fabric-26.2.jar";
+            "hash" = "sha512-ip+EHiv1GTTx+UWQKJZfYzgBnAr4GlAZqrHu3rXrMnYeDP5zsheHrTQb1nVp6SVhFdQ6W1pLyx3JSsWOPueSTw==";
+        };
+        _KnN8l9af = {
+            "id" = "KnN8l9af";
+            "file" = "villager_clock_tower-1.0.3-neoforge-26.2.jar";
+            "hash" = "sha512-MBDa2N3tfRfya2wkXSbIba4ruYdwM24wuXAmcK//rUCyhDyf7xux+4zSkqGdEZr4zEChiT6q+SET7L7SNJWJUw==";
+        };
+        _b8nj6awF = {
+            "id" = "b8nj6awF";
+            "file" = "villager_clock_tower-1.0.3-fabric-26.3.jar";
+            "hash" = "sha512-b7bzTYK8GCCd1w6g6oABhWETAhCA9O8UuzRne5tb2bO2jOXbvCjaGFCd28Y62U2jRmqhOdkVCO5pdSfJ9v1dsg==";
+        };
+        _WM8zcLfC = {
+            "id" = "WM8zcLfC";
+            "file" = "villager_clock_tower-1.0.3-neoforge-26.3.jar";
+            "hash" = "sha512-AfIzbBp2WLn3zQh+bESW98rJovrOcgd3bcnO+sT6lfZyXvQxVdnRZbtCAysfo5gmQGEuHiEG4XO0vCi8dWbUtQ==";
+        };
+        _19vvH0Cc = {
+            "id" = "19vvH0Cc";
+            "file" = "villager_clock_tower-1.0.3-fabric-26.4.jar";
+            "hash" = "sha512-vikepwAF9eAk0BKznkmJBouXjIeBUVMOPHbmAYir3kikiBXN0FzrDoydooSMAGS1Hkz2cep5rbj/PQFvr41OgQ==";
+        };
+        _2mEh2f3s = {
+            "id" = "2mEh2f3s";
+            "file" = "villager_clock_tower-1.0.3-neoforge-26.4.jar";
+            "hash" = "sha512-edKCfzNQVGNcttyXSGJ9HbWllXqbiuz08t7+PDPHwgUn7NEq+mLhcREmY9B3fbb7OV5FDS4flbCYiORuIbpTFg==";
+        };
     in {
         "S95rQeMd" = _S95rQeMd;
         "KMXMGvbZ" = _KMXMGvbZ;
@@ -56,18 +111,46 @@ let
         "l2WZ5ki6" = _l2WZ5ki6;
         "ST3N4iFE" = _ST3N4iFE;
         "7YHzxVzD" = _7YHzxVzD;
-        "fabric-1.20.1" = _S95rQeMd;
+        "9KVU2BGe" = _9KVU2BGe;
+        "skFazo4B" = _skFazo4B;
+        "tuWzODSM" = _tuWzODSM;
+        "ScfJIvC8" = _ScfJIvC8;
+        "9AE7Z99E" = _9AE7Z99E;
+        "bXGKb3Rn" = _bXGKb3Rn;
+        "KnN8l9af" = _KnN8l9af;
+        "b8nj6awF" = _b8nj6awF;
+        "WM8zcLfC" = _WM8zcLfC;
+        "19vvH0Cc" = _19vvH0Cc;
+        "2mEh2f3s" = _2mEh2f3s;
+        "fabric-1.20.1" = _9KVU2BGe;
         "fabric-1.21.8" = _l2WZ5ki6;
         "fabric-1.21.10" = _ST3N4iFE;
         "fabric-1.21.11" = _7YHzxVzD;
+        "fabric-1.21.1" = _skFazo4B;
+        "fabric-1.21" = _skFazo4B;
+        "fabric-26.1.2" = _ScfJIvC8;
+        "fabric-26.1.1" = _ScfJIvC8;
+        "fabric-26.1" = _ScfJIvC8;
+        "fabric-26.2" = _bXGKb3Rn;
+        "fabric-26.3" = _b8nj6awF;
+        "fabric-26.4.1" = _19vvH0Cc;
+        "fabric-26.4" = _19vvH0Cc;
         "forge-1.20.1" = _KMXMGvbZ;
         "neoforge-1.21.1" = _AYxuAkcP;
         "neoforge-1.21.4" = _qr3B6Nqv;
         "neoforge-1.21.8" = _rJpvJSDC;
+        "neoforge-1.21.11" = _tuWzODSM;
+        "neoforge-26.1.2" = _9AE7Z99E;
+        "neoforge-26.1.1" = _9AE7Z99E;
+        "neoforge-26.1" = _9AE7Z99E;
+        "neoforge-26.2" = _KnN8l9af;
+        "neoforge-26.3" = _WM8zcLfC;
+        "neoforge-26.4.1" = _2mEh2f3s;
+        "neoforge-26.4" = _2mEh2f3s;
         "pkg-1.0.0" = _S95rQeMd;
         "pkg-1.0.2" = _7YHzxVzD;
-        "pkg-1.0.3" = _l2WZ5ki6;
-        "default" = _7YHzxVzD;
+        "pkg-1.0.3" = _2mEh2f3s;
+        "default" = _2mEh2f3s;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "villager-clock-tower";

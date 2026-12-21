@@ -196,6 +196,11 @@ let
             "file" = "hyperlightdriftas_mod_menu-2.13.3-fabric-26.3.jar";
             "hash" = "sha512-BDEF7+z2GdUeSzTEMHy1S1aLsMlRTIXX+YWmMSiNxD3TAEfsfL9n9B1MDe7xTdwW/knFWGHJtPMK8Dge2SDfKg==";
         };
+        _pwWQnKdY = {
+            "id" = "pwWQnKdY";
+            "file" = "hyperlightdriftas_mod_menu-2.13.3-fabric-26.4.1.jar";
+            "hash" = "sha512-22aF+GLUSXDsyWvvKyBfXI3ohuJ4Ny7JakeW7Vu+VGM3K2BwJGXWlcXUfevSCL7txiSMTgvMTwhcPx71lOHFBg==";
+        };
     in {
         "Q8jp8jCv" = _Q8jp8jCv;
         "5PLyJLcN" = _5PLyJLcN;
@@ -236,6 +241,7 @@ let
         "7UblpgTH" = _7UblpgTH;
         "uw4t8wps" = _uw4t8wps;
         "yU9DYrpm" = _yU9DYrpm;
+        "pwWQnKdY" = _pwWQnKdY;
         "neoforge-1.20.4" = _5PLyJLcN;
         "neoforge-1.20.6" = _1mHOPSwY;
         "neoforge-1.21.1" = _jN1d7DPB;
@@ -245,6 +251,7 @@ let
         "neoforge-26.3" = _uw4t8wps;
         "fabric-26.1.2" = _5v3MN6Mi;
         "fabric-26.3" = _yU9DYrpm;
+        "fabric-26.4.1" = _pwWQnKdY;
         "pkg-2.4.2" = _Q8jp8jCv;
         "pkg-2.4.3" = _5PLyJLcN;
         "pkg-2.6" = _Zqj80zUV;
@@ -278,8 +285,8 @@ let
         "pkg-2.12.4" = _ntoI1kwc;
         "pkg-2.13.0" = _qWH7kJtJ;
         "pkg-2.13.1" = _7UblpgTH;
-        "pkg-2.13.3" = _yU9DYrpm;
-        "default" = _yU9DYrpm;
+        "pkg-2.13.3" = _pwWQnKdY;
+        "default" = _pwWQnKdY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hyperlightdriftas-mod-menu";

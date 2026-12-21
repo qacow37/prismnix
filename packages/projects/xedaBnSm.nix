@@ -621,6 +621,21 @@ let
             "file" = "papi-neoforge-26.4-1.4.0.jar";
             "hash" = "sha512-WgAtF0TYQ1kYMZF2s3bKm++lTYcbxa16cO0UKt/JlvA2QzkKg3jAv2P8cANQdHtqV0bSnMGITYsKX1cB9fzZxw==";
         };
+        _cJKIl6km = {
+            "id" = "cJKIl6km";
+            "file" = "papi-forge-1.20.1-1.4.1.jar";
+            "hash" = "sha512-256WE/StLYhChannBldaIxKYtCrHa4By+AKvxv3ZfNdUVLOyMkt1pbDPbCA5JHjLaEL0rGS5FuiUPvd210JGQg==";
+        };
+        _fehD1kkt = {
+            "id" = "fehD1kkt";
+            "file" = "papi-forge-1.19.2-1.4.1.jar";
+            "hash" = "sha512-uoghp4VZfZmNE9U3JQEj9X69aP9OM3xT6X8OeyN4jZ5uzTtLzvhpl9VMxI1LyucPhZ4JqfKmC6VlTu6A33CvWA==";
+        };
+        _vhvfCawv = {
+            "id" = "vhvfCawv";
+            "file" = "papi-forge-1.18.2-1.4.1.jar";
+            "hash" = "sha512-ak4CkwNAtAfNzSkniIBcWNwoLZLcFJ/xPDFHMwio2c6mc2Mo4sBJ7mGKK+AAouVWnadG+8j6pP0bqHDLO4+obQ==";
+        };
     in {
         "Xrz5hb9m" = _Xrz5hb9m;
         "76WXJ2k0" = _76WXJ2k0;
@@ -746,18 +761,21 @@ let
         "PRe0XSaU" = _PRe0XSaU;
         "S8i26bK5" = _S8i26bK5;
         "eLLp2HXp" = _eLLp2HXp;
-        "forge-1.20.1" = _rB960BaJ;
-        "forge-1.20.2" = _rB960BaJ;
-        "forge-1.20.3" = _rB960BaJ;
-        "forge-1.20.4" = _rB960BaJ;
+        "cJKIl6km" = _cJKIl6km;
+        "fehD1kkt" = _fehD1kkt;
+        "vhvfCawv" = _vhvfCawv;
+        "forge-1.20.1" = _cJKIl6km;
+        "forge-1.20.2" = _cJKIl6km;
+        "forge-1.20.3" = _cJKIl6km;
+        "forge-1.20.4" = _cJKIl6km;
         "forge-1.20.5" = _QKOXownH;
         "forge-1.20.6" = _QKOXownH;
-        "forge-1.18.2" = _AKjwcmG5;
-        "forge-1.19" = _2bDaVg7g;
-        "forge-1.19.1" = _2bDaVg7g;
-        "forge-1.19.2" = _2bDaVg7g;
-        "forge-1.19.3" = _2bDaVg7g;
-        "forge-1.19.4" = _2bDaVg7g;
+        "forge-1.18.2" = _vhvfCawv;
+        "forge-1.19" = _fehD1kkt;
+        "forge-1.19.1" = _fehD1kkt;
+        "forge-1.19.2" = _fehD1kkt;
+        "forge-1.19.3" = _fehD1kkt;
+        "forge-1.19.4" = _fehD1kkt;
         "forge-1.15.2" = _UynhAKIJ;
         "forge-1.16" = _UynhAKIJ;
         "forge-1.16.1" = _UynhAKIJ;
@@ -941,7 +959,10 @@ let
         "pkg-neoforge-26.1-1.4.0" = _PRe0XSaU;
         "pkg-neoforge-26.3-1.4.0" = _S8i26bK5;
         "pkg-neoforge-26.4-1.4.0" = _eLLp2HXp;
-        "default" = _eLLp2HXp;
+        "pkg-forge-1.20.1-1.4.1" = _cJKIl6km;
+        "pkg-forge-1.19.2-1.4.1" = _fehD1kkt;
+        "pkg-forge-1.18.2-1.4.1" = _vhvfCawv;
+        "default" = _vhvfCawv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "put-a-plug-in-it!";

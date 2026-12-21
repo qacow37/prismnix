@@ -176,6 +176,16 @@ let
             "file" = "cobblemon-leaderboards-fabric-4.3.1.jar";
             "hash" = "sha512-B1obP2qXh3bXzBP4IGsM672EzBDH39ip5JVzZdA6PX9oDgOXWTFzlIIxS7OlKYcF/Rh0CKFdSxNHm1Xn+WzCwQ==";
         };
+        _Pu1xUFGM = {
+            "id" = "Pu1xUFGM";
+            "file" = "cobblemon-leaderboards-fabric-4.3.2.jar";
+            "hash" = "sha512-4UG2kWHz2R6lPlFWH1Hw3/o+C0kRL7vE9TdPRLrDGamxysnwwERopNPQrhEcna1qd5fFiWFIFa7ifH0ps6xJlw==";
+        };
+        _EonABZDY = {
+            "id" = "EonABZDY";
+            "file" = "cobblemon-leaderboards-neoforge-4.3.2.jar";
+            "hash" = "sha512-CPvQ/+YUZJsATDAQqEzxMmZYiN4vDzR3PHCa3M9PIvo1Mco/5HFTMeP/PGKNGqjh5dIGh53E4+Pz2GaUN5vLIQ==";
+        };
     in {
         "tsK8cgoK" = _tsK8cgoK;
         "5NFHjf5w" = _5NFHjf5w;
@@ -212,8 +222,10 @@ let
         "6g6MPIuE" = _6g6MPIuE;
         "hblWCoTa" = _hblWCoTa;
         "8GeAMLEH" = _8GeAMLEH;
-        "neoforge-1.21.1" = _hblWCoTa;
-        "fabric-1.21.1" = _8GeAMLEH;
+        "Pu1xUFGM" = _Pu1xUFGM;
+        "EonABZDY" = _EonABZDY;
+        "neoforge-1.21.1" = _EonABZDY;
+        "fabric-1.21.1" = _Pu1xUFGM;
         "pkg-1.0" = _5NFHjf5w;
         "pkg-1.1" = _g5OcScCu;
         "pkg-1.2" = _4hI30SOC;
@@ -232,7 +244,9 @@ let
         "pkg-4.2" = _60Csr1n0;
         "pkg-4.3" = _6g6MPIuE;
         "pkg-4.3.1" = _8GeAMLEH;
-        "default" = _8GeAMLEH;
+        "pkg-4.3.2+1.21.1-fabric" = _Pu1xUFGM;
+        "pkg-4.3.2+1.21.1-neoforge" = _EonABZDY;
+        "default" = _EonABZDY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-leaderboards";

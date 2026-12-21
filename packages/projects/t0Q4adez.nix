@@ -121,6 +121,31 @@ let
             "file" = "soundboardplus-26.4-2.0.jar";
             "hash" = "sha512-OkMe5mfDD5XuDa+tNW4wZFGTDbiGuWXwiDdjoe/FenVvbkYi136oigFAisFeQZ7FH5NReS1NUB0H0buVE8pcJA==";
         };
+        _gVnMrcxw = {
+            "id" = "gVnMrcxw";
+            "file" = "soundboardplus-1.21.11-2.1.jar";
+            "hash" = "sha512-y+Ri3/WFi+mw8GmS/kezyoXx6RcSgyOKx9MJFn1JQbXWSC4ei6bPnYhTKKzD6kkhKMMszX/Gd6+QPHGmEarmQA==";
+        };
+        _PoeUsIzz = {
+            "id" = "PoeUsIzz";
+            "file" = "soundboardplus-26.1.x-2.1.jar";
+            "hash" = "sha512-QlWekMsUFhg5Ep2ETjhoqH8K/GgNHLpaPRA0meisk8LVhI7SqyEEbh+dt36viMha/0MukWFGa9niET8MuSLX+A==";
+        };
+        _2ELmGaij = {
+            "id" = "2ELmGaij";
+            "file" = "soundboardplus-26.2-2.1.jar";
+            "hash" = "sha512-5kTE6Zb90/nFzM9B3Y7dTRvznb+7pOAsRppPQU7dWqZVTjnFb+zdztNxJkrRi2IxshWLLQcMtGJ2/A97h+mQtQ==";
+        };
+        _KgLhX2DK = {
+            "id" = "KgLhX2DK";
+            "file" = "soundboardplus-26.3-2.1.jar";
+            "hash" = "sha512-pkmdn4a+jjSuwxSGMZsXJvRawfs0E9F2Epe5423Ef7lNH79S9Yjw78e1UgjJ9vUpYhrHJY8Um81GsSPyoc5bAA==";
+        };
+        _doYxVarJ = {
+            "id" = "doYxVarJ";
+            "file" = "soundboardplus-26.4-2.1.jar";
+            "hash" = "sha512-WvfuQGLzP7Zmu1Q/BBIs3lZF0pdhT6QcpJ3zLkkEHfyLHtZcMdXR8QOmaSCtc8B9qt+AXHgKpU3iTnq5vx0YFw==";
+        };
     in {
         "YD6gnP3x" = _YD6gnP3x;
         "aU2bUInb" = _aU2bUInb;
@@ -146,13 +171,19 @@ let
         "viF6JchI" = _viF6JchI;
         "kpu9FmRQ" = _kpu9FmRQ;
         "j1z2Ap1i" = _j1z2Ap1i;
-        "fabric-1.21.11" = _Yj69Gsyz;
-        "fabric-26.1" = _rlTer7kf;
-        "fabric-26.1.1" = _rlTer7kf;
-        "fabric-26.1.2" = _rlTer7kf;
-        "fabric-26.2" = _viF6JchI;
-        "fabric-26.3" = _kpu9FmRQ;
-        "fabric-26.4" = _j1z2Ap1i;
+        "gVnMrcxw" = _gVnMrcxw;
+        "PoeUsIzz" = _PoeUsIzz;
+        "2ELmGaij" = _2ELmGaij;
+        "KgLhX2DK" = _KgLhX2DK;
+        "doYxVarJ" = _doYxVarJ;
+        "fabric-1.21.11" = _gVnMrcxw;
+        "fabric-26.1" = _PoeUsIzz;
+        "fabric-26.1.1" = _PoeUsIzz;
+        "fabric-26.1.2" = _PoeUsIzz;
+        "fabric-26.2" = _2ELmGaij;
+        "fabric-26.3" = _KgLhX2DK;
+        "fabric-26.4" = _doYxVarJ;
+        "fabric-26.4.1" = _doYxVarJ;
         "pkg-1.0-1.21.11" = _YD6gnP3x;
         "pkg-26.1-1.0.1" = _aU2bUInb;
         "pkg-26.1.1-1.0.1" = _cDkgSa7h;
@@ -177,7 +208,12 @@ let
         "pkg-26.2-2.0" = _viF6JchI;
         "pkg-26.3-2.0" = _kpu9FmRQ;
         "pkg-26.4-2.0" = _j1z2Ap1i;
-        "default" = _j1z2Ap1i;
+        "pkg-1.21.11-2.1" = _gVnMrcxw;
+        "pkg-26.1.x-2.1" = _PoeUsIzz;
+        "pkg-26.2-2.1" = _2ELmGaij;
+        "pkg-26.3-2.1" = _KgLhX2DK;
+        "pkg-26.4-2.1" = _doYxVarJ;
+        "default" = _doYxVarJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "soundboardplus";

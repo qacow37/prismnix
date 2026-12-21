@@ -81,6 +81,26 @@ let
             "file" = "LeadBreakAlert-3.0.0.jar";
             "hash" = "sha512-NSEpOTKwU6dLAm2bzy429KDu7SEKSv9mj8TaEomC1DGA3WR7ncIdmj1ZbVSUMmRhyqnlNmrxXVPgTr5t1QMBBQ==";
         };
+        _wMHWMzux = {
+            "id" = "wMHWMzux";
+            "file" = "LeadBreakAlert-4.0.0.jar";
+            "hash" = "sha512-dL0PvyaH9mprxOfdRifSPhM+miQwagCo0l/cc21OGDBwTj09LnuM2lGXdAfpOtQl64CuQZ/lFJceAFZpAS8GTg==";
+        };
+        _R1QmsJJL = {
+            "id" = "R1QmsJJL";
+            "file" = "LeadBreakAlert-4.0.0.jar";
+            "hash" = "sha512-oqbytaJ/SU6NZOqTg6PeOWc18u05ahP4vjz5YSMnfBNKADnbLqoE6rWEkdCPcxJHkpiwt63A38xxdWsN+ftCtQ==";
+        };
+        _VzyXo881 = {
+            "id" = "VzyXo881";
+            "file" = "LeadBreakAlert-5.0.0.jar";
+            "hash" = "sha512-jRpQbftVWav4+t3hTw9os0BJ91JFDyityIXW11UYgxNUa7BDpamf3RbrRsOe6kshhoRCHLU7Y+ObcFxVJuEkKA==";
+        };
+        _KbDjcPVI = {
+            "id" = "KbDjcPVI";
+            "file" = "LeadBreakAlert-5.0.0.jar";
+            "hash" = "sha512-2cQMvCIyw1TegwANam47hRPv/ldktghdp9vPBoN1xWsrN5XLYFdIJFsi8DbpkxgebiRC4PDAVXFGw7+pCnhepg==";
+        };
     in {
         "X6mGsLwU" = _X6mGsLwU;
         "qfUaKReU" = _qfUaKReU;
@@ -98,6 +118,10 @@ let
         "WpfHTJLi" = _WpfHTJLi;
         "sxGhWTC0" = _sxGhWTC0;
         "t1KjozAE" = _t1KjozAE;
+        "wMHWMzux" = _wMHWMzux;
+        "R1QmsJJL" = _R1QmsJJL;
+        "VzyXo881" = _VzyXo881;
+        "KbDjcPVI" = _KbDjcPVI;
         "neoforge-1.21.1" = _X6mGsLwU;
         "neoforge-1.21.5" = _MDYxc1d1;
         "neoforge-1.21.6" = _2SrFKAvm;
@@ -108,6 +132,9 @@ let
         "neoforge-1.21.11" = _WpfHTJLi;
         "neoforge-26.1" = _t1KjozAE;
         "neoforge-26.1.1" = _t1KjozAE;
+        "neoforge-26.2" = _R1QmsJJL;
+        "neoforge-26.4" = _KbDjcPVI;
+        "neoforge-26.4.1" = _KbDjcPVI;
         "fabric-1.21.1" = _qfUaKReU;
         "fabric-1.21.5" = _116DwE1A;
         "fabric-1.21.6" = _KGI0wYkQ;
@@ -118,6 +145,9 @@ let
         "fabric-1.21.11" = _bHHHVU5B;
         "fabric-26.1" = _sxGhWTC0;
         "fabric-26.1.1" = _sxGhWTC0;
+        "fabric-26.2" = _wMHWMzux;
+        "fabric-26.4" = _VzyXo881;
+        "fabric-26.4.1" = _VzyXo881;
         "pkg-1.0.0+neoforge" = _pMYuPtZX;
         "pkg-1.0.0+fabric" = _Am7VEwEO;
         "pkg-1.1.0+fabric" = _sNPiZOga;
@@ -126,7 +156,11 @@ let
         "pkg-2.0.0+neoforge" = _WpfHTJLi;
         "pkg-3.0.0+fabric" = _sxGhWTC0;
         "pkg-3.0.0+neoforge" = _t1KjozAE;
-        "default" = _t1KjozAE;
+        "pkg-4.0.0+fabric" = _wMHWMzux;
+        "pkg-4.0.0+neoforge" = _R1QmsJJL;
+        "pkg-5.0.0+fabric" = _VzyXo881;
+        "pkg-5.0.0+neoforge" = _KbDjcPVI;
+        "default" = _KbDjcPVI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lead-break-alert";

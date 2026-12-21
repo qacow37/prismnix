@@ -221,6 +221,16 @@ let
             "file" = "vibrantparrots-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-JCp/USoRxnh0sUbxkZE/osDdihf9ufpAbrdTtixrCflZINHQbofHJ+wIzI3FzFOwBZW3zkLcmeWt8ylsmXqtKg==";
         };
+        _9AJYQYAg = {
+            "id" = "9AJYQYAg";
+            "file" = "vibrantparrots-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-UXOt4BVz9oDfKbnU1+0FDoceYnkGua08yv13ms1YMO0jvLa6fc7WOHY3uENeeLpdjip6wTbLMR8o3bCh+EDK9A==";
+        };
+        _cuyjdWIy = {
+            "id" = "cuyjdWIy";
+            "file" = "vibrantparrots-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-7n+2R2QKRqKJzMELp7cDXUSzYnrnkCOJgyurIDcpX63GH+4wjk/OmUelBI7QdV5geOJQTvy3IsGM53Cis85evg==";
+        };
     in {
         "XeKTVFJn" = _XeKTVFJn;
         "AgRHOIKM" = _AgRHOIKM;
@@ -266,6 +276,8 @@ let
         "I6FpZrWE" = _I6FpZrWE;
         "lW2vTktI" = _lW2vTktI;
         "54oixPTR" = _54oixPTR;
+        "9AJYQYAg" = _9AJYQYAg;
+        "cuyjdWIy" = _cuyjdWIy;
         "fabric-26.1" = _bQONWWzb;
         "fabric-26.1.1" = _bQONWWzb;
         "fabric-26.1.2" = _bQONWWzb;
@@ -273,7 +285,8 @@ let
         "fabric-26.2" = _PmKdLc7N;
         "fabric-1.21.1" = _I6FpZrWE;
         "fabric-26.3" = _C29qzGqm;
-        "fabric-26.4" = _lW2vTktI;
+        "fabric-26.4" = _cuyjdWIy;
+        "fabric-26.4.1" = _cuyjdWIy;
         "neoforge-26.1" = _sC8PXAPN;
         "neoforge-26.1.1" = _sC8PXAPN;
         "neoforge-26.1.2" = _sC8PXAPN;
@@ -281,7 +294,8 @@ let
         "neoforge-26.2" = _CTL4KBBf;
         "neoforge-1.21.1" = _b6AKB9De;
         "neoforge-26.3" = _yUxXn9VM;
-        "neoforge-26.4" = _54oixPTR;
+        "neoforge-26.4" = _9AJYQYAg;
+        "neoforge-26.4.1" = _9AJYQYAg;
         "pkg-26.1.0" = _AgRHOIKM;
         "pkg-21.11.0" = _I5XfvLqJ;
         "pkg-26.2.0" = _zLgn7fXM;
@@ -304,7 +318,8 @@ let
         "pkg-26.1.6" = _bQONWWzb;
         "pkg-21.1.4" = _I6FpZrWE;
         "pkg-26.4.0" = _54oixPTR;
-        "default" = _54oixPTR;
+        "pkg-26.4.1" = _cuyjdWIy;
+        "default" = _cuyjdWIy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vibrant-parrots";

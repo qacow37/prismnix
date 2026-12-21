@@ -71,6 +71,16 @@ let
             "file" = "some-more-enchantments-2.0.jar";
             "hash" = "sha512-DptzyeonttK2qtaBfEQcMRmbVX+zFjxtCAyCxF9Xy4WJwa7UsHkzDju8ZuNk4teEkk9JdrC8QzlVOxA+55qQ0A==";
         };
+        _bIWIWzTD = {
+            "id" = "bIWIWzTD";
+            "file" = "Some More Echantments v2.2.zip";
+            "hash" = "sha512-CEf9yR7GrBHDPjt+rq9N56ryAXirM9kAbakXuNfns3fAY6J7M1y+XykulkoxbauXkXzYExX4BJ+/+hqHWKk4tA==";
+        };
+        _1jLTHOMM = {
+            "id" = "1jLTHOMM";
+            "file" = "some-more-enchantments-2.2.jar";
+            "hash" = "sha512-j/0yIZWiNf01VsPDiK2a/o1GUSnViMYfSEysUvwsJvIDZiJ3+AonixkZZm1RtaaAYJTHrrNXzq7dOmbukiulCQ==";
+        };
     in {
         "Fh2y1JQr" = _Fh2y1JQr;
         "WoZKofs8" = _WoZKofs8;
@@ -86,20 +96,32 @@ let
         "GX9EpgxL" = _GX9EpgxL;
         "QCK7d8Ky" = _QCK7d8Ky;
         "dYQlzD5b" = _dYQlzD5b;
+        "bIWIWzTD" = _bIWIWzTD;
+        "1jLTHOMM" = _1jLTHOMM;
         "datapack-24w18a" = _MoaJb1ZN;
         "datapack-24w19a" = _HsCCqn0o;
         "datapack-24w19b" = _HsCCqn0o;
         "datapack-1.21" = _XDf05oeo;
         "datapack-1.21.5" = _rpzfba62;
         "datapack-1.21.9" = _QCK7d8Ky;
+        "datapack-26.4.1" = _bIWIWzTD;
+        "datapack-26.4" = _bIWIWzTD;
         "fabric-1.21.5" = _GX9EpgxL;
         "fabric-1.21.9" = _dYQlzD5b;
+        "fabric-26.4.1" = _1jLTHOMM;
+        "fabric-26.4" = _1jLTHOMM;
         "forge-1.21.5" = _GX9EpgxL;
         "forge-1.21.9" = _dYQlzD5b;
+        "forge-26.4.1" = _1jLTHOMM;
+        "forge-26.4" = _1jLTHOMM;
         "neoforge-1.21.5" = _GX9EpgxL;
         "neoforge-1.21.9" = _dYQlzD5b;
+        "neoforge-26.4.1" = _1jLTHOMM;
+        "neoforge-26.4" = _1jLTHOMM;
         "quilt-1.21.5" = _GX9EpgxL;
         "quilt-1.21.9" = _dYQlzD5b;
+        "quilt-26.4.1" = _1jLTHOMM;
+        "quilt-26.4" = _1jLTHOMM;
         "pkg-1.0" = _Fh2y1JQr;
         "pkg-1.2" = _WoZKofs8;
         "pkg-1.3" = _MoaJb1ZN;
@@ -114,7 +136,9 @@ let
         "pkg-1.9.2+mod" = _GX9EpgxL;
         "pkg-2.0" = _QCK7d8Ky;
         "pkg-2.0+mod" = _dYQlzD5b;
-        "default" = _dYQlzD5b;
+        "pkg-2.1" = _bIWIWzTD;
+        "pkg-2.1+mod" = _1jLTHOMM;
+        "default" = _1jLTHOMM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "some-more-enchantments";

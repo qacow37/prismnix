@@ -116,6 +116,11 @@ let
             "file" = "SimpleSorter-fabric-mc26.2-1.4.1.jar";
             "hash" = "sha512-vF288CI7rNEzZbaXVI/wjhM0EeRZpAlnrtd6BB5f+WWfDD4AHA/qjaSadQ/CJx3h8Iwi/ZTyt34ye6i6/OJeZQ==";
         };
+        _w7txM8UX = {
+            "id" = "w7txM8UX";
+            "file" = "SimpleSorter-neoforge-mc26.4.1-1.4.1.jar";
+            "hash" = "sha512-JdDvGui5fWNR4hVCgfScrcj4esyRqX7nbNyIPN3rqnpgSqY0BhVhEvWb+DjV8r2u3JO6Gor8wsHgY85hDf/9QQ==";
+        };
     in {
         "Km9zy0N3" = _Km9zy0N3;
         "5bbnSBBz" = _5bbnSBBz;
@@ -140,6 +145,7 @@ let
         "kCj6C6uJ" = _kCj6C6uJ;
         "PhHtmCwb" = _PhHtmCwb;
         "cXEeO2LW" = _cXEeO2LW;
+        "w7txM8UX" = _w7txM8UX;
         "neoforge-1.21.1" = _bT2PcnmL;
         "neoforge-1.21.2" = _Km9zy0N3;
         "neoforge-1.21.3" = _Km9zy0N3;
@@ -152,6 +158,7 @@ let
         "neoforge-1.21.10" = _hHKvVplI;
         "neoforge-26.1.2" = _i9nIZdHc;
         "neoforge-26.2" = _kCj6C6uJ;
+        "neoforge-26.4.1" = _w7txM8UX;
         "fabric-1.21.11" = _RtYHwkMO;
         "fabric-26.1.2" = _PhHtmCwb;
         "fabric-26.2" = _cXEeO2LW;
@@ -163,8 +170,8 @@ let
         "pkg-1.3.1" = _jeTIldoT;
         "pkg-1.3.2" = _goYlBIs8;
         "pkg-1.4.0" = _dbXmcof4;
-        "pkg-1.4.1" = _cXEeO2LW;
-        "default" = _cXEeO2LW;
+        "pkg-1.4.1" = _w7txM8UX;
+        "default" = _w7txM8UX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simplesorter";

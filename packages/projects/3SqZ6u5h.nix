@@ -166,6 +166,11 @@ let
             "file" = "ApolloClient-v1.3.1.b21-2026-11-06.jar";
             "hash" = "sha512-QdEEeoblKRFhktNtj5YioAYLR2V0w6IKLR/I7RCaqCI4+VM4Zv1ef8t20/inq9ueN+pXHN0tZxmHeOab0kqovg==";
         };
+        _gwzwfrwL = {
+            "id" = "gwzwfrwL";
+            "file" = "ApolloClient-v1.3.1.b21-2026-12-19.jar";
+            "hash" = "sha512-4jLf/tnf05vn39KrwANRjvz9K5saYFAOMuFW88ccBg36/LxemkK9hpkzPfRRB8JtnL364i68apQcoN9qom0rKw==";
+        };
     in {
         "Cd2ejTv3" = _Cd2ejTv3;
         "ER9K54qq" = _ER9K54qq;
@@ -200,7 +205,8 @@ let
         "8ueao5Sj" = _8ueao5Sj;
         "loEhLpTL" = _loEhLpTL;
         "txirT2Wx" = _txirT2Wx;
-        "forge-1.7.10" = _txirT2Wx;
+        "gwzwfrwL" = _gwzwfrwL;
+        "forge-1.7.10" = _gwzwfrwL;
         "pkg-1.2.6b" = _H6hhSjqx;
         "pkg-1.2.7.b50" = _zKctGPxF;
         "pkg-1.2.7.b51" = _6hxbL5Or;
@@ -223,8 +229,8 @@ let
         "pkg-1.3.1.b18" = _fPUY6T0Z;
         "pkg-1.3.1.b19" = _8ueao5Sj;
         "pkg-1.3.1.b20" = _loEhLpTL;
-        "pkg-1.3.1.b21" = _txirT2Wx;
-        "default" = _txirT2Wx;
+        "pkg-1.3.1.b21" = _gwzwfrwL;
+        "default" = _gwzwfrwL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "db-apollo-client";

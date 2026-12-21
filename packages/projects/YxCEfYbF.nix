@@ -211,6 +211,26 @@ let
             "file" = "armorquickswap-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-OXNV5f5CSwgTiv5H4x7Qll9TFrPgKZt71lifGveShFviHUj8tzlb5m6p3bHSrN49mOH7Vhz5ZePrmitlX0kaOg==";
         };
+        _d0ABBtw0 = {
+            "id" = "d0ABBtw0";
+            "file" = "armorquickswap-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-x0sGBMtMR6i77BsQcD45c84VpMmni8VQAl4SLc9J7cXeDm6jMCNHPsMRkrP4LafStfzZjfbXeM0E59pMhhcGwQ==";
+        };
+        _459qvRnj = {
+            "id" = "459qvRnj";
+            "file" = "armorquickswap-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-v3/zx2YQI+ALOSG8Z5k6aV7RuUo7nM3oXa6Uk63CQAl9AC3FsBRmqlqkwcArpzNTqtwQHXdfDcPP96308MUVow==";
+        };
+        _Bo6rLR47 = {
+            "id" = "Bo6rLR47";
+            "file" = "armorquickswap-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-s0KwxiiZjFNeCJMIb5uvzY6i+vwuzrqtdt8MyNPcUK8ekFCIVMcW94ap3rimkYPUluLnCnjcmt8VV/vG7c3WMg==";
+        };
+        _WcevGG7d = {
+            "id" = "WcevGG7d";
+            "file" = "armorquickswap-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-mdqObHKo215iEuhYCQGi0tZPGGwjn5qF6onEv5VxE/aDCpv9SoluMeKVzqcw7QT+ASdviMchRZV71nS+QGXNEg==";
+        };
     in {
         "9i9yy3k6" = _9i9yy3k6;
         "Vu1rXzKH" = _Vu1rXzKH;
@@ -254,6 +274,10 @@ let
         "UmHPXuBm" = _UmHPXuBm;
         "AvOeczfV" = _AvOeczfV;
         "BfNHveEe" = _BfNHveEe;
+        "d0ABBtw0" = _d0ABBtw0;
+        "459qvRnj" = _459qvRnj;
+        "Bo6rLR47" = _Bo6rLR47;
+        "WcevGG7d" = _WcevGG7d;
         "fabric-1.21.10" = _J44RHXea;
         "fabric-1.20.1" = _vjvvLrPH;
         "fabric-1.21.1" = _oGfnV6U2;
@@ -267,7 +291,8 @@ let
         "fabric-26.1.2" = _iWbW2wFH;
         "fabric-26.2" = _Qv0E8c8T;
         "fabric-26.3" = _Dqd2Tc8v;
-        "fabric-26.4" = _AvOeczfV;
+        "fabric-26.4" = _WcevGG7d;
+        "fabric-26.4.1" = _WcevGG7d;
         "neoforge-1.21.10" = _u0y8hYcO;
         "neoforge-1.21.1" = _DZi1Jm4Y;
         "neoforge-1.21.3" = _qz9GYK7A;
@@ -280,7 +305,8 @@ let
         "neoforge-26.1.2" = _jIiNohGO;
         "neoforge-26.2" = _uEIFvxLo;
         "neoforge-26.3" = _UmHPXuBm;
-        "neoforge-26.4" = _BfNHveEe;
+        "neoforge-26.4" = _Bo6rLR47;
+        "neoforge-26.4.1" = _Bo6rLR47;
         "forge-1.20.1" = _WnJD8rBH;
         "pkg-21.10.0" = _Vu1rXzKH;
         "pkg-v8.0.0-1.20.1-Forge" = _WnJD8rBH;
@@ -315,7 +341,9 @@ let
         "pkg-26.2.0" = _Qv0E8c8T;
         "pkg-26.3.0" = _UmHPXuBm;
         "pkg-26.4.0" = _BfNHveEe;
-        "default" = _BfNHveEe;
+        "pkg-26.4.1" = _459qvRnj;
+        "pkg-26.4.2" = _WcevGG7d;
+        "default" = _WcevGG7d;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "armor-quick-swap";

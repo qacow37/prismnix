@@ -781,6 +781,41 @@ let
             "file" = "AxolotlClient-3.2.2+26.3.jar";
             "hash" = "sha512-YnfnkxwsrFFij1JWSeFf6OxVlqaAG3Fpn5Gz6Gs1tTfpzJoZIvg5jwv9lJ4BflzOcutwGsIYHNCqy7K6PoTN8Q==";
         };
+        _g5wn0mxz = {
+            "id" = "g5wn0mxz";
+            "file" = "AxolotlClient-3.2.3+1.8.9.jar";
+            "hash" = "sha512-d7DufeZP90EJL4d2sFJ2Thi9uTpx206S7TBnZtJOd3K/dHprYji8d3MWnkgT0lpk4igQaOZRSWOoRyWwvsY7uA==";
+        };
+        _stdTiNg1 = {
+            "id" = "stdTiNg1";
+            "file" = "AxolotlClient-3.2.3+1.20.1.jar";
+            "hash" = "sha512-D6GWpmaZZ81LrbtfnkHy9JaEYnG5ctYxiNDHcOjZMbZABnb04XCkFHzLQCzVL+29KfIS+ueXl4S1VK4Jm/+v2w==";
+        };
+        _sKo3m6qu = {
+            "id" = "sKo3m6qu";
+            "file" = "AxolotlClient-3.2.3+1.21.1.jar";
+            "hash" = "sha512-ExZzgplvOOczv+wxW+kQa+HlGtaLmZcfCNnjBG+vNC7fpDMy9TmdMBprs8J0qadmfvvw9VFBBrxmzyiU3nBANA==";
+        };
+        _a8LOxNs2 = {
+            "id" = "a8LOxNs2";
+            "file" = "AxolotlClient-3.2.3+26.1.jar";
+            "hash" = "sha512-zs2mGUH6DzZN53C9ToDxRyeItNbLDGs+ZyYD5forA7RGeeDj31O0YuZPpHqOYI0rMLacr1Jge2u+x2whkBy4cQ==";
+        };
+        _AdKBv2Wz = {
+            "id" = "AdKBv2Wz";
+            "file" = "AxolotlClient-3.2.3+1.21.11.jar";
+            "hash" = "sha512-Kg7yzOTbRRIuq/wqvmpURwEkuKTrddEkyYmkacaAJxx45OThD8mY8Kd+WSeMSy5QZoIQuGahL7j+ADo7YjU8uQ==";
+        };
+        _OnZA9ozX = {
+            "id" = "OnZA9ozX";
+            "file" = "AxolotlClient-3.2.3+26.2.jar";
+            "hash" = "sha512-GC4nWkKHwL2rwa8mAz+IPBH6ekfeQp1F5EJaiZAhLb18TXw5MJmNRI117XieBhFKSBAf8xC6NN0iIIr0eovpnA==";
+        };
+        _ugZXd2Hy = {
+            "id" = "ugZXd2Hy";
+            "file" = "AxolotlClient-3.2.3+26.3.jar";
+            "hash" = "sha512-GPstt/vGzLHu/z/5xVe2Zcl+kkHnOf+l2e+gWVH+KmAjRaM8MV1XeQCVamxFUhUTDQAfwhs5d6S9ERXxhxSSig==";
+        };
     in {
         "N3wTBXA3" = _N3wTBXA3;
         "GwP1b7gy" = _GwP1b7gy;
@@ -938,6 +973,13 @@ let
         "5wvfYbun" = _5wvfYbun;
         "Gegm3Q2f" = _Gegm3Q2f;
         "Qd2KRiDA" = _Qd2KRiDA;
+        "g5wn0mxz" = _g5wn0mxz;
+        "stdTiNg1" = _stdTiNg1;
+        "sKo3m6qu" = _sKo3m6qu;
+        "a8LOxNs2" = _a8LOxNs2;
+        "AdKBv2Wz" = _AdKBv2Wz;
+        "OnZA9ozX" = _OnZA9ozX;
+        "ugZXd2Hy" = _ugZXd2Hy;
         "legacy-fabric-1.8.9" = _EpBQmzkD;
         "quilt-1.19" = _ibHck07d;
         "quilt-1.19.1" = _lXUEmspr;
@@ -966,9 +1008,9 @@ let
         "fabric-1.16.3" = _RRdkGoV4;
         "fabric-1.16.4" = _XFJfZUwv;
         "fabric-1.16.5" = _aoSajPeY;
-        "fabric-1.20.1" = _6qAXkHew;
+        "fabric-1.20.1" = _stdTiNg1;
         "fabric-1.21.4" = _wUVEoxK1;
-        "fabric-1.21.1" = _BjLblfc0;
+        "fabric-1.21.1" = _sKo3m6qu;
         "fabric-1.21.5" = _QIoMUT7Y;
         "fabric-1.21.6" = _4m0hiCTp;
         "fabric-1.21.7-rc1" = _4m0hiCTp;
@@ -976,13 +1018,13 @@ let
         "fabric-1.21.7" = _w6DNmeJV;
         "fabric-1.21.8" = _w6DNmeJV;
         "fabric-1.21.10" = _i7SFgsF6;
-        "fabric-1.21.11" = _tnjfhGPT;
+        "fabric-1.21.11" = _AdKBv2Wz;
         "fabric-26.1" = _4MfPCxTP;
         "fabric-26.1.1" = _4MfPCxTP;
-        "fabric-26.1.2" = _5wvfYbun;
-        "fabric-26.2" = _Gegm3Q2f;
-        "fabric-26.3" = _Qd2KRiDA;
-        "ornithe-1.8.9" = _GURKlmNL;
+        "fabric-26.1.2" = _a8LOxNs2;
+        "fabric-26.2" = _OnZA9ozX;
+        "fabric-26.3" = _ugZXd2Hy;
+        "ornithe-1.8.9" = _g5wn0mxz;
         "pkg-2.1.0+1.8.9" = _N3wTBXA3;
         "pkg-2.0.0+1.19" = _GwP1b7gy;
         "pkg-v2.0.1+1.19" = _A2XIbiiy;
@@ -1139,7 +1181,14 @@ let
         "pkg-3.2.2+26.1" = _5wvfYbun;
         "pkg-3.2.2+26.2" = _Gegm3Q2f;
         "pkg-3.2.2+26.3" = _Qd2KRiDA;
-        "default" = _Qd2KRiDA;
+        "pkg-3.2.3+1.8.9" = _g5wn0mxz;
+        "pkg-3.2.3+1.20.1" = _stdTiNg1;
+        "pkg-3.2.3+1.21.1" = _sKo3m6qu;
+        "pkg-3.2.3+26.1" = _a8LOxNs2;
+        "pkg-3.2.3+1.21.11" = _AdKBv2Wz;
+        "pkg-3.2.3+26.2" = _OnZA9ozX;
+        "pkg-3.2.3+26.3" = _ugZXd2Hy;
+        "default" = _ugZXd2Hy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "axolotlclient";

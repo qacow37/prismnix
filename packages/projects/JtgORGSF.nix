@@ -291,6 +291,31 @@ let
             "file" = "longhotbar-2.2.0+26.4.jar";
             "hash" = "sha512-MB6MmY4KRCyhjp3N2FQusNw9y+/TODE1ihvc7JuPuvn5rLmU40Gz8l8tJe1CtFlSC8ZKXxRbdSapkQMuTXNZiw==";
         };
+        _Son4tjHa = {
+            "id" = "Son4tjHa";
+            "file" = "longhotbar-2.2.0+26.2+neoforge.jar";
+            "hash" = "sha512-C+DJWMFFWkuAsWtUVMr8ZromKsuKhp720GHBkH4rRNpZH8G66uWsz7BVIALopGAYCqCbA+L5yuO9EFyMf1ZipA==";
+        };
+        _DkGHnxdf = {
+            "id" = "DkGHnxdf";
+            "file" = "longhotbar-2.2.0+26.3+neoforge.jar";
+            "hash" = "sha512-XOx8ab2ku6mKGYZkgYSzkG7o41FFRGnj9aQ+VB1e3wNJ3QEJ2krxq5pLzwwDbloYKNuC+fnhJbj7O0LOBwWn8A==";
+        };
+        _Yl0QgAR3 = {
+            "id" = "Yl0QgAR3";
+            "file" = "longhotbar-2.2.0+26.4+neoforge.jar";
+            "hash" = "sha512-9+NDC+RL5v4hhs2O+NbAnR+T4chhcVPhD9x0FWzg5i6K0sTcCAX7ZSv9SeCYSXunVmBVYopQ1kWrUUtf2EnTDQ==";
+        };
+        _zSXg9eTq = {
+            "id" = "zSXg9eTq";
+            "file" = "longhotbar-2.2.0+26.4.1+neoforge.jar";
+            "hash" = "sha512-V5/vFREEeajrmjRRfuGNlbd9hoQqJLR6G2KQPlLNPOIJ9y1uzPIJgXbPNHPyS5/MRufsPJW7mq+G3An6iGXiEA==";
+        };
+        _AYsDu7uN = {
+            "id" = "AYsDu7uN";
+            "file" = "longhotbar-2.2.0+26.4.1.jar";
+            "hash" = "sha512-LbSernc6g9k80l3lJzZx9eHQeU0s/kqEbwsBV7gz2myHloZhheZgXml7Q7YNVkk60Wuu3MGBId70rq+c+wAISQ==";
+        };
     in {
         "nPzgXgj5" = _nPzgXgj5;
         "ZLf85Twi" = _ZLf85Twi;
@@ -350,6 +375,11 @@ let
         "EFT7Beqi" = _EFT7Beqi;
         "Ttaj2Up2" = _Ttaj2Up2;
         "FwdxAeEy" = _FwdxAeEy;
+        "Son4tjHa" = _Son4tjHa;
+        "DkGHnxdf" = _DkGHnxdf;
+        "Yl0QgAR3" = _Yl0QgAR3;
+        "zSXg9eTq" = _zSXg9eTq;
+        "AYsDu7uN" = _AYsDu7uN;
         "fabric-1.21.11" = _OMCEkJZV;
         "fabric-1.21.10" = _fQpdWIcP;
         "fabric-1.21.9" = _xyDx5nze;
@@ -364,10 +394,15 @@ let
         "fabric-26.2" = _ZcaRGhuZ;
         "fabric-26.3" = _Ttaj2Up2;
         "fabric-26.4" = _FwdxAeEy;
+        "fabric-26.4.1" = _AYsDu7uN;
         "neoforge-1.21.1" = _lqUK2q5f;
         "neoforge-26.1.2" = _zIJcllx3;
         "neoforge-26.1.1" = _WPcDSslN;
         "neoforge-26.1" = _y9DdtWqy;
+        "neoforge-26.2" = _Son4tjHa;
+        "neoforge-26.3" = _DkGHnxdf;
+        "neoforge-26.4" = _Yl0QgAR3;
+        "neoforge-26.4.1" = _zSXg9eTq;
         "forge-1.20.1" = _EFT7Beqi;
         "pkg-1.0.0+1.21.11" = _nPzgXgj5;
         "pkg-1.0.0+1.21.10" = _ZLf85Twi;
@@ -424,7 +459,12 @@ let
         "pkg-2.2.0I+1.20.1forge" = _EFT7Beqi;
         "pkg-2.2.0Q+26.3" = _Ttaj2Up2;
         "pkg-2.2.0+26.4" = _FwdxAeEy;
-        "default" = _FwdxAeEy;
+        "pkg-2.2.0+26.2+neoforge" = _Son4tjHa;
+        "pkg-2.2.0+26.3+neoforge" = _DkGHnxdf;
+        "pkg-2.2.0+26.4+neoforge" = _Yl0QgAR3;
+        "pkg-2.2.0+26.4.1+neoforge" = _zSXg9eTq;
+        "pkg-2.2.0+26.4.1" = _AYsDu7uN;
+        "default" = _AYsDu7uN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hysk-longhotbar";

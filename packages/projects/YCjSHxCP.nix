@@ -71,6 +71,16 @@ let
             "file" = "power-scale-1.21.1-neoforge-0.3.1.1.jar";
             "hash" = "sha512-wFMQ5UxadN0NwP2bGURbGkBG2zpSgDmDm6UGdzYAddl8v6UyE9chHYakOar56mWa3mrggGg8OQdmsNLE6dFLBw==";
         };
+        _BnjlXt2K = {
+            "id" = "BnjlXt2K";
+            "file" = "power-scale-26.4-neoforge-0.4.0.jar";
+            "hash" = "sha512-d1Cv50Y7QTDdAdnudgD3VgN6z1JZrIGjy5aRpc6jUERUZICmvktHHrlXHz8Hepq+XVgbenN3nXT7pSdWr6mpvQ==";
+        };
+        _qOtgZsyb = {
+            "id" = "qOtgZsyb";
+            "file" = "power-scale-1.21.1-neoforge-0.4.0.jar";
+            "hash" = "sha512-Y4hCDqW9o9/6ie58i6RdkXcf101182O4xa+e/4MTkb1tCgjX794IQpi4pUJlMnJwqPx70TRAdV0w1upJNBaJxQ==";
+        };
     in {
         "lj1qZ9qh" = _lj1qZ9qh;
         "LHVLXBA8" = _LHVLXBA8;
@@ -86,8 +96,11 @@ let
         "9TMqnkaI" = _9TMqnkaI;
         "DYqBt8vb" = _DYqBt8vb;
         "UVtML06x" = _UVtML06x;
+        "BnjlXt2K" = _BnjlXt2K;
+        "qOtgZsyb" = _qOtgZsyb;
         "neoforge-1.21" = _UVtML06x;
-        "neoforge-1.21.1" = _UVtML06x;
+        "neoforge-1.21.1" = _qOtgZsyb;
+        "neoforge-26.4" = _BnjlXt2K;
         "pkg-0.1.0" = _lj1qZ9qh;
         "pkg-0.1.1" = _LHVLXBA8;
         "pkg-0.1.2" = _CVJdTAih;
@@ -102,7 +115,9 @@ let
         "pkg-0.3.0" = _9TMqnkaI;
         "pkg-0.3.1" = _DYqBt8vb;
         "pkg-0.3.1.1" = _UVtML06x;
-        "default" = _UVtML06x;
+        "pkg-26.4-0.4.0" = _BnjlXt2K;
+        "pkg-1.21.1-0.4.0" = _qOtgZsyb;
+        "default" = _qOtgZsyb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "silents-power-scale";

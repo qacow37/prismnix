@@ -91,6 +91,11 @@ let
             "file" = "musicdisplay-2.6.1.jar";
             "hash" = "sha512-/PDW5H3ejPxJCXL/U3RBv05HYq5KmfTyvUE+f3ZrL/hqlQTr/uIoF1rA8JYme3fO9o/PsU93MGo7KYH7KR855A==";
         };
+        _YTC6Ckh4 = {
+            "id" = "YTC6Ckh4";
+            "file" = "musicdisplay-2.7.0.jar";
+            "hash" = "sha512-96g36TlI7pAxR4NaB16sjQDCdsw/YZJ6SrW8sm/5H1vnuS/ASKtv3lT/K2cIVaGLqE+Kzz04vnc8gGvHjJtbpg==";
+        };
     in {
         "eUEAJaP7" = _eUEAJaP7;
         "1mh8Ak56" = _1mh8Ak56;
@@ -110,12 +115,15 @@ let
         "PMKjScbU" = _PMKjScbU;
         "qY5FwE55" = _qY5FwE55;
         "lpjn35zn" = _lpjn35zn;
+        "YTC6Ckh4" = _YTC6Ckh4;
         "fabric-1.21.4" = _HFtb6Ey8;
         "fabric-26.1.1" = _qY5FwE55;
         "fabric-26.1.2" = _qY5FwE55;
         "fabric-26.1" = _qY5FwE55;
         "fabric-1.21.5" = _lNTp3YJo;
         "fabric-26.2" = _lpjn35zn;
+        "fabric-26.4" = _YTC6Ckh4;
+        "fabric-26.4.1" = _YTC6Ckh4;
         "pkg-1.0.0" = _eUEAJaP7;
         "pkg-1.1.0" = _1mh8Ak56;
         "pkg-1.2.0" = _l5PfDjog;
@@ -127,7 +135,8 @@ let
         "pkg-2.5" = _84KkKXHm;
         "pkg-2.6" = _PMKjScbU;
         "pkg-2.6.1" = _lpjn35zn;
-        "default" = _lpjn35zn;
+        "pkg-2.7.0" = _YTC6Ckh4;
+        "default" = _YTC6Ckh4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "musicdisplay";

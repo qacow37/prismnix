@@ -431,6 +431,16 @@ let
             "file" = "enchantinginfuser-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-QJG72fChiFnKLOXgFFnJCMkuFS1hypV5HDSKhs8+lwt+8iwJZ90g+fJCSoEkNPUn/eJQ/s7e5ML2vKvaZKgZbg==";
         };
+        _SAvwZrUh = {
+            "id" = "SAvwZrUh";
+            "file" = "enchantinginfuser-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-gQFch40fDeC/QhqSQVup5xQtgKL3UT4E/RlSuS2RbGgOCFpZ6EMcASVfE4LNSxOpoWyKOuZAIAnOBsAFy7Gj8g==";
+        };
+        _OntSke7s = {
+            "id" = "OntSke7s";
+            "file" = "enchantinginfuser-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-HkH1S9RzItYQ5iHSsvxh2tIqdOqGXZhD3kGp2DY1QEjPkdy1LnoWqmyUfNoTsyoqpC5OFBwcgLnYm3w/JHRieg==";
+        };
     in {
         "zikU9c7J" = _zikU9c7J;
         "P7AMhPmR" = _P7AMhPmR;
@@ -518,6 +528,8 @@ let
         "hHxLISyM" = _hHxLISyM;
         "F5DtC03j" = _F5DtC03j;
         "jjDCLHc2" = _jjDCLHc2;
+        "SAvwZrUh" = _SAvwZrUh;
+        "OntSke7s" = _OntSke7s;
         "fabric-1.19" = _7JJF6bmG;
         "fabric-1.19.1" = _UaIVbML9;
         "fabric-1.19.2" = _UaIVbML9;
@@ -541,7 +553,8 @@ let
         "fabric-26.1.2" = _c7EhUpXk;
         "fabric-26.2" = _C0FU8WvB;
         "fabric-26.3" = _ver4Ebe5;
-        "fabric-26.4" = _F5DtC03j;
+        "fabric-26.4" = _OntSke7s;
+        "fabric-26.4.1" = _OntSke7s;
         "forge-1.19" = _MIZEVu00;
         "forge-1.19.1" = _9UD54Pev;
         "forge-1.19.2" = _9UD54Pev;
@@ -566,7 +579,8 @@ let
         "neoforge-26.1.2" = _678lcTJL;
         "neoforge-26.2" = _ntwhp9xH;
         "neoforge-26.3" = _hHxLISyM;
-        "neoforge-26.4" = _jjDCLHc2;
+        "neoforge-26.4" = _SAvwZrUh;
+        "neoforge-26.4.1" = _SAvwZrUh;
         "pkg-v4.0.0-1.19-Fabric" = _zikU9c7J;
         "pkg-v4.0.0-1.19-Forge" = _P7AMhPmR;
         "pkg-v4.0.1-1.19-Forge" = _MaMuEtzZ;
@@ -642,7 +656,8 @@ let
         "pkg-26.3.0" = _SpiyGUzJ;
         "pkg-26.3.1" = _hHxLISyM;
         "pkg-26.4.0" = _jjDCLHc2;
-        "default" = _jjDCLHc2;
+        "pkg-26.4.1" = _OntSke7s;
+        "default" = _OntSke7s;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchanting-infuser";

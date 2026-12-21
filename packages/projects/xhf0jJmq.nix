@@ -131,6 +131,11 @@ let
             "file" = "fpsoverlay-2.1-26.3.jar";
             "hash" = "sha512-JizMN2vSeDgLwDBC9VT1vuOy+kfq9ocj/IvyluJOEfrI/xpACaUA1gOm0w8lTTXpTnqptN7jgqLi1rVKza0jFQ==";
         };
+        _KGSClJmM = {
+            "id" = "KGSClJmM";
+            "file" = "fpsoverlay-2.2-26.4.jar";
+            "hash" = "sha512-2ilKN9k/p0oyaCeCt1c8f2cJETAlygNEFaKlL+UMe1mZ00ymyHEKe9ssUpgSCpcBr8bMYpLL1EOqUum4jtzMQw==";
+        };
     in {
         "5nMkGdZs" = _5nMkGdZs;
         "uImF3WOi" = _uImF3WOi;
@@ -158,6 +163,7 @@ let
         "yD7NxiMY" = _yD7NxiMY;
         "9ufU8tJZ" = _9ufU8tJZ;
         "5hOFZd0V" = _5hOFZd0V;
+        "KGSClJmM" = _KGSClJmM;
         "fabric-1.21" = _cYFA33iz;
         "fabric-1.20.6" = _TfkmkiWR;
         "fabric-1.20" = _TfkmkiWR;
@@ -182,6 +188,8 @@ let
         "fabric-26.1.2" = _yD7NxiMY;
         "fabric-26.2" = _9ufU8tJZ;
         "fabric-26.3" = _5hOFZd0V;
+        "fabric-26.4.1" = _KGSClJmM;
+        "fabric-26.4" = _KGSClJmM;
         "quilt-1.21" = _cYFA33iz;
         "quilt-1.20.6" = _TfkmkiWR;
         "quilt-1.20" = _TfkmkiWR;
@@ -220,7 +228,8 @@ let
         "pkg-1.9.1" = _SCm32Chr;
         "pkg-2.0" = _yD7NxiMY;
         "pkg-2.1" = _5hOFZd0V;
-        "default" = _5hOFZd0V;
+        "pkg-2.2" = _KGSClJmM;
+        "default" = _KGSClJmM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fpsoverlay";

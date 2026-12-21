@@ -331,6 +331,21 @@ let
             "file" = "passivemobs-forge-26.4-1.0.0.jar";
             "hash" = "sha512-h6jZIO5bSeeh/28TDlbbMPQq5u445fpjwGZenIJuRptf9QydiCdG0u0Ah9DvH3Rp737U/FRZmvOPmFRayEplNw==";
         };
+        _R2GWUPAS = {
+            "id" = "R2GWUPAS";
+            "file" = "passivemobs-fabric-26.4.1-1.0.0.jar";
+            "hash" = "sha512-rn2ob3+x6HP8IbatS9M4LfQ8VK/hK86MUDEUMD0onEe7+nwW3nJA7Io5K2YYJ8QbUUPCTt9DrLfpmSxnm5/SOg==";
+        };
+        _bw2YH3eI = {
+            "id" = "bw2YH3eI";
+            "file" = "passivemobs-forge-26.4.1-1.0.0.jar";
+            "hash" = "sha512-8ZoAaEiGq1tnDvuHoc7uKsibH9CeIt3KaWzZWh/SiNVMzcJNbNG3DZG1XJ9zoaAA+TfN5qNZ3kqpPqAr7yFfwQ==";
+        };
+        _NZftKTmF = {
+            "id" = "NZftKTmF";
+            "file" = "passivemobs-neoforge-26.4.1-1.0.0.jar";
+            "hash" = "sha512-Bd/UE5rJkrscZm4G8idX399qZ7JfUz1VHXwtlfP29ayk+baTnS0W1Wo3UzYSFq04E4Po7Msib6wucHUe6lasUw==";
+        };
     in {
         "8eBd2UN3" = _8eBd2UN3;
         "Px1gqlZi" = _Px1gqlZi;
@@ -398,6 +413,9 @@ let
         "y4OUGNkJ" = _y4OUGNkJ;
         "Py8VVj0s" = _Py8VVj0s;
         "ZLkhXsBt" = _ZLkhXsBt;
+        "R2GWUPAS" = _R2GWUPAS;
+        "bw2YH3eI" = _bw2YH3eI;
+        "NZftKTmF" = _NZftKTmF;
         "fabric-1.19.3" = _3Wgk1QcG;
         "fabric-1.19" = _3Wgk1QcG;
         "fabric-1.19.1" = _3Wgk1QcG;
@@ -427,6 +445,7 @@ let
         "fabric-26.2" = _kKo2WiCC;
         "fabric-26.3" = _TVAaNjHu;
         "fabric-26.4" = _y4OUGNkJ;
+        "fabric-26.4.1" = _R2GWUPAS;
         "forge-1.19.3" = _igvO0oWS;
         "forge-1.18.2" = _O7oJWL3M;
         "forge-1.17.1" = _t5p8FUEb;
@@ -456,6 +475,7 @@ let
         "forge-26.2" = _5k6B89Df;
         "forge-26.3" = _4v5uNZJo;
         "forge-26.4" = _ZLkhXsBt;
+        "forge-26.4.1" = _bw2YH3eI;
         "neoforge-1.20.4" = _p20UFOR6;
         "neoforge-1.20.2" = _iBUxc8aV;
         "neoforge-1.20.5" = _ZRoknO1i;
@@ -475,6 +495,7 @@ let
         "neoforge-26.2" = _YXy2zlAM;
         "neoforge-26.3" = _sCtgSSyr;
         "neoforge-26.4" = _Py8VVj0s;
+        "neoforge-26.4.1" = _NZftKTmF;
         "pkg-1.19.3-1.3.1" = _Px1gqlZi;
         "pkg-1.18.2-1.2" = _zTdBwuuZ;
         "pkg-1.17.1-1.2" = _t5p8FUEb;
@@ -485,8 +506,8 @@ let
         "pkg-1.3.4" = _lEJyuqvb;
         "pkg-1.3.5" = _oZ2s12ft;
         "pkg-1.3.6" = _PpK8WRP7;
-        "pkg-1.0.0" = _ZLkhXsBt;
-        "default" = _ZLkhXsBt;
+        "pkg-1.0.0" = _NZftKTmF;
+        "default" = _NZftKTmF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "passivemobs";

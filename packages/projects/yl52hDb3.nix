@@ -71,6 +71,16 @@ let
             "file" = "santas-delight-2.0.0.jar";
             "hash" = "sha512-Q6DcZKLfkLI/bCbmRC+XcuBKPEfAu4mJpay4HbC1rKMwl72xybvfEYKzt43b5xqRXM9A7JjfcA1qg11Vh50RcA==";
         };
+        _kg9Dmvd2 = {
+            "id" = "kg9Dmvd2";
+            "file" = "santas_delight_2.0.1_data_pack.zip";
+            "hash" = "sha512-6lB5LCOGx4wG5rxtwpCXGMc4gPKkBdZ7kj89PivDHH/sD7UkADYfwCTTNor+rR9HF0z5gm2s7pwsD76IxMK1bQ==";
+        };
+        _5ByxdMRW = {
+            "id" = "5ByxdMRW";
+            "file" = "santas-delight-2.0.1.jar";
+            "hash" = "sha512-7nhFqQoxSJ3V/+grUQ6ZPjXmgih0sLqdaeqmbcO2mFx9nUmhP46WcTIT42Q+wUefRXxpCMJGEfLlHzCtUUx0Ag==";
+        };
     in {
         "mXg1a869" = _mXg1a869;
         "wq9QQf2b" = _wq9QQf2b;
@@ -86,6 +96,8 @@ let
         "YExsMjS7" = _YExsMjS7;
         "uo395YKf" = _uo395YKf;
         "uHDCLsm3" = _uHDCLsm3;
+        "kg9Dmvd2" = _kg9Dmvd2;
+        "5ByxdMRW" = _5ByxdMRW;
         "datapack-1.21.10" = _cvuUUoMk;
         "datapack-1.21.5" = _cvuUUoMk;
         "datapack-1.21.6" = _cvuUUoMk;
@@ -93,8 +105,9 @@ let
         "datapack-1.21.8" = _cvuUUoMk;
         "datapack-1.21.9" = _cvuUUoMk;
         "datapack-1.21.11" = _cvuUUoMk;
-        "datapack-26.4" = _uo395YKf;
-        "datapack-26.3" = _uo395YKf;
+        "datapack-26.4" = _kg9Dmvd2;
+        "datapack-26.3" = _kg9Dmvd2;
+        "datapack-26.4.1" = _kg9Dmvd2;
         "fabric-1.21.10" = _YExsMjS7;
         "fabric-1.21.5" = _YExsMjS7;
         "fabric-1.21.6" = _YExsMjS7;
@@ -102,8 +115,9 @@ let
         "fabric-1.21.8" = _YExsMjS7;
         "fabric-1.21.9" = _YExsMjS7;
         "fabric-1.21.11" = _YExsMjS7;
-        "fabric-26.4" = _uHDCLsm3;
-        "fabric-26.3" = _uHDCLsm3;
+        "fabric-26.4" = _5ByxdMRW;
+        "fabric-26.3" = _5ByxdMRW;
+        "fabric-26.4.1" = _5ByxdMRW;
         "forge-1.21.10" = _YExsMjS7;
         "forge-1.21.5" = _YExsMjS7;
         "forge-1.21.6" = _YExsMjS7;
@@ -111,8 +125,9 @@ let
         "forge-1.21.8" = _YExsMjS7;
         "forge-1.21.9" = _YExsMjS7;
         "forge-1.21.11" = _YExsMjS7;
-        "forge-26.4" = _uHDCLsm3;
-        "forge-26.3" = _uHDCLsm3;
+        "forge-26.4" = _5ByxdMRW;
+        "forge-26.3" = _5ByxdMRW;
+        "forge-26.4.1" = _5ByxdMRW;
         "neoforge-1.21.10" = _YExsMjS7;
         "neoforge-1.21.5" = _YExsMjS7;
         "neoforge-1.21.6" = _YExsMjS7;
@@ -120,8 +135,9 @@ let
         "neoforge-1.21.8" = _YExsMjS7;
         "neoforge-1.21.9" = _YExsMjS7;
         "neoforge-1.21.11" = _YExsMjS7;
-        "neoforge-26.4" = _uHDCLsm3;
-        "neoforge-26.3" = _uHDCLsm3;
+        "neoforge-26.4" = _5ByxdMRW;
+        "neoforge-26.3" = _5ByxdMRW;
+        "neoforge-26.4.1" = _5ByxdMRW;
         "quilt-1.21.10" = _YExsMjS7;
         "quilt-1.21.5" = _YExsMjS7;
         "quilt-1.21.6" = _YExsMjS7;
@@ -129,8 +145,9 @@ let
         "quilt-1.21.8" = _YExsMjS7;
         "quilt-1.21.9" = _YExsMjS7;
         "quilt-1.21.11" = _YExsMjS7;
-        "quilt-26.4" = _uHDCLsm3;
-        "quilt-26.3" = _uHDCLsm3;
+        "quilt-26.4" = _5ByxdMRW;
+        "quilt-26.3" = _5ByxdMRW;
+        "quilt-26.4.1" = _5ByxdMRW;
         "pkg-1.0.0" = _mXg1a869;
         "pkg-1.0.0+mod" = _wq9QQf2b;
         "pkg-1.0.1" = _C57sE4Jf;
@@ -143,7 +160,9 @@ let
         "pkg-1.2.1+mod" = _YExsMjS7;
         "pkg-2.0.0" = _uo395YKf;
         "pkg-2.0.0+mod" = _uHDCLsm3;
-        "default" = _uHDCLsm3;
+        "pkg-2.0.1" = _kg9Dmvd2;
+        "pkg-2.0.1+mod" = _5ByxdMRW;
+        "default" = _5ByxdMRW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "santas-delight";

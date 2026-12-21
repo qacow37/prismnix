@@ -61,6 +61,16 @@ let
             "file" = "Hardcore Revive+-1.13.0+26.2.zip";
             "hash" = "sha512-23ad7G2+6PPx5yo8VFq2lSRNFtMqBnSp3hRHvh4tfo3pgc7WQCzyMLBvYQnZl0kLlpGhr6OrBMgNOuXi8qNsPQ==";
         };
+        _X6lpYS6H = {
+            "id" = "X6lpYS6H";
+            "file" = "hardcore-revive-plus-datapackmod-1.13.1+26.4.jar";
+            "hash" = "sha512-sGcPYNnd6PXc/ZkFvHPY9+Wk+f0/S5MgaynWrbMtd//S2AKtNAZxBkOcK1drUkEUG46cycdu40SCNdxz+4YzyA==";
+        };
+        _YIyYAqr8 = {
+            "id" = "YIyYAqr8";
+            "file" = "Hardcore Revive+-1.13.1+26.4.zip";
+            "hash" = "sha512-kaEopwU1tM7GaA95Z/hUU6l+yLkF7+maMPAJIQ0h+l04rOndFt6Aa3LVpEjucGcxrdTpNa3+jBoHkzgvWENJaA==";
+        };
     in {
         "cE5WGUKW" = _cE5WGUKW;
         "iMCYl5vv" = _iMCYl5vv;
@@ -74,27 +84,38 @@ let
         "o13ASjK3" = _o13ASjK3;
         "XdOB3079" = _XdOB3079;
         "dBy8jvSL" = _dBy8jvSL;
+        "X6lpYS6H" = _X6lpYS6H;
+        "YIyYAqr8" = _YIyYAqr8;
         "fabric-26.1.2" = _j62EvsOM;
         "fabric-26.2" = _XdOB3079;
         "fabric-26.3" = _I7onGt9E;
+        "fabric-26.4" = _X6lpYS6H;
+        "fabric-26.4.1" = _X6lpYS6H;
         "forge-26.1.2" = _cE5WGUKW;
         "forge-26.2" = _eXoHmzMO;
         "neoforge-26.1.2" = _j62EvsOM;
         "neoforge-26.2" = _XdOB3079;
         "neoforge-26.3" = _I7onGt9E;
+        "neoforge-26.4" = _X6lpYS6H;
+        "neoforge-26.4.1" = _X6lpYS6H;
         "quilt-26.1.2" = _j62EvsOM;
         "quilt-26.2" = _XdOB3079;
         "quilt-26.3" = _I7onGt9E;
+        "quilt-26.4" = _X6lpYS6H;
+        "quilt-26.4.1" = _X6lpYS6H;
         "datapack-26.1.2" = _o13ASjK3;
         "datapack-26.2" = _dBy8jvSL;
         "datapack-26.3" = _9AuYWmRj;
+        "datapack-26.4" = _YIyYAqr8;
+        "datapack-26.4.1" = _YIyYAqr8;
         "pkg-1.11.7+26.1.2" = _CdJznVa4;
         "pkg-1.12.0+26.2" = _pirSmXzG;
         "pkg-1.12.1+26.2" = _eXoHmzMO;
         "pkg-1.13.0+26.3" = _9AuYWmRj;
         "pkg-1.13.0+26.1.2" = _o13ASjK3;
         "pkg-1.13.0+26.2" = _dBy8jvSL;
-        "default" = _dBy8jvSL;
+        "pkg-1.13.1+26.4" = _YIyYAqr8;
+        "default" = _YIyYAqr8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hardcore-revive-plus-continued";

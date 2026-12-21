@@ -91,6 +91,11 @@ let
             "file" = "RealisticPlantGrowth-BETA-0.9.7.jar";
             "hash" = "sha512-ype/vGNzhjtNrwvldpE0MTwwp94vo/zW8OKqnju69zSpSL+PAZPHZp/cngwDxA3fr7ADr7Tb+0C5s1Zbu9RKEg==";
         };
+        _RXJAaPeI = {
+            "id" = "RXJAaPeI";
+            "file" = "RealisticPlantGrowth-BETA-0.9.8.jar";
+            "hash" = "sha512-Zg4cZr4VS/2/JVhSYTUPmvt0QcBb8ObjJW0sBjcUrrjW+IwzzdTKbdiZTq1fDKeeTPwbDAg/IL6XG86DcvW64w==";
+        };
     in {
         "YlQD8nUf" = _YlQD8nUf;
         "f2tkPXM3" = _f2tkPXM3;
@@ -110,6 +115,7 @@ let
         "OXoPK6QD" = _OXoPK6QD;
         "hl2t9ojK" = _hl2t9ojK;
         "qogyjKFj" = _qogyjKFj;
+        "RXJAaPeI" = _RXJAaPeI;
         "paper-1.20.4" = _38tkoocS;
         "paper-1.20.1" = _38tkoocS;
         "paper-1.20.2" = _38tkoocS;
@@ -125,6 +131,8 @@ let
         "paper-1.21.6" = _qogyjKFj;
         "paper-1.21.7" = _qogyjKFj;
         "paper-1.21.8" = _qogyjKFj;
+        "paper-26.4.1" = _RXJAaPeI;
+        "paper-26.4" = _RXJAaPeI;
         "purpur-1.20.4" = _38tkoocS;
         "purpur-1.20.1" = _38tkoocS;
         "purpur-1.20.2" = _38tkoocS;
@@ -140,6 +148,8 @@ let
         "purpur-1.21.6" = _qogyjKFj;
         "purpur-1.21.7" = _qogyjKFj;
         "purpur-1.21.8" = _qogyjKFj;
+        "purpur-26.4.1" = _RXJAaPeI;
+        "purpur-26.4" = _RXJAaPeI;
         "spigot-1.20.4" = _38tkoocS;
         "spigot-1.20.1" = _38tkoocS;
         "spigot-1.20.2" = _38tkoocS;
@@ -173,7 +183,8 @@ let
         "pkg-BETA-0.9.5" = _OXoPK6QD;
         "pkg-BETA-0.9.6" = _hl2t9ojK;
         "pkg-BETA-0.9.7" = _qogyjKFj;
-        "default" = _qogyjKFj;
+        "pkg-BETA-0.9.8" = _RXJAaPeI;
+        "default" = _RXJAaPeI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "realistic-plant-growth";

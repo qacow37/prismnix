@@ -231,6 +231,116 @@ let
             "file" = "rusticpancakes-neoforge-26.3-1.2.0.jar";
             "hash" = "sha512-t9aBmz9JOxfktWQSpyfJgiIf/lhIE+gCfDsn3e1a/at4caeXMCSnXt87lFBfljGzLDCOfE6+ePosTL81ZsYQWA==";
         };
+        _Odc6g9iB = {
+            "id" = "Odc6g9iB";
+            "file" = "rusticpancakes-forge-1.19.2-1.2.1.jar";
+            "hash" = "sha512-0L5DsaVWs0qDIJzzPPUncLO2/mtop4T6hkXYmL+zAxz+cC8nkWW3FIUdIz/VTtHLY+nYPr48hfCFOnthJIZtSw==";
+        };
+        _tBCNrbFW = {
+            "id" = "tBCNrbFW";
+            "file" = "rusticpancakes-forge-1.20.1-1.2.1.jar";
+            "hash" = "sha512-7kB+V95QipgEsFd4tG8dgBPNG7ELshp7AOoEX1hhypl0oEwZ1wGJiPFe0N1Q2yOh+R0UBbtXkFBbz9ePrdTOrQ==";
+        };
+        _lyoK55LT = {
+            "id" = "lyoK55LT";
+            "file" = "rusticpancakes-neoforge-1.21.1-1.2.3.jar";
+            "hash" = "sha512-72PkhiYnEa1xEoyeqczrVSkXYJwM1Zc5Jh6uAuXOZ54BrCXPHbCGkPZ2HAh0anWZGLIjjpMeW6OVcfsOPFfIdQ==";
+        };
+        _MS907NMa = {
+            "id" = "MS907NMa";
+            "file" = "rusticpancakes-fabric-1.21.1-1.2.3.jar";
+            "hash" = "sha512-9Be7ZObwoHc/ECO0jzK8TVej7uwBTu0vggh5JzhpkE0syr2oJj/5ubmsFf0y9NmUvC2DJoQ8x/8OWx1GE5vDQA==";
+        };
+        _sObCtf7i = {
+            "id" = "sObCtf7i";
+            "file" = "rusticpancakes-neoforge-1.21.3-1.2.2.jar";
+            "hash" = "sha512-t0dQRl1D956CK8iC/5K18gwbje5OiUQrOcXqNV7QPJ4IyrAGGKTwLvEadvCaBjYl5qkote3ZZmg8+jbIj7s3OQ==";
+        };
+        _hevah7zE = {
+            "id" = "hevah7zE";
+            "file" = "rusticpancakes-fabric-1.21.3-1.2.2.jar";
+            "hash" = "sha512-eoBylwJEMOLgf2I5tQ+L9zrgohZdd8lsceII9O3va7D2MMaElEOG2J1HwXilFwoadJZ3eCYTM8dV8Wv/FqX8vw==";
+        };
+        _73m3UhDZ = {
+            "id" = "73m3UhDZ";
+            "file" = "rusticpancakes-neoforge-1.21.4-1.2.2.jar";
+            "hash" = "sha512-cZXknSsK/qCc84HVvHUl8p1fZ2ZM6QYK1pusHWZ+GogKuLSUC7sgdVHyY50/q0ZAaj2VhuqqK+utrxDxh8NErg==";
+        };
+        _9STeYubo = {
+            "id" = "9STeYubo";
+            "file" = "rusticpancakes-fabric-1.21.4-1.2.2.jar";
+            "hash" = "sha512-5EBihLxet5wGTT/GCzdoviIdpElF/o5hifofmu3q+hhiRZvtdEzPqlh0ixde2zACnyhJon+JFAaQUp6tGxGFxQ==";
+        };
+        _ibKpUg25 = {
+            "id" = "ibKpUg25";
+            "file" = "rusticpancakes-fabric-1.21.5-1.2.2.jar";
+            "hash" = "sha512-6jHlMPM494MCtUq30NOqQuB4sUBJQ1JxaWhcee3m6+rW5eJGBAcR3QNKDeUH7R/eVoJ6J5fxZzHJfwU47P3+tw==";
+        };
+        _rTQVlILR = {
+            "id" = "rTQVlILR";
+            "file" = "rusticpancakes-neoforge-1.21.5-1.2.2.jar";
+            "hash" = "sha512-UmjoHSmTs14hAJbD8DXx0Ig1tec9nucbVtKnLzPdxPVUS/rcy9sprsUAKt3UOV9ekAIRRNQdy/Q9suLu3ZT12Q==";
+        };
+        _zhzZqJ9J = {
+            "id" = "zhzZqJ9J";
+            "file" = "rusticpancakes-fabric-1.21.8-1.2.2.jar";
+            "hash" = "sha512-KQJB4Of/MRUJgOX2cPx9A/4z95kPYnz/0quNYFIjfc7dn8Q+b7j3+ODMEGxGNzJuk8D7Ggycs/vB9gJRLsTvHA==";
+        };
+        _cYslP0m2 = {
+            "id" = "cYslP0m2";
+            "file" = "rusticpancakes-neoforge-1.21.8-1.2.2.jar";
+            "hash" = "sha512-vQJeQ4XUZ8p4PKg9+shZxLoGPb+4Kd0t0tKkGp7F2YibBNjRe9mdL7ryrodq5JSfthEWBQc8vEzuP3/smHyc7A==";
+        };
+        _kQJb8XKC = {
+            "id" = "kQJb8XKC";
+            "file" = "rusticpancakes-fabric-1.21.10-1.2.2.jar";
+            "hash" = "sha512-Uodf5+xPKJQ3egvLFhnFwq1nnCiV/m3vp8FQns8qplSM0BDZC+jEvd/58QCr29zfsGPKvmIxWd3jZncJaav0XA==";
+        };
+        _3386anoH = {
+            "id" = "3386anoH";
+            "file" = "rusticpancakes-neoforge-1.21.10-1.2.2.jar";
+            "hash" = "sha512-0wt8o7Xzb8lWzJ3+g23/HtBEVJdRgOR9cxdSxxqFunUeN6NPCSEYGgNrN5ItIO8suGtLI9sUfINEiOwIkJQRcw==";
+        };
+        _jUyd9gqV = {
+            "id" = "jUyd9gqV";
+            "file" = "rusticpancakes-fabric-1.21.11-1.2.1.jar";
+            "hash" = "sha512-Cv4HiW8N86FuocR3doNp0qGqVObjN4L3ZtPVWvwxf5RucXvfb9c1nde+F0C1YNowupUlkAVI+MR8xcmOh4Rh3A==";
+        };
+        _FBHk8CYn = {
+            "id" = "FBHk8CYn";
+            "file" = "rusticpancakes-neoforge-1.21.11-1.2.1.jar";
+            "hash" = "sha512-ygbFbrCRYBb4siqjzWdiC9R4mKgbGclkxPCYrxIZuBOEskW4GixJ4+1NTW272l4nsQyiJ1FK4rzWhvCm3LSSOg==";
+        };
+        _cgE5qlcD = {
+            "id" = "cgE5qlcD";
+            "file" = "rusticpancakes-fabric-26.1.2-1.2.1.jar";
+            "hash" = "sha512-5rIcN0dR8N5L5Ns/2K50cdnzWNVIIb5tPTECvtbBST6JIWMueP6e2SU6lUIvrRqu7g0jXQQ6tgS/eoB8KNpKag==";
+        };
+        _SCP5hsMn = {
+            "id" = "SCP5hsMn";
+            "file" = "rusticpancakes-neoforge-26.1.2-1.2.1.jar";
+            "hash" = "sha512-hcZJTvdAf0HcZQunFxwJs7/qQxKK7hl5m+NiNrYbBbGlgCYLahdqYi48zBUDFQI1fLqT8PFDWYnfI37pSJNuog==";
+        };
+        _UblXpILy = {
+            "id" = "UblXpILy";
+            "file" = "rusticpancakes-fabric-26.2-1.2.1.jar";
+            "hash" = "sha512-ChftSfWpUDUR1ntqtWNNJs0LHG5Xv6mdgqblKcdEznh8iTZi97pWS48vYmHRbRgOR8x6gSOdsmjfr9tr9QZ9ug==";
+        };
+        _W8VhnZik = {
+            "id" = "W8VhnZik";
+            "file" = "rusticpancakes-neoforge-26.2-1.2.1.jar";
+            "hash" = "sha512-ROHO/05sZnAcuuuuJ5UeHxLkSW7a6cy5501qiEw7ot/iX+92yqovWKoKHmYJvo1q1ZatPvUpg2zm1Z12HoAe7Q==";
+        };
+        _bLmyfYf1 = {
+            "id" = "bLmyfYf1";
+            "file" = "rusticpancakes-fabric-26.3-1.2.1.jar";
+            "hash" = "sha512-8KGMg1dfKyubvXKIv5AlEscT39B81+eny2munM3rZsAUy6A8+HzZpfAVT4faIdXH4ae7x5eAg1pHf+JVmpd7EQ==";
+        };
+        _21JEUzYE = {
+            "id" = "21JEUzYE";
+            "file" = "rusticpancakes-neoforge-26.3-1.2.1.jar";
+            "hash" = "sha512-URfFQzDU4207P/s+giI2AE6/eEsBfLemrV2+NaUL9MtUnc/IjAFVy2s8w2CZJhOeN48Oezx9hP2xslTqEfjoRQ==";
+        };
     in {
         "KQgltL0f" = _KQgltL0f;
         "LTvg2mkF" = _LTvg2mkF;
@@ -278,45 +388,68 @@ let
         "4xu5OQBk" = _4xu5OQBk;
         "M5cO2OZ3" = _M5cO2OZ3;
         "yrplTBZf" = _yrplTBZf;
+        "Odc6g9iB" = _Odc6g9iB;
+        "tBCNrbFW" = _tBCNrbFW;
+        "lyoK55LT" = _lyoK55LT;
+        "MS907NMa" = _MS907NMa;
+        "sObCtf7i" = _sObCtf7i;
+        "hevah7zE" = _hevah7zE;
+        "73m3UhDZ" = _73m3UhDZ;
+        "9STeYubo" = _9STeYubo;
+        "ibKpUg25" = _ibKpUg25;
+        "rTQVlILR" = _rTQVlILR;
+        "zhzZqJ9J" = _zhzZqJ9J;
+        "cYslP0m2" = _cYslP0m2;
+        "kQJb8XKC" = _kQJb8XKC;
+        "3386anoH" = _3386anoH;
+        "jUyd9gqV" = _jUyd9gqV;
+        "FBHk8CYn" = _FBHk8CYn;
+        "cgE5qlcD" = _cgE5qlcD;
+        "SCP5hsMn" = _SCP5hsMn;
+        "UblXpILy" = _UblXpILy;
+        "W8VhnZik" = _W8VhnZik;
+        "bLmyfYf1" = _bLmyfYf1;
+        "21JEUzYE" = _21JEUzYE;
         "neoforge-1.21" = _79ULcpbJ;
-        "neoforge-1.21.1" = _tU3ISY8W;
-        "neoforge-1.20.1" = _jGW6OOHf;
-        "neoforge-1.21.3" = _gn5l0HMn;
-        "neoforge-1.21.4" = _S3MwNOJt;
-        "neoforge-1.21.5" = _f7vB1RHl;
+        "neoforge-1.21.1" = _lyoK55LT;
+        "neoforge-1.20.1" = _tBCNrbFW;
+        "neoforge-1.21.3" = _sObCtf7i;
+        "neoforge-1.21.4" = _73m3UhDZ;
+        "neoforge-1.21.5" = _rTQVlILR;
         "neoforge-1.21.6" = _sJ3hgqtt;
-        "neoforge-1.21.7" = _uFxVuNhB;
-        "neoforge-1.21.8" = _uFxVuNhB;
-        "neoforge-1.21.9" = _zdTsU9ko;
-        "neoforge-1.21.10" = _zdTsU9ko;
-        "neoforge-1.21.11" = _M9a7Z7k6;
-        "neoforge-26.1.2" = _MNUE9fvi;
-        "neoforge-26.2" = _4xu5OQBk;
-        "neoforge-26.3" = _yrplTBZf;
-        "forge-1.20.1" = _jGW6OOHf;
-        "forge-1.19.2" = _aKCR0XhO;
+        "neoforge-1.21.7" = _cYslP0m2;
+        "neoforge-1.21.8" = _cYslP0m2;
+        "neoforge-1.21.9" = _3386anoH;
+        "neoforge-1.21.10" = _3386anoH;
+        "neoforge-1.21.11" = _FBHk8CYn;
+        "neoforge-26.1.2" = _SCP5hsMn;
+        "neoforge-26.2" = _W8VhnZik;
+        "neoforge-26.3" = _21JEUzYE;
+        "forge-1.20.1" = _tBCNrbFW;
+        "forge-1.19.2" = _Odc6g9iB;
         "fabric-1.21" = _pi7qdmSJ;
-        "fabric-1.21.1" = _oniWrVhX;
-        "fabric-1.21.3" = _vMBFzM0M;
-        "fabric-1.21.4" = _IYQ5g4eK;
-        "fabric-1.21.5" = _VuWwQnfZ;
+        "fabric-1.21.1" = _MS907NMa;
+        "fabric-1.21.3" = _hevah7zE;
+        "fabric-1.21.4" = _9STeYubo;
+        "fabric-1.21.5" = _ibKpUg25;
         "fabric-1.21.6" = _gpkI7GpL;
-        "fabric-1.21.7" = _qJ9MvfK6;
-        "fabric-1.21.8" = _qJ9MvfK6;
-        "fabric-1.21.9" = _UVY8uvX1;
-        "fabric-1.21.10" = _UVY8uvX1;
-        "fabric-1.21.11" = _OXMfU0Ui;
-        "fabric-26.1" = _SC22O1ZW;
-        "fabric-26.1.1" = _SC22O1ZW;
-        "fabric-26.1.2" = _SC22O1ZW;
-        "fabric-26.2" = _NEdrFESc;
-        "fabric-26.3" = _M5cO2OZ3;
+        "fabric-1.21.7" = _zhzZqJ9J;
+        "fabric-1.21.8" = _zhzZqJ9J;
+        "fabric-1.21.9" = _kQJb8XKC;
+        "fabric-1.21.10" = _kQJb8XKC;
+        "fabric-1.21.11" = _jUyd9gqV;
+        "fabric-26.1" = _cgE5qlcD;
+        "fabric-26.1.1" = _cgE5qlcD;
+        "fabric-26.1.2" = _cgE5qlcD;
+        "fabric-26.2" = _UblXpILy;
+        "fabric-26.3" = _bLmyfYf1;
         "pkg-1.0.0" = _pi7qdmSJ;
         "pkg-1.1.0" = _ZIFHaOEp;
         "pkg-1.2.0" = _yrplTBZf;
-        "pkg-1.2.1" = _zdTsU9ko;
-        "pkg-1.2.2" = _tU3ISY8W;
-        "default" = _yrplTBZf;
+        "pkg-1.2.1" = _21JEUzYE;
+        "pkg-1.2.2" = _3386anoH;
+        "pkg-1.2.3" = _MS907NMa;
+        "default" = _21JEUzYE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rustic-pancakes";

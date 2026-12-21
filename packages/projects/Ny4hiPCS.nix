@@ -231,6 +231,41 @@ let
             "file" = "relics_artifacts-neoforge-1.0.6+mc26.4.jar";
             "hash" = "sha512-GL0is0web9Eb5i7Egvy51A1LznyFgTKBez/kX3OT7ghbjRc/Fk72lNQonV2T8PQjAVnMkuImLfOJ5tbaJkHpGw==";
         };
+        _8lkBmbMQ = {
+            "id" = "8lkBmbMQ";
+            "file" = "Relics-and-Artifacts-MC26.3-Quilt-v1.0.6.jar";
+            "hash" = "sha512-blzpPppgvVsHyGVsUcbadCvbo/DiAGE0EueajFydekyGYP0zokf8x3pwsoA/Pz7W9N38ZTtSABT2LWhhtZjt2w==";
+        };
+        _U5zcICse = {
+            "id" = "U5zcICse";
+            "file" = "Relics-and-Artifacts-MC26.4.1-Fabric-v1.0.6.jar";
+            "hash" = "sha512-05238Srlw3sCKQMcKRgOxK5omLRKvfrt4J/eyHB8K65zxgdN+lwN68gYk9ajI+WdMIiKiKj6xrIzRzbh6/U7oA==";
+        };
+        _Fg93SPve = {
+            "id" = "Fg93SPve";
+            "file" = "Relics-and-Artifacts-MC26.4.1-Forge-v1.0.6.jar";
+            "hash" = "sha512-0vXdcE3552bFevY/dUNg6tHSfzk8Mp0RtVHmkLEIuxtAB4LHZj9/tjUu2Mj0gSQd32aCm/4dfAV/cr+tOhs8SA==";
+        };
+        _vmlzhq34 = {
+            "id" = "vmlzhq34";
+            "file" = "Relics-and-Artifacts-MC26.4.1-NeoForge-v1.0.6.jar";
+            "hash" = "sha512-+uNqKslpE1WIVtgzAQ0RdSQ6OBmjjMgz7c+qsLmoFyAWipwNtzUoP2439DdQVpqLSH1IBccKc1NHvtFKYaSWtw==";
+        };
+        _smKTACTc = {
+            "id" = "smKTACTc";
+            "file" = "Relics-and-Artifacts-MC26.4.1-Quilt-v1.0.6.jar";
+            "hash" = "sha512-L7CbRDPKKD+neM3mqYcNQShCgvEttMLTWNIujm8n75VKA9w30KRX7AKq/fuVF6osvPxW2qArNzbAdTHwXKnmKQ==";
+        };
+        _rDlJZndG = {
+            "id" = "rDlJZndG";
+            "file" = "Relics-and-Artifacts-MC26.4-Quilt-v1.0.6.jar";
+            "hash" = "sha512-1Lv8hHPRTNR+Kgpq+5GmUfOMtEpdoW8XroiGoigsxoZREMbAoM1KpwiUJwk0OgC8uGkbu/ooex/0yBdym6w7kg==";
+        };
+        _evGrsIl4 = {
+            "id" = "evGrsIl4";
+            "file" = "Relics-and-Artifacts-MC26.4-Forge-v1.0.6.jar";
+            "hash" = "sha512-YPs0bIfe3jOwUn2T0Zl2SQfyJa5DQH0EZBEmdDeWA401UciBP4my+FCkXEofDGI66NSHZP1BsaaHrCkheRDmEg==";
+        };
     in {
         "clhW5P0c" = _clhW5P0c;
         "XEnFRRcZ" = _XEnFRRcZ;
@@ -278,6 +313,13 @@ let
         "vD059zVN" = _vD059zVN;
         "yGBPtibs" = _yGBPtibs;
         "FDHjuwCo" = _FDHjuwCo;
+        "8lkBmbMQ" = _8lkBmbMQ;
+        "U5zcICse" = _U5zcICse;
+        "Fg93SPve" = _Fg93SPve;
+        "vmlzhq34" = _vmlzhq34;
+        "smKTACTc" = _smKTACTc;
+        "rDlJZndG" = _rDlJZndG;
+        "evGrsIl4" = _evGrsIl4;
         "forge-1.20.1" = _4L1lvUJ8;
         "forge-1.19.4" = _gb2ilwyb;
         "forge-1.19.2" = _T3QVxWy8;
@@ -290,6 +332,8 @@ let
         "forge-26.1.2" = _yJpLx8LX;
         "forge-26.2" = _fFMwhDhm;
         "forge-26.3" = _MnQo0YTO;
+        "forge-26.4.1" = _Fg93SPve;
+        "forge-26.4" = _evGrsIl4;
         "neoforge-1.21.1" = _VOeRUMYE;
         "neoforge-1.21.8" = _d8wxfMvx;
         "neoforge-26.1.2" = _Ol2s6cGS;
@@ -298,6 +342,7 @@ let
         "neoforge-26.2" = _DAxqKF0l;
         "neoforge-26.3" = _vD059zVN;
         "neoforge-26.4" = _FDHjuwCo;
+        "neoforge-26.4.1" = _vmlzhq34;
         "fabric-26.1.2" = _8vpCMAOr;
         "fabric-1.21.8" = _zN7h08VO;
         "fabric-1.21.9" = _it739Hqy;
@@ -311,6 +356,7 @@ let
         "fabric-1.21.7" = _F9YQYUt0;
         "fabric-26.3" = _AAVo1STc;
         "fabric-26.4" = _yGBPtibs;
+        "fabric-26.4.1" = _U5zcICse;
         "quilt-26.1.2" = _8vpCMAOr;
         "quilt-1.21.8" = _zN7h08VO;
         "quilt-1.21.9" = _it739Hqy;
@@ -322,7 +368,9 @@ let
         "quilt-1.21.5" = _lC4pS4UE;
         "quilt-1.21.6" = _dNOgCKNw;
         "quilt-1.21.7" = _F9YQYUt0;
-        "quilt-26.3" = _AAVo1STc;
+        "quilt-26.3" = _8lkBmbMQ;
+        "quilt-26.4.1" = _smKTACTc;
+        "quilt-26.4" = _rDlJZndG;
         "pkg-1.0.5" = _fFMwhDhm;
         "pkg-1.0.6+mc1.21.5" = _lC4pS4UE;
         "pkg-1.0.6+mc1.21.6" = _dNOgCKNw;
@@ -335,14 +383,15 @@ let
         "pkg-1.0.6+mc26.1.2" = _Ol2s6cGS;
         "pkg-1.0.6+mc26.1" = _q8EcPNk1;
         "pkg-1.0.6+mc26.2" = _DAxqKF0l;
-        "pkg-1.0.6+mc26.3" = _vD059zVN;
+        "pkg-1.0.6+mc26.3" = _8lkBmbMQ;
         "pkg-1.0.6+mc1.18.2" = _nOEYqJKM;
         "pkg-1.0.6+mc1.19.2" = _T3QVxWy8;
         "pkg-1.0.6+mc1.19.4" = _gb2ilwyb;
         "pkg-1.0.6+mc1.20.1" = _4L1lvUJ8;
         "pkg-1.0.6+mc1.21.1" = _VOeRUMYE;
-        "pkg-1.0.6+mc26.4" = _FDHjuwCo;
-        "default" = _FDHjuwCo;
+        "pkg-1.0.6+mc26.4" = _evGrsIl4;
+        "pkg-1.0.6+mc26.4.1" = _smKTACTc;
+        "default" = _evGrsIl4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "relics-artifacts";

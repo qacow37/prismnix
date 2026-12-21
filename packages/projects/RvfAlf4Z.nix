@@ -81,6 +81,11 @@ let
             "file" = "Redstone Tweaks 2.5.6.zip";
             "hash" = "sha512-MdLnBT4awE3a93Ca9moIe3b6kaIRrOQMrgNX89yL2YG8lDyl9OyFE8AVYlImTuHhGAFpohRjmG4ynl3cOAsdiA==";
         };
+        _qvYbloXf = {
+            "id" = "qvYbloXf";
+            "file" = "Redstone Tweaks 2.5.7.zip";
+            "hash" = "sha512-VmoQrgSGDqZMhJAyZNhGedc/xprlMoitK8CySSo50cezl1JxieVoFLGlnFUAWQiIo0gwvw7Us2sM7uXzJcAo/A==";
+        };
     in {
         "9MLv6BGf" = _9MLv6BGf;
         "WoIz1PhZ" = _WoIz1PhZ;
@@ -98,6 +103,7 @@ let
         "87RqdzfV" = _87RqdzfV;
         "bA10HIV5" = _bA10HIV5;
         "A19pA3wb" = _A19pA3wb;
+        "qvYbloXf" = _qvYbloXf;
         "minecraft-1.20" = _9MLv6BGf;
         "minecraft-1.20.1" = _9MLv6BGf;
         "minecraft-1.20.2" = _nYqiATsF;
@@ -122,6 +128,8 @@ let
         "minecraft-26.1.2" = _A19pA3wb;
         "minecraft-26.2" = _A19pA3wb;
         "minecraft-26.3" = _A19pA3wb;
+        "minecraft-26.4" = _qvYbloXf;
+        "minecraft-26.4.1" = _qvYbloXf;
         "pkg-2.3" = _9MLv6BGf;
         "pkg-2.4" = _WoIz1PhZ;
         "pkg-2.4.1" = _bhKc6ERD;
@@ -138,7 +146,8 @@ let
         "pkg-2.5.4" = _87RqdzfV;
         "pkg-2.5.5" = _bA10HIV5;
         "pkg-2.5.6" = _A19pA3wb;
-        "default" = _A19pA3wb;
+        "pkg-2.5.7" = _qvYbloXf;
+        "default" = _qvYbloXf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "redstone-tweaks";

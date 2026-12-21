@@ -71,6 +71,16 @@ let
             "file" = "letmesleep-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-P+PYFvz+nzcaOYeHn6vHL3rg6jCzFwTlH3iHQc/yOKxhQDG/BPEyso5JweIogY7EkWkluKOd5oXhxEWhvCxdPw==";
         };
+        _rUw39KAt = {
+            "id" = "rUw39KAt";
+            "file" = "letmesleep-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-kT/V4WZK2V7CJ0j0htlZWtuMl2RC7pMRX09KEOhXnE+bcL753bkjMV8uPapM3A1EZ/R43RP1zso+XXw8Cn+/Eg==";
+        };
+        _kx3SUTlw = {
+            "id" = "kx3SUTlw";
+            "file" = "letmesleep-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-U7M1PgjczvKYmqY9trfoMSJpoTD6l2qrUOySW3eGRmXFecQ3mkfYhLbwNuj5rYnVnXXW7NUdpoZfOYyI7bs4SA==";
+        };
     in {
         "pflsgIVX" = _pflsgIVX;
         "iCU7APc5" = _iCU7APc5;
@@ -86,6 +96,8 @@ let
         "8Z3N04K5" = _8Z3N04K5;
         "IOf8XuqP" = _IOf8XuqP;
         "CNuAYV1C" = _CNuAYV1C;
+        "rUw39KAt" = _rUw39KAt;
+        "kx3SUTlw" = _kx3SUTlw;
         "neoforge-1.21.11" = _pflsgIVX;
         "neoforge-26.1" = _6WQ6xq38;
         "neoforge-26.1.1" = _6WQ6xq38;
@@ -93,7 +105,8 @@ let
         "neoforge-26.2" = _raMmMTO9;
         "neoforge-1.21.1" = _imYOUiQk;
         "neoforge-26.3" = _nxIhDAjB;
-        "neoforge-26.4" = _CNuAYV1C;
+        "neoforge-26.4" = _rUw39KAt;
+        "neoforge-26.4.1" = _rUw39KAt;
         "fabric-1.21.11" = _iCU7APc5;
         "fabric-26.1" = _1o98YkuN;
         "fabric-26.1.1" = _1o98YkuN;
@@ -101,7 +114,8 @@ let
         "fabric-26.2" = _ucSgYkoa;
         "fabric-1.21.1" = _1Sr23Z3U;
         "fabric-26.3" = _8Z3N04K5;
-        "fabric-26.4" = _IOf8XuqP;
+        "fabric-26.4" = _kx3SUTlw;
+        "fabric-26.4.1" = _kx3SUTlw;
         "pkg-21.11.0" = _iCU7APc5;
         "pkg-26.1.0" = _1o98YkuN;
         "pkg-26.2.0" = _raMmMTO9;
@@ -109,7 +123,8 @@ let
         "pkg-26.3.0" = _vGetPXDo;
         "pkg-26.3.1" = _8Z3N04K5;
         "pkg-26.4.0" = _CNuAYV1C;
-        "default" = _CNuAYV1C;
+        "pkg-26.4.1" = _kx3SUTlw;
+        "default" = _kx3SUTlw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "let-me-sleep-fuzs";

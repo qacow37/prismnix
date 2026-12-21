@@ -366,6 +366,16 @@ let
             "file" = "effectinsights-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-bfTLc1QYjMC7USSdv19hJBxKiN1ybOroVXYQnruWD4Z5F00ZXCyuS4WbGdyZNHR9GCuvLO9FCm93xOeGEJOkVw==";
         };
+        _MKTgQDco = {
+            "id" = "MKTgQDco";
+            "file" = "effectinsights-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-20IXjm53Wfffsby/LOqbcyo3Ic6LJIq1yhlCjqn+0dpBC0YtQr37RLFEBO6fnpLZuJuTNPoBdiOiNBr9AP9/sg==";
+        };
+        _G7NcBIFB = {
+            "id" = "G7NcBIFB";
+            "file" = "effectinsights-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-9QfsoTVlA26KHC5O2brI39/RRZRlBpQ8xePSDNXIfUrK4WtwUU62EC3X0GiWXXAvXuEsfGH4stDG4ZuEGGLiJg==";
+        };
     in {
         "jNjbjgWj" = _jNjbjgWj;
         "H1ZpwWkT" = _H1ZpwWkT;
@@ -440,6 +450,8 @@ let
         "GvKsRHna" = _GvKsRHna;
         "elx9rviL" = _elx9rviL;
         "Rf39JIdx" = _Rf39JIdx;
+        "MKTgQDco" = _MKTgQDco;
+        "G7NcBIFB" = _G7NcBIFB;
         "forge-1.20.1" = _1cLzn1rF;
         "forge-1.18.2" = _Rn4Cpk3l;
         "forge-1.20.4" = _UP0xkHtX;
@@ -461,7 +473,8 @@ let
         "fabric-26.1.2" = _vTVpG6aY;
         "fabric-26.2" = _NTeX5sLz;
         "fabric-26.3" = _GvKsRHna;
-        "fabric-26.4" = _elx9rviL;
+        "fabric-26.4" = _G7NcBIFB;
+        "fabric-26.4.1" = _G7NcBIFB;
         "neoforge-1.20.4" = _2jX7yERK;
         "neoforge-1.21" = _x5OuWpwe;
         "neoforge-1.21.1" = _gKgYWwEQ;
@@ -478,7 +491,8 @@ let
         "neoforge-26.1.2" = _jlrN9LWc;
         "neoforge-26.2" = _eDTHASFy;
         "neoforge-26.3" = _EhmiTi0c;
-        "neoforge-26.4" = _Rf39JIdx;
+        "neoforge-26.4" = _MKTgQDco;
+        "neoforge-26.4.1" = _MKTgQDco;
         "pkg-v8.0.0-1.20.1-Forge" = _jNjbjgWj;
         "pkg-v8.0.0-1.20.1-Fabric" = _H1ZpwWkT;
         "pkg-v8.0.1-1.20.1-Forge" = _pGSnKaN5;
@@ -535,7 +549,8 @@ let
         "pkg-26.3.0" = _sDwbiIAn;
         "pkg-26.3.1" = _GvKsRHna;
         "pkg-26.4.0" = _Rf39JIdx;
-        "default" = _Rf39JIdx;
+        "pkg-26.4.1" = _G7NcBIFB;
+        "default" = _G7NcBIFB;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "effect-insights";

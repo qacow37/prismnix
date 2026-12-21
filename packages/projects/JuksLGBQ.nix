@@ -471,6 +471,11 @@ let
             "file" = "optigui-2.3.0-beta.11+26.1.jar";
             "hash" = "sha512-a975bm5FEILmvZ73oIqDBg2ZYftHep7y+NQP794ZtMiH7DIKRAYlbuBbBMeQxonDwc21/jGqTkuwzthxHPiZWg==";
         };
+        _niRl5TE1 = {
+            "id" = "niRl5TE1";
+            "file" = "optigui-2.3.0-beta.11+26.4.jar";
+            "hash" = "sha512-DHAJHhwayQijWg4UEaoGeCQLefYjHrMiIyfqRAM+UMCDRWqNOHxVV9xSUphGRzqKYF6uvFS8upUM0zCVvf1sSQ==";
+        };
     in {
         "LICx0kWh" = _LICx0kWh;
         "W7KZowlh" = _W7KZowlh;
@@ -566,6 +571,7 @@ let
         "rRPZGCYn" = _rRPZGCYn;
         "r0vqPhse" = _r0vqPhse;
         "807BG4RL" = _807BG4RL;
+        "niRl5TE1" = _niRl5TE1;
         "fabric-1.18.2" = _xpfegZsE;
         "fabric-1.19" = _xpfegZsE;
         "fabric-1.19.1" = _xpfegZsE;
@@ -598,6 +604,8 @@ let
         "fabric-26.1.2" = _807BG4RL;
         "fabric-26.2" = _r0vqPhse;
         "fabric-26.3" = _rRPZGCYn;
+        "fabric-26.4.1" = _niRl5TE1;
+        "fabric-26.4" = _niRl5TE1;
         "quilt-1.18" = _xpfegZsE;
         "quilt-1.18.1" = _xpfegZsE;
         "quilt-1.18.2" = _xpfegZsE;
@@ -630,6 +638,8 @@ let
         "quilt-26.1.2" = _807BG4RL;
         "quilt-26.2" = _r0vqPhse;
         "quilt-26.3" = _rRPZGCYn;
+        "quilt-26.4.1" = _niRl5TE1;
+        "quilt-26.4" = _niRl5TE1;
         "pkg-v0.1.0+1.18.2" = _LICx0kWh;
         "pkg-v0.2.0+1.18.2" = _W7KZowlh;
         "pkg-v1.0.0+1.18.2" = _GlXDrxTY;
@@ -724,7 +734,8 @@ let
         "pkg-2.3.0-beta.11+26.3" = _rRPZGCYn;
         "pkg-2.3.0-beta.11+26.2" = _r0vqPhse;
         "pkg-2.3.0-beta.11+26.1" = _807BG4RL;
-        "default" = _807BG4RL;
+        "pkg-2.3.0-beta.11+26.4" = _niRl5TE1;
+        "default" = _niRl5TE1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "optigui";

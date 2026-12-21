@@ -86,6 +86,26 @@ let
             "file" = "PowerGrid-0.6.2.1+fabric-mc1.20.1.jar";
             "hash" = "sha512-kII1XPZwwSCO9T/Os3meVe6iq5XDL0o7U1RX59t98D6ugnbAHTh7iASDC1Md+j7HXIcpXugXaSpV9KBhjnX38g==";
         };
+        _MMeFLmH4 = {
+            "id" = "MMeFLmH4";
+            "file" = "PowerGrid-0.6.2.7+fly-mc26.2.jar";
+            "hash" = "sha512-4pViB7zYPONGhnJi2WOHfIcV3iiiANPIZvq9veQI3czzLUvh+i1x8na1nQB7S/fiTym7UMppyIJY2DU/u5rDCQ==";
+        };
+        _kpWotZ5h = {
+            "id" = "kpWotZ5h";
+            "file" = "PowerGrid-0.6.2.7+fly-mc26.1.jar";
+            "hash" = "sha512-4V74L3gx3cpn6nCibsDMXsRClxMiE5q5mLPmAZ+8VOTo3R5gbXfktlKEXpbrgHYN5HD4INhbWOa6M9qOzVld4w==";
+        };
+        _pD302aal = {
+            "id" = "pD302aal";
+            "file" = "PowerGrid-0.6.2.7+fly-mc26.3.jar";
+            "hash" = "sha512-POtbWc97nMVFTu+jitc5ArA7jSs7RVNZMi0UWgVPSuchbE2WMecb+kla5CVvfbu9thYWohu3Enm7ODhGI0E0XQ==";
+        };
+        _DL78XKol = {
+            "id" = "DL78XKol";
+            "file" = "PowerGrid-0.6.2.2+fabric-mc1.20.1.jar";
+            "hash" = "sha512-SMoEuLXRZoRqz27nW2Lidg8xOPap/2bIfglrOSk48G4lWwgHAN5BEcyrDtVd6hwY7AsDQBJQ7toa70XljOVSsw==";
+        };
     in {
         "svOxDpQ8" = _svOxDpQ8;
         "ruPfYqhl" = _ruPfYqhl;
@@ -104,12 +124,16 @@ let
         "eXgw4Z3z" = _eXgw4Z3z;
         "CBZMrjlB" = _CBZMrjlB;
         "WDFgUA1R" = _WDFgUA1R;
-        "fabric-26.2" = _CxwF9O7V;
-        "fabric-26.1.2" = _jWUXYNNK;
-        "fabric-26.1" = _jWUXYNNK;
-        "fabric-26.1.1" = _jWUXYNNK;
-        "fabric-26.3" = _CBZMrjlB;
-        "fabric-1.20.1" = _WDFgUA1R;
+        "MMeFLmH4" = _MMeFLmH4;
+        "kpWotZ5h" = _kpWotZ5h;
+        "pD302aal" = _pD302aal;
+        "DL78XKol" = _DL78XKol;
+        "fabric-26.2" = _MMeFLmH4;
+        "fabric-26.1.2" = _kpWotZ5h;
+        "fabric-26.1" = _kpWotZ5h;
+        "fabric-26.1.1" = _kpWotZ5h;
+        "fabric-26.3" = _pD302aal;
+        "fabric-1.20.1" = _DL78XKol;
         "pkg-0.6.1-fly.26.2-beta.8" = _svOxDpQ8;
         "pkg-0.6.2-fly.26.1.2-beta.3" = _ruPfYqhl;
         "pkg-0.6.2-fly.26.2-beta.2" = _5Wh5V683;
@@ -127,7 +151,11 @@ let
         "pkg-0.6.2+fabric-mc1.20.1" = _eXgw4Z3z;
         "pkg-0.6.2.6+fly-mc26.3" = _CBZMrjlB;
         "pkg-0.6.2.1+fabric-mc1.20.1" = _WDFgUA1R;
-        "default" = _WDFgUA1R;
+        "pkg-0.6.2.7+fly-mc26.2" = _MMeFLmH4;
+        "pkg-0.6.2.7+fly-mc26.1" = _kpWotZ5h;
+        "pkg-0.6.2.7+fly-mc26.3" = _pD302aal;
+        "pkg-0.6.2.2+fabric-mc1.20.1" = _DL78XKol;
+        "default" = _DL78XKol;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-power-grid-unofficial-port";

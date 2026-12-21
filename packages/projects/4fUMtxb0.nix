@@ -131,6 +131,11 @@ let
             "file" = "Default Beta Release v16.zip";
             "hash" = "sha512-AQRiEzMDZgTl8wCIC4tsK3SX7ooOaKpypOHbgRRSCJ9hNAZq34jHDkd1alvKmpmHyq112GlZZISPlGNKzWWzbA==";
         };
+        _SbKAt2yu = {
+            "id" = "SbKAt2yu";
+            "file" = "Default Beta Release v17.zip";
+            "hash" = "sha512-ghv99j17pRhyK98L3fcHNxOXe75YZZNaJwFnb9xN43UxL3uT4mi5nWLfvsRS6TIpE29WYbDhgQeXTg4B1OTV+Q==";
+        };
     in {
         "ZsbKos4B" = _ZsbKos4B;
         "fsGvRaX2" = _fsGvRaX2;
@@ -158,14 +163,15 @@ let
         "eijjElWb" = _eijjElWb;
         "X9FTBBwB" = _X9FTBBwB;
         "WRBFhqGk" = _WRBFhqGk;
-        "minecraft-1.21.4" = _WRBFhqGk;
-        "minecraft-1.21.8" = _WRBFhqGk;
+        "SbKAt2yu" = _SbKAt2yu;
+        "minecraft-1.21.4" = _SbKAt2yu;
+        "minecraft-1.21.8" = _SbKAt2yu;
         "minecraft-1.5.2" = _eijjElWb;
-        "minecraft-1.21.9" = _WRBFhqGk;
-        "minecraft-1.21.10" = _WRBFhqGk;
-        "minecraft-26.1" = _WRBFhqGk;
-        "minecraft-26.1.1" = _WRBFhqGk;
-        "minecraft-26.1.2" = _WRBFhqGk;
+        "minecraft-1.21.9" = _SbKAt2yu;
+        "minecraft-1.21.10" = _SbKAt2yu;
+        "minecraft-26.1" = _SbKAt2yu;
+        "minecraft-26.1.1" = _SbKAt2yu;
+        "minecraft-26.1.2" = _SbKAt2yu;
         "minecraft-25w02a" = _312E2LSo;
         "minecraft-25w03a" = _312E2LSo;
         "minecraft-25w04a" = _312E2LSo;
@@ -181,7 +187,7 @@ let
         "minecraft-1.21.5-pre3" = _312E2LSo;
         "minecraft-1.21.5-rc1" = _312E2LSo;
         "minecraft-1.21.5-rc2" = _312E2LSo;
-        "minecraft-1.21.5" = _WRBFhqGk;
+        "minecraft-1.21.5" = _SbKAt2yu;
         "minecraft-25w15a" = _312E2LSo;
         "minecraft-25w16a" = _312E2LSo;
         "minecraft-25w17a" = _312E2LSo;
@@ -194,10 +200,10 @@ let
         "minecraft-1.21.6-pre3" = _312E2LSo;
         "minecraft-1.21.6-pre4" = _312E2LSo;
         "minecraft-1.21.6-rc1" = _312E2LSo;
-        "minecraft-1.21.6" = _WRBFhqGk;
+        "minecraft-1.21.6" = _SbKAt2yu;
         "minecraft-1.21.7-rc1" = _312E2LSo;
         "minecraft-1.21.7-rc2" = _312E2LSo;
-        "minecraft-1.21.7" = _WRBFhqGk;
+        "minecraft-1.21.7" = _SbKAt2yu;
         "minecraft-1.21.8-rc1" = _312E2LSo;
         "minecraft-25w31a" = _312E2LSo;
         "minecraft-25w32a" = _312E2LSo;
@@ -228,7 +234,7 @@ let
         "minecraft-1.21.11-rc1" = _312E2LSo;
         "minecraft-1.21.11-rc2" = _312E2LSo;
         "minecraft-1.21.11-rc3" = _312E2LSo;
-        "minecraft-1.21.11" = _WRBFhqGk;
+        "minecraft-1.21.11" = _SbKAt2yu;
         "minecraft-26.1-snapshot-1" = _312E2LSo;
         "minecraft-26.1-snapshot-2" = _312E2LSo;
         "minecraft-26.1-snapshot-3" = _312E2LSo;
@@ -264,10 +270,12 @@ let
         "minecraft-26.2-pre-6" = _312E2LSo;
         "minecraft-26.2-rc-1" = _312E2LSo;
         "minecraft-26.2-rc-2" = _312E2LSo;
-        "minecraft-26.2" = _WRBFhqGk;
-        "minecraft-26.3" = _WRBFhqGk;
+        "minecraft-26.2" = _SbKAt2yu;
+        "minecraft-26.3" = _SbKAt2yu;
         "minecraft-1.5" = _eijjElWb;
         "minecraft-1.5.1" = _eijjElWb;
+        "minecraft-26.4" = _SbKAt2yu;
+        "minecraft-26.4.1" = _SbKAt2yu;
         "pkg-V1" = _ZsbKos4B;
         "pkg-V2" = _fsGvRaX2;
         "pkg-V3" = _2GZrN8Ou;
@@ -292,7 +300,8 @@ let
         "pkg-R14.5" = _eijjElWb;
         "pkg-R15" = _X9FTBBwB;
         "pkg-R16" = _WRBFhqGk;
-        "default" = _WRBFhqGk;
+        "pkg-R17" = _SbKAt2yu;
+        "default" = _SbKAt2yu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "(wip)-default-beta";

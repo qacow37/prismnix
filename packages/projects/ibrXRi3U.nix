@@ -106,6 +106,11 @@ let
             "file" = "breakable-blocks-1.5.0.jar";
             "hash" = "sha512-sgCrZ8HefZyHjkH5/QSdaxKJtuYagm7piRh6iDywc5/8gvqfvflA1Sc9JqJ0D/I99PBbf5qBjPLumNq9mg1jpw==";
         };
+        _zdrac6Sd = {
+            "id" = "zdrac6Sd";
+            "file" = "breakable-blocks-1.6.0.jar";
+            "hash" = "sha512-Rk5Eiv+huUNMM/ai1VLh2rx/Bf3lxDsQP6ykUIOzCXAigzuqwbdzuI3hBXrBgN+T1l618YprOI3mZu/nlH5YaQ==";
+        };
     in {
         "hIzksUGQ" = _hIzksUGQ;
         "qIfJXwFT" = _qIfJXwFT;
@@ -128,6 +133,7 @@ let
         "Q3XKCJ7N" = _Q3XKCJ7N;
         "sWZGEV1y" = _sWZGEV1y;
         "4eboWNQt" = _4eboWNQt;
+        "zdrac6Sd" = _zdrac6Sd;
         "fabric-1.21" = _SfTd6zB9;
         "fabric-1.21.1" = _SfTd6zB9;
         "fabric-1.21.2" = _2CvsYHY5;
@@ -145,6 +151,8 @@ let
         "fabric-26.1.2" = _Q3XKCJ7N;
         "fabric-26.2" = _sWZGEV1y;
         "fabric-26.3" = _4eboWNQt;
+        "fabric-26.4.1" = _zdrac6Sd;
+        "fabric-26.4" = _zdrac6Sd;
         "pkg-0.6.0" = _hIzksUGQ;
         "pkg-0.7.0" = _qIfJXwFT;
         "pkg-0.8.0" = _MSdQgvPN;
@@ -155,7 +163,7 @@ let
         "pkg-1.3.0" = _Q3XKCJ7N;
         "pkg-1.4.0" = _sWZGEV1y;
         "pkg-1.5.0" = _4eboWNQt;
-        "pkg-1.6.0" = _ZTYjC2MZ;
+        "pkg-1.6.0" = _zdrac6Sd;
         "pkg-0.6.1" = _SfTd6zB9;
         "pkg-0.7.1" = _2CvsYHY5;
         "pkg-0.8.1" = _Oe09PV1v;
@@ -163,7 +171,7 @@ let
         "pkg-1.0.1" = _zKz5ftpY;
         "pkg-1.1.1" = _ymBpjw0G;
         "pkg-1.2.1" = _RrnR13oX;
-        "default" = _4eboWNQt;
+        "default" = _zdrac6Sd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "breakable-blocks";

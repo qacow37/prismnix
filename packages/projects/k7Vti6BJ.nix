@@ -131,6 +131,46 @@ let
             "file" = "better_lanterns-1_1_2-neoforge-1_21_1.jar";
             "hash" = "sha512-V1XyulKIWIy0mDmQCksRp6CJrdEMRDrBMwCNywCQLeimFJvRce02G+WGrnniH+5Bn1Mk0xwUX3OH4icMXK8OEQ==";
         };
+        _S1G9embN = {
+            "id" = "S1G9embN";
+            "file" = "better_lanterns-2.0.0-fabric-1.20.1.jar";
+            "hash" = "sha512-gSY4wnAc7i0Gpq5jS1z8k2iXlnYYa02iN9B/5eSSXi55JjBYQ7jpbOstNXJeRz6wmKIC2w84p7GCMCo38jQ7bA==";
+        };
+        _bYxRgwCy = {
+            "id" = "bYxRgwCy";
+            "file" = "better_lanterns-2.0.0-forge-1.20.1.jar";
+            "hash" = "sha512-V7zK7vHBFp5AT5VuTI0UHPRSrz0QQDq5bysavaf7TPxxQc9sZIsHPHBdXalDE9x0yqHmfNfdcGi8fytI15Z+6A==";
+        };
+        _teLqQ8Dx = {
+            "id" = "teLqQ8Dx";
+            "file" = "better_lanterns-2.0.0-fabric-1.21.1.jar";
+            "hash" = "sha512-htiRuxJIxGAPm9Jwg2GWGNAPvfn1YQCnHQipQ4Z9voAN2Eo9e/jy91wfx61vqPNK/dnhsMCcu/vcj87VoIH5+A==";
+        };
+        _jmglR4YK = {
+            "id" = "jmglR4YK";
+            "file" = "better_lanterns-2.0.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-nbYeUAUCTvLPxXjeKDc8b6qlG8B/8k4qQDcMbVLI4L3C80J58A4PUoegDGPG/pIjV7GBWnzbRMGfzHGV6eOUQQ==";
+        };
+        _BqhCzavg = {
+            "id" = "BqhCzavg";
+            "file" = "better_lanterns-2.0.0-fabric-1.21.11.jar";
+            "hash" = "sha512-B8YTZbqWabI5azTtWF/emzmm2zCuidInA5gA7+8ZnbcZE5Vjk0OHVKhvoIRBuoSl3HsjWchYWm9HJ5yKvCRohQ==";
+        };
+        _KU6J1HoP = {
+            "id" = "KU6J1HoP";
+            "file" = "better_lanterns-2.0.0-fabric-26.2.jar";
+            "hash" = "sha512-DbznlsrJOBB2zgmZS0uMlE9M4yHZb5ZfjrJJTFBcvsoj5bvpoLEI9bFP9P4SUlruf5YkCanVmaXArIzsxfa4Lw==";
+        };
+        _P26yHoWZ = {
+            "id" = "P26yHoWZ";
+            "file" = "better_lanterns-2.0.0-fabric-26.3.jar";
+            "hash" = "sha512-7CJqbCD/shp1p6f76a+Ju8cebYQH5YR4AMOFoWG2HMSqzK5AP/4u13ySivafqiPimq3O0NV9FNoMfLstNLWDjg==";
+        };
+        _XHo2VWJN = {
+            "id" = "XHo2VWJN";
+            "file" = "better_lanterns-2.0.0-fabric-26.4.1.jar";
+            "hash" = "sha512-Dy2p+3tq/JTXy8kPmC7WDaHEBiFOUeHAMSugb4CI4g9c4GWvhqm/XP2+hZMyUM0oF7FOv/JAjgNhfjf4Cccvqg==";
+        };
     in {
         "PcfskATP" = _PcfskATP;
         "iUQ31Qi1" = _iUQ31Qi1;
@@ -158,20 +198,30 @@ let
         "vY1PbHSB" = _vY1PbHSB;
         "aJQp0K0Q" = _aJQp0K0Q;
         "vP46D0ia" = _vP46D0ia;
-        "fabric-1.21.11" = _7r4AAOQj;
-        "fabric-26.2" = _FHvZ3O3f;
-        "fabric-26.3" = _vY1PbHSB;
-        "fabric-26.4" = _aJQp0K0Q;
-        "fabric-1.21.1" = _aC3DpcH6;
-        "fabric-1.20.1" = _9weFjffk;
-        "neoforge-1.21.1" = _vP46D0ia;
-        "forge-1.20.1" = _hB1N7QZG;
+        "S1G9embN" = _S1G9embN;
+        "bYxRgwCy" = _bYxRgwCy;
+        "teLqQ8Dx" = _teLqQ8Dx;
+        "jmglR4YK" = _jmglR4YK;
+        "BqhCzavg" = _BqhCzavg;
+        "KU6J1HoP" = _KU6J1HoP;
+        "P26yHoWZ" = _P26yHoWZ;
+        "XHo2VWJN" = _XHo2VWJN;
+        "fabric-1.21.11" = _BqhCzavg;
+        "fabric-26.2" = _KU6J1HoP;
+        "fabric-26.3" = _P26yHoWZ;
+        "fabric-26.4" = _XHo2VWJN;
+        "fabric-1.21.1" = _teLqQ8Dx;
+        "fabric-1.20.1" = _S1G9embN;
+        "fabric-26.4.1" = _XHo2VWJN;
+        "neoforge-1.21.1" = _jmglR4YK;
+        "forge-1.20.1" = _bYxRgwCy;
         "pkg-1.0.0" = _XU3xD684;
         "pkg-1.1.0" = _3Btrkt3y;
         "pkg-1.1.1" = _xECL8VpT;
         "pkg-1.1.1h" = _iXIj4eES;
         "pkg-1.1.2" = _vP46D0ia;
-        "default" = _vP46D0ia;
+        "pkg-2.0.0" = _XHo2VWJN;
+        "default" = _XHo2VWJN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pmuaddon-better-lanterns";

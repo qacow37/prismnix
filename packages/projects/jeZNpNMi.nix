@@ -1751,6 +1751,16 @@ let
             "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-1.20.1.jar";
             "hash" = "sha512-sb3U/hKGoKB3XB2ZheAYQrZqdfDDyfNYaGPnqRjF2nJIySNCbIv0Iw2GS2BuLR0xc7rzEL9uljYgR88WyiysWQ==";
         };
+        _iBoFyLfh = {
+            "id" = "iBoFyLfh";
+            "file" = "ExtraBiomes-neoforge-v3.20.0-beta-4-26.4.1.jar";
+            "hash" = "sha512-Yresa8l6WdqqFvahq42PHXFUKv+sEY4vjM3glefX8EF0zt2jQ+InlJ6s3vqAWg0c67lLlnJwC0Bu/gBATek4YQ==";
+        };
+        _sX28JvMT = {
+            "id" = "sX28JvMT";
+            "file" = "ExtraBiomes-fabric-v3.20.0-beta-4-26.4.1.jar";
+            "hash" = "sha512-rkwHhF5z4Lsq9lRF+6tjtq3hXX0kn0J85hxNj6qQj9yU7k7IOlDjRoWKKaXEk1C4H/HhEr55cZy4IVWfA5HSRA==";
+        };
     in {
         "oP4TnWxb" = _oP4TnWxb;
         "C8yp10tx" = _C8yp10tx;
@@ -2102,6 +2112,8 @@ let
         "MUZCK9CT" = _MUZCK9CT;
         "gI2YHVLK" = _gI2YHVLK;
         "f6PKAXcg" = _f6PKAXcg;
+        "iBoFyLfh" = _iBoFyLfh;
+        "sX28JvMT" = _sX28JvMT;
         "forge-1.20.1" = _gI2YHVLK;
         "forge-1.20.2" = _49vcdzh9;
         "fabric-1.20.1" = _f6PKAXcg;
@@ -2119,6 +2131,7 @@ let
         "fabric-26.2" = _cQZSW2FS;
         "fabric-26.3" = _uky9VQ1y;
         "fabric-26.4" = _GptBCe8t;
+        "fabric-26.4.1" = _sX28JvMT;
         "neoforge-1.20.2" = _OIiydZag;
         "neoforge-1.20.4" = _L4RqUhpS;
         "neoforge-1.21.1" = _qH39gYns;
@@ -2133,6 +2146,7 @@ let
         "neoforge-26.2" = _SRuXRUvm;
         "neoforge-26.3" = _PeGJRXRc;
         "neoforge-26.4" = _EGkdeorE;
+        "neoforge-26.4.1" = _iBoFyLfh;
         "pkg-Java-3.10.0-beta-1" = _C8yp10tx;
         "pkg-Java-3.10.0-beta-2" = _OOVFUpb4;
         "pkg-Java-3.10.0-beta-3" = _MW3YpwLh;
@@ -2151,8 +2165,8 @@ let
         "pkg-3.20.0-beta-1" = _rlus69Hj;
         "pkg-3.20.0-beta-2" = _XRLIa5ZS;
         "pkg-3.20.0-beta-3" = _ChI3zt4Z;
-        "pkg-3.20.0-beta-4" = _f6PKAXcg;
-        "default" = _f6PKAXcg;
+        "pkg-3.20.0-beta-4" = _sX28JvMT;
+        "default" = _sX28JvMT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "extrabiome";

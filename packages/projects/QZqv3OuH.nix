@@ -191,6 +191,16 @@ let
             "file" = "xp_stream-neoforge-26.4-1.1.13.jar";
             "hash" = "sha512-uUAuaK2ZLOUu20T/h2E4Fp1PSoJXEqgEYvx4quTAj3acE0TRaOghfDuiSZyK1gh2XCm5DErveK+alt6G7W4OpQ==";
         };
+        _SymWYY1G = {
+            "id" = "SymWYY1G";
+            "file" = "xp_stream-fabric-26.4.1-1.1.14.jar";
+            "hash" = "sha512-GoHvZmh+Al63P87tp2zRXNi/VgV5dNASE8Mvu9Bu76Sb2Vf8ELkmjlk1iIzHuN/++0ZqfirnenTVxoeG+q4k+w==";
+        };
+        _ZRpSw6IF = {
+            "id" = "ZRpSw6IF";
+            "file" = "xp_stream-neoforge-26.4.1-1.1.14.jar";
+            "hash" = "sha512-4umliKaS9sK8Ah6qbKDSQmRriY+TAM+i1q1zmVPojpAUNIu9UaUOPCmgCrd6+9HE2i44AkQvKMAwaY8E10Ns/Q==";
+        };
     in {
         "uNXm7b6B" = _uNXm7b6B;
         "YpevOph2" = _YpevOph2;
@@ -230,6 +240,8 @@ let
         "Gy2BmXHN" = _Gy2BmXHN;
         "OmfaxCgS" = _OmfaxCgS;
         "V69G0KtH" = _V69G0KtH;
+        "SymWYY1G" = _SymWYY1G;
+        "ZRpSw6IF" = _ZRpSw6IF;
         "fabric-1.21.11" = _XTtBttDn;
         "fabric-1.21.1" = _zopaJ2br;
         "fabric-26.1-snapshot-2" = _AzAfO9he;
@@ -288,7 +300,8 @@ let
         "fabric-26.4-pre-1" = _UpqC5Bwc;
         "fabric-26.4-pre-2" = _vOMM6bto;
         "fabric-26.4-rc-1" = _Gy2BmXHN;
-        "fabric-26.4" = _OmfaxCgS;
+        "fabric-26.4" = _SymWYY1G;
+        "fabric-26.4.1" = _SymWYY1G;
         "neoforge-1.21.11" = _Qq77INMw;
         "neoforge-1.21.1" = _xMgTcITM;
         "neoforge-26.1-snapshot-2" = _AH7KPyPY;
@@ -306,7 +319,8 @@ let
         "neoforge-26.1.2" = _BJegEHCo;
         "neoforge-26.2" = _zwC0vKcD;
         "neoforge-26.3" = _yV9hlhCh;
-        "neoforge-26.4" = _V69G0KtH;
+        "neoforge-26.4" = _ZRpSw6IF;
+        "neoforge-26.4.1" = _ZRpSw6IF;
         "pkg-0.1.0" = _uNXm7b6B;
         "pkg-0.2.0" = _rjRtqdiV;
         "pkg-0.2.1" = _XTtBttDn;
@@ -329,7 +343,8 @@ let
         "pkg-1.1.11" = _vOMM6bto;
         "pkg-1.1.12" = _Gy2BmXHN;
         "pkg-1.1.13" = _V69G0KtH;
-        "default" = _V69G0KtH;
+        "pkg-1.1.14" = _ZRpSw6IF;
+        "default" = _ZRpSw6IF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "xp-stream";

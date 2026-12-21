@@ -426,6 +426,16 @@ let
             "file" = "letsdo-meadow-neoforge-1.4.12.jar";
             "hash" = "sha512-Lug1OwW19YPu4hFch23NJlk+8vyO9yQKyHEjFkDfMKnAMg1cVG0PWygC4wxnQhHcJ3PIhoFYxATOMXozjj41qQ==";
         };
+        _gMXSGm0f = {
+            "id" = "gMXSGm0f";
+            "file" = "letsdo-meadow-fabric-1.4.13.jar";
+            "hash" = "sha512-h295DjklxAMlw3s3FFtNvv+m7DLI14xrDsNf5GTchhF7JnJqPkTZmiuT2jaR2Ylpkzz9JPAcfwcJbeFy6f8XcQ==";
+        };
+        _wlCmd5YJ = {
+            "id" = "wlCmd5YJ";
+            "file" = "letsdo-meadow-neoforge-1.4.13.jar";
+            "hash" = "sha512-61Uz3PXQ+SYWcj7rxfWNswLatlmsycgwxbKPzM7/m8oSG+3i5S4oSalCNpGN4EXAaTqCY+6otfg1LmMJb57e9A==";
+        };
     in {
         "F6B5mfRf" = _F6B5mfRf;
         "pzwIWuWk" = _pzwIWuWk;
@@ -512,15 +522,17 @@ let
         "7Vh0PDaP" = _7Vh0PDaP;
         "pbLnjFH7" = _pbLnjFH7;
         "UnOdtmGV" = _UnOdtmGV;
+        "gMXSGm0f" = _gMXSGm0f;
+        "wlCmd5YJ" = _wlCmd5YJ;
         "forge-1.19.2" = _F6B5mfRf;
         "forge-1.20.1" = _phZQOZzG;
         "fabric-1.19.2" = _pzwIWuWk;
         "fabric-1.20.1" = _phaFB3JP;
-        "fabric-1.21.1" = _pbLnjFH7;
+        "fabric-1.21.1" = _gMXSGm0f;
         "quilt-1.19.2" = _pzwIWuWk;
         "quilt-1.20.1" = _KfU8KPBE;
         "neoforge-1.20.1" = _WC7iKkpn;
-        "neoforge-1.21.1" = _UnOdtmGV;
+        "neoforge-1.21.1" = _wlCmd5YJ;
         "pkg-1.2.4" = _pzwIWuWk;
         "pkg-1.3.0" = _WkhBbeX5;
         "pkg-1.3.1" = _LzYs6y96;
@@ -564,7 +576,8 @@ let
         "pkg-1.4.10" = _CgcJkvI8;
         "pkg-1.4.11" = _7Vh0PDaP;
         "pkg-1.4.12" = _UnOdtmGV;
-        "default" = _UnOdtmGV;
+        "pkg-1.4.13" = _wlCmd5YJ;
+        "default" = _wlCmd5YJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lets-do-meadow";

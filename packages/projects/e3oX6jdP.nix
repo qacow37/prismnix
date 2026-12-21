@@ -116,6 +116,11 @@ let
             "file" = "More-Berries-1.5.23.jar";
             "hash" = "sha512-q9C85soQ85QINSP2XwzfczAIbttuk64+QP0EoDPlEBrMfwGNLX+q00KaD0s/sfdcUG8EoE3ptfpNkPb6NXMHhg==";
         };
+        _q5oyq41z = {
+            "id" = "q5oyq41z";
+            "file" = "More-Berries-1.5.24.jar";
+            "hash" = "sha512-AnszwtncdID/WiHqr8Af4V7ZX5EYpaKdMIY/utIEptY96xFGz7b4zTk5Y1nee3ZqGZUS/tuH5zulsXaxmrrcUQ==";
+        };
     in {
         "9PJ6957w" = _9PJ6957w;
         "muxUmqD7" = _muxUmqD7;
@@ -140,6 +145,7 @@ let
         "WLYf5t8T" = _WLYf5t8T;
         "sXokKFHb" = _sXokKFHb;
         "u8iiZ6u8" = _u8iiZ6u8;
+        "q5oyq41z" = _q5oyq41z;
         "fabric-1.19" = _9PJ6957w;
         "fabric-1.19.1" = _9PJ6957w;
         "fabric-1.19.2" = _9PJ6957w;
@@ -171,6 +177,8 @@ let
         "fabric-26.1.2" = _WLYf5t8T;
         "fabric-26.2" = _sXokKFHb;
         "fabric-26.3" = _u8iiZ6u8;
+        "fabric-26.4" = _q5oyq41z;
+        "fabric-26.4.1" = _q5oyq41z;
         "pkg-1.5.1" = _9PJ6957w;
         "pkg-1.5.2" = _muxUmqD7;
         "pkg-1.5.3" = _AXVTo9zw;
@@ -194,7 +202,8 @@ let
         "pkg-1.5.21" = _WLYf5t8T;
         "pkg-1.5.22" = _sXokKFHb;
         "pkg-1.5.23" = _u8iiZ6u8;
-        "default" = _u8iiZ6u8;
+        "pkg-1.5.24" = _q5oyq41z;
+        "default" = _q5oyq41z;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "more-berries";

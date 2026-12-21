@@ -196,6 +196,26 @@ let
             "file" = "enhanced_storage-2.1.0+26.4.1.jar";
             "hash" = "sha512-Oqc3EgzohHnRiey20fA/2fUk8Wj/w1p1hP2uvnqOD5nrLJrF7K4LQDiEm/oInH+7lLBbR5BPoUd3o5ZQfVvqYA==";
         };
+        _Z9BrWSpz = {
+            "id" = "Z9BrWSpz";
+            "file" = "enhanced_storage-2.1.1+26.1.2.jar";
+            "hash" = "sha512-ulIL4PEMrqc7GqNgVRb2qx4HkgotcLWhjsh2zWJq6sBJjEsLpzCMD0Kjc3GvxQhMUPfKUtrgApqG80xZSE1qOA==";
+        };
+        _iWim2cGp = {
+            "id" = "iWim2cGp";
+            "file" = "enhanced_storage-2.1.1+26.2.jar";
+            "hash" = "sha512-ig4FIflW+QDjZBdKwqrkw3XSYYB1hFXr5xsOF7b4m3gBJe/8Y0v4C0xPkxei4iNe/VCT9wzAiyV7ZkcenaRZ0w==";
+        };
+        _4E3C7L2l = {
+            "id" = "4E3C7L2l";
+            "file" = "enhanced_storage-2.1.1+26.3.jar";
+            "hash" = "sha512-0DIqeN4MuKUaZY+FVGuyRz1v1MoKXjq5sbPMRlkaIODVUgqk384+yzc7NTI/v7hSr/ZaLtHexWN+tNNWRGU/aQ==";
+        };
+        _QwdCR0yI = {
+            "id" = "QwdCR0yI";
+            "file" = "enhanced_storage-2.1.1+26.4.1.jar";
+            "hash" = "sha512-ky9uxwPIOHyUA/kqo3MX8NxLqWQocCgFsPFfNz2OqhV7GPSTp/KOCylkt44OdcltP3FDyFAPqUPKJZWbBVWv3w==";
+        };
     in {
         "J1UGKgGM" = _J1UGKgGM;
         "QwKvYCfB" = _QwKvYCfB;
@@ -236,13 +256,17 @@ let
         "Eg3Tppec" = _Eg3Tppec;
         "m0oSZTAi" = _m0oSZTAi;
         "GLfGYRHf" = _GLfGYRHf;
-        "fabric-26.1" = _hbZZ8AJo;
-        "fabric-26.1.1" = _hbZZ8AJo;
-        "fabric-26.1.2" = _hbZZ8AJo;
-        "fabric-26.2" = _Eg3Tppec;
-        "fabric-26.3" = _m0oSZTAi;
-        "fabric-26.4" = _GLfGYRHf;
-        "fabric-26.4.1" = _GLfGYRHf;
+        "Z9BrWSpz" = _Z9BrWSpz;
+        "iWim2cGp" = _iWim2cGp;
+        "4E3C7L2l" = _4E3C7L2l;
+        "QwdCR0yI" = _QwdCR0yI;
+        "fabric-26.1" = _Z9BrWSpz;
+        "fabric-26.1.1" = _Z9BrWSpz;
+        "fabric-26.1.2" = _Z9BrWSpz;
+        "fabric-26.2" = _iWim2cGp;
+        "fabric-26.3" = _4E3C7L2l;
+        "fabric-26.4" = _QwdCR0yI;
+        "fabric-26.4.1" = _QwdCR0yI;
         "pkg-v0.1.0-mc26.1.2" = _J1UGKgGM;
         "pkg-v0.2.0-mc26.1.2" = _QwKvYCfB;
         "pkg-v0.3.0-mc26.1.2" = _qIt2izIa;
@@ -281,7 +305,11 @@ let
         "pkg-v2.1.0-mc26.2" = _Eg3Tppec;
         "pkg-v2.1.0-mc26.3" = _m0oSZTAi;
         "pkg-v2.1.0-mc26.4.1" = _GLfGYRHf;
-        "default" = _GLfGYRHf;
+        "pkg-v2.1.1-mc26.1.2" = _Z9BrWSpz;
+        "pkg-v2.1.1-mc26.2" = _iWim2cGp;
+        "pkg-v2.1.1-mc26.3" = _4E3C7L2l;
+        "pkg-v2.1.1-mc26.4.1" = _QwdCR0yI;
+        "default" = _QwdCR0yI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "skyblock-enhanced-storage";

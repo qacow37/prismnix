@@ -31,6 +31,16 @@ let
             "file" = "FarmersCreate-2.0.0.1+fly-mc26.3.jar";
             "hash" = "sha512-mZuMIYBJYUQg3m4R9CSM1qCXDb0v8+TLxYE0G0Uz5rE/aOCgFNr2J7Gj3HwhsP2uaPdZXcS+mUXfORgbAgyW3w==";
         };
+        _T6OIVv7Y = {
+            "id" = "T6OIVv7Y";
+            "file" = "FarmersCreate-2.0.0.1+fly-mc26.2.jar";
+            "hash" = "sha512-UYJdFMjURM+OxQduhMb+b/MUSXaO3U3zwv89Rhb0jLlLszNxrrbc8UXNQk0yj7o5KU0yEDJYaDBoYCMIb2DGxg==";
+        };
+        _ZuAdKDTu = {
+            "id" = "ZuAdKDTu";
+            "file" = "FarmersCreate-2.0.0.1+fly-mc26.1.jar";
+            "hash" = "sha512-HVEC1pveh6kCXIt3OM9fIx+pXT2HOB/F++zdAorMRDoMqCNEp+dHakpLgK5zU1o1z5ydKS4neRJaXhJYq79ihw==";
+        };
     in {
         "K8ThAmyf" = _K8ThAmyf;
         "fUqq5OdG" = _fUqq5OdG;
@@ -38,10 +48,12 @@ let
         "5v4gGLFv" = _5v4gGLFv;
         "tRllCnFR" = _tRllCnFR;
         "NF19pS3M" = _NF19pS3M;
-        "fabric-26.1" = _5v4gGLFv;
-        "fabric-26.1.1" = _5v4gGLFv;
-        "fabric-26.1.2" = _5v4gGLFv;
-        "fabric-26.2" = _7qt1f6eW;
+        "T6OIVv7Y" = _T6OIVv7Y;
+        "ZuAdKDTu" = _ZuAdKDTu;
+        "fabric-26.1" = _ZuAdKDTu;
+        "fabric-26.1.1" = _ZuAdKDTu;
+        "fabric-26.1.2" = _ZuAdKDTu;
+        "fabric-26.2" = _T6OIVv7Y;
         "fabric-26.3" = _NF19pS3M;
         "pkg-2.0-fly.26.1.2-beta.3" = _K8ThAmyf;
         "pkg-2.0-fly.26.2-beta.3" = _fUqq5OdG;
@@ -49,7 +61,9 @@ let
         "pkg-2.0+fly-mc26.1" = _5v4gGLFv;
         "pkg-2.0+fly-mc26.3" = _tRllCnFR;
         "pkg-2.0.0.1+fly-mc26.3" = _NF19pS3M;
-        "default" = _NF19pS3M;
+        "pkg-2.0.0.1+fly-mc26.2" = _T6OIVv7Y;
+        "pkg-2.0.0.1+fly-mc26.1" = _ZuAdKDTu;
+        "default" = _ZuAdKDTu;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-farmers";

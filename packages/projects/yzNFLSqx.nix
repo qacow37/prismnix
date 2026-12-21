@@ -876,6 +876,41 @@ let
             "file" = "screencapper-2.6.0+26.4.jar";
             "hash" = "sha512-QrQH3rVk5j2ggZ6DVxDceRFPELtzz6toyN2UVz2t5SiR6uzzgBHRNQs/1Uk7u7zQhk9t7RcgOxhJANrU7RoCIA==";
         };
+        _nRSrhd7e = {
+            "id" = "nRSrhd7e";
+            "file" = "screencapper-2.6.1+1.8.9.jar";
+            "hash" = "sha512-SFwgGyZ66/F3nF1iVvYs0UClZH/8TR33h6YsQjk8elpWSdS/QrwWtNyCXZWEz9qEjjOUAFG5VYFWOi3NBr64OA==";
+        };
+        _EHCageEO = {
+            "id" = "EHCageEO";
+            "file" = "screencapper-2.6.1+1.21.1.jar";
+            "hash" = "sha512-0i0Td2EoFs2DfShK0WlYB6RKrYGC6Pe8dDO5Y+7FahRCMJXAPyDOIGwF8n8fmHKhU/x54CbnTDJog/Fc+ooNyQ==";
+        };
+        _OkZwrumR = {
+            "id" = "OkZwrumR";
+            "file" = "screencapper-2.6.1+1.21.11.jar";
+            "hash" = "sha512-OReJmavVtndL9rsuxm4PZ7/dl1SGh00fuhsaNhIdaG29WBRfcHTQ3adLdvMq3n1R8wxiZwnwher+6UqxM50Aqg==";
+        };
+        _lJJim1A6 = {
+            "id" = "lJJim1A6";
+            "file" = "screencapper-2.6.1+26.1.jar";
+            "hash" = "sha512-sT1sk+TTQF2lhwv/Ycuntet+GzHgz2wAeLD1w6ONjBNF5lGrBaPKQauqPYXnFcSZu1xuKrokRo1K98IUGqW2oA==";
+        };
+        _7UI61TLZ = {
+            "id" = "7UI61TLZ";
+            "file" = "screencapper-2.6.1+26.2.jar";
+            "hash" = "sha512-vgckwcIipA0gPzyYhahQWYhGVlYaN9Uq3xa/YdV3EAX1D137PZUp20q1TXs7+MB+7wPYN16c2L/R90egaOp5QA==";
+        };
+        _3Nqn2fCx = {
+            "id" = "3Nqn2fCx";
+            "file" = "screencapper-2.6.1+26.3.jar";
+            "hash" = "sha512-loJQDVm46Pv9ZMpCKEuvXjSe3YABrJBxoBHui3sczbcboNTxQXWQ7fZBIMlOHhuSZruk4oG6Vi4zOS7w4AdlFQ==";
+        };
+        _GPJ3A4wk = {
+            "id" = "GPJ3A4wk";
+            "file" = "screencapper-2.6.1+26.4.jar";
+            "hash" = "sha512-xH5d8OgIV61N1SyRMNvMl3lp23Ha0boELiPvCVR/bjDlx6COtCYX57pLH+tTyqvA64/9CmgqY51+QiPESPGTzg==";
+        };
     in {
         "I3OtJeo4" = _I3OtJeo4;
         "lw7HTcix" = _lw7HTcix;
@@ -1052,6 +1087,13 @@ let
         "41bFUp4c" = _41bFUp4c;
         "AEaj2xNL" = _AEaj2xNL;
         "jrXnL7mD" = _jrXnL7mD;
+        "nRSrhd7e" = _nRSrhd7e;
+        "EHCageEO" = _EHCageEO;
+        "OkZwrumR" = _OkZwrumR;
+        "lJJim1A6" = _lJJim1A6;
+        "7UI61TLZ" = _7UI61TLZ;
+        "3Nqn2fCx" = _3Nqn2fCx;
+        "GPJ3A4wk" = _GPJ3A4wk;
         "fabric-1.18" = _k6OpPDCj;
         "fabric-1.18.2" = _nOXYZmrJ;
         "fabric-1.19" = _JsovFqC3;
@@ -1062,21 +1104,21 @@ let
         "fabric-1.20.2" = _3VJCevVU;
         "fabric-1.20.4" = _ZzRxHkss;
         "fabric-1.20.6" = _7kzfzjj1;
-        "fabric-1.21" = _KsjE7ylu;
-        "fabric-1.21.1" = _KsjE7ylu;
+        "fabric-1.21" = _EHCageEO;
+        "fabric-1.21.1" = _EHCageEO;
         "fabric-1.21.4" = _7HdMqdgI;
         "fabric-1.21.5" = _TwHW4leE;
         "fabric-1.21.8" = _q3S5CutH;
         "fabric-1.21.10" = _2a4xegOd;
-        "fabric-1.21.11" = _p4DByiiY;
-        "fabric-26.1" = _A8QWNx0h;
-        "fabric-26.1.1" = _A8QWNx0h;
-        "fabric-26.1.2" = _A8QWNx0h;
-        "fabric-26.2" = _41bFUp4c;
-        "fabric-26.3" = _AEaj2xNL;
-        "fabric-26.4" = _jrXnL7mD;
-        "fabric-26.4.1" = _jrXnL7mD;
-        "ornithe-1.8.9" = _MlubjAng;
+        "fabric-1.21.11" = _OkZwrumR;
+        "fabric-26.1" = _lJJim1A6;
+        "fabric-26.1.1" = _lJJim1A6;
+        "fabric-26.1.2" = _lJJim1A6;
+        "fabric-26.2" = _7UI61TLZ;
+        "fabric-26.3" = _3Nqn2fCx;
+        "fabric-26.4" = _GPJ3A4wk;
+        "fabric-26.4.1" = _GPJ3A4wk;
+        "ornithe-1.8.9" = _nRSrhd7e;
         "pkg-1.0.0-1.18" = _I3OtJeo4;
         "pkg-1.0.0-1.19" = _lw7HTcix;
         "pkg-1.1.0-1.18.2" = _k6OpPDCj;
@@ -1144,7 +1186,14 @@ let
         "pkg-v2.4.1" = _Ut8kD1JA;
         "pkg-v2.5.0" = _X3yor0I2;
         "pkg-v2.6.0" = _jrXnL7mD;
-        "default" = _jrXnL7mD;
+        "pkg-2.6.1+1.8.9-ornithe" = _nRSrhd7e;
+        "pkg-2.6.1+1.21.1-fabric" = _EHCageEO;
+        "pkg-2.6.1+1.21.11-fabric" = _OkZwrumR;
+        "pkg-2.6.1+26.1-fabric" = _lJJim1A6;
+        "pkg-2.6.1+26.2-fabric" = _7UI61TLZ;
+        "pkg-2.6.1+26.3-fabric" = _3Nqn2fCx;
+        "pkg-2.6.1+26.4-fabric" = _GPJ3A4wk;
+        "default" = _GPJ3A4wk;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "screencapper";

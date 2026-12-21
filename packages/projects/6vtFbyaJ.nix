@@ -1371,6 +1371,21 @@ let
             "file" = "sophisticatedstorageinmotion-26.2-0.10.42.416.jar";
             "hash" = "sha512-Uffp+rgz1k6llPtkrm6zeWK66LCMYN547UesyYDmI2ZioiGEOW1vfd6tbSf0rm43C7LUqDLV4vqP467ueJ+N5A==";
         };
+        _6Fgi44xL = {
+            "id" = "6Fgi44xL";
+            "file" = "sophisticatedstorageinmotion-26.2-0.10.43.422.jar";
+            "hash" = "sha512-c8dzcvNO8Z9uhzH5qP8gq4zJwsNtdMX0I3cpcyrMOtF6Kn94VM8Gu2yQZpROogx1/+fHs5p/UKqJ28qmciRbtA==";
+        };
+        _fukvvl9t = {
+            "id" = "fukvvl9t";
+            "file" = "sophisticatedstorageinmotion-26.1.2-0.10.42.424.jar";
+            "hash" = "sha512-aXBtowk+yJ92b0v/bsCXYhiERAjQcqe+rUwWfREIEblPBAryRscbx2A2kSJ1epHVFWz5/YBcoeHC2+en06J+vw==";
+        };
+        _fLXQeGss = {
+            "id" = "fLXQeGss";
+            "file" = "sophisticatedstorageinmotion-26.3-0.10.43.423.jar";
+            "hash" = "sha512-i7bWKUTP5SDC0otvYFLaZ58VC7oxeyJAArwMaRVQ2x0+VCDasR1yYTVFEUw7cIbz9hYOK1wyILfV+rfr9D8tvA==";
+        };
     in {
         "P0I3VGxC" = _P0I3VGxC;
         "hS4O3rb0" = _hS4O3rb0;
@@ -1646,6 +1661,9 @@ let
         "WXSx1hR3" = _WXSx1hR3;
         "ez4iui86" = _ez4iui86;
         "S57Wy5Mn" = _S57Wy5Mn;
+        "6Fgi44xL" = _6Fgi44xL;
+        "fukvvl9t" = _fukvvl9t;
+        "fLXQeGss" = _fLXQeGss;
         "neoforge-1.21.1" = _vlG1O0Qd;
         "neoforge-1.20.1" = _w9VceCDD;
         "neoforge-1.21.4" = _euhLyZRU;
@@ -1655,9 +1673,9 @@ let
         "neoforge-1.21.11" = _HS2feubD;
         "neoforge-26.1" = _mZJ7GcP9;
         "neoforge-26.1.1" = _mZJ7GcP9;
-        "neoforge-26.1.2" = _ez4iui86;
-        "neoforge-26.2" = _S57Wy5Mn;
-        "neoforge-26.3" = _WXSx1hR3;
+        "neoforge-26.1.2" = _fukvvl9t;
+        "neoforge-26.2" = _6Fgi44xL;
+        "neoforge-26.3" = _fLXQeGss;
         "forge-1.20.1" = _w9VceCDD;
         "pkg-1.21.1-0.0.1.4" = _P0I3VGxC;
         "pkg-1.21.1-0.0.2.5" = _hS4O3rb0;
@@ -1933,7 +1951,10 @@ let
         "pkg-26.3-0.10.42.414" = _WXSx1hR3;
         "pkg-26.1.2-0.10.41.415" = _ez4iui86;
         "pkg-26.2-0.10.42.416" = _S57Wy5Mn;
-        "default" = _S57Wy5Mn;
+        "pkg-26.2-0.10.43.422" = _6Fgi44xL;
+        "pkg-26.1.2-0.10.42.424" = _fukvvl9t;
+        "pkg-26.3-0.10.43.423" = _fLXQeGss;
+        "default" = _fLXQeGss;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sophisticated-storage-in-motion";

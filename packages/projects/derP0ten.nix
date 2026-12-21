@@ -591,6 +591,16 @@ let
             "file" = "mutantmonsters-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-Jp/5MrMaL0fQ6yNqsWMmpRoa98UEnB+VC4C2UdmDlx46cEu8ktAXREVY7+ZkNwuqk/fK0IaOEV7k11E9afsy/w==";
         };
+        _jwIljMq3 = {
+            "id" = "jwIljMq3";
+            "file" = "mutantmonsters-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-XB/zbBurZ5C70ivir8nAjApiNJBjZLKuFOJ3lnajlJtscQk9qwaq1SXy8qebKB/8OJi79jyjnMU0+Lg4maFiJw==";
+        };
+        _efaXgwpi = {
+            "id" = "efaXgwpi";
+            "file" = "mutantmonsters-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-9nER4AW1VX3a9l4TbjWT4IEp8ZoCHQSthUP236LxNISE0oi5AyN/4NCYgIFS2rcEgySe1/LQ8V+tD20MOuyYgQ==";
+        };
     in {
         "VOGopAdT" = _VOGopAdT;
         "NaotWuPF" = _NaotWuPF;
@@ -710,6 +720,8 @@ let
         "A4cD87Kn" = _A4cD87Kn;
         "AThy72ja" = _AThy72ja;
         "OjpBhP0E" = _OjpBhP0E;
+        "jwIljMq3" = _jwIljMq3;
+        "efaXgwpi" = _efaXgwpi;
         "forge-1.19.2" = _CkbS2PLp;
         "forge-1.19.3" = _XchdLX69;
         "forge-1.19.4" = _Cot0bkQN;
@@ -738,7 +750,8 @@ let
         "fabric-26.1.2" = _NfS5L8cE;
         "fabric-26.2" = _mFqyzWcy;
         "fabric-26.3" = _fAKDGHWi;
-        "fabric-26.4" = _OjpBhP0E;
+        "fabric-26.4" = _efaXgwpi;
+        "fabric-26.4.1" = _efaXgwpi;
         "neoforge-1.20.4" = _JldxXKol;
         "neoforge-1.21.1" = _dauEcrnZ;
         "neoforge-1.21.3" = _pSDRT3P4;
@@ -754,7 +767,8 @@ let
         "neoforge-26.1.2" = _A4cD87Kn;
         "neoforge-26.2" = _aONBGhgK;
         "neoforge-26.3" = _CcOMG5j5;
-        "neoforge-26.4" = _AThy72ja;
+        "neoforge-26.4" = _jwIljMq3;
+        "neoforge-26.4.1" = _jwIljMq3;
         "pkg-v4.0.1-1.19.2-Forge" = _VOGopAdT;
         "pkg-v4.0.1-1.19.2-Fabric" = _NaotWuPF;
         "pkg-v4.0.2-1.19.2-Fabric" = _7JFsl0a5;
@@ -850,7 +864,8 @@ let
         "pkg-26.3.3" = _fAKDGHWi;
         "pkg-26.1.4" = _A4cD87Kn;
         "pkg-26.4.0" = _OjpBhP0E;
-        "default" = _OjpBhP0E;
+        "pkg-26.4.1" = _efaXgwpi;
+        "default" = _efaXgwpi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mutant-monsters";

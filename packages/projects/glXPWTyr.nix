@@ -281,6 +281,16 @@ let
             "file" = "FishModDungeons-1.8.115-26.3.jar";
             "hash" = "sha512-DZg04jkYxvUvO1anhkgGLTC7AWPj5ksssKwOcPaMp0+VSJnrFB0I+LbE1Wq8Wfveu6cYLKyqT2D5fLjdTlaiYw==";
         };
+        _c418m4Nj = {
+            "id" = "c418m4Nj";
+            "file" = "FishModDungeons-1.8.134-26.2.jar";
+            "hash" = "sha512-z3kzAbOOtGefd3mgqDGsUcepW/TdwLz3SCKWq3KA51jKxuWdC+Hn6PLiur93EHcf7bAHLCXwKXlbmNnQXdUDag==";
+        };
+        _LXrWhrDC = {
+            "id" = "LXrWhrDC";
+            "file" = "FishModDungeons-1.8.134-26.3.jar";
+            "hash" = "sha512-/usm+J9+vmGyFRAXMsZJ5Mfdn6T4egK+RhGp+YmraMn/E/GXi/66sHfcRrr+NZE5mtDeUVkod3HoIaQYnWPidQ==";
+        };
     in {
         "WBvrQK1t" = _WBvrQK1t;
         "3C4YVQPN" = _3C4YVQPN;
@@ -338,10 +348,12 @@ let
         "77XNHy9r" = _77XNHy9r;
         "grX55nBd" = _grX55nBd;
         "HxaJhP09" = _HxaJhP09;
+        "c418m4Nj" = _c418m4Nj;
+        "LXrWhrDC" = _LXrWhrDC;
         "fabric-1.21.11" = _qpq8CtQM;
-        "fabric-26.2" = _grX55nBd;
+        "fabric-26.2" = _c418m4Nj;
         "fabric-26.1.2" = _77XNHy9r;
-        "fabric-26.3" = _HxaJhP09;
+        "fabric-26.3" = _LXrWhrDC;
         "pkg-1.0.0" = _WBvrQK1t;
         "pkg-1.1" = _HOCJuwrH;
         "pkg-1" = _nRs500oE;
@@ -393,7 +405,8 @@ let
         "pkg-1.7.1-26.2" = _GdAGJbUZ;
         "pkg-1.8.0" = _jJTzeuUc;
         "pkg-1.8.1" = _HxaJhP09;
-        "default" = _HxaJhP09;
+        "pkg-1.8.2" = _LXrWhrDC;
+        "default" = _LXrWhrDC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "fishmod";

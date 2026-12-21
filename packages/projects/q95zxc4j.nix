@@ -136,6 +136,16 @@ let
             "file" = "biomeblends-neoforge-26.3-1.5.2.jar";
             "hash" = "sha512-gazi2YagPFarBFqOlvviSPAaoicqQXOrDyTL/7oQFDC2H1P4NyCSrPo7wG5NRpsqXO0qVQOX7SpSOK6cvwa85w==";
         };
+        _hT6odSZ5 = {
+            "id" = "hT6odSZ5";
+            "file" = "biomeblends-neoforge-26.4-1.5.2.jar";
+            "hash" = "sha512-6h6SEsuwpgZouN4DwJLaOvoqaQK+F1lgwG3Owa8bR9IAizMmhtQCHXjy1T+oAG7G2ztw/ndCkwtVuWS9qTWFfQ==";
+        };
+        _Vnh76j6V = {
+            "id" = "Vnh76j6V";
+            "file" = "biomeblends-fabric-26.4-1.5.2.jar";
+            "hash" = "sha512-gZMogA0YRs/iICNwcWWxBRT8IGhAQzu67wH8W+nK2rRxfZ1Jt0xBPT4VCYV9SH4QV/3bPT3zIq39rwPrjVh6aQ==";
+        };
     in {
         "OIp9NGns" = _OIp9NGns;
         "fThIDcs2" = _fThIDcs2;
@@ -164,10 +174,14 @@ let
         "JMV9cA1C" = _JMV9cA1C;
         "2CGX7W8G" = _2CGX7W8G;
         "k20kd1Gv" = _k20kd1Gv;
+        "hT6odSZ5" = _hT6odSZ5;
+        "Vnh76j6V" = _Vnh76j6V;
         "neoforge-1.21.1" = _IhnxbYRg;
         "neoforge-26.1.2" = _ieptm8YK;
         "neoforge-26.2" = _USbwPqEc;
         "neoforge-26.3" = _k20kd1Gv;
+        "neoforge-26.4.1" = _hT6odSZ5;
+        "neoforge-26.4" = _hT6odSZ5;
         "fabric-1.21.1" = _X85hHLfq;
         "fabric-1.20.1" = _sOLV2aOp;
         "fabric-26.1" = _JIizrLJf;
@@ -175,6 +189,8 @@ let
         "fabric-26.1.2" = _JIizrLJf;
         "fabric-26.2" = _1Tp4vqLg;
         "fabric-26.3" = _JMV9cA1C;
+        "fabric-26.4.1" = _Vnh76j6V;
+        "fabric-26.4" = _Vnh76j6V;
         "forge-1.20.1" = _8ApKV6hj;
         "pkg-1.0" = _fThIDcs2;
         "pkg-1.1" = _1xo1s1py;
@@ -184,8 +200,8 @@ let
         "pkg-1.4.1" = _sOLV2aOp;
         "pkg-1.5" = _JIizrLJf;
         "pkg-1.5.1" = _2CGX7W8G;
-        "pkg-1.5.2" = _k20kd1Gv;
-        "default" = _k20kd1Gv;
+        "pkg-1.5.2" = _Vnh76j6V;
+        "default" = _Vnh76j6V;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "biome-blends";

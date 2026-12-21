@@ -391,6 +391,16 @@ let
             "file" = "strawstatues-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-//ktro5d501heTUOoMRXmaIlu4OAwe2DtCHDWQgVPGyXB5n5rNpMUhyjYZljIZ5SVji5ZVThN2qCtCM94V0lqw==";
         };
+        _aHMUznG7 = {
+            "id" = "aHMUznG7";
+            "file" = "strawstatues-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-WxFfdVCJLZsSXUme9By0KIiaAMqkncmGhtgR5VFNm/RTxWlONgb/43rcRtnJP/G/M757IIGzgCpFvxokTsfmQQ==";
+        };
+        _WDnu7MZX = {
+            "id" = "WDnu7MZX";
+            "file" = "strawstatues-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-iHAbZOJpgKPDV5oS5HY3tcYpVynYhnQ70MM+HNG6B7qtE2LNdIcX2YaL2xXYvlRpgQe1wpx2r+IsNZHFNEsBpw==";
+        };
     in {
         "85HDfWvS" = _85HDfWvS;
         "28UGW0V8" = _28UGW0V8;
@@ -470,6 +480,8 @@ let
         "NnV878Wf" = _NnV878Wf;
         "c4agZH6L" = _c4agZH6L;
         "RrLXZqgk" = _RrLXZqgk;
+        "aHMUznG7" = _aHMUznG7;
+        "WDnu7MZX" = _WDnu7MZX;
         "fabric-1.19.2" = _Yo1pCauk;
         "fabric-1.20.1" = _frXSmfj0;
         "fabric-1.20.4" = _z8f4DU8x;
@@ -488,7 +500,8 @@ let
         "fabric-26.1.2" = _qHW7wfGd;
         "fabric-26.2" = _MvJaIPCF;
         "fabric-26.3" = _WKIUIKLw;
-        "fabric-26.4" = _c4agZH6L;
+        "fabric-26.4" = _WDnu7MZX;
+        "fabric-26.4.1" = _WDnu7MZX;
         "forge-1.19.2" = _qEzScnte;
         "forge-1.20.1" = _1WbJR9ka;
         "forge-1.20.4" = _GVJfcWjf;
@@ -508,7 +521,8 @@ let
         "neoforge-26.1.2" = _fbGxD1My;
         "neoforge-26.2" = _KXBNHn5J;
         "neoforge-26.3" = _NnV878Wf;
-        "neoforge-26.4" = _RrLXZqgk;
+        "neoforge-26.4" = _aHMUznG7;
+        "neoforge-26.4.1" = _aHMUznG7;
         "pkg-v4.0.0-1.19.2-Fabric" = _85HDfWvS;
         "pkg-v4.0.0-1.19.2-Forge" = _28UGW0V8;
         "pkg-v4.0.1-1.19.2-Fabric" = _XbDcA4Rn;
@@ -579,7 +593,8 @@ let
         "pkg-26.2.0" = _KXBNHn5J;
         "pkg-26.3.0" = _NnV878Wf;
         "pkg-26.4.0" = _RrLXZqgk;
-        "default" = _RrLXZqgk;
+        "pkg-26.4.1" = _WDnu7MZX;
+        "default" = _WDnu7MZX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "straw-statues";

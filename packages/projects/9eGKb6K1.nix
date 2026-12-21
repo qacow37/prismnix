@@ -18981,6 +18981,11 @@ let
             "file" = "voicechat-fabric-2.6.28+26.4.1.jar";
             "hash" = "sha512-mr7Zx4dbY2stWHay3YWANzZM9VyF8e+TfiNZb1gsCqGfj4y+dpI7WU1SzkR1R9eYhoRkUaxPw+IaxFA4nTyhrA==";
         };
+        _hE04JCgJ = {
+            "id" = "hE04JCgJ";
+            "file" = "voicechat-neoforge-2.6.28+26.4.1.jar";
+            "hash" = "sha512-g6K/ySQEiwGsHq/L9E8Ea46YQFPQ0ZSPRvZtZwP55lV2ltUvm0kbMpLbRKY+59JAJf9DJN+9P6P/UNcQKNBC/w==";
+        };
     in {
         "a68GgwWQ" = _a68GgwWQ;
         "qInLVpvP" = _qInLVpvP;
@@ -22778,6 +22783,7 @@ let
         "jiwfevUx" = _jiwfevUx;
         "jIagR3Ed" = _jIagR3Ed;
         "yAnufIxa" = _yAnufIxa;
+        "hE04JCgJ" = _hE04JCgJ;
         "forge-1.17.1" = _oZJhu2w0;
         "forge-1.18.1" = _tHZnuSqg;
         "forge-1.16.5" = _PJk5lrey;
@@ -23353,6 +23359,7 @@ let
         "neoforge-26.2" = _WPCErtHM;
         "neoforge-26.3" = _AHBh1N7Y;
         "neoforge-26.4" = _jiwfevUx;
+        "neoforge-26.4.1" = _hE04JCgJ;
         "bungeecord-1.8.8" = _Zwsb4NNF;
         "bungeecord-1.12" = _Zwsb4NNF;
         "bungeecord-1.12.1" = _Zwsb4NNF;
@@ -27273,7 +27280,8 @@ let
         "pkg-neoforge-2.6.28+26.4" = _jiwfevUx;
         "pkg-fabric-2.6.28+26.4" = _jIagR3Ed;
         "pkg-fabric-2.6.28+26.4.1" = _yAnufIxa;
-        "default" = _yAnufIxa;
+        "pkg-neoforge-2.6.28+26.4.1" = _hE04JCgJ;
+        "default" = _hE04JCgJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-voice-chat";

@@ -666,6 +666,11 @@ let
             "file" = "alternate-current-mc26.4-1.9.0.jar";
             "hash" = "sha512-oDv3t+MB95HCshoI4vt+fWYGjYL5IWvLIaFR20hKaE3tiDvN+ui3QqkrQvY9i8HJpLz9KQebI76QzTMUlNTqlA==";
         };
+        _NbmWxH3f = {
+            "id" = "NbmWxH3f";
+            "file" = "alternate_current-mc26.4-1.9.0.jar";
+            "hash" = "sha512-ELyepcG5qBQuzuHuIUOEaSws3Opin3P0NWx6s5vSZPNYnKRpKXovHEo1ik06lCi+QaxpQAsDdrA01wEB8GQ3yA==";
+        };
     in {
         "O3ymAMEH" = _O3ymAMEH;
         "oX2SAJg0" = _oX2SAJg0;
@@ -800,6 +805,7 @@ let
         "nSBWPz6x" = _nSBWPz6x;
         "wmoZzY3I" = _wmoZzY3I;
         "oqoFJCjs" = _oqoFJCjs;
+        "NbmWxH3f" = _NbmWxH3f;
         "fabric-1.16.3" = _eCfaPr1x;
         "fabric-1.16.4" = _eCfaPr1x;
         "fabric-1.16.5" = _eCfaPr1x;
@@ -1045,6 +1051,8 @@ let
         "neoforge-26.1.2" = _ZyKpKsQZ;
         "neoforge-26.2" = _M2Q5tR9o;
         "neoforge-26.3" = _wmoZzY3I;
+        "neoforge-26.4.1" = _NbmWxH3f;
+        "neoforge-26.4" = _NbmWxH3f;
         "pkg-0.1.0" = _O3ymAMEH;
         "pkg-0.1.1" = _oX2SAJg0;
         "pkg-0.1.2" = _Wcg8QtlB;
@@ -1178,7 +1186,8 @@ let
         "pkg-mc26.3-1.9.0" = _nSBWPz6x;
         "pkg-neoforge-mc26.3-1.9.0" = _wmoZzY3I;
         "pkg-mc26.4-1.9.0" = _oqoFJCjs;
-        "default" = _oqoFJCjs;
+        "pkg-neoforge-mc26.4-1.9.0" = _NbmWxH3f;
+        "default" = _NbmWxH3f;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "alternate-current";

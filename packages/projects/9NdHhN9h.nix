@@ -246,6 +246,11 @@ let
             "file" = "village_mod-1.4.9.jar";
             "hash" = "sha512-LKDEFNebqu6TpqLTnmL10g9fpQzX5QhFuptWhaOoifHim3B5AuQBERFbWhovxGYn6Ok3neAlcCBXqdON20THFQ==";
         };
+        _83V0FGDU = {
+            "id" = "83V0FGDU";
+            "file" = "village_mod-1.4.9-fix.jar";
+            "hash" = "sha512-oYzcjW3F545srfsrvo02hvIkhQUGBtmgyjRA3zTMbFaM+yU+I/gfb3cjG0Bl5PpwGakRW78MSJIufDDkCAuEJQ==";
+        };
     in {
         "logoK6Wc" = _logoK6Wc;
         "Q7KZg86P" = _Q7KZg86P;
@@ -296,7 +301,8 @@ let
         "fenqItY2" = _fenqItY2;
         "NyD5zwDA" = _NyD5zwDA;
         "xgvbfge4" = _xgvbfge4;
-        "forge-1.20.1" = _xgvbfge4;
+        "83V0FGDU" = _83V0FGDU;
+        "forge-1.20.1" = _83V0FGDU;
         "pkg-1.0.4-fix" = _logoK6Wc;
         "pkg-1.0.9" = _Q7KZg86P;
         "pkg-1.1.1" = _2ynTZ7rc;
@@ -346,7 +352,8 @@ let
         "pkg-1.4.8" = _fenqItY2;
         "pkg-1.4.8-fix" = _NyD5zwDA;
         "pkg-1.4.9" = _xgvbfge4;
-        "default" = _xgvbfge4;
+        "pkg-1.4.9-fix" = _83V0FGDU;
+        "default" = _83V0FGDU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "village_revolution";

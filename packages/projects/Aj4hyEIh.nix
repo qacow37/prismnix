@@ -51,6 +51,11 @@ let
             "file" = "cobblebash-0.2.1.jar";
             "hash" = "sha512-yNE3GBzfaNvcbxvrzlHZZvUcBVTGnIYRPWDBAyLxDGNlXx0E+ZNlq6cDDurQPmSpaw+0rbTJo8DiohDaXHMVZQ==";
         };
+        _zAcQQWYy = {
+            "id" = "zAcQQWYy";
+            "file" = "cobblebash-0.2.2.jar";
+            "hash" = "sha512-+OYEGuWqM+yD5/cRPpDkZULy8Kyc5/F9K2VWuXIKdGKmrunyiBatET/AuH2aDR785Gxiaago+vfi+otbcGnnOg==";
+        };
     in {
         "foqa5AB7" = _foqa5AB7;
         "xYi44DpA" = _xYi44DpA;
@@ -62,7 +67,8 @@ let
         "qKAKDgEY" = _qKAKDgEY;
         "WZCITb8P" = _WZCITb8P;
         "LShQ9uTF" = _LShQ9uTF;
-        "neoforge-1.21.1" = _LShQ9uTF;
+        "zAcQQWYy" = _zAcQQWYy;
+        "neoforge-1.21.1" = _zAcQQWYy;
         "pkg-0.1.1" = _foqa5AB7;
         "pkg-0.1.2" = _xYi44DpA;
         "pkg-0.1.3" = _CsrKIBmh;
@@ -73,7 +79,8 @@ let
         "pkg-0.1.8" = _qKAKDgEY;
         "pkg-0.2.0" = _WZCITb8P;
         "pkg-0.2.1" = _LShQ9uTF;
-        "default" = _LShQ9uTF;
+        "pkg-0.2.2" = _zAcQQWYy;
+        "default" = _zAcQQWYy;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblebash";

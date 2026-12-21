@@ -86,6 +86,21 @@ let
             "file" = "CreateBitsnBobs-2.3.5.4+fly-mc26.3.jar";
             "hash" = "sha512-n6ZDF38nPe8pba64yD0KO1+NOkA7SzDGXpOipNp33Rnp8buyXD1bLFAw4qPTjmerfMc6pKIXvYCZyXykUuRFRQ==";
         };
+        _rItAoefz = {
+            "id" = "rItAoefz";
+            "file" = "CreateBitsnBobs-2.3.5.5+fly-mc26.2.jar";
+            "hash" = "sha512-7SRSyCEl6TMNNsVqgEssuxcT8NG6GlTxVaZC7IF2K1Z42UPO/IiRackzgLljJmn39JSM0C9+oRxHEwA/4QJaMw==";
+        };
+        _hERHarw8 = {
+            "id" = "hERHarw8";
+            "file" = "CreateBitsnBobs-2.3.5.5+fly-mc26.1.jar";
+            "hash" = "sha512-au6fkCjyStW/afxjbJApmk2yatZ90fTK85WLGPJCfUzlxpNo3X90ozXyni/xJfGEz/oEFRvM4WKp656cnSLLtQ==";
+        };
+        _eBUg96Vv = {
+            "id" = "eBUg96Vv";
+            "file" = "CreateBitsnBobs-2.3.5.5+fly-mc26.3.jar";
+            "hash" = "sha512-06SXPfNRbfjF4/QQpiiprRXICwHsGW4NKa2CxRsDoJYJsg27boufX/+x/wQPAC78tEhheFhPVfiCbdtAyx6lxQ==";
+        };
     in {
         "k5f0j318" = _k5f0j318;
         "v54xLnUO" = _v54xLnUO;
@@ -104,11 +119,14 @@ let
         "IIABi30a" = _IIABi30a;
         "nqfvbyq4" = _nqfvbyq4;
         "oby1kLtP" = _oby1kLtP;
-        "fabric-26.2" = _ZKUGYO82;
-        "fabric-26.1" = _IIABi30a;
-        "fabric-26.1.1" = _IIABi30a;
-        "fabric-26.1.2" = _IIABi30a;
-        "fabric-26.3" = _oby1kLtP;
+        "rItAoefz" = _rItAoefz;
+        "hERHarw8" = _hERHarw8;
+        "eBUg96Vv" = _eBUg96Vv;
+        "fabric-26.2" = _rItAoefz;
+        "fabric-26.1" = _hERHarw8;
+        "fabric-26.1.1" = _hERHarw8;
+        "fabric-26.1.2" = _hERHarw8;
+        "fabric-26.3" = _eBUg96Vv;
         "pkg-2.3.2-fly.26.2-beta.8" = _k5f0j318;
         "pkg-2.3.2-fly.26.1.2-beta.4" = _v54xLnUO;
         "pkg-2.3.2-fly.26.2-beta.9" = _JKrpxThe;
@@ -126,7 +144,10 @@ let
         "pkg-2.3.5.3+fly-mc26.1" = _IIABi30a;
         "pkg-2.3.5.3+fly-mc26.3" = _nqfvbyq4;
         "pkg-2.3.5.4+fly-mc26.3" = _oby1kLtP;
-        "default" = _oby1kLtP;
+        "pkg-2.3.5.5+fly-mc26.2" = _rItAoefz;
+        "pkg-2.3.5.5+fly-mc26.1" = _hERHarw8;
+        "pkg-2.3.5.5+fly-mc26.3" = _eBUg96Vv;
+        "default" = _eBUg96Vv;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-bits-n-bobs-unofficial-port";

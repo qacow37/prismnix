@@ -71,6 +71,16 @@ let
             "file" = "launchcommand-1.4-26.3[neoforge].jar";
             "hash" = "sha512-VDSW7FVUzemj84Cy9LGBhGEqaUEj9xOP2bRHHXXSR+BxS3vaWb8LOEzUfC6m98cXnpJxuOuJZGy+v3jqSu7Qnw==";
         };
+        _VS65w6Z1 = {
+            "id" = "VS65w6Z1";
+            "file" = "launch-command-r1.4.1-26.4.1[fabric].jar";
+            "hash" = "sha512-kPtlPIV3+4Wd6Q91SwnStPe/mHfpe+GUdlk2cLZFNnky8+7loIh8Jm1C6kcGLFaJFh6gu+RDVzJWkkPIhB2weA==";
+        };
+        _i3eCLYrs = {
+            "id" = "i3eCLYrs";
+            "file" = "launchcommand-1.4.1-26.4.1[neoforge].jar";
+            "hash" = "sha512-QHEx31UKHq4/DkdErr++6q+xfJX6hJ5NrEmUs/sIgCddNOxC5dEVNRJyZ4D50yu2XYcSfAfxlBcf+5YGclvLKQ==";
+        };
     in {
         "YmDZSy3Z" = _YmDZSy3Z;
         "D5SR64hG" = _D5SR64hG;
@@ -86,6 +96,8 @@ let
         "g2OETOfI" = _g2OETOfI;
         "qfWBqgQS" = _qfWBqgQS;
         "PsbciQHi" = _PsbciQHi;
+        "VS65w6Z1" = _VS65w6Z1;
+        "i3eCLYrs" = _i3eCLYrs;
         "fabric-1.21.1" = _RIadwpgv;
         "fabric-1.21.2" = _RIadwpgv;
         "fabric-1.21.3" = _RIadwpgv;
@@ -102,6 +114,7 @@ let
         "fabric-26.1.2" = _ypBndtV3;
         "fabric-26.2" = _ypBndtV3;
         "fabric-26.3" = _qfWBqgQS;
+        "fabric-26.4.1" = _VS65w6Z1;
         "neoforge-1.21.1" = _tSN2G5Nf;
         "neoforge-1.21.2" = _tSN2G5Nf;
         "neoforge-1.21.3" = _tSN2G5Nf;
@@ -118,6 +131,7 @@ let
         "neoforge-26.1.2" = _g2OETOfI;
         "neoforge-26.2" = _g2OETOfI;
         "neoforge-26.3" = _PsbciQHi;
+        "neoforge-26.4.1" = _i3eCLYrs;
         "pkg-r1.0-1.21" = _YmDZSy3Z;
         "pkg-1.0-1.21" = _D5SR64hG;
         "pkg-1.0-1.21+neoforge" = _6O0NpAUb;
@@ -132,7 +146,9 @@ let
         "pkg-1.4-1.21.11+neoforge" = _g2OETOfI;
         "pkg-r1.4-26.3+fabric" = _qfWBqgQS;
         "pkg-1.4-26.3+neoforge" = _PsbciQHi;
-        "default" = _PsbciQHi;
+        "pkg-r1.4.1-26.4.1+fabric" = _VS65w6Z1;
+        "pkg-r1.4.1-26.4.1+neoforge" = _i3eCLYrs;
+        "default" = _i3eCLYrs;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "launch-command";

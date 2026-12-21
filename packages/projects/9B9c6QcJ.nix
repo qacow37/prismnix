@@ -141,6 +141,16 @@ let
             "file" = "vehicleupgrade-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-ujrmoS6GkZaQPFq57tFQPuVxlzGkCf1syyUiFqUlEyxiFOiGrZ8lKl9cbDlhCgoQX2zlXFnOMGd59W5n8pdLXA==";
         };
+        _Bg03Uc89 = {
+            "id" = "Bg03Uc89";
+            "file" = "vehicleupgrade-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-qiZRIQE42NU/WQto7YHvmjLU8hNtV90dja7h/mvq4TTCi2vTSqvYU9BXnOBDnAw5AJwgum3eR6fcI0Jyp7SvPQ==";
+        };
+        _Nu1vty13 = {
+            "id" = "Nu1vty13";
+            "file" = "vehicleupgrade-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-1mIqURbeM7GQyUro8LjlH+VSixa1JIGAqQ5Ng7pvMFKpPmO83Eb+IcoKojRV5AYWPTpS1Go6m0QQjnIEwEEEYQ==";
+        };
     in {
         "3fwzdgYs" = _3fwzdgYs;
         "no0LDfFp" = _no0LDfFp;
@@ -170,6 +180,8 @@ let
         "Cc0HpCf0" = _Cc0HpCf0;
         "5DGekJnH" = _5DGekJnH;
         "jdbjAHJq" = _jdbjAHJq;
+        "Bg03Uc89" = _Bg03Uc89;
+        "Nu1vty13" = _Nu1vty13;
         "neoforge-1.21.10" = _BVPJczrC;
         "neoforge-1.21.8" = _VaPSjkV2;
         "neoforge-1.21.11" = _ElUh38mZ;
@@ -179,7 +191,8 @@ let
         "neoforge-1.21.1" = _mMtnnwMX;
         "neoforge-26.2" = _tZsT42yC;
         "neoforge-26.3" = _Cc0HpCf0;
-        "neoforge-26.4" = _5DGekJnH;
+        "neoforge-26.4" = _Bg03Uc89;
+        "neoforge-26.4.1" = _Bg03Uc89;
         "fabric-1.21.10" = _GKoKTEBe;
         "fabric-1.21.8" = _lw0zXBJb;
         "fabric-1.21.11" = _Ih7oa6na;
@@ -189,7 +202,8 @@ let
         "fabric-1.21.1" = _EO213Qot;
         "fabric-26.2" = _Rb4bgnhi;
         "fabric-26.3" = _5wSEzC2h;
-        "fabric-26.4" = _jdbjAHJq;
+        "fabric-26.4" = _Nu1vty13;
+        "fabric-26.4.1" = _Nu1vty13;
         "pkg-21.10.0" = _no0LDfFp;
         "pkg-v21.8.0-1.21.8-Fabric" = _Hku4mFny;
         "pkg-v21.8.0-1.21.8-NeoForge" = _DK7NTjA3;
@@ -206,7 +220,8 @@ let
         "pkg-26.2.0" = _tZsT42yC;
         "pkg-26.3.0" = _Cc0HpCf0;
         "pkg-26.4.0" = _jdbjAHJq;
-        "default" = _jdbjAHJq;
+        "pkg-26.4.1" = _Nu1vty13;
+        "default" = _Nu1vty13;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vehicle-upgrade";

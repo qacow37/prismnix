@@ -151,6 +151,11 @@ let
             "file" = "litematica-easy-place-fix-plus-1.0.23+26.4.jar";
             "hash" = "sha512-P5SU1rXuUb/hgimFsHsLT0mvT4ay46/HLWPhWXapBydm3OkXfMheh8CtWMnwhZsYg8aXcV2C78qVqwd1tsGySQ==";
         };
+        _sDHWuoR8 = {
+            "id" = "sDHWuoR8";
+            "file" = "litematica-easy-place-fix-plus-1.0.24-beta.1+26.3.jar";
+            "hash" = "sha512-nFSp+nXt/B5PAJiouR4zYeIf5x4AM5a7rrHX/zJrN7YMVMGDrSXFBMciLq5YjYK2lOSw2vK9BimjCYXz6VaySQ==";
+        };
     in {
         "XQm1wGPV" = _XQm1wGPV;
         "mzQ6OnHm" = _mzQ6OnHm;
@@ -182,8 +187,9 @@ let
         "tmmsq3Kh" = _tmmsq3Kh;
         "M5IjJAv8" = _M5IjJAv8;
         "BpzaWTOZ" = _BpzaWTOZ;
+        "sDHWuoR8" = _sDHWuoR8;
         "fabric-26.2" = _tmmsq3Kh;
-        "fabric-26.3" = _SKAIPtVJ;
+        "fabric-26.3" = _sDHWuoR8;
         "fabric-1.21.11" = _M5IjJAv8;
         "fabric-26.4" = _BpzaWTOZ;
         "pkg-1.0+26.2" = _XQm1wGPV;
@@ -216,7 +222,8 @@ let
         "pkg-1.0.23+26.2" = _tmmsq3Kh;
         "pkg-1.0.23+1.21.11" = _M5IjJAv8;
         "pkg-1.0.23+26.4" = _BpzaWTOZ;
-        "default" = _BpzaWTOZ;
+        "pkg-1.0.24-beta.1+26.3" = _sDHWuoR8;
+        "default" = _sDHWuoR8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "easyplacefixplus";

@@ -886,6 +886,11 @@ let
             "file" = "starcatcher-5.4-NEOFORGE-26.4.jar";
             "hash" = "sha512-L7sjwCRamLmkQ0k3+VmluzPhCwfZQXslbRWVH8Vf1K1LKu/3AEDP3SHvXoSuFb3+7jT3rvlhvtcxXqZHqr4gIg==";
         };
+        _1OK2lL1A = {
+            "id" = "1OK2lL1A";
+            "file" = "starcatcher-5.4-NEOFORGE-26.4.1.jar";
+            "hash" = "sha512-3ULrT76GJAUNTz/p9kqLKicbNjS0PTbzrBMdh0H0uddsssyIF48JoZWVmVubmI8hi4wjS9qekeAXJqZijnXwJQ==";
+        };
     in {
         "xDh2Rz0Z" = _xDh2Rz0Z;
         "n3dKQ8Yc" = _n3dKQ8Yc;
@@ -1064,6 +1069,7 @@ let
         "nIMbR78t" = _nIMbR78t;
         "eOceJTC5" = _eOceJTC5;
         "faISvjgN" = _faISvjgN;
+        "1OK2lL1A" = _1OK2lL1A;
         "neoforge-1.21.1" = _F3Muk6Sw;
         "neoforge-26.1.2" = _yOYZrlHo;
         "neoforge-26.1" = _g8p9PuQX;
@@ -1071,6 +1077,7 @@ let
         "neoforge-26.2" = _nIMbR78t;
         "neoforge-26.3" = _eOceJTC5;
         "neoforge-26.4" = _faISvjgN;
+        "neoforge-26.4.1" = _1OK2lL1A;
         "forge-1.20.1" = _bOM7vY7L;
         "forge-1.20.2" = _UC5hEOUf;
         "forge-1.20.3" = _UC5hEOUf;
@@ -1249,7 +1256,8 @@ let
         "pkg-5.4-NEOFORGE-26.2" = _nIMbR78t;
         "pkg-5.4-NEOFORGE-26.3" = _eOceJTC5;
         "pkg-5.4-NEOFORGE-26.4" = _faISvjgN;
-        "default" = _faISvjgN;
+        "pkg-5.4-NEOFORGE-26.4.1" = _1OK2lL1A;
+        "default" = _1OK2lL1A;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "starcatcher";

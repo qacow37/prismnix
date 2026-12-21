@@ -221,6 +221,11 @@ let
             "file" = "create_bitterballen+1.21.1-1.0.4-terra8.jar";
             "hash" = "sha512-lZzugFmmorqeR9ykVBkY3f5jWgZ/ADqIvwY9/iKvOJSdwlwZjd4M9qIzBmNZknUskDFH1pd1mH6oVlYmZNfBEQ==";
         };
+        _HkA9CQ2N = {
+            "id" = "HkA9CQ2N";
+            "file" = "create_bitterballen+1.21.1-1.1.0.jar";
+            "hash" = "sha512-m5ekM/TwAEPOoNKkmksBtB0+468b2JoO00zX6OEewyag+SRCFihaNsMrAjK4z5Y9HmGAObwE5ZHUlxOW73mT8g==";
+        };
     in {
         "fpVm4lp1" = _fpVm4lp1;
         "OKBkhARc" = _OKBkhARc;
@@ -266,13 +271,14 @@ let
         "FUkEFX3y" = _FUkEFX3y;
         "7jdKkCeO" = _7jdKkCeO;
         "hx15P102" = _hx15P102;
+        "HkA9CQ2N" = _HkA9CQ2N;
         "forge-1.20.1" = _1Pjo9Fow;
         "forge-1.19.2" = _wR7c69Rk;
         "fabric-1.20.1" = _xzyCq3rq;
         "fabric-1.20.2" = _GVZdlAuY;
         "fabric-1.20.3" = _GVZdlAuY;
         "fabric-1.20.4" = _GVZdlAuY;
-        "neoforge-1.21.1" = _hx15P102;
+        "neoforge-1.21.1" = _HkA9CQ2N;
         "pkg-0.0.55" = _OKBkhARc;
         "pkg-0.0.60" = _xuMVcO9M;
         "pkg-0.0.61" = _sxIehG5M;
@@ -305,7 +311,8 @@ let
         "pkg-1.0.4-terra6" = _FUkEFX3y;
         "pkg-1.0.4-terra7" = _7jdKkCeO;
         "pkg-1.0.4-terra8" = _hx15P102;
-        "default" = _hx15P102;
+        "pkg-1.1.0+1.21.1-neoforge" = _HkA9CQ2N;
+        "default" = _HkA9CQ2N;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-bitterballen";

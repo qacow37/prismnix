@@ -166,6 +166,11 @@ let
             "file" = "Dog-Disc 26.4 (Fabric).jar";
             "hash" = "sha512-isCPoYDyEFDl6V1i1mWVrFv/tPEZKdtXwHE4FFBEDBppdI1iGQrZmkfNGqHaximOynA7v/1Z1x/FXwEVUHmMTA==";
         };
+        _OpmqPEVn = {
+            "id" = "OpmqPEVn";
+            "file" = "Dog-Disc 26.4.1 (Fabric).jar";
+            "hash" = "sha512-uC381OdYfoRNx7ypF4Fv3Xn6CX6ZLEGly2653y1xiRfW69kdrJ7W3t1W1XLedlbBtXrC0H7yeULEhoYEUt9O+g==";
+        };
     in {
         "SB0VQkr3" = _SB0VQkr3;
         "WiBM4N49" = _WiBM4N49;
@@ -200,6 +205,7 @@ let
         "Sd8ANH0n" = _Sd8ANH0n;
         "3Wq7Jwdg" = _3Wq7Jwdg;
         "qgbZPXFv" = _qgbZPXFv;
+        "OpmqPEVn" = _OpmqPEVn;
         "forge-1.12.2" = _SB0VQkr3;
         "forge-1.14.4" = _WiBM4N49;
         "forge-1.15.2" = _IARyhtnR;
@@ -222,6 +228,7 @@ let
         "fabric-26.3" = _37jT6J3b;
         "fabric-1.21.1" = _Sd8ANH0n;
         "fabric-26.4" = _qgbZPXFv;
+        "fabric-26.4.1" = _OpmqPEVn;
         "neoforge-1.20.1" = _R6ETMXkg;
         "neoforge-1.20.4" = _GjZb4RlD;
         "neoforge-1.20.6" = _h7PQGGuf;
@@ -256,7 +263,8 @@ let
         "pkg-V26.3" = _37jT6J3b;
         "pkg-V1.21.1" = _Sd8ANH0n;
         "pkg-V26.4" = _qgbZPXFv;
-        "default" = _qgbZPXFv;
+        "pkg-V26.4.1" = _OpmqPEVn;
+        "default" = _OpmqPEVn;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "c418-dog-java-port";

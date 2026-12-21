@@ -296,6 +296,16 @@ let
             "file" = "mobplaques-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-Gs3T9+WbrvvIf4Q5cme3h7SQjdY41YoCI2fCgugClx864Qm7duYsWGPmGrj8Nhrx3yiiwehc1smNphg/rxfdgQ==";
         };
+        _OFQ8Z3x6 = {
+            "id" = "OFQ8Z3x6";
+            "file" = "mobplaques-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-PUfU/Jdt/dxe752nAYbBkGl3voI5+dlcHTeJio6n8gpmbxGi9+KLXwdXSWIPAm9Kyh36fYv/DhimzgGlu3V+aw==";
+        };
+        _523ifLUl = {
+            "id" = "523ifLUl";
+            "file" = "mobplaques-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-YA0999l3p+04/tH8U/NHOPcH9ZzJNrkeezsFvsxIDVbfy6b5WfWXIEJVcol+rGoiS5mzqT/D2VzYjuSl31NIGw==";
+        };
     in {
         "v5DKY8Wa" = _v5DKY8Wa;
         "VyiEPoIo" = _VyiEPoIo;
@@ -356,6 +366,8 @@ let
         "4OgPyWYW" = _4OgPyWYW;
         "36WwG0Nt" = _36WwG0Nt;
         "94mgy8d1" = _94mgy8d1;
+        "OFQ8Z3x6" = _OFQ8Z3x6;
+        "523ifLUl" = _523ifLUl;
         "forge-1.19.2" = _n3Ce9mNi;
         "forge-1.19.3" = _waiGuWuT;
         "forge-1.19.4" = _blGPZUFI;
@@ -383,7 +395,8 @@ let
         "fabric-26.1.2" = _mnUaQj0W;
         "fabric-26.2" = _W0URbzOf;
         "fabric-26.3" = _OkRC4sPX;
-        "fabric-26.4" = _36WwG0Nt;
+        "fabric-26.4" = _523ifLUl;
+        "fabric-26.4.1" = _523ifLUl;
         "neoforge-1.20.4" = _wFW7OJCI;
         "neoforge-1.21" = _18g31FS1;
         "neoforge-1.21.1" = _4bGt2upI;
@@ -400,7 +413,8 @@ let
         "neoforge-26.1.2" = _xxOYUwKU;
         "neoforge-26.2" = _F3yGjflW;
         "neoforge-26.3" = _Clp9j5QK;
-        "neoforge-26.4" = _94mgy8d1;
+        "neoforge-26.4" = _OFQ8Z3x6;
+        "neoforge-26.4.1" = _OFQ8Z3x6;
         "pkg-v4.0.0-1.19.2-Forge" = _v5DKY8Wa;
         "pkg-v4.0.0-1.19.2-Fabric" = _VyiEPoIo;
         "pkg-v4.0.1-1.19.2-Forge" = _n3Ce9mNi;
@@ -448,7 +462,8 @@ let
         "pkg-26.1.2" = _xxOYUwKU;
         "pkg-21.1.2" = _4OgPyWYW;
         "pkg-26.4.0" = _94mgy8d1;
-        "default" = _94mgy8d1;
+        "pkg-26.4.1" = _523ifLUl;
+        "default" = _523ifLUl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mob-plaques";

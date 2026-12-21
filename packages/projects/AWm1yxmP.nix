@@ -326,6 +326,11 @@ let
             "file" = "cards-1.5.8-neoforge-1.21.8.jar";
             "hash" = "sha512-HXOE1PWiHYUbyACSBZ9V6TiigD89MYRSoATNlEVpySeiCKfyZ8F8qTRude9f0jVpZgL9PpmOjF5Oav4aTVSUDg==";
         };
+        _GfzwbJC7 = {
+            "id" = "GfzwbJC7";
+            "file" = "cards-1.5.9-neoforge-1.21.8.jar";
+            "hash" = "sha512-bpxZ0GJ0QEWnc6fWoiO9elgllPiPGKw+2s4O0o2zJyfKCxukdy7w1oofQMhoU37Ni/VMsXOCdtqHTs9Mkpjx5w==";
+        };
     in {
         "U32FXKCa" = _U32FXKCa;
         "xnk7x0eU" = _xnk7x0eU;
@@ -392,8 +397,9 @@ let
         "1j0DFf1S" = _1j0DFf1S;
         "QcD8XQ1V" = _QcD8XQ1V;
         "wh79Myc1" = _wh79Myc1;
+        "GfzwbJC7" = _GfzwbJC7;
         "forge-1.20.1" = _gX45K9MY;
-        "neoforge-1.21.8" = _wh79Myc1;
+        "neoforge-1.21.8" = _GfzwbJC7;
         "pkg-1.0.0" = _U32FXKCa;
         "pkg-1.0.1" = _xnk7x0eU;
         "pkg-1.0.2" = _WTS7ayku;
@@ -458,7 +464,8 @@ let
         "pkg-1.5.6" = _1j0DFf1S;
         "pkg-1.5.7" = _QcD8XQ1V;
         "pkg-1.5.8" = _wh79Myc1;
-        "default" = _wh79Myc1;
+        "pkg-1.5.9" = _GfzwbJC7;
+        "default" = _GfzwbJC7;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mc-cards";

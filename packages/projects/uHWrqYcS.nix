@@ -306,6 +306,16 @@ let
             "file" = "hangglider-v26.4.1-mc26.4.x+neoforge.jar";
             "hash" = "sha512-GxtPbOzYbm+3qkaeRpYOArpoo7q1IQYWFA55Dtbt0k12FPllYr5JU5ZrUeUqU0IR3UpfQYmY/7lJEopNa7yOOw==";
         };
+        _6vvCfDIF = {
+            "id" = "6vvCfDIF";
+            "file" = "hangglider-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-sILdvrRhsiBHTWkMYT+6QTGuEFQ/HVE6KOQbsVQfDUYK3b8uYV9UFWPNyEBV8uT3Cxfs06kb62KMMvuEzQMH7Q==";
+        };
+        _E1eGdPAw = {
+            "id" = "E1eGdPAw";
+            "file" = "hangglider-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-uT9r004mHpUQjkvhhQiZRNu25G3pDp/LhuY3C4WIEyW8lDZqt/MOzT4yMdU4aTlCEB3Io/aXzP4zrYZCK3Eenw==";
+        };
     in {
         "Lo4J96hz" = _Lo4J96hz;
         "e484GMjn" = _e484GMjn;
@@ -368,6 +378,8 @@ let
         "SiDMf1zU" = _SiDMf1zU;
         "uqYoYMwc" = _uqYoYMwc;
         "hzIFMKC3" = _hzIFMKC3;
+        "6vvCfDIF" = _6vvCfDIF;
+        "E1eGdPAw" = _E1eGdPAw;
         "forge-1.19.2" = _Lo4J96hz;
         "forge-1.19.3" = _j1cpJGIi;
         "forge-1.19.4" = _8TFP8LUx;
@@ -398,7 +410,8 @@ let
         "fabric-26.1.2" = _jn3J2sm4;
         "fabric-26.2" = _NAuB0ejr;
         "fabric-26.3" = _tlquk5j3;
-        "fabric-26.4" = _uqYoYMwc;
+        "fabric-26.4" = _E1eGdPAw;
+        "fabric-26.4.1" = _E1eGdPAw;
         "neoforge-1.20.4" = _Yrhc5WNJ;
         "neoforge-1.21" = _dSJ8cTtF;
         "neoforge-1.21.1" = _nLff2PaZ;
@@ -416,7 +429,8 @@ let
         "neoforge-26.1.2" = _WLgiXncl;
         "neoforge-26.2" = _ck5ec2q2;
         "neoforge-26.3" = _Ifsdm9rf;
-        "neoforge-26.4" = _hzIFMKC3;
+        "neoforge-26.4" = _6vvCfDIF;
+        "neoforge-26.4.1" = _6vvCfDIF;
         "pkg-v4.0.0-1.19.2-Forge" = _Lo4J96hz;
         "pkg-v4.0.0-1.19.2-Fabric" = _e484GMjn;
         "pkg-v5.0.0-1.19.3-Fabric" = _dI13Mmxz;
@@ -468,7 +482,8 @@ let
         "pkg-26.3.0" = _Ifsdm9rf;
         "pkg-26.4.0" = _SiDMf1zU;
         "pkg-26.4.1" = _hzIFMKC3;
-        "default" = _hzIFMKC3;
+        "pkg-26.4.2" = _E1eGdPAw;
+        "default" = _E1eGdPAw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hang-glider";

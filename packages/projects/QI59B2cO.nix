@@ -781,6 +781,11 @@ let
             "file" = "tgbridge-0.9.14-paper.jar";
             "hash" = "sha512-s/0Ja38Pt4tQ3TAIsVFufwa34QveSBAc36F48fWUiKRUknYqH4ibn0uSsGCuJI0F9cJAgFr/CWipsSg19mB+YQ==";
         };
+        _ieleSWXK = {
+            "id" = "ieleSWXK";
+            "file" = "tgbridge-0.9.15-fabric.jar";
+            "hash" = "sha512-HqkxGEK+oS/7rKsOtmbvrcRyWuaVgibHjewLFyWNXiXftB9d3TgWXgFgWmHuEtQrce4RmRxZ4wA7BTWIgsnd0A==";
+        };
     in {
         "hAOngPlw" = _hAOngPlw;
         "cP0LqRhL" = _cP0LqRhL;
@@ -938,6 +943,7 @@ let
         "keA1NChu" = _keA1NChu;
         "2KVucv5X" = _2KVucv5X;
         "EcreOP6R" = _EcreOP6R;
+        "ieleSWXK" = _ieleSWXK;
         "fabric-1.19.2" = _K6n5koYe;
         "fabric-1.20.1" = _K6n5koYe;
         "fabric-1.20.2" = _K6n5koYe;
@@ -962,11 +968,13 @@ let
         "fabric-1.21.9" = _K6n5koYe;
         "fabric-1.21.10" = _K6n5koYe;
         "fabric-1.21.11" = _K6n5koYe;
-        "fabric-26.1" = _FfKgdqPK;
-        "fabric-26.1.1" = _FfKgdqPK;
-        "fabric-26.1.2" = _FfKgdqPK;
-        "fabric-26.2" = _FfKgdqPK;
-        "fabric-26.3" = _FfKgdqPK;
+        "fabric-26.1" = _ieleSWXK;
+        "fabric-26.1.1" = _ieleSWXK;
+        "fabric-26.1.2" = _ieleSWXK;
+        "fabric-26.2" = _ieleSWXK;
+        "fabric-26.3" = _ieleSWXK;
+        "fabric-26.4" = _ieleSWXK;
+        "fabric-26.4.1" = _ieleSWXK;
         "forge-1.19.2" = _149yGNcw;
         "forge-1.20.1" = _keA1NChu;
         "forge-1.16.5" = _WXrCEfo7;
@@ -1103,7 +1111,8 @@ let
         "pkg-0.9.12" = _cCxWFdmb;
         "pkg-0.9.13" = _nffiY58T;
         "pkg-0.9.14" = _EcreOP6R;
-        "default" = _EcreOP6R;
+        "pkg-0.9.15" = _ieleSWXK;
+        "default" = _ieleSWXK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tgbridge";

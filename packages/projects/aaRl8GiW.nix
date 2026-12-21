@@ -536,6 +536,16 @@ let
             "file" = "PrickleMC-neoforge-MC26.4-26.4.0.1.jar";
             "hash" = "sha512-imPIAQvK2MWGddILivG51OQ93/ljKWplH0VHYEfrCNO2KWWpWzxR1soUaCUX/QCLLQCI/SYpFQDgjPrWMOZHlA==";
         };
+        _lsOzwrs6 = {
+            "id" = "lsOzwrs6";
+            "file" = "PrickleMC-fabric-MC26.4.1-26.4.1.1.jar";
+            "hash" = "sha512-UVSkfay1WCkHzD1gnG37u6QTtSQ1bsXd7Z/0nD2Laj2caNWkKdwt+bndl8gqyL6dxgULEf5IJeLBx+8hVtGeRA==";
+        };
+        _ZyfSV8Ta = {
+            "id" = "ZyfSV8Ta";
+            "file" = "PrickleMC-neoforge-MC26.4.1-26.4.1.1.jar";
+            "hash" = "sha512-1kZ+vXcrtRSQpXt9bNRmn7/Yf4I/sE9sZeYe4lAg+NaBDvhrAdnjObn32jlMEMLu7OZm3zj2SDzcRw9N0re+gw==";
+        };
     in {
         "wa4144eQ" = _wa4144eQ;
         "QN71wzDR" = _QN71wzDR;
@@ -644,6 +654,8 @@ let
         "DeR1vFsN" = _DeR1vFsN;
         "JfuZZbET" = _JfuZZbET;
         "D0Hfyaz5" = _D0Hfyaz5;
+        "lsOzwrs6" = _lsOzwrs6;
+        "ZyfSV8Ta" = _ZyfSV8Ta;
         "fabric-1.21" = _FmTbvivp;
         "fabric-1.21.1" = _Ef7P6Rb7;
         "fabric-1.21.2" = _zb9UvElw;
@@ -661,7 +673,8 @@ let
         "fabric-26.1.2" = _Sr3cVd3n;
         "fabric-26.2" = _XdvtdRYJ;
         "fabric-26.3" = _aPdekuq6;
-        "fabric-26.4" = _JfuZZbET;
+        "fabric-26.4" = _lsOzwrs6;
+        "fabric-26.4.1" = _lsOzwrs6;
         "forge-1.21" = _KzvMibIm;
         "forge-1.21.1" = _jJsVYjnQ;
         "quilt-1.21" = _FmTbvivp;
@@ -693,7 +706,8 @@ let
         "neoforge-26.1.2" = _FzfKD3xX;
         "neoforge-26.2" = _txRctW4d;
         "neoforge-26.3" = _DeR1vFsN;
-        "neoforge-26.4" = _D0Hfyaz5;
+        "neoforge-26.4" = _ZyfSV8Ta;
+        "neoforge-26.4.1" = _ZyfSV8Ta;
         "pkg-21.0.1" = _QN71wzDR;
         "pkg-21.0.3" = _w6vhofa4;
         "pkg-21.0.5" = _1BQoGgdg;
@@ -740,7 +754,8 @@ let
         "pkg-26.2.0.3" = _XdvtdRYJ;
         "pkg-26.3.0.2" = _DeR1vFsN;
         "pkg-26.4.0.1" = _D0Hfyaz5;
-        "default" = _D0Hfyaz5;
+        "pkg-26.4.1.1" = _ZyfSV8Ta;
+        "default" = _ZyfSV8Ta;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "prickle";

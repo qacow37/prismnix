@@ -296,6 +296,46 @@ let
             "file" = "blue-archive-halo-2.0.0-alpha.15+1.21.1+neoforge.jar";
             "hash" = "sha512-8P7kSVfDLiHvFIdtUxdry/bCTn6lmhayi5/vTNcgJIm8TNkR77zCU0U4H0hUtBGwxOjrNnSwM5C27yBkCoy3sg==";
         };
+        _WzcNeVoR = {
+            "id" = "WzcNeVoR";
+            "file" = "blue-archive-halo-2.0.0-alpha.16+26.1.2+fabric.jar";
+            "hash" = "sha512-3n5c1rfzbGmeMuYVzB/XYWl2FKwoayko7igmj5Bwu3wVDKYFVdLJOFfPfd/bqT0hpqj6vwt6Begmzf507+ONiw==";
+        };
+        _w3wZMfdi = {
+            "id" = "w3wZMfdi";
+            "file" = "blue-archive-halo-2.0.0-alpha.16+26.1+fabric.jar";
+            "hash" = "sha512-5h13pw3hNfulo595sOhw7y3Rt3ni1E/ZlsIYegm4Q3XvPRepHBcSl/VKjKLSH9YiLGalVz1oRYl4mpnI7ord/g==";
+        };
+        _ANGpodPc = {
+            "id" = "ANGpodPc";
+            "file" = "blue-archive-halo-2.0.0-alpha.16+26.2+fabric.jar";
+            "hash" = "sha512-JHs+qwQFLC3YNX1GBhnif0SNNkk9xfDkm57nsxx90ftf2fHcfEDohY1pS5fzlKij578sfBMwCU0KrC7Lho7wxA==";
+        };
+        _IRrJIXWS = {
+            "id" = "IRrJIXWS";
+            "file" = "blue-archive-halo-2.0.0-alpha.17+1.21.1+fabric.jar";
+            "hash" = "sha512-eQgiqfiODNnrFqC+oBmNv1hVI4w+lPyRvSdQe/NOsF1P8RwGnUSSZ8IghqlRW1dte4OFJp/p1RdcLs7Pk/XNbw==";
+        };
+        _LdbNM6JB = {
+            "id" = "LdbNM6JB";
+            "file" = "blue-archive-halo-2.0.0-alpha.17+1.20.1+fabric.jar";
+            "hash" = "sha512-KjDsQadKW8jkCbULlHE3uZgoFccNPfZAAt2BAJLsGeGo6xuh+THWf0eGqiCG0xuuv0o8phjQD3vhxvt79riylw==";
+        };
+        _koPpdCE9 = {
+            "id" = "koPpdCE9";
+            "file" = "blue-archive-halo-2.0.0-alpha.18+1.20.1+fabric.jar";
+            "hash" = "sha512-i0Rl5YqjX+V97/qGmlznIg1NBqIYGX9cEcvXtUNfHUfL92YP7coQAtL0Q8gc/Bs+ESSHWl419vh5EKItRXYSLw==";
+        };
+        _kjRx4FG9 = {
+            "id" = "kjRx4FG9";
+            "file" = "blue-archive-halo-2.0.0-alpha.18+1.21.1+fabric.jar";
+            "hash" = "sha512-P97sKEz1WCGSPY7O2PSs1P3N11AO0qR5XHXkbj8p2OyYQ/qmXTJosJODDYDaYHKl/hIhQ8P9MFs97rhsY7gKqg==";
+        };
+        _DQOuv8hX = {
+            "id" = "DQOuv8hX";
+            "file" = "blue-archive-halo-2.0.0-alpha.18+1.21.4+fabric.jar";
+            "hash" = "sha512-S4eW7IYt/5lY6FMYGOUJrltbsr3tHSF/BWRQdbRMTH9z/AgLW7NAUDI/AgcpE07xalRylGr+9PVpolnn+E1QQw==";
+        };
     in {
         "TAkT4AW3" = _TAkT4AW3;
         "l2eApVjG" = _l2eApVjG;
@@ -356,12 +396,20 @@ let
         "X20v4wAf" = _X20v4wAf;
         "L33QbL5I" = _L33QbL5I;
         "uKoZskdr" = _uKoZskdr;
+        "WzcNeVoR" = _WzcNeVoR;
+        "w3wZMfdi" = _w3wZMfdi;
+        "ANGpodPc" = _ANGpodPc;
+        "IRrJIXWS" = _IRrJIXWS;
+        "LdbNM6JB" = _LdbNM6JB;
+        "koPpdCE9" = _koPpdCE9;
+        "kjRx4FG9" = _kjRx4FG9;
+        "DQOuv8hX" = _DQOuv8hX;
         "fabric-1.18.2" = _GaHrc8J3;
         "fabric-1.19.2" = _PpnvkWnz;
-        "fabric-1.20.1" = _wetgozCb;
+        "fabric-1.20.1" = _koPpdCE9;
         "fabric-1.20.4" = _pV9ArbJS;
-        "fabric-1.21.1" = _1a9XoTmA;
-        "fabric-1.21.4" = _PYJDEcRw;
+        "fabric-1.21.1" = _kjRx4FG9;
+        "fabric-1.21.4" = _DQOuv8hX;
         "fabric-1.21.5" = _na8VVrO6;
         "fabric-1.21.7" = _C0NwbIYe;
         "fabric-1.21.8" = _GUqku1pV;
@@ -369,9 +417,9 @@ let
         "fabric-1.21.9" = _xgGJCfGc;
         "fabric-1.21.10" = _FlGzvE9E;
         "fabric-1.21.11" = _8F9h2Fxa;
-        "fabric-26.1" = _9h5wPG34;
-        "fabric-26.2" = _oGjRnH82;
-        "fabric-26.1.2" = _L33QbL5I;
+        "fabric-26.1" = _w3wZMfdi;
+        "fabric-26.2" = _ANGpodPc;
+        "fabric-26.1.2" = _WzcNeVoR;
         "forge-1.20.1" = _s7cv3pQv;
         "forge-1.18.2" = _WRAuUd2f;
         "forge-1.19.2" = _spSpetrt;
@@ -435,7 +483,15 @@ let
         "pkg-2.0.0-alpha.14+1.21.1+neoforge" = _X20v4wAf;
         "pkg-2.0.0-alpha.14+26.1.2+fabric" = _L33QbL5I;
         "pkg-2.0.0-alpha.15+1.21.1+neoforge" = _uKoZskdr;
-        "default" = _uKoZskdr;
+        "pkg-2.0.0-alpha.16+26.1.2+fabric" = _WzcNeVoR;
+        "pkg-2.0.0-alpha.16+26.1+fabric" = _w3wZMfdi;
+        "pkg-2.0.0-alpha.16+26.2+fabric" = _ANGpodPc;
+        "pkg-2.0.0-alpha.17+1.21.1+fabric" = _IRrJIXWS;
+        "pkg-2.0.0-alpha.17+1.20.1+fabric" = _LdbNM6JB;
+        "pkg-2.0.0-alpha.18+1.20.1+fabric" = _koPpdCE9;
+        "pkg-2.0.0-alpha.18+1.21.1+fabric" = _kjRx4FG9;
+        "pkg-2.0.0-alpha.18+1.21.4+fabric" = _DQOuv8hX;
+        "default" = _DQOuv8hX;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blue-archive-halo";

@@ -86,6 +86,16 @@ let
             "file" = "timechanger-neoforge-1.21.11-1.1.jar";
             "hash" = "sha512-gUjyFa/kRxrc1mWZEBUlkOotKNRPPDHBuPLqoFUZvPwDT//VRQQnf9bXPvM6n+mv/a0mwXRVNBfnRrf2Le/HVw==";
         };
+        _HPyK84VP = {
+            "id" = "HPyK84VP";
+            "file" = "timechanger-fabric-26.4-1.1.jar";
+            "hash" = "sha512-YVgUDsnDz2aYMEkQlachd7gQLgO7Q6uq7M75yA/Zi9+HZ/HDkmx2FLNnyLKaRhfJxrQbA7o2zS2Jg/N/H75Lpg==";
+        };
+        _ZDd6b9N6 = {
+            "id" = "ZDd6b9N6";
+            "file" = "timechanger-neoforge-26.4-1.1.jar";
+            "hash" = "sha512-su1qqykDJEuXSF4bPK16AT+pLblzT7dmJekTGYQFgrRgUCcll3cNEd/j+qncogP9O3WowZ6z3sCBvQdTyH421A==";
+        };
     in {
         "jW6szO55" = _jW6szO55;
         "37gDDI8J" = _37gDDI8J;
@@ -104,6 +114,8 @@ let
         "p6E38l3Q" = _p6E38l3Q;
         "OB9YkUqn" = _OB9YkUqn;
         "b73CEhaY" = _b73CEhaY;
+        "HPyK84VP" = _HPyK84VP;
+        "ZDd6b9N6" = _ZDd6b9N6;
         "fabric-26.1" = _LEzvumpL;
         "fabric-26.1.1" = _LEzvumpL;
         "fabric-26.1.2" = _LEzvumpL;
@@ -119,15 +131,19 @@ let
         "fabric-1.21.3" = _pzy6XRQc;
         "fabric-26.2" = _vmHAGAMf;
         "fabric-26.3" = _Lmby3XLl;
+        "fabric-26.4.1" = _HPyK84VP;
+        "fabric-26.4" = _HPyK84VP;
         "neoforge-26.3" = _TaRn1qqe;
         "neoforge-26.2" = _sTNbb48q;
         "neoforge-26.1" = _p6E38l3Q;
         "neoforge-26.1.1" = _p6E38l3Q;
         "neoforge-26.1.2" = _p6E38l3Q;
         "neoforge-1.21.11" = _b73CEhaY;
+        "neoforge-26.4.1" = _ZDd6b9N6;
+        "neoforge-26.4" = _ZDd6b9N6;
         "pkg-v1.0" = _yMWL91ik;
-        "pkg-1.1" = _b73CEhaY;
-        "default" = _b73CEhaY;
+        "pkg-1.1" = _ZDd6b9N6;
+        "default" = _ZDd6b9N6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "change-time";

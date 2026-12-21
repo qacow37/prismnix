@@ -411,6 +411,11 @@ let
             "file" = "GameInfo-Unofficial-Port-26.4.1-4.1.2.jar";
             "hash" = "sha512-JZEkm+lrpwPsaWXhCwvRHTPh3JZTC1NFUMwKbO8NEgRsQhfpfTFuT+tvPufUKZUkHPpFrGn+aBxznlApcyz9Gg==";
         };
+        _8juRnj3R = {
+            "id" = "8juRnj3R";
+            "file" = "GameInfo-Unofficial-Port-26.4.1-4.1.1-Neoforge.jar";
+            "hash" = "sha512-H3Fhx780MAPaTNpa0GsxeQzBDHgKrlxEFctUQZl/dnI3SrN0Gybm3h+UrP5923R8dhhcG0hDZwLUB5+ImCMWZw==";
+        };
     in {
         "1XogJU6n" = _1XogJU6n;
         "rWh0tzft" = _rWh0tzft;
@@ -494,6 +499,7 @@ let
         "O5KuwHLa" = _O5KuwHLa;
         "l4eAa2cw" = _l4eAa2cw;
         "HeBRZDV0" = _HeBRZDV0;
+        "8juRnj3R" = _8juRnj3R;
         "fabric-26.2" = _gyNlUCy4;
         "fabric-26.3-snapshot-4" = _a12zl6L8;
         "fabric-26.3-snapshot-1" = _5BpsTI2A;
@@ -529,6 +535,8 @@ let
         "fabric-26.4.1-rc-2" = _O5KuwHLa;
         "fabric-26.4.1" = _HeBRZDV0;
         "neoforge-26.3" = _Ex176iDC;
+        "neoforge-26.4.1" = _8juRnj3R;
+        "neoforge-26.4" = _8juRnj3R;
         "pkg-v29-20260721" = _1XogJU6n;
         "pkg-v30-20260814" = _rWh0tzft;
         "pkg-v101-20260815" = _rw9gHq6n;
@@ -610,7 +618,8 @@ let
         "pkg-v4.0.1" = _O5KuwHLa;
         "pkg-v4.1.1" = _l4eAa2cw;
         "pkg-v4.1.2" = _HeBRZDV0;
-        "default" = _HeBRZDV0;
+        "pkg-v4.1.1-Neoforge" = _8juRnj3R;
+        "default" = _8juRnj3R;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gameinfo";

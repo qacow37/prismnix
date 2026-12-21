@@ -71,6 +71,11 @@ let
             "file" = "AA4 Structure Markers 1.8.2.zip";
             "hash" = "sha512-SjrfDZoRjnS/n4rYmPWwvnXG9Yu+cZja5y8TL5/SIQaXbU6W5uJfZTDRtxNVq9v08JAckk13b/Q73fxXHiRg7w==";
         };
+        _l51M7Vno = {
+            "id" = "l51M7Vno";
+            "file" = "AA4 Structure Markers 1.8.3.zip";
+            "hash" = "sha512-s80tELg7WRUjmO8zcWr3veOXmRiEbcJG0RfO3LQ+lHDuNlVM+ccPqpM/K2yRzSdu3etLL11FDp//09sB3XCFHg==";
+        };
     in {
         "UJbd105Y" = _UJbd105Y;
         "cSMgwfia" = _cSMgwfia;
@@ -86,9 +91,10 @@ let
         "ihQ2TwXG" = _ihQ2TwXG;
         "2AzZ0r56" = _2AzZ0r56;
         "7XpnzuzY" = _7XpnzuzY;
-        "minecraft-1.20.1" = _7XpnzuzY;
-        "minecraft-1.21.1" = _7XpnzuzY;
-        "minecraft-1.19.2" = _7XpnzuzY;
+        "l51M7Vno" = _l51M7Vno;
+        "minecraft-1.20.1" = _l51M7Vno;
+        "minecraft-1.21.1" = _l51M7Vno;
+        "minecraft-1.19.2" = _l51M7Vno;
         "minecraft-1.20" = _ihQ2TwXG;
         "minecraft-23w31a" = _ihQ2TwXG;
         "minecraft-23w32a" = _ihQ2TwXG;
@@ -142,7 +148,8 @@ let
         "pkg-1.8.0" = _ihQ2TwXG;
         "pkg-1.8.1" = _2AzZ0r56;
         "pkg-1.8.2" = _7XpnzuzY;
-        "default" = _7XpnzuzY;
+        "pkg-1.8.3" = _l51M7Vno;
+        "default" = _l51M7Vno;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "aa4-structure-markers";

@@ -346,6 +346,16 @@ let
             "file" = "pickupnotifier-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-8u/19TPG5lqN2MR5sQob589TGp8lKwCedqoD4RE3lf+f7ZVS18dpSXX6c2kto1FHunseHR7oKYoxCt5k6hIeJg==";
         };
+        _fs7c4oSM = {
+            "id" = "fs7c4oSM";
+            "file" = "pickupnotifier-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-fAFbJNCSfOa6M2DLGwKAfJu6DmI/W7Z3iPJWfI5igjOtFgBGBvZUP1W6EzFF01XwSrl1/2uV9PsrF6GeYax1gA==";
+        };
+        _FkMrPBsR = {
+            "id" = "FkMrPBsR";
+            "file" = "pickupnotifier-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-CdW4/je/YgVilvfsE93si03pw+i2A6eTzr4KGDRbAoPkcyondh9ETeyQTcsEEgP123yyV8hh+FTCVF3rjC0QRQ==";
+        };
     in {
         "x3hGEntE" = _x3hGEntE;
         "tRRnjX4V" = _tRRnjX4V;
@@ -416,6 +426,8 @@ let
         "veV20ScD" = _veV20ScD;
         "Yftj3RQT" = _Yftj3RQT;
         "mTfzMWFu" = _mTfzMWFu;
+        "fs7c4oSM" = _fs7c4oSM;
+        "FkMrPBsR" = _FkMrPBsR;
         "fabric-1.19" = _x3hGEntE;
         "fabric-1.19.1" = _ZWnVUzlF;
         "fabric-1.19.2" = _xaPfqdbB;
@@ -439,7 +451,8 @@ let
         "fabric-26.1.2" = _ls0tFt5C;
         "fabric-26.2" = _DWaZDkc8;
         "fabric-26.3" = _veV20ScD;
-        "fabric-26.4" = _Yftj3RQT;
+        "fabric-26.4" = _FkMrPBsR;
+        "fabric-26.4.1" = _FkMrPBsR;
         "forge-1.19" = _tRRnjX4V;
         "forge-1.19.1" = _1SwrSaIR;
         "forge-1.19.2" = _vqctzfrm;
@@ -464,7 +477,8 @@ let
         "neoforge-26.1.2" = _OT6grywj;
         "neoforge-26.2" = _nPSowpp0;
         "neoforge-26.3" = _YXI1Cup6;
-        "neoforge-26.4" = _mTfzMWFu;
+        "neoforge-26.4" = _fs7c4oSM;
+        "neoforge-26.4.1" = _fs7c4oSM;
         "pkg-v4.0.0-1.19-Fabric" = _x3hGEntE;
         "pkg-v4.0.0-1.19-Forge" = _tRRnjX4V;
         "pkg-v4.1.0-1.19.1-Fabric" = _DEKthMYM;
@@ -526,7 +540,8 @@ let
         "pkg-26.2.0" = _nPSowpp0;
         "pkg-26.3.0" = _veV20ScD;
         "pkg-26.4.0" = _mTfzMWFu;
-        "default" = _mTfzMWFu;
+        "pkg-26.4.1" = _FkMrPBsR;
+        "default" = _FkMrPBsR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pick-up-notifier";

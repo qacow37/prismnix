@@ -136,6 +136,11 @@ let
             "file" = "bitsnpieces-2.0.7.jar";
             "hash" = "sha512-DtmtDIKPc6CxHnokXh0ZKdBMrsRLvtqC1BryQAKZs5KPnmjQaDeXEduL6hac5xYKW7VsePLvTHpNBKwrQboFag==";
         };
+        _GWwoyg8s = {
+            "id" = "GWwoyg8s";
+            "file" = "bitsnpieces-2.0.7.1.jar";
+            "hash" = "sha512-e8RbbId7hWNuWrHFzndnzWBMsYOrbuhZSt4J13tM3nj0vTjcniPPPpOrZZJ52sGdPDG03iXFSbErUfd1408RXg==";
+        };
     in {
         "nH2k0u2X" = _nH2k0u2X;
         "S9UjThrn" = _S9UjThrn;
@@ -164,8 +169,9 @@ let
         "uMrlicqD" = _uMrlicqD;
         "J4adHjKR" = _J4adHjKR;
         "MwGZYe6n" = _MwGZYe6n;
+        "GWwoyg8s" = _GWwoyg8s;
         "fabric-1.21.1" = _cLFuoIxY;
-        "neoforge-1.21.1" = _MwGZYe6n;
+        "neoforge-1.21.1" = _GWwoyg8s;
         "pkg-1.0.0" = _S9UjThrn;
         "pkg-1.0.1" = _XHZXOZ1y;
         "pkg-1.0" = _oYPSn1P3;
@@ -189,7 +195,8 @@ let
         "pkg-2.0.5.1" = _uMrlicqD;
         "pkg-2.0.6" = _J4adHjKR;
         "pkg-2.0.7" = _MwGZYe6n;
-        "default" = _MwGZYe6n;
+        "pkg-2.0.7.1" = _GWwoyg8s;
+        "default" = _GWwoyg8s;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bits-n-pieces";

@@ -706,6 +706,16 @@ let
             "file" = "okcore-26.12.13.0.jar";
             "hash" = "sha512-8EHM1dAjzaHjw1eSlMW5Asa86rjbte2/q0/krkGN0Otv5dzfEJBqZN5ccxtETgwDAodFacsgwHRiBgFks0jSgw==";
         };
+        _OjDP1API = {
+            "id" = "OjDP1API";
+            "file" = "okcore-26.12.19.0.jar";
+            "hash" = "sha512-SwEcCWJ8fgyS3BuxMpUBJYKnQ5ldDlHu9todLvXB2AaFUqPtuO4jMXP0INT24MbH734GCeYXQhC7sY1rsoPY1Q==";
+        };
+        _ESo4E8tl = {
+            "id" = "ESo4E8tl";
+            "file" = "okcore-26.12.20.0.jar";
+            "hash" = "sha512-5JoMc0x8T16RcGHp4Y+g0RL5KzOp69LAqXqu5htTUoN2AgquRyozc0Ig+C/qXQL4k5fDi+li6X9ZFoeUCC2VNg==";
+        };
     in {
         "8a8doypa" = _8a8doypa;
         "n0PTagCb" = _n0PTagCb;
@@ -848,7 +858,9 @@ let
         "720lFVrY" = _720lFVrY;
         "dd2dorNz" = _dd2dorNz;
         "hfs1a3Av" = _hfs1a3Av;
-        "forge-1.7.10" = _hfs1a3Av;
+        "OjDP1API" = _OjDP1API;
+        "ESo4E8tl" = _ESo4E8tl;
+        "forge-1.7.10" = _ESo4E8tl;
         "pkg-1.2.4" = _8a8doypa;
         "pkg-1.2.5" = _n0PTagCb;
         "pkg-1.2.6" = _NS623V7Z;
@@ -990,7 +1002,9 @@ let
         "pkg-26.12.08.0" = _720lFVrY;
         "pkg-26.12.08.1" = _dd2dorNz;
         "pkg-26.12.13.0" = _hfs1a3Av;
-        "default" = _hfs1a3Av;
+        "pkg-26.12.19.0" = _OjDP1API;
+        "pkg-26.12.20.0" = _ESo4E8tl;
+        "default" = _ESo4E8tl;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ok-core";

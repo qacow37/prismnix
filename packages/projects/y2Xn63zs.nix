@@ -126,6 +126,16 @@ let
             "file" = "lockedinslots-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-K1RZH7R9p4JXqFhlak7sZkU72thJJJpd9OOa3hiwczIljeos0DGrJAICSCwvrJyaku7BGm+tG3GRugOMWkITOA==";
         };
+        _A2jjvpYo = {
+            "id" = "A2jjvpYo";
+            "file" = "lockedinslots-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-+S+1XkS0YWvAdyMDzv0ptqMMEHgSB4VvkEk4CBw5aE51OJ0qztV2oYlYPQnSpZSoAZgfuKZl6+dlej/NQpjfYg==";
+        };
+        _VULfxbu6 = {
+            "id" = "VULfxbu6";
+            "file" = "lockedinslots-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-JNI23d/afVI7tyvcOoGcp5TWxqafOKVdEt4uR21/BrMPdTX08UXDaItassUdgZIEYp8iULUJeT0Akm2VVApyoA==";
+        };
     in {
         "AoWXnmIE" = _AoWXnmIE;
         "uppi5W78" = _uppi5W78;
@@ -152,6 +162,8 @@ let
         "Te3qQJ1N" = _Te3qQJ1N;
         "xv48m51G" = _xv48m51G;
         "Budt6XUY" = _Budt6XUY;
+        "A2jjvpYo" = _A2jjvpYo;
+        "VULfxbu6" = _VULfxbu6;
         "neoforge-26.1" = _AoWXnmIE;
         "neoforge-26.1.1" = _AoWXnmIE;
         "neoforge-26.1.2" = _AoWXnmIE;
@@ -165,7 +177,8 @@ let
         "neoforge-1.21.10" = _azErEUX2;
         "neoforge-1.21.11" = _Q1pMjJMu;
         "neoforge-26.3" = _Te3qQJ1N;
-        "neoforge-26.4" = _xv48m51G;
+        "neoforge-26.4" = _A2jjvpYo;
+        "neoforge-26.4.1" = _A2jjvpYo;
         "fabric-26.1" = _uppi5W78;
         "fabric-26.1.1" = _uppi5W78;
         "fabric-26.1.2" = _uppi5W78;
@@ -179,7 +192,8 @@ let
         "fabric-1.21.10" = _S6SNeHgk;
         "fabric-1.21.11" = _JjB5e7yr;
         "fabric-26.3" = _sFN3M8PT;
-        "fabric-26.4" = _Budt6XUY;
+        "fabric-26.4" = _VULfxbu6;
+        "fabric-26.4.1" = _VULfxbu6;
         "forge-1.20.4" = _wXpU9POb;
         "pkg-26.1.0" = _uppi5W78;
         "pkg-26.2.0" = _4zz8eSV9;
@@ -193,7 +207,8 @@ let
         "pkg-21.11.0" = _JjB5e7yr;
         "pkg-26.3.0" = _Te3qQJ1N;
         "pkg-26.4.0" = _Budt6XUY;
-        "default" = _Budt6XUY;
+        "pkg-26.4.1" = _VULfxbu6;
+        "default" = _VULfxbu6;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "locked-in-slots";

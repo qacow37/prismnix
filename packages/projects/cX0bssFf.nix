@@ -101,6 +101,11 @@ let
             "file" = "Photon [3.1.3].zip";
             "hash" = "sha512-potoKQLDDMq9UVt4hOaDK/ZQDprG2dLz87IJ6CQChDyCK+2x4WMZjwq4pp+1OnHi2bB8Wpv6/qnXxMlaul8t3g==";
         };
+        _rHhCdqjO = {
+            "id" = "rHhCdqjO";
+            "file" = "Photon 3.1.4 (26.4.1).zip";
+            "hash" = "sha512-n1VhsESozSB16tTdbuYoeqq04j6u00Rl4yGbC/wSeiK8iNC0B+vzCVVEPE/5nd4k8yzvmas5BjKPqg5p0fhFZg==";
+        };
     in {
         "rpv7uuX1" = _rpv7uuX1;
         "etH2Bmmu" = _etH2Bmmu;
@@ -122,6 +127,7 @@ let
         "3EwflUO5" = _3EwflUO5;
         "baxe2di3" = _baxe2di3;
         "BTj0mMk0" = _BTj0mMk0;
+        "rHhCdqjO" = _rHhCdqjO;
         "minecraft-1.21.10" = _baxe2di3;
         "minecraft-1.21.11" = _Ewo4ZOZD;
         "minecraft-1.6.1" = _etH2Bmmu;
@@ -293,6 +299,7 @@ let
         "minecraft-23w35a" = _baxe2di3;
         "minecraft-1.20.2-pre1" = _baxe2di3;
         "minecraft-26.4" = _BTj0mMk0;
+        "minecraft-26.4.1" = _rHhCdqjO;
         "pkg-Photon-1.0" = _rpv7uuX1;
         "pkg-Photon-2.0-Legacy" = _etH2Bmmu;
         "pkg-Photon-2.0-Legacy+" = _jSSp8J1F;
@@ -313,7 +320,8 @@ let
         "pkg-3.1.3-DEV2" = _3EwflUO5;
         "pkg-Photon3OFE" = _baxe2di3;
         "pkg-3.1.3" = _BTj0mMk0;
-        "default" = _BTj0mMk0;
+        "pkg-3.1.4" = _rHhCdqjO;
+        "default" = _rHhCdqjO;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "photon-fullbright";

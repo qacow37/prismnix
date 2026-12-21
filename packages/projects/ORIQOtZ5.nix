@@ -116,6 +116,11 @@ let
             "file" = "inferno-fabric-26.3-r2.jar";
             "hash" = "sha512-04fzeKO7+0mCz6A/SA6nHQe53/87gvpVtMezS3S0RV5YN+x1Y57FMknbYvwnEeXZWoCasiB97iBrUL+sxThzmQ==";
         };
+        _sYQVnu8U = {
+            "id" = "sYQVnu8U";
+            "file" = "inferno-fabric-26.4-r1.jar";
+            "hash" = "sha512-72F/eoYibFPjvthV0V+AYYUi5cfB07I+gYbNWCBIWFspbTLyPqFXybnEusts1F69P9u96VryN6IoW854cQ27vQ==";
+        };
     in {
         "sDo0gweT" = _sDo0gweT;
         "wKGFyZZ3" = _wKGFyZZ3;
@@ -140,6 +145,7 @@ let
         "VP7Dlhrg" = _VP7Dlhrg;
         "EOGGuy4c" = _EOGGuy4c;
         "4zPyzuTF" = _4zPyzuTF;
+        "sYQVnu8U" = _sYQVnu8U;
         "fabric-1.21.5" = _wKGFyZZ3;
         "fabric-1.21.6" = _jPxuDsgh;
         "fabric-1.21.7" = _jPxuDsgh;
@@ -152,6 +158,8 @@ let
         "fabric-26.1.2" = _r1Rmek1Q;
         "fabric-26.2" = _fx9UQA9x;
         "fabric-26.3" = _4zPyzuTF;
+        "fabric-26.4" = _sYQVnu8U;
+        "fabric-26.4.1" = _sYQVnu8U;
         "quilt-1.21.5" = _wKGFyZZ3;
         "quilt-1.21.6" = _jPxuDsgh;
         "quilt-1.21.7" = _jPxuDsgh;
@@ -187,7 +195,8 @@ let
         "pkg-26.1-r3" = _b5FvNZ5G;
         "pkg-26.3-r1" = _VP7Dlhrg;
         "pkg-26.3-r2" = _4zPyzuTF;
-        "default" = _4zPyzuTF;
+        "pkg-26.4-r1" = _sYQVnu8U;
+        "default" = _sYQVnu8U;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "inferno";

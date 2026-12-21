@@ -1511,6 +1511,41 @@ let
             "file" = "vmp-fabric-mc26.4-0.2.0+beta.7.239-all.jar";
             "hash" = "sha512-Xx3+byZ8Rky1etZ/IEv1rHieolNKmPSFyq5xjmoRSQACfGBLMyziRaoH1BW7cLLh7CNwo5FXGlDylzHVwAQWMw==";
         };
+        _bHdCItjo = {
+            "id" = "bHdCItjo";
+            "file" = "vmp-fabric-mc26.4-0.2.0+beta.7.240-all.jar";
+            "hash" = "sha512-z428xs6BCXaD0MfegQE23Pi1hMmDgGFA72ufKXnA4Htlt/Xmde4tFdIErlR96bQhzjwoUT/RPQiBZNuT1UV/0g==";
+        };
+        _MBSNAvtx = {
+            "id" = "MBSNAvtx";
+            "file" = "vmp-fabric-mc26.4.1-0.2.0+beta.7.241-all.jar";
+            "hash" = "sha512-+uAFm0i4HuTLrgioKDO5/NUnMGG+ZGa3toiKdLAiGgGo70v7LFCMuIxSOnmna+yM7wZUyiYFxNDSKFlfLC8RJA==";
+        };
+        _HvWbv5xG = {
+            "id" = "HvWbv5xG";
+            "file" = "vmp-fabric-mc26.2-0.2.0+beta.7.237-all.jar";
+            "hash" = "sha512-CRxCyiiS2xc9kthm/6LkIfUnz5Ur7p5bv6XDxMN1Y4aRBzwrN8SABrfw7Mg7uiG8Db+zkCfkUZe9NLthJqLdtA==";
+        };
+        _UewvbtTL = {
+            "id" = "UewvbtTL";
+            "file" = "vmp-fabric-mc1.21.11-0.2.0+beta.7.228-all.jar";
+            "hash" = "sha512-C8CfNTvK3WgQ+P1QzVnPzT1243/Jp1kJ9l72aJM2OV87hStZinVPxd3KT6T+2lnN44Yk0qbeMi8PEE6qaOKGIA==";
+        };
+        _aRVxsHdL = {
+            "id" = "aRVxsHdL";
+            "file" = "vmp-fabric-mc1.21.1-0.2.0+beta.7.173-all.jar";
+            "hash" = "sha512-VwX08dzM4ohb0yA5xu8nXiMn7jMcpisCGVtf/B+qu0ClvR1lgqloTRn3mLDJGku4wpRQ7FEsgvniNsEb092zMQ==";
+        };
+        _DQac2BGf = {
+            "id" = "DQac2BGf";
+            "file" = "vmp-fabric-mc26.1.2-0.2.0+beta.7.235-all.jar";
+            "hash" = "sha512-D3nksy1Oq2SAU0np2kQGQjBPn99sLN9+66Xn69IAjek14qo+4S1k4JXjK/Bbd6TZiOOKzHONATADboj56ruIJQ==";
+        };
+        _xuX8fZOf = {
+            "id" = "xuX8fZOf";
+            "file" = "vmp-fabric-mc26.3-0.2.0+beta.7.239-all.jar";
+            "hash" = "sha512-k64ClTl3eNo0vGgI2WJ8rJvCqOm6mkDIagfat9O3VBbQcJld5R+YJ9Bs+44z2+2P2lLZxcSee1dqSMYvXj+EqA==";
+        };
     in {
         "6upkwnNd" = _6upkwnNd;
         "IUbVXDBv" = _IUbVXDBv;
@@ -1814,6 +1849,13 @@ let
         "d6FfpWFI" = _d6FfpWFI;
         "2TFDVjDf" = _2TFDVjDf;
         "8RM4yyme" = _8RM4yyme;
+        "bHdCItjo" = _bHdCItjo;
+        "MBSNAvtx" = _MBSNAvtx;
+        "HvWbv5xG" = _HvWbv5xG;
+        "UewvbtTL" = _UewvbtTL;
+        "aRVxsHdL" = _aRVxsHdL;
+        "DQac2BGf" = _DQac2BGf;
+        "xuX8fZOf" = _xuX8fZOf;
         "fabric-1.18" = _6upkwnNd;
         "fabric-1.18.1-pre1" = _6upkwnNd;
         "fabric-1.18.1" = _jpGiQw5a;
@@ -1892,7 +1934,7 @@ let
         "fabric-24w20a" = _7BY6DJ2i;
         "fabric-1.21-rc1" = _MQHEx3q7;
         "fabric-1.21" = _VmlY7QTx;
-        "fabric-1.21.1" = _VmlY7QTx;
+        "fabric-1.21.1" = _aRVxsHdL;
         "fabric-24w33a" = _5VVwqAcN;
         "fabric-24w34a" = _SuuXQDU2;
         "fabric-24w35a" = _6Uo3MK1c;
@@ -1922,17 +1964,18 @@ let
         "fabric-1.21.10" = _nCucW7Sl;
         "fabric-1.21.11-pre5" = _HjgM9mAS;
         "fabric-1.21.11-rc3" = _DWcuGNuY;
-        "fabric-1.21.11" = _7Cxc2cAR;
+        "fabric-1.21.11" = _UewvbtTL;
         "fabric-26.1-rc-1" = _6TDUZRSC;
         "fabric-26.1-rc-2" = _6TDUZRSC;
         "fabric-26.1-rc-3" = _6TDUZRSC;
         "fabric-26.1" = _npN4YjdD;
         "fabric-26.1.1" = _pLnJ427m;
-        "fabric-26.1.2" = _9f7J0dAp;
+        "fabric-26.1.2" = _DQac2BGf;
         "fabric-26.2-rc-2" = _ctUJb2pi;
-        "fabric-26.2" = _d6FfpWFI;
-        "fabric-26.3" = _2TFDVjDf;
-        "fabric-26.4" = _8RM4yyme;
+        "fabric-26.2" = _HvWbv5xG;
+        "fabric-26.3" = _xuX8fZOf;
+        "fabric-26.4" = _bHdCItjo;
+        "fabric-26.4.1" = _MBSNAvtx;
         "pkg-0.2.0+beta.1 1.18.1-pre1" = _6upkwnNd;
         "pkg-0.2.0+beta.1.5 1.18.1" = _IUbVXDBv;
         "pkg-0.2.0+beta.2 1.18.1" = _zpFSkywE;
@@ -2235,7 +2278,14 @@ let
         "pkg-0.2.0+beta.7.236+26.2" = _d6FfpWFI;
         "pkg-0.2.0+beta.7.238+26.3" = _2TFDVjDf;
         "pkg-0.2.0+beta.7.239+26.4" = _8RM4yyme;
-        "default" = _8RM4yyme;
+        "pkg-0.2.0+beta.7.240+26.4" = _bHdCItjo;
+        "pkg-0.2.0+beta.7.241+26.4.1" = _MBSNAvtx;
+        "pkg-0.2.0+beta.7.237+26.2" = _HvWbv5xG;
+        "pkg-0.2.0+beta.7.228+1.21.11" = _UewvbtTL;
+        "pkg-0.2.0+beta.7.173+1.21.1" = _aRVxsHdL;
+        "pkg-0.2.0+beta.7.235+26.1.2" = _DQac2BGf;
+        "pkg-0.2.0+beta.7.239+26.3" = _xuX8fZOf;
+        "default" = _xuX8fZOf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "vmp-fabric";

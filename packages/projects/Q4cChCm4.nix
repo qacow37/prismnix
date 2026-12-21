@@ -96,6 +96,11 @@ let
             "file" = "§6Cinnamon - Beta 1.9.5§0.zip";
             "hash" = "sha512-4O4pNdpwlavig/oweY39hKoVUoMD4wHxXJ7yHWk/zQMpmuLO5CzTYMz37S0DoY4KfaGr7Pq+cx8H7HsYPJEU9g==";
         };
+        _9zGn8vtV = {
+            "id" = "9zGn8vtV";
+            "file" = "§6Cinnamon - Release 2.0.0§0.zip";
+            "hash" = "sha512-b3s7O1XftkIm2yTkmC5E+ZNpV+GHQpVpqYXmP7Bt8JBdB4hul9Hq4fz61edlu6UV0B5YpG8arpFPBP+eifna5A==";
+        };
     in {
         "KLV7aQro" = _KLV7aQro;
         "3kxJ9rAD" = _3kxJ9rAD;
@@ -116,6 +121,7 @@ let
         "D4QMlR7b" = _D4QMlR7b;
         "xRVq6b6O" = _xRVq6b6O;
         "LfmYtDiP" = _LfmYtDiP;
+        "9zGn8vtV" = _9zGn8vtV;
         "minecraft-1.21.10" = _lY9gGkvq;
         "minecraft-1.21.11" = _lY9gGkvq;
         "minecraft-1.6.1" = _QEatA24m;
@@ -248,12 +254,13 @@ let
         "minecraft-1.21.7" = _M49KUNoR;
         "minecraft-1.21.8" = _M49KUNoR;
         "minecraft-1.21.9" = _lY9gGkvq;
-        "minecraft-26.1" = _LfmYtDiP;
-        "minecraft-26.1.1" = _LfmYtDiP;
-        "minecraft-26.1.2" = _LfmYtDiP;
-        "minecraft-26.2" = _LfmYtDiP;
-        "minecraft-26.3" = _LfmYtDiP;
-        "minecraft-26.4" = _LfmYtDiP;
+        "minecraft-26.1" = _9zGn8vtV;
+        "minecraft-26.1.1" = _9zGn8vtV;
+        "minecraft-26.1.2" = _9zGn8vtV;
+        "minecraft-26.2" = _9zGn8vtV;
+        "minecraft-26.3" = _9zGn8vtV;
+        "minecraft-26.4" = _9zGn8vtV;
+        "minecraft-26.4.1" = _9zGn8vtV;
         "pkg-1.0.0" = _KLV7aQro;
         "pkg-1.1.0" = _3kxJ9rAD;
         "pkg-1.2.0" = _XeheMmdO;
@@ -273,7 +280,8 @@ let
         "pkg-1.9.3" = _D4QMlR7b;
         "pkg-1.9.4" = _xRVq6b6O;
         "pkg-1.9.5" = _LfmYtDiP;
-        "default" = _LfmYtDiP;
+        "pkg-2.0.0" = _9zGn8vtV;
+        "default" = _9zGn8vtV;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cinnamon-resource-pack";

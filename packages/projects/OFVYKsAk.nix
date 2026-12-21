@@ -461,6 +461,11 @@ let
             "file" = "MekanismGenerators-1.21.1-10.7.19.85.jar";
             "hash" = "sha512-bD1bfqL2f0PD0WnJfeKFWnCF84AZz0JuAVzMjKm8T2bpaxzfSpr9ySvvey4jbxbIFBXtXkhzaAXVlh0pUlMW1g==";
         };
+        _iOQs2QhH = {
+            "id" = "iOQs2QhH";
+            "file" = "MekanismGenerators-1.21.1-10.7.20.86.jar";
+            "hash" = "sha512-iEygdU9oDGZaGSCGDUeGffB3JGNKEfyWt5rANE4Zd6XiszCCH5us0zIgBsWI4n07c1Z9ISHOIHQl2gAM/2GdhA==";
+        };
     in {
         "G0QlTAgX" = _G0QlTAgX;
         "aRwbt5cb" = _aRwbt5cb;
@@ -554,6 +559,7 @@ let
         "bPzSK3o5" = _bPzSK3o5;
         "5XsSoiIJ" = _5XsSoiIJ;
         "a6gl7srE" = _a6gl7srE;
+        "iOQs2QhH" = _iOQs2QhH;
         "forge-1.7.10" = _G0QlTAgX;
         "forge-1.10.2" = _aRwbt5cb;
         "forge-1.11.2" = _GSsriAn9;
@@ -574,7 +580,7 @@ let
         "neoforge-1.20.1" = _Th4Czz4N;
         "neoforge-1.20.4" = _s68xuFXt;
         "neoforge-1.21" = _sQkINXKI;
-        "neoforge-1.21.1" = _a6gl7srE;
+        "neoforge-1.21.1" = _iOQs2QhH;
         "pkg-9.1.1.1031" = _G0QlTAgX;
         "pkg-9.2.4.103" = _aRwbt5cb;
         "pkg-9.3.5.206" = _GSsriAn9;
@@ -667,7 +673,8 @@ let
         "pkg-10.7.17.83" = _bPzSK3o5;
         "pkg-10.7.18.84" = _5XsSoiIJ;
         "pkg-10.7.19.85" = _a6gl7srE;
-        "default" = _a6gl7srE;
+        "pkg-10.7.20.86" = _iOQs2QhH;
+        "default" = _iOQs2QhH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mekanism-generators";

@@ -606,6 +606,21 @@ let
             "file" = "mochila-neoforge-6.5.0+26.4.jar";
             "hash" = "sha512-syfFApicKhClVNOgj4zJ+kFMVNZX2+Udl2o14f3OKe0YTLTXRDknEdZW2tuuMZrLQlqLAcQ5w8JLrklGO5JE9A==";
         };
+        _y64FA4IJ = {
+            "id" = "y64FA4IJ";
+            "file" = "mochila-fabric-6.6.0+26.4.1.jar";
+            "hash" = "sha512-pHbVN3flHNIbUu8Ow+wf+5STwyBw3R4+vI8yeLAgdqEV5a8wRXgvCk/fz2guMBc8xPAiDL6JsXHqD5zCL3bhhw==";
+        };
+        _USSB0hch = {
+            "id" = "USSB0hch";
+            "file" = "mochila-forge-6.6.0+26.4.1.jar";
+            "hash" = "sha512-aGzxLXKalZe8TKoa56JQfEoWBfix7rtX0kdigJ7PgdPQQ+NjWB4NRqx6F9Vd0lC35ncveL8+KgaoP1INy1c+wQ==";
+        };
+        _SzvcKGze = {
+            "id" = "SzvcKGze";
+            "file" = "mochila-neoforge-6.6.0+26.4.1.jar";
+            "hash" = "sha512-woCqD2z6St1oBO0ma0mTEJa7jvYjjY7LQHQLT/cJFBtMbSANV3S+Ltj+luggr8ZVe4HX1lmlj5qXEGayaGyKfQ==";
+        };
     in {
         "wK6JaZ2H" = _wK6JaZ2H;
         "U4kIHXar" = _U4kIHXar;
@@ -728,6 +743,9 @@ let
         "3CpiZ1RS" = _3CpiZ1RS;
         "lrahHJfl" = _lrahHJfl;
         "xaSRtByg" = _xaSRtByg;
+        "y64FA4IJ" = _y64FA4IJ;
+        "USSB0hch" = _USSB0hch;
+        "SzvcKGze" = _SzvcKGze;
         "fabric-1.21.1" = _PlXwy7dL;
         "fabric-1.21" = _SozgRp6G;
         "fabric-1.21.4" = _29rRYctR;
@@ -743,6 +761,7 @@ let
         "fabric-26.2" = _5jHhHi9Y;
         "fabric-26.3" = _247OZSmD;
         "fabric-26.4" = _3CpiZ1RS;
+        "fabric-26.4.1" = _y64FA4IJ;
         "neoforge-1.21.1" = _Orn4btuN;
         "neoforge-1.21" = _XulHOwud;
         "neoforge-1.21.4" = _zPPARlzC;
@@ -758,6 +777,7 @@ let
         "neoforge-26.2" = _DmOdT2Pz;
         "neoforge-26.3" = _iSxDFeFJ;
         "neoforge-26.4" = _xaSRtByg;
+        "neoforge-26.4.1" = _SzvcKGze;
         "quilt-1.21.4" = _GPGvav8J;
         "forge-1.21.10" = _NGCTadJU;
         "forge-1.21.11" = _f6HwuNDT;
@@ -768,6 +788,7 @@ let
         "forge-26.3" = _mMP8uam4;
         "forge-1.21.1" = _q15y5Wd8;
         "forge-26.4" = _lrahHJfl;
+        "forge-26.4.1" = _USSB0hch;
         "pkg-1.0.0-beta.1" = _U4kIHXar;
         "pkg-1.0.0-beta.2" = _kW3lE3bA;
         "pkg-1.0.1-beta.1" = _UbKG4aDO;
@@ -817,7 +838,8 @@ let
         "pkg-6.3.1+1.21.1" = _Orn4btuN;
         "pkg-6.4.0+26.4" = _EDDmHIZE;
         "pkg-6.5.0+26.4" = _xaSRtByg;
-        "default" = _xaSRtByg;
+        "pkg-6.6.0+26.4.1" = _SzvcKGze;
+        "default" = _SzvcKGze;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mochila";

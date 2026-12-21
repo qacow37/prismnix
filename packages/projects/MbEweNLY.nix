@@ -116,6 +116,11 @@ let
             "file" = "PvPHitSound-1.0.22.jar";
             "hash" = "sha512-ZJtqnJccagbcyywLtwO5GaGThke+NPapmUro3dufdb+G6O2EG4Jdi6CCXfBk41lJmGWyiUvK6mBV4t77hoVkng==";
         };
+        _hef4PVJT = {
+            "id" = "hef4PVJT";
+            "file" = "PvPHitSound-1.0.23.jar";
+            "hash" = "sha512-xovJaS8K2W5VYxNYrHx94KLPOA6LBAiIruRBkC5ImcMQPhKFSDs4ESoDnoaiU5G8n9XaqJae5VOrbEZ/RDBqbA==";
+        };
     in {
         "D3ltZE80" = _D3ltZE80;
         "F6d1T2ot" = _F6d1T2ot;
@@ -140,6 +145,7 @@ let
         "y1Ke7dRv" = _y1Ke7dRv;
         "oZt9vU3C" = _oZt9vU3C;
         "59X4dujm" = _59X4dujm;
+        "hef4PVJT" = _hef4PVJT;
         "fabric-1.21.10" = _D3ltZE80;
         "fabric-1.21.11" = _UvgkHRwF;
         "fabric-1.21.1" = _mthtyDKu;
@@ -158,6 +164,7 @@ let
         "fabric-26.2" = _u3AhFgCv;
         "fabric-26.3" = _y1Ke7dRv;
         "fabric-26.4" = _59X4dujm;
+        "fabric-26.4.1" = _hef4PVJT;
         "pkg-1.0.0" = _D3ltZE80;
         "pkg-1.0.1" = _F6d1T2ot;
         "pkg-1.0.2" = _mthtyDKu;
@@ -181,7 +188,8 @@ let
         "pkg-1.0.20" = _y1Ke7dRv;
         "pkg-1.0.21" = _oZt9vU3C;
         "pkg-1.0.22" = _59X4dujm;
-        "default" = _59X4dujm;
+        "pkg-1.0.23" = _hef4PVJT;
+        "default" = _hef4PVJT;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pvphitsound";

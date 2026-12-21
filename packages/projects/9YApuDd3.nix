@@ -531,6 +531,11 @@ let
             "file" = "ageratum-neoforge-26.1.2-1.0.1+build.173.jar";
             "hash" = "sha512-dcOogCpP/Y916qpOyyocoW1MBWA3KG2xFUuMO5gmSi5ML4m10wvV1qfzNrjNLJlS8JFSBgEoIYeLN92ncrKJ/Q==";
         };
+        _w772J9ft = {
+            "id" = "w772J9ft";
+            "file" = "ageratum-neoforge-26.4.1-1.0.1+build.177.jar";
+            "hash" = "sha512-Y624mBxAe9vSBw+w/BQzDrq26Ch/GetzZqqrz2rVVfhF5FxxaH6sa88olU6N7cViCH9ZKwZQ5Fwcl4wiys093w==";
+        };
     in {
         "4hilXNXj" = _4hilXNXj;
         "j0bvlS2c" = _j0bvlS2c;
@@ -638,11 +643,13 @@ let
         "8Tg8CnFq" = _8Tg8CnFq;
         "D8M2kQrj" = _D8M2kQrj;
         "howmdyRd" = _howmdyRd;
+        "w772J9ft" = _w772J9ft;
         "neoforge-1.21.1" = _D8M2kQrj;
         "neoforge-26.1.2" = _howmdyRd;
         "neoforge-26.2" = _jGfY2OxM;
         "neoforge-26.3" = _8Tg8CnFq;
         "neoforge-26.4" = _8DYoQDtu;
+        "neoforge-26.4.1" = _w772J9ft;
         "pkg-1.21.1-0.0.1+build.66" = _4hilXNXj;
         "pkg-1.21.1-0.0.1+build.67" = _j0bvlS2c;
         "pkg-1.21.1-0.0.1+build.68" = _4Db9RyIp;
@@ -747,7 +754,8 @@ let
         "pkg-26.3-1.0.1+build.175" = _8Tg8CnFq;
         "pkg-1.21.1-1.0.1+build.172" = _D8M2kQrj;
         "pkg-26.1.2-1.0.1+build.173" = _howmdyRd;
-        "default" = _howmdyRd;
+        "pkg-26.4.1-1.0.1+build.177" = _w772J9ft;
+        "default" = _w772J9ft;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ageratum";

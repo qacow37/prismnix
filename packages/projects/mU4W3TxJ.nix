@@ -271,6 +271,11 @@ let
             "file" = "simple-multiplayer-ping-26.3.jar";
             "hash" = "sha512-+WIwdXWsbWikpxDaNkfwPav+U1jGML4F1OrRa7Wnx/Fu8j5C6nas4iZE0tPrtzoTx/cC7JPekLoDdPm37BbRuQ==";
         };
+        _9NG3TFn4 = {
+            "id" = "9NG3TFn4";
+            "file" = "simple-multiplayer-ping-26.4.1.jar";
+            "hash" = "sha512-OTgAfKxq8G7XPFh6Iyl314X+UyZHMMWXofiStDhRD9wMQx8byDRglZoeDWCPrGDOLRMb5CjkhYg7ErJnnkqPug==";
+        };
     in {
         "bB3YryFW" = _bB3YryFW;
         "KMzZX1X8" = _KMzZX1X8;
@@ -326,6 +331,7 @@ let
         "BGnVzQ5U" = _BGnVzQ5U;
         "tKj3agvD" = _tKj3agvD;
         "e7mNZb5I" = _e7mNZb5I;
+        "9NG3TFn4" = _9NG3TFn4;
         "fabric-1.21.11" = _BGnVzQ5U;
         "fabric-1.21.9" = _q4hi1BjS;
         "fabric-1.21.10" = _q4hi1BjS;
@@ -340,6 +346,7 @@ let
         "fabric-1.21.8" = _3T1XqO8w;
         "fabric-26.2" = _tKj3agvD;
         "fabric-26.3" = _e7mNZb5I;
+        "fabric-26.4.1" = _9NG3TFn4;
         "pkg-0.1.0" = _bB3YryFW;
         "pkg-0.2.0" = _KMzZX1X8;
         "pkg-0.3.0" = _vyiDLyuW;
@@ -352,8 +359,8 @@ let
         "pkg-1.9.1" = _uBWeYsdI;
         "pkg-2" = _yn64dkBi;
         "pkg-3" = _8Di6DhU8;
-        "pkg-4" = _e7mNZb5I;
-        "default" = _e7mNZb5I;
+        "pkg-4" = _9NG3TFn4;
+        "default" = _9NG3TFn4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simplemultiplayerping";

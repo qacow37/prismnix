@@ -21,11 +21,17 @@ let
             "file" = "axolotl-item-fix-1.1.12.jar";
             "hash" = "sha512-/oroE3Fh3bzDtYWkII+Zl23ikHGoy4kHO+i9qzEwEroV/Dggk5DB4lfJ2QsykkmwDOoF2iSZLGVETnBdeXQajQ==";
         };
+        _F61OY14k = {
+            "id" = "F61OY14k";
+            "file" = "axolotl-item-fix-1.1.13.jar";
+            "hash" = "sha512-LfZXTR0C4W5+XJRwTVn4CVill1A3z1QqVK9xMyzK+j7SmnyoLfPqjEUH12ivUIu/7B7yDNzqnsTjfLJYo7FcWQ==";
+        };
     in {
         "Cdis21oa" = _Cdis21oa;
         "uAxfGJLa" = _uAxfGJLa;
         "4CD7TQNa" = _4CD7TQNa;
         "MOeQHM38" = _MOeQHM38;
+        "F61OY14k" = _F61OY14k;
         "fabric-1.21" = _Cdis21oa;
         "fabric-1.21.1" = _Cdis21oa;
         "fabric-1.21.2" = _Cdis21oa;
@@ -42,11 +48,14 @@ let
         "fabric-26.1.1" = _MOeQHM38;
         "fabric-26.1.2" = _MOeQHM38;
         "fabric-26.2" = _MOeQHM38;
+        "fabric-26.4.1" = _F61OY14k;
+        "fabric-26.4" = _F61OY14k;
         "pkg-1.1.9" = _Cdis21oa;
         "pkg-1.1.10" = _uAxfGJLa;
         "pkg-1.1.11" = _4CD7TQNa;
         "pkg-1.1.12" = _MOeQHM38;
-        "default" = _MOeQHM38;
+        "pkg-1.1.13" = _F61OY14k;
+        "default" = _F61OY14k;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "axolotl-bucket-fix";

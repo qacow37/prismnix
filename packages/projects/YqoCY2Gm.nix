@@ -106,6 +106,21 @@ let
             "file" = "spearaim-2.0+1.21.11.jar";
             "hash" = "sha512-AkucdnzEi220Ngq0VNdwE1ZHHXIK3WZrw7cdduSErXFB9xArjvO2eBSERaDAwBMi+a6Duv90XgLCScOYlACECA==";
         };
+        _hEo3KJh6 = {
+            "id" = "hEo3KJh6";
+            "file" = "spearaim-2.1+1.21.11.jar";
+            "hash" = "sha512-rr2PluSddVA8vUbn4SXYTP5cUSlC9D9ijdF7vt84xofvveYUa3Mgmqh2Cc9zOEjjPL2jzeszr1l2gE6mJRf6YA==";
+        };
+        _LMfXeeIw = {
+            "id" = "LMfXeeIw";
+            "file" = "spearaim-2.1+26.4.1.jar";
+            "hash" = "sha512-TtH7qXnSjVBSruHoKdILIEyVPkz7aP0h/5KliMNQRVaMlKTF9QdIawHkbmTgtkJuwYCbw1CxVp2NmZTnrEOKLw==";
+        };
+        _63zKTFXx = {
+            "id" = "63zKTFXx";
+            "file" = "spearaim-2.1+26.4.1-neoforge.jar";
+            "hash" = "sha512-u4XNZFxBumUlQrVyXzYp6hviXX7MM1BI0g6xa10nduYpp31xo7uEBqCbdqQ6JfYhl7lb+xnAvOiuz7M372Ob+A==";
+        };
     in {
         "qA4fiDW7" = _qA4fiDW7;
         "fB69wqGN" = _fB69wqGN;
@@ -128,18 +143,23 @@ let
         "gbaeRFTp" = _gbaeRFTp;
         "sGhD71dr" = _sGhD71dr;
         "qtqpcR6P" = _qtqpcR6P;
+        "hEo3KJh6" = _hEo3KJh6;
+        "LMfXeeIw" = _LMfXeeIw;
+        "63zKTFXx" = _63zKTFXx;
         "fabric-26.2" = _NfqqG9ia;
-        "fabric-1.21.11" = _qtqpcR6P;
+        "fabric-1.21.11" = _hEo3KJh6;
         "fabric-26.3" = _8hzb9WpK;
         "fabric-26.1" = _4MAqGmo6;
         "fabric-26.1.2" = _gbaeRFTp;
         "fabric-26.4" = _r6QmIRyu;
         "fabric-26.1.1" = _sGhD71dr;
+        "fabric-26.4.1" = _LMfXeeIw;
         "neoforge-26.3" = _Yo4YhLtr;
         "neoforge-26.1.2" = _DfnwLH8Y;
         "neoforge-26.4" = _2N2A8WbR;
         "neoforge-26.2" = _WmXeLmJP;
         "neoforge-26.1.1" = _9YQM3DCI;
+        "neoforge-26.4.1" = _63zKTFXx;
         "pkg-1.15.3+fabric" = _qA4fiDW7;
         "pkg-1.15.3+1.21.11" = _fB69wqGN;
         "pkg-1.15.4+26.3" = _p90TjRMX;
@@ -148,7 +168,8 @@ let
         "pkg-1.15.5+26.1.2" = _BlAkwYdn;
         "pkg-1.15.4+26.4" = _OMPW3nLZ;
         "pkg-2.0" = _qtqpcR6P;
-        "default" = _qtqpcR6P;
+        "pkg-2.1" = _63zKTFXx;
+        "default" = _63zKTFXx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "speraim";

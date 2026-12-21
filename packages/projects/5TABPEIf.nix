@@ -66,6 +66,26 @@ let
             "file" = "glass-1.1.0+26.4-neoforge.jar";
             "hash" = "sha512-rPERzK32C7Tt/Rcoi//Gg0rFLMltorrkyBfarCe/5pUbVz3HxhjUlNgFTYM/A3PosKWsybcDcCxTWoz1p6NOmw==";
         };
+        _Fw0Xh5Oe = {
+            "id" = "Fw0Xh5Oe";
+            "file" = "glass-1.1.1+26.2-neoforge.jar";
+            "hash" = "sha512-ciAw3we5nHKgpKXUEllSU34dz0Mo0JV2ru+cDxEAxNAN4ZVdFt/jHEnmdGEj55O+Qyhous8HO5i3PR4WwFN8CQ==";
+        };
+        _ksYVdEDd = {
+            "id" = "ksYVdEDd";
+            "file" = "glass-1.1.1+26.2-fabric.jar";
+            "hash" = "sha512-/t0FNdzaL9CQGZQIqusEGQxnIKJDACafN75ttrphuBqFSonTxPjKpUupAH7nYZpIvIHf8D9gLqgdjWTka6qbNw==";
+        };
+        _gRi4blk7 = {
+            "id" = "gRi4blk7";
+            "file" = "glass-1.1.1+26.4-fabric.jar";
+            "hash" = "sha512-n2/LlX+z24k1t1JJFtX1CC8h832+Epq2GXNqnxfIKK6RxSRRkHujbT2GHe8t1a11KIfmrlmvwAMK0fwRi4usIA==";
+        };
+        _Q2GnUiEP = {
+            "id" = "Q2GnUiEP";
+            "file" = "glass-1.1.1+26.4-neoforge.jar";
+            "hash" = "sha512-n3MPl0Sj5vVsalgFJELUaCzMn7zNdTB9iZ3tp6XIcrhs6jMf7I6nzSHkzW+UTjEoEXd+zkceDH4LnKONIeY1hA==";
+        };
     in {
         "5GqfRzxS" = _5GqfRzxS;
         "75mihtGc" = _75mihtGc;
@@ -80,13 +100,19 @@ let
         "tw2OwR33" = _tw2OwR33;
         "YY4svfQ9" = _YY4svfQ9;
         "1YczYPcG" = _1YczYPcG;
+        "Fw0Xh5Oe" = _Fw0Xh5Oe;
+        "ksYVdEDd" = _ksYVdEDd;
+        "gRi4blk7" = _gRi4blk7;
+        "Q2GnUiEP" = _Q2GnUiEP;
         "fabric-1.21.1" = _rM0RXyly;
         "fabric-1.20.1" = _wEFp0avd;
-        "fabric-26.2" = _fN2yAk0U;
-        "fabric-26.4" = _tw2OwR33;
-        "neoforge-26.2" = _YY4svfQ9;
+        "fabric-26.2" = _ksYVdEDd;
+        "fabric-26.4" = _gRi4blk7;
+        "fabric-26.4.1" = _gRi4blk7;
+        "neoforge-26.2" = _Fw0Xh5Oe;
         "neoforge-1.21.1" = _hSDwnXJr;
-        "neoforge-26.4" = _1YczYPcG;
+        "neoforge-26.4" = _Q2GnUiEP;
+        "neoforge-26.4.1" = _Q2GnUiEP;
         "pkg-0.1.0+alpha" = _5GqfRzxS;
         "pkg-0.1.1+alpha" = _75mihtGc;
         "pkg-0.1.1+alpha+1.20.1" = _wEFp0avd;
@@ -100,7 +126,11 @@ let
         "pkg-1.1.0+26.4-fabric" = _tw2OwR33;
         "pkg-1.1.0+26.2-neoforge" = _YY4svfQ9;
         "pkg-1.1.0+26.4-neoforge" = _1YczYPcG;
-        "default" = _1YczYPcG;
+        "pkg-1.1.1+26.2-neoforge" = _Fw0Xh5Oe;
+        "pkg-1.1.1+26.2-fabric" = _ksYVdEDd;
+        "pkg-1.1.1+26.4-fabric" = _gRi4blk7;
+        "pkg-1.1.1+26.4-neoforge" = _Q2GnUiEP;
+        "default" = _Q2GnUiEP;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "glass-remastered";

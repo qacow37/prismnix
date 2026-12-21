@@ -1696,6 +1696,11 @@ let
             "file" = "server_waypoint-4.1.1-velocity.jar";
             "hash" = "sha512-UZNwoeYisV9aq7xR1y0ioloe2L8OatV52ngNd4gyMZYgP/Hfg09IhuN3+5pKKmmuP9M8IJfyOkGw6yLK+SWsiQ==";
         };
+        _SrwJCKDx = {
+            "id" = "SrwJCKDx";
+            "file" = "server_waypoint-4.1.1-paper-mc26.2-26.4.jar";
+            "hash" = "sha512-H/jj2oEfP44adEPDd3er9YjZt0LvBsDrq3vPzOtakjUKr1Vzf1nwtkzatnPiWHqRVXGb64roHU98dyt9q0/JBA==";
+        };
     in {
         "XPtYUD61" = _XPtYUD61;
         "v8EoUElY" = _v8EoUElY;
@@ -2036,6 +2041,7 @@ let
         "7WUeJOmx" = _7WUeJOmx;
         "LF2WuoOp" = _LF2WuoOp;
         "VoGB3ZWg" = _VoGB3ZWg;
+        "SrwJCKDx" = _SrwJCKDx;
         "fabric-1.21.5" = _nYy3IzfP;
         "fabric-1.21.6" = _vjvZwim6;
         "fabric-1.21" = _2EiqAKVo;
@@ -2123,9 +2129,10 @@ let
         "paper-26.1" = _BZe32FWz;
         "paper-26.1.1" = _BZe32FWz;
         "paper-26.1.2" = _BZe32FWz;
-        "paper-26.2" = _LF2WuoOp;
-        "paper-26.3" = _LF2WuoOp;
-        "paper-26.4" = _LF2WuoOp;
+        "paper-26.2" = _SrwJCKDx;
+        "paper-26.3" = _SrwJCKDx;
+        "paper-26.4" = _SrwJCKDx;
+        "paper-26.4.1" = _SrwJCKDx;
         "purpur-1.21" = _RiFNPwy0;
         "purpur-1.21.1" = _RiFNPwy0;
         "purpur-1.21.2" = _RiFNPwy0;
@@ -2141,9 +2148,10 @@ let
         "purpur-26.1" = _BZe32FWz;
         "purpur-26.1.1" = _BZe32FWz;
         "purpur-26.1.2" = _BZe32FWz;
-        "purpur-26.2" = _LF2WuoOp;
-        "purpur-26.3" = _LF2WuoOp;
-        "purpur-26.4" = _LF2WuoOp;
+        "purpur-26.2" = _SrwJCKDx;
+        "purpur-26.3" = _SrwJCKDx;
+        "purpur-26.4" = _SrwJCKDx;
+        "purpur-26.4.1" = _SrwJCKDx;
         "forge-1.20" = _oTuNWUD5;
         "forge-1.20.1" = _oTuNWUD5;
         "forge-1.20.2" = _C3f0uE7A;
@@ -2182,9 +2190,10 @@ let
         "folia-26.1.2" = _BZe32FWz;
         "folia-1.21.9" = _7WUeJOmx;
         "folia-1.21.10" = _7WUeJOmx;
-        "folia-26.2" = _LF2WuoOp;
-        "folia-26.3" = _LF2WuoOp;
-        "folia-26.4" = _LF2WuoOp;
+        "folia-26.2" = _SrwJCKDx;
+        "folia-26.3" = _SrwJCKDx;
+        "folia-26.4" = _SrwJCKDx;
+        "folia-26.4.1" = _SrwJCKDx;
         "velocity-1.20" = _VoGB3ZWg;
         "velocity-1.20.1" = _VoGB3ZWg;
         "velocity-1.20.2" = _VoGB3ZWg;
@@ -2232,8 +2241,8 @@ let
         "pkg-4.0.0" = _7mvW8bGN;
         "pkg-4.0.1" = _zWuDmG45;
         "pkg-4.1.0" = _6TzU1L7g;
-        "pkg-4.1.1" = _VoGB3ZWg;
-        "default" = _VoGB3ZWg;
+        "pkg-4.1.1" = _SrwJCKDx;
+        "default" = _SrwJCKDx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "server_waypoint";

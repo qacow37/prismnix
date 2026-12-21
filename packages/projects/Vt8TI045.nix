@@ -211,6 +211,16 @@ let
             "file" = "better_smithing_table-neoforge-2.2.1+26.3.jar";
             "hash" = "sha512-aPX/kY+BQwKGUBnLbAYl/yXbdOHhrlU+8cQpq5Bonm888Asmmw1vNqLdQwryMb7xfWt1WEA83Q81xc56h6BWKw==";
         };
+        _DrRtgvxS = {
+            "id" = "DrRtgvxS";
+            "file" = "better_smithing_table-fabric-2.2.1+26.4.jar";
+            "hash" = "sha512-R96ySw2sZ+1KHqVnH9Aeo0n+vsyj1E+uNzErFdZjE96EZsepzW5D/T3SFHKDV3oA+e4JY+g4RA9uWcD5Ia1yCg==";
+        };
+        _QjdzeLL8 = {
+            "id" = "QjdzeLL8";
+            "file" = "better_smithing_table-neoforge-2.2.1+26.4.jar";
+            "hash" = "sha512-gmJcrMh69PysTY1SDQGNonucz9lFfjiOcxgDaQZ8Wa8lUuztCOdLTirMZLv7CA0o8xhKGrGgGPq7J70JbKU1ZA==";
+        };
     in {
         "QUipFQuL" = _QUipFQuL;
         "3cuX6TCX" = _3cuX6TCX;
@@ -254,6 +264,8 @@ let
         "ShERpnop" = _ShERpnop;
         "SgKaXKBv" = _SgKaXKBv;
         "OrMX1x7e" = _OrMX1x7e;
+        "DrRtgvxS" = _DrRtgvxS;
+        "QjdzeLL8" = _QjdzeLL8;
         "fabric-1.20" = _DiVxyr21;
         "fabric-1.20.1" = _DiVxyr21;
         "fabric-1.20.2" = _AvhjDKts;
@@ -272,6 +284,8 @@ let
         "fabric-26.2" = _BPndyY2g;
         "fabric-26.3" = _SgKaXKBv;
         "fabric-1.21.11" = _uLlNkJ79;
+        "fabric-26.4.1" = _DrRtgvxS;
+        "fabric-26.4" = _DrRtgvxS;
         "forge-1.20" = _8w7CsOCs;
         "forge-1.20.1" = _8w7CsOCs;
         "forge-1.20.2" = _f9aNf0PF;
@@ -291,6 +305,8 @@ let
         "neoforge-26.2" = _ShERpnop;
         "neoforge-26.3" = _OrMX1x7e;
         "neoforge-1.21.11" = _1ssnGCug;
+        "neoforge-26.4.1" = _QjdzeLL8;
+        "neoforge-26.4" = _QjdzeLL8;
         "pkg-1.1.0" = _3cuX6TCX;
         "pkg-1.1.1" = _SlIjYgIJ;
         "pkg-1.1.2" = _AvhjDKts;
@@ -312,7 +328,8 @@ let
         "pkg-2.2.1+26.1" = _93ZGNi8x;
         "pkg-2.2.1+26.2" = _ShERpnop;
         "pkg-2.2.1+26.3" = _OrMX1x7e;
-        "default" = _OrMX1x7e;
+        "pkg-2.2.1+26.4" = _QjdzeLL8;
+        "default" = _QjdzeLL8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "bettersmithingtable";

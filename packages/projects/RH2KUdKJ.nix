@@ -421,6 +421,16 @@ let
             "file" = "shatterlib-neoforge-0.7.0-beta.6+26.4.jar";
             "hash" = "sha512-uYibZ0RN/TqlEuiTv6eHz/lAoCqUt8nA2HuC4i7BzY3fsDCcTdX2rMKQNJVp1LnK01ncH7jLx7BPtrv9ekCrWA==";
         };
+        _WKdaYQSO = {
+            "id" = "WKdaYQSO";
+            "file" = "shatterlib-fabric-0.7.0-beta.7+26.4.jar";
+            "hash" = "sha512-ZD9atUfD8Oh70mELhs4dPGziVZpUCzs5Ozn5ZbzmNbwCX90y7/OEQPKyurv7WkN61jtrzEbWQMl9FMFp5wbB2w==";
+        };
+        _mVoNJqJW = {
+            "id" = "mVoNJqJW";
+            "file" = "shatterlib-neoforge-0.7.0-beta.7+26.4.jar";
+            "hash" = "sha512-fIUZqCpbq7PlCSGEHVudR6DKM+oN4qVeXy5tKCYfeGWGP2eHq88g6E+Bb8K8JXn0dvUkCmCKnNojMWZV6eQU0g==";
+        };
     in {
         "grEroQx9" = _grEroQx9;
         "BMzGyKew" = _BMzGyKew;
@@ -506,6 +516,8 @@ let
         "oGKCIWT9" = _oGKCIWT9;
         "zgi0Jyoj" = _zgi0Jyoj;
         "RalVAY73" = _RalVAY73;
+        "WKdaYQSO" = _WKdaYQSO;
+        "mVoNJqJW" = _mVoNJqJW;
         "forge-1.20.1" = _DIrIERJm;
         "forge-1.20.2" = _grEroQx9;
         "forge-1.19.2" = _NiQBlfBa;
@@ -524,7 +536,8 @@ let
         "neoforge-26.1.2" = _oGKCIWT9;
         "neoforge-26.2" = _YDehQkJZ;
         "neoforge-26.3" = _ZqGEByhS;
-        "neoforge-26.4" = _RalVAY73;
+        "neoforge-26.4" = _mVoNJqJW;
+        "neoforge-26.4.1" = _mVoNJqJW;
         "fabric-1.21" = _tDQu6eGt;
         "fabric-1.21.1" = _gzGvSo8t;
         "fabric-1.20.1" = _iOz6j3eM;
@@ -538,7 +551,8 @@ let
         "fabric-26.1.2" = _fMMnsxvy;
         "fabric-26.2" = _V7etoqpZ;
         "fabric-26.3" = _yGChlg17;
-        "fabric-26.4" = _zgi0Jyoj;
+        "fabric-26.4" = _WKdaYQSO;
+        "fabric-26.4.1" = _WKdaYQSO;
         "quilt-1.21" = _m3ey9qly;
         "quilt-1.21.1" = _m3ey9qly;
         "quilt-1.20.1" = _IrWdydNM;
@@ -575,7 +589,8 @@ let
         "pkg-0.6.3.3+1.21" = _aIleBDMN;
         "pkg-0.7.0.2+26.1.2" = _oGKCIWT9;
         "pkg-0.7.0-beta.6+26.4" = _RalVAY73;
-        "default" = _RalVAY73;
+        "pkg-0.7.0-beta.7+26.4" = _mVoNJqJW;
+        "default" = _mVoNJqJW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shatterbyte-lib";

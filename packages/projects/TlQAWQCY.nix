@@ -1616,6 +1616,21 @@ let
             "file" = "create_cyber_goggles-neoforge-1.21.1-8.11.1.jar";
             "hash" = "sha512-T577/UySKWEOHfxyxSGXXkTc0/WrGfMWvxGwYrgvM+luexf8Xhbmh2FfaWUpC+TmeySFIER/RujKhgrmJOwiQg==";
         };
+        _t7dPDs8c = {
+            "id" = "t7dPDs8c";
+            "file" = "create_cyber_goggles-neoforge-1.21.1-8.11.2.jar";
+            "hash" = "sha512-wN7iaJiQZ3MWhDV7RnZaCtFI5ptiXWFSvcxKqXrt0qbPZlgbbZrqBoDt+hAPJB5Fe0yomtMWx4dxGRbT3/cLUw==";
+        };
+        _2fk8rD8O = {
+            "id" = "2fk8rD8O";
+            "file" = "create_cyber_goggles-neoforge-1.21.1-8.11.3.jar";
+            "hash" = "sha512-6o/g2u7U8reQp/JRTB/AzTAr0J/QFEHPUxZpSBEVJY0/o8vNinObs9BfLivZGWvZvX9Oh/SFnMt3psL1Xbpw7w==";
+        };
+        _TGnza4s1 = {
+            "id" = "TGnza4s1";
+            "file" = "create_cyber_goggles-neoforge-1.21.1-8.11.4.jar";
+            "hash" = "sha512-elm9IOemp0wb525aOcrn43EOjJs30osMvJSEZ2fUwc6EhFQ0UEzCCChGsMOkk4tPLplSYQgUICiLdrTfDGRH0w==";
+        };
     in {
         "sIWGkioR" = _sIWGkioR;
         "bHhd2rb6" = _bHhd2rb6;
@@ -1940,6 +1955,9 @@ let
         "Ur5pSU0F" = _Ur5pSU0F;
         "1GBFrVso" = _1GBFrVso;
         "eVoeqCdW" = _eVoeqCdW;
+        "t7dPDs8c" = _t7dPDs8c;
+        "2fk8rD8O" = _2fk8rD8O;
+        "TGnza4s1" = _TGnza4s1;
         "fabric-1.18.2" = _sIWGkioR;
         "fabric-1.19.2" = _sIWGkioR;
         "fabric-1.20.1" = _9sNUzRyC;
@@ -1960,7 +1978,7 @@ let
         "forge-1.19.2" = _JIOdNEPj;
         "forge-1.20.1" = _uZlQMGWi;
         "neoforge-1.20.1" = _GE056rqs;
-        "neoforge-1.21.1" = _eVoeqCdW;
+        "neoforge-1.21.1" = _TGnza4s1;
         "pkg-1.18.2-1.0+Fabric" = _sIWGkioR;
         "pkg-1.18.2-1.0+Forge" = _bHhd2rb6;
         "pkg-1.20.1-1.0+NeoForge" = _TP4mh1Ck;
@@ -2284,7 +2302,10 @@ let
         "pkg-neoforge-1.21.1-8.10.1" = _Ur5pSU0F;
         "pkg-neoforge-1.21.1-8.11.0" = _1GBFrVso;
         "pkg-neoforge-1.21.1-8.11.1" = _eVoeqCdW;
-        "default" = _eVoeqCdW;
+        "pkg-neoforge-1.21.1-8.11.2" = _t7dPDs8c;
+        "pkg-neoforge-1.21.1-8.11.3" = _2fk8rD8O;
+        "pkg-neoforge-1.21.1-8.11.4" = _TGnza4s1;
+        "default" = _TGnza4s1;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-cyber-goggles";

@@ -106,6 +106,11 @@ let
             "file" = "blockclover-1.14.0-neoforge-1.21.1.jar";
             "hash" = "sha512-x4QcmCSwB/m8ezWkJeztvEmKRy5sTfKSm3Y+/rFilXDNz3rtQLtXt1wmo8W4jb6qAxYfmmrU9rSZEXTSMLaesQ==";
         };
+        _3XZ7ojo5 = {
+            "id" = "3XZ7ojo5";
+            "file" = "blockclover-1.15.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-Nd0sUSwokzXQPSu4rX6SxpDTj7gYdsZfzjipM08BOYq5kgk0bH38NJP6zjV05zJ1GmsD8e+rw8nFJe+goI+WZw==";
+        };
     in {
         "cnHI8GMi" = _cnHI8GMi;
         "96FAMxMn" = _96FAMxMn;
@@ -128,7 +133,8 @@ let
         "wSnKXK8y" = _wSnKXK8y;
         "avNajgCD" = _avNajgCD;
         "7WCpe71Q" = _7WCpe71Q;
-        "neoforge-1.21.1" = _7WCpe71Q;
+        "3XZ7ojo5" = _3XZ7ojo5;
+        "neoforge-1.21.1" = _3XZ7ojo5;
         "pkg-1.0.0" = _cnHI8GMi;
         "pkg-1.1.0" = _96FAMxMn;
         "pkg-1.2.0" = _Wdoif9yn;
@@ -149,7 +155,8 @@ let
         "pkg-1.13.2" = _jbtAxdoc;
         "pkg-1.13.3" = _wSnKXK8y;
         "pkg-1.14.0" = _7WCpe71Q;
-        "default" = _7WCpe71Q;
+        "pkg-1.15.0" = _3XZ7ojo5;
+        "default" = _3XZ7ojo5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "block-clover";

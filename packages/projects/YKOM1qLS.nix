@@ -76,6 +76,21 @@ let
             "file" = "arcadia-ah-forge-1.20.1-2.0.1.jar";
             "hash" = "sha512-grCNhNtOtLTa3VrGjoffbgxwuidhctxHNjU0KjVjSuapJ2sA1Hqwz4Tpw/FbzQEjfWNeci036GK+weNf5Bz1Vg==";
         };
+        _Xtkr5YLA = {
+            "id" = "Xtkr5YLA";
+            "file" = "arcadia-ah-neoforge-26.1.2-2.1.0.jar";
+            "hash" = "sha512-oMFc68jbZrorhYepVQAOlfQz13Y4KD9yw9aQe7OqLL9TiBeefaAKBFdfS56mCZzxs3enDQjVXN1NXLo5g7beNA==";
+        };
+        _hfmN4JH0 = {
+            "id" = "hfmN4JH0";
+            "file" = "arcadia-ah-neoforge-1.21.1-2.1.0.jar";
+            "hash" = "sha512-hYPqFqYSJUlV0YMfcfAGEJj5TudXc9tPlE/V5rctqcjEyXvO4WD9U5sRxuWZzJz8A3YgOWsLhSkmr0kU+KyEiw==";
+        };
+        _RNgHQ4cI = {
+            "id" = "RNgHQ4cI";
+            "file" = "arcadia-ah-forge-1.20.1-2.1.0.jar";
+            "hash" = "sha512-a4XHn2JGfq+RtbVwIAzlxzwPLzJev2PslX2Th+ku1aGiUSoWpOAbdcggHHT6Df7WGYLRF5HSWbbAywe2sMgTSQ==";
+        };
     in {
         "fhzZRGfa" = _fhzZRGfa;
         "rZIimL2t" = _rZIimL2t;
@@ -92,9 +107,12 @@ let
         "yHJw8PmM" = _yHJw8PmM;
         "wzUUjrCA" = _wzUUjrCA;
         "AdEQAiu3" = _AdEQAiu3;
-        "neoforge-1.21.1" = _wzUUjrCA;
-        "neoforge-26.1.2" = _yHJw8PmM;
-        "forge-1.20.1" = _AdEQAiu3;
+        "Xtkr5YLA" = _Xtkr5YLA;
+        "hfmN4JH0" = _hfmN4JH0;
+        "RNgHQ4cI" = _RNgHQ4cI;
+        "neoforge-1.21.1" = _hfmN4JH0;
+        "neoforge-26.1.2" = _Xtkr5YLA;
+        "forge-1.20.1" = _RNgHQ4cI;
         "forge-1.20.2" = _heqsI3al;
         "forge-1.20.3" = _heqsI3al;
         "forge-1.20.4" = _heqsI3al;
@@ -112,7 +130,10 @@ let
         "pkg-2.0.1+neoforge-26.1.2" = _yHJw8PmM;
         "pkg-2.0.1+neoforge-1.21.1" = _wzUUjrCA;
         "pkg-2.0.1+forge-1.20.1" = _AdEQAiu3;
-        "default" = _AdEQAiu3;
+        "pkg-2.1.0+neoforge-26.1.2" = _Xtkr5YLA;
+        "pkg-2.1.0+neoforge-1.21.1" = _hfmN4JH0;
+        "pkg-2.1.0+forge-1.20.1" = _RNgHQ4cI;
+        "default" = _RNgHQ4cI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "arcadia-ah";

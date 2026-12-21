@@ -216,6 +216,11 @@ let
             "file" = "tokorotenslime-neoforge-mc26.4-1.4.2.jar";
             "hash" = "sha512-R9wsRN2lPJ3jF1W5P/bsw1Ei36XVXOIXxyYbFkdMgevpVSxyvQ4twb9L2fRusdCD4gba/XuArK1KtUmTI9wNHA==";
         };
+        _M36bjb9g = {
+            "id" = "M36bjb9g";
+            "file" = "tokorotenslime-neoforge-mc26.4-1.4.3.jar";
+            "hash" = "sha512-whV8fvjK8MP6JMggb2Xg+18B+KEoykpNKbu/4t+7wYCoWbyyJFl8t5wFdLeqnkBm4qwUaLxIimOtVvP5ag4N9w==";
+        };
     in {
         "iw0Xcuuk" = _iw0Xcuuk;
         "uOcBtlaA" = _uOcBtlaA;
@@ -260,6 +265,7 @@ let
         "Rra0X5Ke" = _Rra0X5Ke;
         "PmtiHFSs" = _PmtiHFSs;
         "OjOTPioT" = _OjOTPioT;
+        "M36bjb9g" = _M36bjb9g;
         "fabric-1.21.8" = _v8ewcgdY;
         "fabric-1.21.9" = _YNJV3GYB;
         "fabric-1.21.10" = _YNJV3GYB;
@@ -278,7 +284,8 @@ let
         "neoforge-26.2" = _IBXiVF0T;
         "neoforge-1.21.1" = _UL2AFyRR;
         "neoforge-26.3" = _Rra0X5Ke;
-        "neoforge-26.4" = _OjOTPioT;
+        "neoforge-26.4" = _M36bjb9g;
+        "neoforge-26.4.1" = _M36bjb9g;
         "forge-1.20.1" = _7uMJ74rD;
         "pkg-1.0.0+mc1.21.8" = _iw0Xcuuk;
         "pkg-1.0.0+mc1.21.9-11" = _uOcBtlaA;
@@ -323,7 +330,8 @@ let
         "pkg-1.4.2+26.3-neoforge" = _Rra0X5Ke;
         "pkg-1.4.2+26.4-fabric" = _PmtiHFSs;
         "pkg-1.4.2+26.4-neoforge" = _OjOTPioT;
-        "default" = _OjOTPioT;
+        "pkg-1.4.3+26.4-neoforge" = _M36bjb9g;
+        "default" = _M36bjb9g;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "tokorotenslime";

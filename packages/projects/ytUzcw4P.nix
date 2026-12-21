@@ -226,6 +226,26 @@ let
             "file" = "MetalFences-FABRIC-26.3-1.0.3.jar";
             "hash" = "sha512-StXWrI5YZZo+t0q1uF2kU+zEuN3RKab/hTBa9yNOYPwTy78vAGOf6klVxyGRwoQXTTfmJQYZYnv3+BqFEzBgjQ==";
         };
+        _ni9ikCMq = {
+            "id" = "ni9ikCMq";
+            "file" = "MetalFences-NEOFORGE-26.3-1.0.4.jar";
+            "hash" = "sha512-nm80ba8Y/MgbZpULpcO3g2A1nKV7dlIncQRsBoPqxgDNns+zy4I88Bay6PzXOnSg47IPvPe7FNObHTZUZf/7bA==";
+        };
+        _kVWtINGI = {
+            "id" = "kVWtINGI";
+            "file" = "MetalFences-FABRIC-26.3-1.0.4.jar";
+            "hash" = "sha512-Flsya5+M3FGfVYAdIMiRBnZX4CZsMHUndaG11geDQAqoFC3dF9btYIK1RSf+v2R3Gj45wFpi8A4p3JT9Qmp1Ig==";
+        };
+        _Qnobc2UY = {
+            "id" = "Qnobc2UY";
+            "file" = "MetalFences-NEOFORGE-26.4.1-1.0.4.jar";
+            "hash" = "sha512-2TQgU8/A0FOJFiouU13iYpBF50hCx2K2zmw1JLvHIBX4YGDjq477GIyQ+t7uFcEZ6r5Or2cMdOGgQ2nmGRV8jQ==";
+        };
+        _OYyVubnJ = {
+            "id" = "OYyVubnJ";
+            "file" = "MetalFences-FABRIC-26.4.1-1.0.4.jar";
+            "hash" = "sha512-lePisHo6+wOH30OsIbchRN/cw4bprki+kcHGZnj2HMvTqeUjCjg2gyhREGfBNsrsyd+vAOFXDwwy3qD6Xt9zQg==";
+        };
     in {
         "ZxZCKcBd" = _ZxZCKcBd;
         "2fa5rYVf" = _2fa5rYVf;
@@ -272,6 +292,10 @@ let
         "fZWUuegS" = _fZWUuegS;
         "FSjSBzNH" = _FSjSBzNH;
         "7NswRGH9" = _7NswRGH9;
+        "ni9ikCMq" = _ni9ikCMq;
+        "kVWtINGI" = _kVWtINGI;
+        "Qnobc2UY" = _Qnobc2UY;
+        "OYyVubnJ" = _OYyVubnJ;
         "forge-1.19.2" = _vDc4FLmQ;
         "forge-1.20" = _1w4vgThf;
         "forge-1.20.1" = _1w4vgThf;
@@ -301,7 +325,9 @@ let
         "fabric-26.1.1" = _qISCwX5j;
         "fabric-26.1.2" = _qISCwX5j;
         "fabric-26.2" = _fZWUuegS;
-        "fabric-26.3" = _7NswRGH9;
+        "fabric-26.3" = _kVWtINGI;
+        "fabric-26.4.1" = _OYyVubnJ;
+        "fabric-26.4" = _OYyVubnJ;
         "neoforge-1.21.1" = _UCsCGWia;
         "neoforge-1.21" = _UCsCGWia;
         "neoforge-1.21.2" = _wugqbxDc;
@@ -318,7 +344,9 @@ let
         "neoforge-26.1.1" = _T6fI4pDt;
         "neoforge-26.1.2" = _T6fI4pDt;
         "neoforge-26.2" = _H5TsQmUD;
-        "neoforge-26.3" = _FSjSBzNH;
+        "neoforge-26.3" = _ni9ikCMq;
+        "neoforge-26.4.1" = _Qnobc2UY;
+        "neoforge-26.4" = _Qnobc2UY;
         "pkg-1.0" = _pk9xoxHG;
         "pkg-1.0.1" = _ZXSdfeRy;
         "pkg-1.0.2" = _j3h6jzm0;
@@ -340,7 +368,11 @@ let
         "pkg-1.0.3-fabric-26.2" = _fZWUuegS;
         "pkg-1.0.3-neoforge-26.3" = _FSjSBzNH;
         "pkg-1.0.3-fabric-26.3" = _7NswRGH9;
-        "default" = _7NswRGH9;
+        "pkg-1.0.4-neoforge-26.3" = _ni9ikCMq;
+        "pkg-1.0.4-fabric-26.3" = _kVWtINGI;
+        "pkg-1.0.4-neoforge-26.4.1" = _Qnobc2UY;
+        "pkg-1.0.4-fabric-26.4.1" = _OYyVubnJ;
+        "default" = _OYyVubnJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "metal-fences";

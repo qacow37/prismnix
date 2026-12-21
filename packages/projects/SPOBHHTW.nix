@@ -351,6 +351,11 @@ let
             "file" = "Background for 26.3 Visual Vibrance.zip";
             "hash" = "sha512-O0WbtKTA4AC1A4nub0DzBRcrn7Te5VOOTczFUKjp34eZ5VnybTmZ+CnKQ8tsD60Y08/p5TsbBzXdNIu9EdBFfg==";
         };
+        _VZ54kRzH = {
+            "id" = "VZ54kRzH";
+            "file" = "Background for 26.4-26.4.1 Vibrant Visuals (Bedrock Port).zip";
+            "hash" = "sha512-bRSlh8RoOh5EsYMWjpHmwCwONHqKKXwTfwNX+UMxIPhhpTjyHHamorNEdnZAH5pml0by7JT+fwlmOSDE17IYzA==";
+        };
     in {
         "1G8Z25d9" = _1G8Z25d9;
         "Vp025Zi3" = _Vp025Zi3;
@@ -422,6 +427,7 @@ let
         "RuHvMuh1" = _RuHvMuh1;
         "6t6gq4LM" = _6t6gq4LM;
         "5VkT6yB8" = _5VkT6yB8;
+        "VZ54kRzH" = _VZ54kRzH;
         "minecraft-1.21" = _lIqT3DNB;
         "minecraft-1.20" = _Vp025Zi3;
         "minecraft-1.20.1" = _Vp025Zi3;
@@ -444,6 +450,8 @@ let
         "minecraft-26.1.1" = _zrJD68UB;
         "minecraft-26.2" = _D8Wgmj6l;
         "minecraft-26.3" = _5VkT6yB8;
+        "minecraft-26.4" = _VZ54kRzH;
+        "minecraft-26.4.1" = _VZ54kRzH;
         "pkg-0.1" = _Vp025Zi3;
         "pkg-0.2" = _tK2eWVcd;
         "pkg-0.3" = _WmIuO71d;
@@ -477,7 +485,8 @@ let
         "pkg-1.8.1_BSL-Shaders_BB" = _RuHvMuh1;
         "pkg-1.8.1_Visual-Vibrance_Non-BB" = _6t6gq4LM;
         "pkg-1.8.1_Visual-Vibrance_BB" = _5VkT6yB8;
-        "default" = _5VkT6yB8;
+        "pkg-1.9_VV_Bedrock-Port" = _VZ54kRzH;
+        "default" = _VZ54kRzH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "panoramas-of-updates";

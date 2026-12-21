@@ -61,6 +61,16 @@ let
             "file" = "cobblemon-qol-suite-fabric-3.0.2.jar";
             "hash" = "sha512-zUJaTktbyPbbnqT+4NHNBX1qOLnu+t5APZ71dsn+xQljV0hJnA6nTZ6kAbEpbyJBz3qh+Hkz5Bk+e4MdQB7bbQ==";
         };
+        _HW4fnwZR = {
+            "id" = "HW4fnwZR";
+            "file" = "cobblemon-qol-suite-fabric-3.0.3.jar";
+            "hash" = "sha512-QyIzrf5vGvJu3rMyeQ711AD2DDX5aSOxmuDhlab2pcH+9nrU8rsbMRet5X7TPyzOtGg1Fem9RkmuSsYRNNVuQQ==";
+        };
+        _PYy3ekqd = {
+            "id" = "PYy3ekqd";
+            "file" = "cobblemon-qol-suite-neoforge-3.0.3.jar";
+            "hash" = "sha512-hNu2WY9DY0grFt2SkTdpVYVtyKACnDnIHf4p0bTBqR/+0rKLe4lpoobq3U97SguAJ0+8Vsv2mA5TcLVORmCJNw==";
+        };
     in {
         "xCuIXSAe" = _xCuIXSAe;
         "EmbF5CD3" = _EmbF5CD3;
@@ -74,15 +84,18 @@ let
         "29haPjWA" = _29haPjWA;
         "UfWYv1Uf" = _UfWYv1Uf;
         "HgT49o5L" = _HgT49o5L;
-        "fabric-1.21.1" = _HgT49o5L;
-        "neoforge-1.21.1" = _UfWYv1Uf;
+        "HW4fnwZR" = _HW4fnwZR;
+        "PYy3ekqd" = _PYy3ekqd;
+        "fabric-1.21.1" = _HW4fnwZR;
+        "neoforge-1.21.1" = _PYy3ekqd;
         "pkg-2.0" = _EmbF5CD3;
         "pkg-2.7.2" = _USUVRuIq;
         "pkg-2.8" = _hOeGWVME;
         "pkg-3.0" = _2jnBkY6n;
         "pkg-3.0.1" = _29haPjWA;
         "pkg-3.0.2" = _HgT49o5L;
-        "default" = _HgT49o5L;
+        "pkg-3.0.3" = _PYy3ekqd;
+        "default" = _PYy3ekqd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cobblemon-qol-suite";

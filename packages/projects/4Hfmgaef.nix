@@ -1051,6 +1051,36 @@ let
             "file" = "overflowanimations-5.1.14+26.4-fabric.jar";
             "hash" = "sha512-0yIPB/FGAHdtCSOAZ4oR0woJVipshA73FeM/HZAOgV4w5cpGiZm+oLi2w9uhMzujuqqaFk3+L/NzcdnPE31ckw==";
         };
+        _3yv2ISAw = {
+            "id" = "3yv2ISAw";
+            "file" = "overflowanimations-5.1.15+1.8.9-fabric.jar";
+            "hash" = "sha512-wzQu9bEDPrC4AWIqn1mdXgq4bm7Ar1lf6SLP0mTSavkSoXa0WiiOjCz1NoQxwts5Go3cf/SIA4dEMgYjD6q5QA==";
+        };
+        _PFeDGWDw = {
+            "id" = "PFeDGWDw";
+            "file" = "overflowanimations-5.1.15+26.1.2-fabric.jar";
+            "hash" = "sha512-2ziQH7z3Rjoe/x9hzw0QOQ4AoXay5d0BTrK7EiWmc6/3maMhXuD+f22lpZ/mj4yK0fJ4iF4ElYYhJiXss/viKQ==";
+        };
+        _ZZcSSzNc = {
+            "id" = "ZZcSSzNc";
+            "file" = "overflowanimations-5.1.15+26.2-fabric.jar";
+            "hash" = "sha512-UEyu776antqxIRm5XG+cnyP69KhsKZMupOZkzhuhEIxsCDlL5zQfLZmxQ8EzefcYfRnyCe/cc/MMgVj690i++g==";
+        };
+        _qm7bJhpc = {
+            "id" = "qm7bJhpc";
+            "file" = "overflowanimations-5.1.15+1.21.11-fabric.jar";
+            "hash" = "sha512-U0U0FoDFtJwUt3YhKW1ecTf/jn8atsz57apJCXk2XwfQUL8pQ5W+T3u4nHyP5gYyMfykqG+GyHhJQtX0O3jdHA==";
+        };
+        _RvqYKyQY = {
+            "id" = "RvqYKyQY";
+            "file" = "overflowanimations-5.1.15+26.3-fabric.jar";
+            "hash" = "sha512-ZIuSahH0aPTEBFWycWfv62C823KNbJtH7UfNVrAetK0iVy/P9UEGO+5vCr+Tuap0C7XURNMDKctwvby/TA/aYg==";
+        };
+        _BmnmbpB5 = {
+            "id" = "BmnmbpB5";
+            "file" = "overflowanimations-5.1.15+26.4-fabric.jar";
+            "hash" = "sha512-qv7L7GSPqCBEg/6pG+OE8XxMrWQUE8AnDxnfPjkfxNHow/KwrJqOnq+LBx5rQTFSfgLY9Q4XhweOKKh7F7FUyQ==";
+        };
     in {
         "laBN0v03" = _laBN0v03;
         "pz42CEvh" = _pz42CEvh;
@@ -1262,21 +1292,28 @@ let
         "qR9cRVea" = _qR9cRVea;
         "hK5QZYkp" = _hK5QZYkp;
         "rJsxG901" = _rJsxG901;
+        "3yv2ISAw" = _3yv2ISAw;
+        "PFeDGWDw" = _PFeDGWDw;
+        "ZZcSSzNc" = _ZZcSSzNc;
+        "qm7bJhpc" = _qm7bJhpc;
+        "RvqYKyQY" = _RvqYKyQY;
+        "BmnmbpB5" = _BmnmbpB5;
         "forge-1.8.9" = _elKb2H82;
-        "fabric-26.3" = _9Ao3PMG5;
-        "fabric-26.1" = _7uS1ZUV7;
-        "fabric-26.1.1" = _7uS1ZUV7;
-        "fabric-26.1.2" = _7uS1ZUV7;
-        "fabric-26.2" = _2gshokfI;
+        "fabric-26.3" = _RvqYKyQY;
+        "fabric-26.1" = _PFeDGWDw;
+        "fabric-26.1.1" = _PFeDGWDw;
+        "fabric-26.1.2" = _PFeDGWDw;
+        "fabric-26.2" = _ZZcSSzNc;
         "fabric-1.21.4" = _U6KMFIYE;
         "fabric-1.21.9" = _hK5QZYkp;
         "fabric-1.21.10" = _hK5QZYkp;
         "fabric-1.21.6" = _LyYTcaFN;
         "fabric-1.21.7" = _LyYTcaFN;
         "fabric-1.21.8" = _LyYTcaFN;
-        "fabric-1.21.11" = _qR9cRVea;
-        "fabric-26.4" = _rJsxG901;
-        "ornithe-1.8.9" = _NBQX27JU;
+        "fabric-1.21.11" = _qm7bJhpc;
+        "fabric-26.4" = _BmnmbpB5;
+        "fabric-26.4.1" = _BmnmbpB5;
+        "ornithe-1.8.9" = _3yv2ISAw;
         "pkg-v2.0.0" = _laBN0v03;
         "pkg-v2.0.1" = _pz42CEvh;
         "pkg-v2.1.0" = _DzqG8tlY;
@@ -1312,7 +1349,8 @@ let
         "pkg-5.1.12" = _oNSsq1pZ;
         "pkg-5.1.13" = _hK5QZYkp;
         "pkg-5.1.14" = _rJsxG901;
-        "default" = _rJsxG901;
+        "pkg-5.1.15" = _BmnmbpB5;
+        "default" = _BmnmbpB5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "animatium-legacy";

@@ -91,6 +91,26 @@ let
             "file" = "azaleagrowthcontrol-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-sUZg0CeRIVBJfilq/t9a7Ij0VKDJ9e1ZQ96nPElBAa7kOibDcj8oKDhp1ukm5mNn2cDdZXA8YjhwE8MPvoxz8A==";
         };
+        _O46OOMlw = {
+            "id" = "O46OOMlw";
+            "file" = "azaleagrowthcontrol-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-YscpZ3Ykbk//GyCkVOn9Jv7PpS3xzDYFt2agC+mLsquaK6qqjGu7kCADm+CXspSmSCmL8rOdwHMjeGz8IMkOWw==";
+        };
+        _C179rgcR = {
+            "id" = "C179rgcR";
+            "file" = "azaleagrowthcontrol-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-zLCc3SZU9jIrI9Wl4FS0D4r4oDxDdwMtxZRIAE/cH/lSG4GLJpdZ7kqRl5iArKRET6QV990wPPtFYuWUitYe7g==";
+        };
+        _C77ZI0Ja = {
+            "id" = "C77ZI0Ja";
+            "file" = "azaleagrowthcontrol-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-NrRLuu9Kb8+b/zfjz7KPMBuKsXRJm3idBYSOcNTlGdT8hG0TXZJZ9fXCxt69PvfhBovOjKvxTXw37AMDaMeURQ==";
+        };
+        _nbB0GMAY = {
+            "id" = "nbB0GMAY";
+            "file" = "azaleagrowthcontrol-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-o4POt34yM6IePms3arVkstAGRNKf7AcCXwBtKk8GrsggI6j9yv0eFNCAvl7675qJhluqxye1fortALi2MMH6Ow==";
+        };
     in {
         "AmrutNNu" = _AmrutNNu;
         "wooJwmiS" = _wooJwmiS;
@@ -110,6 +130,10 @@ let
         "xcWpYpjh" = _xcWpYpjh;
         "YzIvTgG0" = _YzIvTgG0;
         "Cdt7yBS0" = _Cdt7yBS0;
+        "O46OOMlw" = _O46OOMlw;
+        "C179rgcR" = _C179rgcR;
+        "C77ZI0Ja" = _C77ZI0Ja;
+        "nbB0GMAY" = _nbB0GMAY;
         "fabric-1.21.10" = _AmrutNNu;
         "fabric-1.21.5" = _uCojuyZF;
         "fabric-1.21.8" = _bKaWQgFw;
@@ -120,7 +144,8 @@ let
         "fabric-1.21.1" = _G37yqOMd;
         "fabric-26.2" = _sceicd0S;
         "fabric-26.3" = _xcWpYpjh;
-        "fabric-26.4" = _YzIvTgG0;
+        "fabric-26.4" = _nbB0GMAY;
+        "fabric-26.4.1" = _nbB0GMAY;
         "neoforge-1.21.10" = _wooJwmiS;
         "neoforge-1.21.5" = _KItJwP5O;
         "neoforge-1.21.8" = _rutWXgG4;
@@ -131,7 +156,8 @@ let
         "neoforge-1.21.1" = _vYDrJny9;
         "neoforge-26.2" = _4uWvl73h;
         "neoforge-26.3" = _k1vaujAv;
-        "neoforge-26.4" = _Cdt7yBS0;
+        "neoforge-26.4" = _C77ZI0Ja;
+        "neoforge-26.4.1" = _C77ZI0Ja;
         "pkg-21.10.0" = _wooJwmiS;
         "pkg-v21.5.0-1.21.5-Fabric" = _uCojuyZF;
         "pkg-v21.5.0-1.21.5-NeoForge" = _KItJwP5O;
@@ -143,7 +169,9 @@ let
         "pkg-26.2.0" = _4uWvl73h;
         "pkg-26.3.0" = _xcWpYpjh;
         "pkg-26.4.0" = _Cdt7yBS0;
-        "default" = _Cdt7yBS0;
+        "pkg-26.4.1" = _C179rgcR;
+        "pkg-26.4.2" = _nbB0GMAY;
+        "default" = _nbB0GMAY;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "azalea-growth-control";

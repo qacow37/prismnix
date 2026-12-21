@@ -301,6 +301,16 @@ let
             "file" = "deathfinder-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-xAJezlgxypPZFvqDR822X4XCPHwSvFH9AUu+2AZ4hTJi430t6C3JigFmLn1srlabp/M2W/iWZM75VQdzyrv6og==";
         };
+        _vRHxHyjs = {
+            "id" = "vRHxHyjs";
+            "file" = "deathfinder-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-DoZ91DqzW5bPcJgigbtwoRhMEeCsRzI0hiYI6F/pb0gcIVxtv3VYMQyYwLcN79Dn0Ry3iIVaTzJfB8XGcjX8Iw==";
+        };
+        _LMU9DjO3 = {
+            "id" = "LMU9DjO3";
+            "file" = "deathfinder-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-ZjoXbGHJySuxrvBYU8wn6KcFf+JrPmlkJAfyiCIzCz3C+B7P+OnysCPUDn1Q/vWfuM7jfNSyMrde4U9UnFBiAg==";
+        };
     in {
         "U2IgpWHC" = _U2IgpWHC;
         "dsYg97xu" = _dsYg97xu;
@@ -362,6 +372,8 @@ let
         "vzCvRIGU" = _vzCvRIGU;
         "ZgWdGGT4" = _ZgWdGGT4;
         "MxQY2tpi" = _MxQY2tpi;
+        "vRHxHyjs" = _vRHxHyjs;
+        "LMU9DjO3" = _LMU9DjO3;
         "fabric-1.19.1" = _xOSPnZoF;
         "fabric-1.19.2" = _DrNpSo6o;
         "fabric-1.19.3" = _N2QoLPCC;
@@ -384,7 +396,8 @@ let
         "fabric-26.1.2" = _JQ9BUgH7;
         "fabric-26.2" = _VFvoONj1;
         "fabric-26.3" = _vzCvRIGU;
-        "fabric-26.4" = _MxQY2tpi;
+        "fabric-26.4" = _LMU9DjO3;
+        "fabric-26.4.1" = _LMU9DjO3;
         "forge-1.19.1" = _VTsDHt0B;
         "forge-1.19.2" = _TIjwq9Vb;
         "forge-1.19.3" = _TnuJ4AKo;
@@ -408,7 +421,8 @@ let
         "neoforge-26.1.2" = _YuvOD6me;
         "neoforge-26.2" = _coLZY2yK;
         "neoforge-26.3" = _Lv6wY6HE;
-        "neoforge-26.4" = _ZgWdGGT4;
+        "neoforge-26.4" = _vRHxHyjs;
+        "neoforge-26.4.1" = _vRHxHyjs;
         "pkg-v4.0.0-1.19.1-Fabric" = _U2IgpWHC;
         "pkg-v4.0.0-1.19.1-Forge" = _dsYg97xu;
         "pkg-v4.1.0-1.19.2-Forge" = _VTsDHt0B;
@@ -459,7 +473,8 @@ let
         "pkg-21.1.2" = _5GzZQzoI;
         "pkg-26.3.0" = _vzCvRIGU;
         "pkg-26.4.0" = _MxQY2tpi;
-        "default" = _MxQY2tpi;
+        "pkg-26.4.1" = _LMU9DjO3;
+        "default" = _LMU9DjO3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "death-finder";

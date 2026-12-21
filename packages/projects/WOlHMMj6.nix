@@ -91,6 +91,11 @@ let
             "file" = "enchantment-shifter-1.2.1+26.4.jar";
             "hash" = "sha512-LSe/LbCIwywlUsahzTQ9U51BcqalySqdMOMWfu7rSIQFBbG0b0AOSS6GOKVdAuOm/wJlrnrvoZd4L2ttHtfleA==";
         };
+        _laRmLFyN = {
+            "id" = "laRmLFyN";
+            "file" = "enchantment-shifter-1.2.1+26.4.1.jar";
+            "hash" = "sha512-Mal7q+RhsWudIc+WeMI1yTiepdeMgKn0dR6s9sLu+n7cBfrECVG92jDj7uI6Rikqh7QZpdRUTcE3HtRJYs7y9w==";
+        };
     in {
         "pLTlTEaA" = _pLTlTEaA;
         "GrdX99GE" = _GrdX99GE;
@@ -110,6 +115,7 @@ let
         "hs6RnHLa" = _hs6RnHLa;
         "ZtHXsdZq" = _ZtHXsdZq;
         "B7J8XqIg" = _B7J8XqIg;
+        "laRmLFyN" = _laRmLFyN;
         "fabric-1.20" = _pLTlTEaA;
         "fabric-1.20.1" = _pLTlTEaA;
         "fabric-1.20.2" = _pLTlTEaA;
@@ -133,6 +139,7 @@ let
         "fabric-26.2" = _hs6RnHLa;
         "fabric-26.3" = _ZtHXsdZq;
         "fabric-26.4" = _B7J8XqIg;
+        "fabric-26.4.1" = _laRmLFyN;
         "pkg-1.0.0" = _vyXPhHnv;
         "pkg-1.2" = _vE41ahYE;
         "pkg-1.2.1+1.21.11" = _pRNVr2PX;
@@ -143,7 +150,8 @@ let
         "pkg-1.2.1+26.2" = _hs6RnHLa;
         "pkg-1.2.1+26.3" = _ZtHXsdZq;
         "pkg-1.2.1+26.4" = _B7J8XqIg;
-        "default" = _B7J8XqIg;
+        "pkg-1.2.1+26.4.1" = _laRmLFyN;
+        "default" = _laRmLFyN;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enchantment-shifter";

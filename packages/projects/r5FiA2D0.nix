@@ -136,6 +136,11 @@ let
             "file" = "sablemaidragdoll-2.3.3-beta-hotfix.jar";
             "hash" = "sha512-THMQU+zaeQmNeuPnHRMrTA1eQWx908HEcGif8NeP2dDIYC3vkOI3xPdWA7Nsuvo4l71x4LJZoXf3GyTKJF5Umw==";
         };
+        _sruYgcZ4 = {
+            "id" = "sruYgcZ4";
+            "file" = "sablemaidragdoll-2.3.4.jar";
+            "hash" = "sha512-NER+CO2WBKeZ78Rm9AhFNFHbUz3U1Gw95JU88TCeJO3l7+aDPFJh3rj+Ye5QiVgQMRsZxOGY4G6MFbA3HTVbtg==";
+        };
     in {
         "FFDL9Nvh" = _FFDL9Nvh;
         "IR6DMwXq" = _IR6DMwXq;
@@ -164,7 +169,8 @@ let
         "glptc8cy" = _glptc8cy;
         "Wr58TdQz" = _Wr58TdQz;
         "jxX8sVoS" = _jxX8sVoS;
-        "neoforge-1.21.1" = _jxX8sVoS;
+        "sruYgcZ4" = _sruYgcZ4;
+        "neoforge-1.21.1" = _sruYgcZ4;
         "pkg-0.1-alpha" = _FFDL9Nvh;
         "pkg-0.2-alpha" = _IR6DMwXq;
         "pkg-0.3-alpha" = _sLV6fkiC;
@@ -192,7 +198,8 @@ let
         "pkg-2.3.1-beta" = _glptc8cy;
         "pkg-2.3.2-beta" = _Wr58TdQz;
         "pkg-2.3.3-beta-hotfix" = _jxX8sVoS;
-        "default" = _jxX8sVoS;
+        "pkg-2.3.4" = _sruYgcZ4;
+        "default" = _sruYgcZ4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sable-maidragdoll";

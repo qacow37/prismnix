@@ -286,6 +286,16 @@ let
             "file" = "respawninganimals-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-980P1JYDCkd585Zxcj12IkFF/YQXh6Ot3erRoifL/tsvtI/o1u7GIFAYfVbR4xaRSNSppv+d9flV6NWXB2JyEA==";
         };
+        _bEgNEFJw = {
+            "id" = "bEgNEFJw";
+            "file" = "respawninganimals-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-OVOnFJVrFW9m67KHm6dX/igO44qUs3gOnzBcbyzGqUzXSA0jOOIuKjCwDeF27bnStApiShuxNNeHDMq9EYgOOg==";
+        };
+        _5p0gwPF5 = {
+            "id" = "5p0gwPF5";
+            "file" = "respawninganimals-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-4u9sUUCoQnkPJYaDXRr863yGF3x22Q8ntDSCkJXANZGbZDn2EvX+SRx5QEpB5CN20Dd18hNRjALpOuOQKWoNRQ==";
+        };
     in {
         "D5HGfNc5" = _D5HGfNc5;
         "7EyIARHa" = _7EyIARHa;
@@ -344,6 +354,8 @@ let
         "N9zzDn2E" = _N9zzDn2E;
         "ozVtMWEa" = _ozVtMWEa;
         "Brq8Qy9p" = _Brq8Qy9p;
+        "bEgNEFJw" = _bEgNEFJw;
+        "5p0gwPF5" = _5p0gwPF5;
         "forge-1.19.3" = _D5HGfNc5;
         "forge-1.19.4" = _I70BGD6W;
         "forge-1.20" = _swSQRnaV;
@@ -369,7 +381,8 @@ let
         "fabric-26.1.2" = _N9zzDn2E;
         "fabric-26.2" = _KqYxDgHK;
         "fabric-26.3" = _IwgPloQF;
-        "fabric-26.4" = _ozVtMWEa;
+        "fabric-26.4" = _5p0gwPF5;
+        "fabric-26.4.1" = _5p0gwPF5;
         "neoforge-1.20.4" = _gMmNt3L5;
         "neoforge-1.21.1" = _a7lvPWaQ;
         "neoforge-1.21.4" = _tzrAmuVR;
@@ -384,7 +397,8 @@ let
         "neoforge-26.1.2" = _hPzOyArm;
         "neoforge-26.2" = _7SZfZ43p;
         "neoforge-26.3" = _nl9W2x2p;
-        "neoforge-26.4" = _Brq8Qy9p;
+        "neoforge-26.4" = _bEgNEFJw;
+        "neoforge-26.4.1" = _bEgNEFJw;
         "pkg-v5.0.0-1.19.3-Forge" = _D5HGfNc5;
         "pkg-v5.0.0-1.19.3-Fabric" = _7EyIARHa;
         "pkg-v6.0.0-1.19.4-Fabric" = _XBlB9nCp;
@@ -434,7 +448,8 @@ let
         "pkg-26.3.0" = _IwgPloQF;
         "pkg-26.1.1" = _N9zzDn2E;
         "pkg-26.4.0" = _Brq8Qy9p;
-        "default" = _Brq8Qy9p;
+        "pkg-26.4.1" = _5p0gwPF5;
+        "default" = _5p0gwPF5;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "respawning-animals";

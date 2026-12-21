@@ -206,6 +206,16 @@ let
             "file" = "rsls-forge-mc1.20.1-1.2.3.jar";
             "hash" = "sha512-s6HAoSxkIdEJhnQmE1uqclVOwwZJvyrI6TRSvdj++p3nKJ9KP46tFS1/2dKSPqwOb5HaMLo+OnkOi6VAKpO59Q==";
         };
+        _Vu2VXiBo = {
+            "id" = "Vu2VXiBo";
+            "file" = "rsls-1.5.0.jar";
+            "hash" = "sha512-7pCFxrz/taD/jJaWynXCpwijUpYb7i1azfNVFneIK/w1fc46uw0zhIhFMpmVHgxfTlzXb2jxta9Nee6D09G0+w==";
+        };
+        _xralOAgE = {
+            "id" = "xralOAgE";
+            "file" = "rsls-neoforge-1.5.0.jar";
+            "hash" = "sha512-MtDZ1hTqXFpMd/Ez1c6tOupnBFvcGmZOFBl3OOzB0O+IyWoNbLITq4OA3G4KIzj4m+9iZrpSuOqy5TQUjj/vkA==";
+        };
     in {
         "XEdVzoKd" = _XEdVzoKd;
         "CkupJBmZ" = _CkupJBmZ;
@@ -248,6 +258,8 @@ let
         "MWXnQCz9" = _MWXnQCz9;
         "GuMYbmfF" = _GuMYbmfF;
         "pPRzVVV7" = _pPRzVVV7;
+        "Vu2VXiBo" = _Vu2VXiBo;
+        "xralOAgE" = _xralOAgE;
         "fabric-1.18.2" = _MWXnQCz9;
         "fabric-1.19" = _MWXnQCz9;
         "fabric-1.19.1" = _MWXnQCz9;
@@ -282,6 +294,8 @@ let
         "fabric-1.17.1" = _MWXnQCz9;
         "fabric-1.18" = _MWXnQCz9;
         "fabric-1.18.1" = _MWXnQCz9;
+        "fabric-26.4" = _Vu2VXiBo;
+        "fabric-26.4.1" = _Vu2VXiBo;
         "neoforge-1.21" = _Ta99z23G;
         "neoforge-1.21.1" = _GuMYbmfF;
         "neoforge-1.21.2" = _GuMYbmfF;
@@ -299,6 +313,8 @@ let
         "neoforge-26.1.2" = _BnPOt6eo;
         "neoforge-26.2" = _QRd02Fc5;
         "neoforge-26.3" = _gAiGaP7U;
+        "neoforge-26.4" = _xralOAgE;
+        "neoforge-26.4.1" = _xralOAgE;
         "forge-1.20.1" = _pPRzVVV7;
         "pkg-1.0.0" = _XEdVzoKd;
         "pkg-1.0.1" = _CkupJBmZ;
@@ -339,7 +355,9 @@ let
         "pkg-1.2.3+neoforge" = _BnPOt6eo;
         "pkg-1.1.18" = _GuMYbmfF;
         "pkg-1.2.3+forge" = _pPRzVVV7;
-        "default" = _pPRzVVV7;
+        "pkg-1.5.0" = _Vu2VXiBo;
+        "pkg-1.5.0+neoforge" = _xralOAgE;
+        "default" = _xralOAgE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "rsls";

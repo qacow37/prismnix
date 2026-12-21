@@ -436,6 +436,11 @@ let
             "file" = "MekanismAdditions-1.21.1-10.7.19.85.jar";
             "hash" = "sha512-a91LANGfMWx0huwn54/hIEQn/qStHBXBOjlZVsTR1+t/VUOPA5m2I4IOrgL6WmkM7ObLtXwbWSPhGFw4m/Ddtw==";
         };
+        _22AY7AkC = {
+            "id" = "22AY7AkC";
+            "file" = "MekanismAdditions-1.21.1-10.7.20.86.jar";
+            "hash" = "sha512-scJX3RmhWEthNsKi7Qn9t+StHeUsQkWdnqA36l4diEoB1XeNdsUy9JHn2DlxbtVdnT7MzFVT7o75HP1EoWNqPw==";
+        };
     in {
         "V7KEjPrm" = _V7KEjPrm;
         "YDQGc1uM" = _YDQGc1uM;
@@ -524,6 +529,7 @@ let
         "wfPjzfo0" = _wfPjzfo0;
         "y4y04JfC" = _y4y04JfC;
         "6mkdykZa" = _6mkdykZa;
+        "22AY7AkC" = _22AY7AkC;
         "forge-1.15.1" = _V7KEjPrm;
         "forge-1.15.2" = _YDQGc1uM;
         "forge-1.16.1" = _3rrSJOqZ;
@@ -538,7 +544,7 @@ let
         "neoforge-1.20.1" = _RFiZ24he;
         "neoforge-1.20.4" = _ZAaxdWJp;
         "neoforge-1.21" = _BiVkaymT;
-        "neoforge-1.21.1" = _6mkdykZa;
+        "neoforge-1.21.1" = _22AY7AkC;
         "pkg-9.9.3.394" = _V7KEjPrm;
         "pkg-9.10.9.422" = _YDQGc1uM;
         "pkg-10.0.9.432" = _3rrSJOqZ;
@@ -626,7 +632,8 @@ let
         "pkg-10.7.17.83" = _wfPjzfo0;
         "pkg-10.7.18.84" = _y4y04JfC;
         "pkg-10.7.19.85" = _6mkdykZa;
-        "default" = _6mkdykZa;
+        "pkg-10.7.20.86" = _22AY7AkC;
+        "default" = _22AY7AkC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mekanism-additions";

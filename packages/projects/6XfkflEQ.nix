@@ -66,6 +66,11 @@ let
             "file" = "IronCore1.16.5-V1.1.jar";
             "hash" = "sha512-GbjBG488qHFr1uPrqeBEjsDTd2tx2DBvaCmc9dkkK+tOxiFqg3lk/H6eRCs9vlz4EYmu+Q9k8mJk+tyu1VLxEg==";
         };
+        _vnooXz1P = {
+            "id" = "vnooXz1P";
+            "file" = "IronCore1.20.1-V1.01FABRIC.jar";
+            "hash" = "sha512-Nk4phGkEglbY2xqwqIDBGiwYpSVTqspXSKf7GmV3PxINd4sErC3AsG+WNflHA7TiLvGj9sDRRSqRfQUPimByDA==";
+        };
     in {
         "yhh4NABi" = _yhh4NABi;
         "geNELYh4" = _geNELYh4;
@@ -80,19 +85,20 @@ let
         "OfzJGao1" = _OfzJGao1;
         "cNUF6n6V" = _cNUF6n6V;
         "TbREa8P9" = _TbREa8P9;
+        "vnooXz1P" = _vnooXz1P;
         "forge-1.12.2" = _cNUF6n6V;
         "forge-1.16.5" = _TbREa8P9;
         "forge-1.20.1" = _F56M0Aw1;
         "neoforge-1.21.1" = _y7Lff0GR;
         "neoforge-1.21.11" = _tlxfQzST;
         "neoforge-26.2" = _wpyzxOGn;
-        "fabric-1.20.1" = _2bdw6xiD;
+        "fabric-1.20.1" = _vnooXz1P;
         "fabric-1.21.1" = _6R0088EZ;
         "fabric-1.21.11" = _liJHlz1K;
         "fabric-26.2" = _2mO7KVHI;
         "pkg-1.12.2-V1.0" = _yhh4NABi;
         "pkg-1.16.5-V1.0" = _geNELYh4;
-        "pkg-1.20.1-V1.01" = _F56M0Aw1;
+        "pkg-1.20.1-V1.01" = _vnooXz1P;
         "pkg-1.21.1-V1.0NeoForge" = _y7Lff0GR;
         "pkg-1.20.1-V1.0Fabric" = _2bdw6xiD;
         "pkg-1.21.1-V1.0Fabric" = _6R0088EZ;
@@ -103,7 +109,7 @@ let
         "pkg-1.12.2-V1.1" = _OfzJGao1;
         "pkg-1.12.2-V1.2" = _cNUF6n6V;
         "pkg-1.16.5-V1.1" = _TbREa8P9;
-        "default" = _TbREa8P9;
+        "default" = _vnooXz1P;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "iron-core";

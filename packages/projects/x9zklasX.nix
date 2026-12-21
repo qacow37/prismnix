@@ -96,6 +96,11 @@ let
             "file" = "blueprints.2024-26.3.12.jar";
             "hash" = "sha512-/mbKQoQcPRAw0OxUT025tJf2koaXpr2VegzLamJ3/TVI9/dE7Y6nEjCpn+eot8SmLykiJS+eyaImQ1x1fXt0YQ==";
         };
+        _HW5bSkgL = {
+            "id" = "HW5bSkgL";
+            "file" = "blueprints.2024-26.4.12.jar";
+            "hash" = "sha512-yrOq8xXgwo58jYXGMITeehYwri6Aw6Zw0V97II1Rs6M9hYH5PG1K+Nl9JLi79XGGjDcsESxJaSCWS+NwcY0SLg==";
+        };
     in {
         "MSumtej0" = _MSumtej0;
         "ZJOTgFd6" = _ZJOTgFd6;
@@ -116,6 +121,7 @@ let
         "tDBUYM4o" = _tDBUYM4o;
         "W9qTp23A" = _W9qTp23A;
         "OpL81HPr" = _OpL81HPr;
+        "HW5bSkgL" = _HW5bSkgL;
         "fabric-1.20.1" = _MSumtej0;
         "fabric-1.20.2" = _MSumtej0;
         "fabric-1.20.3" = _MSumtej0;
@@ -133,6 +139,7 @@ let
         "fabric-26.1.2" = _tDBUYM4o;
         "fabric-26.2" = _W9qTp23A;
         "fabric-26.3" = _OpL81HPr;
+        "fabric-26.4.1" = _HW5bSkgL;
         "pkg-1.20.1.2" = _MSumtej0;
         "pkg-1.21.0.3" = _ZJOTgFd6;
         "pkg-1.21.0.4" = _zSWuPcTI;
@@ -152,7 +159,8 @@ let
         "pkg-26.1.2.11" = _tDBUYM4o;
         "pkg-26.2.12" = _W9qTp23A;
         "pkg-26.3.12" = _OpL81HPr;
-        "default" = _OpL81HPr;
+        "pkg-26.4.12" = _HW5bSkgL;
+        "default" = _HW5bSkgL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "blueprints";

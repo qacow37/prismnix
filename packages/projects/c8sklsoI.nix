@@ -91,6 +91,16 @@ let
             "file" = "netherite-instamine-1.0-mc26.4+mod.jar";
             "hash" = "sha512-ts6EU7vv0jWaWgPgD6smfsAOxdVw6n/F9l48Aw/9VXW7F2wKVp+MOo6TIlHaF4HrWulcI31uPk7Zf/UuW72IAA==";
         };
+        _QeAy7yhy = {
+            "id" = "QeAy7yhy";
+            "file" = "netherite-instamine-1.0-mc26.4.1.zip";
+            "hash" = "sha512-jEPxh3VoG8UsxQS+w6vtWMSPLdI7BWZBf9xbDFe3F1t+Lh6oLTV2Yhe5tdj5E4zP422VPN3Pe2C3i3LsJUeOsQ==";
+        };
+        _V7ox8cGL = {
+            "id" = "V7ox8cGL";
+            "file" = "netherite-instamine-1.0-mc26.4.1+mod.jar";
+            "hash" = "sha512-jXlSp1ynn6I7fJ1jHZYFNMX0IhZoBKUilFv3FNT7mfSu4Q8/H+UzKdzuFBthoJL1Fq1v4FrCWCxVE99DWo/mgg==";
+        };
     in {
         "M5j5MGQB" = _M5j5MGQB;
         "kHzroyRg" = _kHzroyRg;
@@ -110,6 +120,8 @@ let
         "WvOZtQE7" = _WvOZtQE7;
         "Eb8ywreA" = _Eb8ywreA;
         "ttTvb0wG" = _ttTvb0wG;
+        "QeAy7yhy" = _QeAy7yhy;
+        "V7ox8cGL" = _V7ox8cGL;
         "datapack-1.21.2" = _BjILTNc4;
         "datapack-1.21.3" = _BjILTNc4;
         "datapack-1.21.4" = _BjILTNc4;
@@ -128,6 +140,7 @@ let
         "datapack-26.2" = _BjILTNc4;
         "datapack-26.3" = _UtlRVGiP;
         "datapack-26.4" = _Eb8ywreA;
+        "datapack-26.4.1" = _QeAy7yhy;
         "fabric-1.21.2" = _rtgc5mBO;
         "fabric-1.21.3" = _rtgc5mBO;
         "fabric-1.21.4" = _rtgc5mBO;
@@ -146,6 +159,7 @@ let
         "fabric-26.2" = _rtgc5mBO;
         "fabric-26.3" = _WvOZtQE7;
         "fabric-26.4" = _ttTvb0wG;
+        "fabric-26.4.1" = _V7ox8cGL;
         "forge-1.21.2" = _rtgc5mBO;
         "forge-1.21.3" = _rtgc5mBO;
         "forge-1.21.4" = _rtgc5mBO;
@@ -164,6 +178,7 @@ let
         "forge-26.2" = _rtgc5mBO;
         "forge-26.3" = _WvOZtQE7;
         "forge-26.4" = _ttTvb0wG;
+        "forge-26.4.1" = _V7ox8cGL;
         "neoforge-1.21.2" = _rtgc5mBO;
         "neoforge-1.21.3" = _rtgc5mBO;
         "neoforge-1.21.4" = _rtgc5mBO;
@@ -182,6 +197,7 @@ let
         "neoforge-26.2" = _rtgc5mBO;
         "neoforge-26.3" = _WvOZtQE7;
         "neoforge-26.4" = _ttTvb0wG;
+        "neoforge-26.4.1" = _V7ox8cGL;
         "quilt-1.21.2" = _rtgc5mBO;
         "quilt-1.21.3" = _rtgc5mBO;
         "quilt-1.21.4" = _rtgc5mBO;
@@ -200,6 +216,7 @@ let
         "quilt-26.2" = _rtgc5mBO;
         "quilt-26.3" = _WvOZtQE7;
         "quilt-26.4" = _ttTvb0wG;
+        "quilt-26.4.1" = _V7ox8cGL;
         "pkg-1.0.0" = _M5j5MGQB;
         "pkg-1.0.0+mod" = _kHzroyRg;
         "pkg-1.1.0" = _MCBUAQY8;
@@ -218,7 +235,9 @@ let
         "pkg-1.0-mc26.3+mod" = _WvOZtQE7;
         "pkg-1.0-mc26.4" = _Eb8ywreA;
         "pkg-1.0-mc26.4+mod" = _ttTvb0wG;
-        "default" = _ttTvb0wG;
+        "pkg-1.0-mc26.4.1" = _QeAy7yhy;
+        "pkg-1.0-mc26.4.1+mod" = _V7ox8cGL;
+        "default" = _V7ox8cGL;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "netherite-instamine";

@@ -101,6 +101,11 @@ let
             "file" = "Mariposa-neoforge-1.3.2-26.2.jar";
             "hash" = "sha512-3UzpvTzLg9ut5mhyJ4ml8ggIAoK4rPxEOePILvUSv8HBvghNExrldQrE7OiKvVz0q8spgOVLtG9jbmDKqY/dHQ==";
         };
+        _WjMrVgmd = {
+            "id" = "WjMrVgmd";
+            "file" = "Mariposa-fabric-1.3.3-26.4.jar";
+            "hash" = "sha512-j7ugXArqojEeq4MFh+eJxAL2CShMRXGoHNu9p0QS5TNE81KATm5XxzbaZV18WCWEkBDoKGY0JJ9WPjyNZBlA+g==";
+        };
     in {
         "ceKg4EJb" = _ceKg4EJb;
         "bAtqh1dN" = _bAtqh1dN;
@@ -122,6 +127,7 @@ let
         "VMf7IFMl" = _VMf7IFMl;
         "JbW4Kfjh" = _JbW4Kfjh;
         "tycQ5oo9" = _tycQ5oo9;
+        "WjMrVgmd" = _WjMrVgmd;
         "fabric-1.21.1" = _bAtqh1dN;
         "fabric-1.21.4" = _pa854C0j;
         "fabric-1.21.5" = _fg0ibJq9;
@@ -136,6 +142,8 @@ let
         "fabric-26.1.2" = _yws9K1z0;
         "fabric-26.2" = _9Y7oe4dl;
         "fabric-26.3" = _JbW4Kfjh;
+        "fabric-26.4" = _WjMrVgmd;
+        "fabric-26.4.1" = _WjMrVgmd;
         "quilt-1.21.1" = _bAtqh1dN;
         "quilt-1.21.4" = _pa854C0j;
         "quilt-1.21.5" = _fg0ibJq9;
@@ -170,7 +178,8 @@ let
         "pkg-1.3.2-26.1" = _cDz5wEOq;
         "pkg-1.3.2-26.3" = _VMf7IFMl;
         "pkg-1.3.3-26.3" = _JbW4Kfjh;
-        "default" = _tycQ5oo9;
+        "pkg-1.3.3-26.4" = _WjMrVgmd;
+        "default" = _WjMrVgmd;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mariposa";

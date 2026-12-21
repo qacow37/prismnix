@@ -151,6 +151,16 @@ let
             "file" = "nametagupgrade-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-s/PXa6D3Vb/YV4j4CFsdUdsuqYYsOQ9Crmes06P5xnuIn1vicU5yVdb8YFLgNPKEHmQ9c9Zwu0WKJqIFBqM4UA==";
         };
+        _ZxWTVtXu = {
+            "id" = "ZxWTVtXu";
+            "file" = "nametagupgrade-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-I63Hh55YqC5eIU1UXP50IkVcm+wVduDFA8LKZB2vtuzjNuE7yCajwy3C5G5wL+O5o0O+e83fstgVZiJlzpbAfg==";
+        };
+        _iqJp3E6m = {
+            "id" = "iqJp3E6m";
+            "file" = "nametagupgrade-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-Rd9t/vRxZWdgQnGfgm6FjRfpU/DcZQIdEkl/E00Z+GaMuGQmXl9fU1cfhC/DLzpP/wrf4iOZy+lnFfLaktN9fg==";
+        };
     in {
         "lGDEQtbz" = _lGDEQtbz;
         "86V8hJAl" = _86V8hJAl;
@@ -182,6 +192,8 @@ let
         "eVBOPbR3" = _eVBOPbR3;
         "pDum0gyj" = _pDum0gyj;
         "11zpGFc6" = _11zpGFc6;
+        "ZxWTVtXu" = _ZxWTVtXu;
+        "iqJp3E6m" = _iqJp3E6m;
         "neoforge-1.21.11" = _lGDEQtbz;
         "neoforge-26.1" = _63isJuza;
         "neoforge-26.1.1" = _63isJuza;
@@ -189,7 +201,8 @@ let
         "neoforge-26.2" = _9cgljfnO;
         "neoforge-1.21.1" = _ShSpUk1B;
         "neoforge-26.3" = _QJVJz3pc;
-        "neoforge-26.4" = _11zpGFc6;
+        "neoforge-26.4" = _ZxWTVtXu;
+        "neoforge-26.4.1" = _ZxWTVtXu;
         "fabric-1.21.11" = _86V8hJAl;
         "fabric-26.1" = _eFMCCdPn;
         "fabric-26.1.1" = _eFMCCdPn;
@@ -197,7 +210,8 @@ let
         "fabric-26.2" = _N1FHbvAe;
         "fabric-1.21.1" = _eVBOPbR3;
         "fabric-26.3" = _sotanU5t;
-        "fabric-26.4" = _pDum0gyj;
+        "fabric-26.4" = _iqJp3E6m;
+        "fabric-26.4.1" = _iqJp3E6m;
         "pkg-21.11.0" = _86V8hJAl;
         "pkg-26.1.0" = _eX2APCAm;
         "pkg-26.2.0" = _ulea9tea;
@@ -213,7 +227,8 @@ let
         "pkg-26.1.4" = _63isJuza;
         "pkg-21.1.1" = _eVBOPbR3;
         "pkg-26.4.0" = _11zpGFc6;
-        "default" = _11zpGFc6;
+        "pkg-26.4.1" = _iqJp3E6m;
+        "default" = _iqJp3E6m;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "name-tag-upgrade";

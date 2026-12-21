@@ -476,6 +476,16 @@ let
             "file" = "wings-26.2-NeoForge-1.1.13.jar";
             "hash" = "sha512-NTWE1qLiPOiktgdRmGvd5o/imw9iSQ5Qx2DsTxF0Lv8NzrNNCuhujvnShYRaFphIkAQkL2rjYHPOOFyhbKhMkQ==";
         };
+        _MrAYEef3 = {
+            "id" = "MrAYEef3";
+            "file" = "wings-26.4.1-NeoForge-1.1.13.jar";
+            "hash" = "sha512-9E7qgPQAH/HCxjE8etXSJUzsVqW/FlBl1TjDjYGN1In9//tCj96c7y+4PZfRog6dtfvostxyKvg++m3EKaiCew==";
+        };
+        _neCgaeWc = {
+            "id" = "neCgaeWc";
+            "file" = "wings-26.4-Fabric-1.1.13.jar";
+            "hash" = "sha512-qkuZo08paigO46b6vE9xFH0km8rLIx8WJk/EgyWxxLcHvSj5Vx7pg9KIgZEVIWJhXimStnvoUQJLYNuclTQcZQ==";
+        };
     in {
         "uMHDrZ6u" = _uMHDrZ6u;
         "Esw1S8W9" = _Esw1S8W9;
@@ -572,6 +582,8 @@ let
         "E8zoBjsG" = _E8zoBjsG;
         "qr5WYy92" = _qr5WYy92;
         "mCV9f7OI" = _mCV9f7OI;
+        "MrAYEef3" = _MrAYEef3;
+        "neCgaeWc" = _neCgaeWc;
         "neoforge-1.21.4" = _zImO74Ac;
         "neoforge-1.21.5" = _QWBwaMmJ;
         "neoforge-1.21.6" = _UD6Z9f4E;
@@ -587,6 +599,7 @@ let
         "neoforge-26.2" = _mCV9f7OI;
         "neoforge-26.3" = _itqH8oC2;
         "neoforge-26.4" = _f7Qa4we7;
+        "neoforge-26.4.1" = _MrAYEef3;
         "forge-1.21.4" = _hFzhwTop;
         "forge-1.20" = _WzAD23kT;
         "forge-1.19.4" = _GRgtyLCb;
@@ -597,7 +610,8 @@ let
         "fabric-26.2" = _qr5WYy92;
         "fabric-26.3-rc-2" = _MQtQIp3n;
         "fabric-26.3" = _9PpcjoFn;
-        "fabric-26.4" = _x36EZC3w;
+        "fabric-26.4" = _neCgaeWc;
+        "fabric-26.4.1" = _neCgaeWc;
         "pkg-1.0.2" = _Esw1S8W9;
         "pkg-1.0.1" = _Pbi1xPlz;
         "pkg-1.0.3" = _hFzhwTop;
@@ -630,8 +644,8 @@ let
         "pkg-1.1.10" = _R8VetV9s;
         "pkg-1.1.11" = _zWv12QEo;
         "pkg-1.1.12" = _MJQH5KAV;
-        "pkg-1.1.13" = _mCV9f7OI;
-        "default" = _mCV9f7OI;
+        "pkg-1.1.13" = _neCgaeWc;
+        "default" = _neCgaeWc;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lv-wings";

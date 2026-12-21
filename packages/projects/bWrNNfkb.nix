@@ -381,6 +381,16 @@ let
             "file" = "Floodgate-Neoforge-2.2.8-b71.jar";
             "hash" = "sha512-fvJEcAncbrLyzItTZ67QRKFhJ6njU1nMkMQ3QMUGyRz3r+mV7Xc3/lTKsIEJP9MhtWN7gRSbdAQo0iWXkrbB6A==";
         };
+        _B2A3nP6t = {
+            "id" = "B2A3nP6t";
+            "file" = "Floodgate-Fabric-2.2.8-b72.jar";
+            "hash" = "sha512-PkY8jcSadb3u3X28ERJ9uTKLDmoRzsDMJ6Op+yr5g1ODyiTLtytP57SDvYhOllTqukEi4KfkHpPKZ5fnPm8h2A==";
+        };
+        _nUXZwmgb = {
+            "id" = "nUXZwmgb";
+            "file" = "Floodgate-Neoforge-2.2.8-b72.jar";
+            "hash" = "sha512-KTPrTVPzkM9UhEEpoTfmo6H5VDZV0ay+SFwMz7J5Q3yeqnxlmElIhVNVTKiu9qC9zWwsuMRypUDyA6yBRp6MNg==";
+        };
     in {
         "wue4ZawV" = _wue4ZawV;
         "e62TttaY" = _e62TttaY;
@@ -458,6 +468,8 @@ let
         "zNVJ14vi" = _zNVJ14vi;
         "NTbtjqFw" = _NTbtjqFw;
         "9S8CGaFD" = _9S8CGaFD;
+        "B2A3nP6t" = _B2A3nP6t;
+        "nUXZwmgb" = _nUXZwmgb;
         "fabric-1.19.4" = _vIbusVdM;
         "fabric-1.20" = _vIbusVdM;
         "fabric-1.20.2" = _zUrRGwbT;
@@ -482,7 +494,7 @@ let
         "fabric-26.2" = _urOFTrVX;
         "fabric-26.3" = _m9eO07Zi;
         "fabric-26.4" = _3p5qI8tY;
-        "fabric-26.4.1" = _NTbtjqFw;
+        "fabric-26.4.1" = _B2A3nP6t;
         "neoforge-1.21" = _YapRHgnZ;
         "neoforge-1.21.1" = _YapRHgnZ;
         "neoforge-1.21.2" = _YapRHgnZ;
@@ -501,7 +513,7 @@ let
         "neoforge-26.2" = _F88UjBuf;
         "neoforge-26.3" = _9mryDssz;
         "neoforge-26.4" = _zNVJ14vi;
-        "neoforge-26.4.1" = _9S8CGaFD;
+        "neoforge-26.4.1" = _nUXZwmgb;
         "pkg-2.2.0-SNAPSHOT-3" = _wue4ZawV;
         "pkg-2.2.0-SNAPSHOT-4" = _e62TttaY;
         "pkg-2.2.0-SNAPSHOT-5" = _Cp8ca2gb;
@@ -552,7 +564,8 @@ let
         "pkg-2.2.7-b69" = _9mryDssz;
         "pkg-2.2.8-b70" = _zNVJ14vi;
         "pkg-2.2.8-b71" = _9S8CGaFD;
-        "default" = _9S8CGaFD;
+        "pkg-2.2.8-b72" = _nUXZwmgb;
+        "default" = _nUXZwmgb;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "floodgate";

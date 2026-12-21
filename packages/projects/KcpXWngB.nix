@@ -951,6 +951,16 @@ let
             "file" = "minescript-fabric-26.4-5.1.jar";
             "hash" = "sha512-VwZ1vl8tOT8gg+xk/JNkrNoI4aOCbU3mAN6HUt37j8WOUvM+wE7kuxOFp0XoBoeScFtL8EDukg8r9Sa1HA1cXA==";
         };
+        _RdBV6hUX = {
+            "id" = "RdBV6hUX";
+            "file" = "minescript-neoforge-26.4.1-5.1.jar";
+            "hash" = "sha512-cyOXV+hPHAwgWBD6e47BYSBmMemTo5Af7NJAn+C4gGfZOAjb+Zdz1IkeNpc/wyOuW8e4F8ZYxOvXsIoHUcYOvQ==";
+        };
+        _vfQ8uEnF = {
+            "id" = "vfQ8uEnF";
+            "file" = "minescript-fabric-26.4.1-5.1.jar";
+            "hash" = "sha512-Amn8Kp4pH5BJrmiAmKf0xowHFzGy91ePL6jnnxqG7hcIOkCa8oiWOPgEN1BGzUyq9Rz8N7iySKREI2BEIjHr5A==";
+        };
     in {
         "tZOGTc3i" = _tZOGTc3i;
         "9A09x5gx" = _9A09x5gx;
@@ -1142,6 +1152,8 @@ let
         "LkRvxexy" = _LkRvxexy;
         "gKqEkmzV" = _gKqEkmzV;
         "v4IHyGWq" = _v4IHyGWq;
+        "RdBV6hUX" = _RdBV6hUX;
+        "vfQ8uEnF" = _vfQ8uEnF;
         "fabric-1.18.2" = _tZOGTc3i;
         "fabric-1.19.2" = _C65splR2;
         "fabric-1.19.3" = _2aZF2YX6;
@@ -1166,6 +1178,7 @@ let
         "fabric-26.2" = _NVwlrL8A;
         "fabric-26.3" = _LkRvxexy;
         "fabric-26.4" = _v4IHyGWq;
+        "fabric-26.4.1" = _vfQ8uEnF;
         "forge-1.18.2" = _9A09x5gx;
         "forge-1.19.2" = _Q4EfYSZc;
         "forge-1.19.3" = _bNosudWp;
@@ -1199,6 +1212,7 @@ let
         "neoforge-26.2" = _yKJqYdtL;
         "neoforge-26.3" = _TMEajLRr;
         "neoforge-26.4" = _gKqEkmzV;
+        "neoforge-26.4.1" = _RdBV6hUX;
         "pkg-3.2" = _re2L8O1z;
         "pkg-4.0-beta" = _dlMbWml7;
         "pkg-4.0-beta2" = _D1Z6xkFa;
@@ -1263,7 +1277,9 @@ let
         "pkg-5.1-fabric-26.3" = _LkRvxexy;
         "pkg-5.1-neoforge-26.4" = _gKqEkmzV;
         "pkg-5.1-fabric-26.4" = _v4IHyGWq;
-        "default" = _v4IHyGWq;
+        "pkg-5.1-neoforge-26.4.1" = _RdBV6hUX;
+        "pkg-5.1-fabric-26.4.1" = _vfQ8uEnF;
+        "default" = _vfQ8uEnF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "minescript";

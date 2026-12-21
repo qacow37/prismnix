@@ -711,6 +711,11 @@ let
             "file" = "fabric-carpet-26.4+v261209.jar";
             "hash" = "sha512-Unky+AK8xTmKS5FjEJ9R1rCaREHbrXN6nsI/yjgbwpqGNyEo+0+kIWkTPQ0AJvCNXheEwPW9L3LLNRHVgeD0yQ==";
         };
+        _3vL3AIxh = {
+            "id" = "3vL3AIxh";
+            "file" = "fabric-carpet-26.4.1+v261219.jar";
+            "hash" = "sha512-DFfjS6NsUppi2C0wnERGpKQluGN6h4irpUYj9C0gwLo9dr7usj4nR1v51rTMo05LGAh1FzsABShlaTwicp87iA==";
+        };
     in {
         "jzERAhet" = _jzERAhet;
         "AL0o28FC" = _AL0o28FC;
@@ -854,6 +859,7 @@ let
         "lRFx5sfP" = _lRFx5sfP;
         "xJb3bzM9" = _xJb3bzM9;
         "njLz4gX0" = _njLz4gX0;
+        "3vL3AIxh" = _3vL3AIxh;
         "fabric-1.14.4" = _NLwOaUCY;
         "fabric-1.15" = _AL0o28FC;
         "fabric-1.15.1" = _AL0o28FC;
@@ -1042,7 +1048,8 @@ let
         "fabric-26.4-snapshot-8" = _lRFx5sfP;
         "fabric-26.4-snapshot-10" = _xJb3bzM9;
         "fabric-26.4-pre-1" = _xJb3bzM9;
-        "fabric-26.4" = _njLz4gX0;
+        "fabric-26.4" = _3vL3AIxh;
+        "fabric-26.4.1" = _3vL3AIxh;
         "pkg-1.1.3" = _jzERAhet;
         "pkg-1.4.8" = _AL0o28FC;
         "pkg-1.4.44" = _WwXcEAQl;
@@ -1183,7 +1190,8 @@ let
         "pkg-26.4-beta-6" = _lRFx5sfP;
         "pkg-26.4-beta-7" = _xJb3bzM9;
         "pkg-26.4" = _njLz4gX0;
-        "default" = _njLz4gX0;
+        "pkg-26.4.1" = _3vL3AIxh;
+        "default" = _3vL3AIxh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "carpet";

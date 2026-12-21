@@ -251,6 +251,36 @@ let
             "file" = "crankshaft-neoforge-1.7.2+mc26.3.jar";
             "hash" = "sha512-VJtRTeXEOpyQyrB2OeYMPnL022wYB1FWJXyzvU6ZXb7NmLhHTy8Pb4k4JKoAkdevym0A9mY0XPi0og9WuhEEog==";
         };
+        _6chDBon2 = {
+            "id" = "6chDBon2";
+            "file" = "crankshaft-fabric-1.8.0+mc26.2.jar";
+            "hash" = "sha512-UlpkYyIfeg2CIKFMEfri2Af7GKHCObNFQToxR3oFJ7cdR7K1++/fuUDQ/qJx9RTqx/W/bdV1y/sc7D9TNE0x1g==";
+        };
+        _xdNkR6Yn = {
+            "id" = "xdNkR6Yn";
+            "file" = "crankshaft-neoforge-1.8.0+mc26.2.jar";
+            "hash" = "sha512-m8uemvuDS69nDwvSsTxcAwpoioHTi2U915S6c6cBmOXuLxEJcZ6p/29TVsqgM9LAE2VufMHWu8vV39vVjqp9Eg==";
+        };
+        _1Ada3ubn = {
+            "id" = "1Ada3ubn";
+            "file" = "crankshaft-fabric-1.8.0+mc26.3.jar";
+            "hash" = "sha512-46e7yJPSCeQlr5MopwV8QeHQbh+0kECrhb6q8suW2MGJJJGdpzEKR3Ub79VLRoAu2mE7ySj5fAKCjtN4FO3ZGw==";
+        };
+        _XwcGUlrb = {
+            "id" = "XwcGUlrb";
+            "file" = "crankshaft-neoforge-1.8.0+mc26.3.jar";
+            "hash" = "sha512-v0jQTR76fGjN1c01DE8LDteKmzbFtcEF2qFYJeTyjV0kos7DyM8hCj8TthfYrA/afIX/FUzEXAMy3DZ0oDG90g==";
+        };
+        _jzYofUbp = {
+            "id" = "jzYofUbp";
+            "file" = "crankshaft-fabric-1.8.0+mc26.4.jar";
+            "hash" = "sha512-fpP2juZ4jasQCIZXRO1vjCh/FZm3YT7cKOWUqnfWV8xJSHAFTpotPUAI5DeSVytYdXa+xJHQ6sPodIEjiiFZmA==";
+        };
+        _vDqvAgFZ = {
+            "id" = "vDqvAgFZ";
+            "file" = "crankshaft-neoforge-1.8.0+mc26.4.jar";
+            "hash" = "sha512-J1ufRzZOtb1hRKPvyQCD/2TN41BNcnoQwBw1+zRgjpm9r0twdEjedTfxlMgSHB9EG3718upiqbJFGeBwvmVRpw==";
+        };
     in {
         "hjuDy8sc" = _hjuDy8sc;
         "MvKzXbve" = _MvKzXbve;
@@ -302,11 +332,19 @@ let
         "bCeS4Cme" = _bCeS4Cme;
         "pdUDP29L" = _pdUDP29L;
         "5aTqCT0j" = _5aTqCT0j;
+        "6chDBon2" = _6chDBon2;
+        "xdNkR6Yn" = _xdNkR6Yn;
+        "1Ada3ubn" = _1Ada3ubn;
+        "XwcGUlrb" = _XwcGUlrb;
+        "jzYofUbp" = _jzYofUbp;
+        "vDqvAgFZ" = _vDqvAgFZ;
         "forge-1.12.2" = _Vm7UXvRw;
-        "fabric-26.2" = _3vAvDsbH;
-        "fabric-26.3" = _pdUDP29L;
-        "neoforge-26.2" = _bCeS4Cme;
-        "neoforge-26.3" = _5aTqCT0j;
+        "fabric-26.2" = _6chDBon2;
+        "fabric-26.3" = _1Ada3ubn;
+        "fabric-26.4" = _jzYofUbp;
+        "neoforge-26.2" = _xdNkR6Yn;
+        "neoforge-26.3" = _XwcGUlrb;
+        "neoforge-26.4" = _vDqvAgFZ;
         "pkg-1.0.0" = _hjuDy8sc;
         "pkg-1.0.0+mc26.2" = _cry4fGI0;
         "pkg-1.0.1+mc26.2" = _IYOVtlkE;
@@ -331,7 +369,10 @@ let
         "pkg-1.7.1+mc26.3" = _NMGPZbbj;
         "pkg-1.7.2+mc26.2" = _bCeS4Cme;
         "pkg-1.7.2+mc26.3" = _5aTqCT0j;
-        "default" = _5aTqCT0j;
+        "pkg-1.8.0+mc26.2" = _xdNkR6Yn;
+        "pkg-1.8.0+mc26.3" = _XwcGUlrb;
+        "pkg-1.8.0+mc26.4" = _vDqvAgFZ;
+        "default" = _vDqvAgFZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crankshaft";

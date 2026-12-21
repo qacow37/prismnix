@@ -131,6 +131,46 @@ let
             "file" = "exlinecopperequipment-v3.2.8-fabric-1.21.8.jar";
             "hash" = "sha512-BU2VIzN2tXTZSf2xw0mzJ/8ef8yd498Y3F1uzQHVwd/Aad34wYMB2xSrMGr96L7bYPLCicopzRpaG8ZWaSs4AA==";
         };
+        _b38wpAwI = {
+            "id" = "b38wpAwI";
+            "file" = "exlinecopperequipment-3.2.11-forge+1.17.1.jar";
+            "hash" = "sha512-oJXpU/f9IIVVHnOzlfv0+gl0yxE8Sb1c0Xe4XrhWFoGCoCJ2B6BNcPaGvPVNBlDg2xIaZN8cMiaDefzpqeBKqQ==";
+        };
+        _9Ox6IUtr = {
+            "id" = "9Ox6IUtr";
+            "file" = "exlinecopperequipment-3.2.11-fabric+1.17.1.jar";
+            "hash" = "sha512-csavG3tgEip+jlm1JoXjg8WKZT+i60qhiOX1Fz4t//Qh+kYuCmc5wV7EDwow5A6TvMLCFLf4VqIW+3ZqjpDiUA==";
+        };
+        _IPP392vK = {
+            "id" = "IPP392vK";
+            "file" = "exlinecopperequipment-3.2.11-fabric+1.18.2.jar";
+            "hash" = "sha512-VplEWtw3AhdJOvQeRF1EMFrcAO2aypaC6KwlHC85UZaA6p6b+E9lBCGMJJc8p+uxByXg4EDicn+76VAsN2l1xQ==";
+        };
+        _qXHC5nS8 = {
+            "id" = "qXHC5nS8";
+            "file" = "exlinecopperequipment-3.2.11-forge+1.18.2.jar";
+            "hash" = "sha512-o0LxxuzrHTNx10VZB7FEnbsqoE16unn1aY3CkwDcGsPlreh9OUqEXX4o3JsIJM/Dm8s7PIriHknNXRvTjUcaEA==";
+        };
+        _a3c2HDfx = {
+            "id" = "a3c2HDfx";
+            "file" = "exlinecopperequipment-3.2.11-forge+1.19.4.jar";
+            "hash" = "sha512-Dkz10Ss+qcXN78fsCVHFwxFZ6ZeNlJdlYYACOTyu45QiVLvFM0hB/eX/F5wKoCpu4sgFufss925CMVoE8zz74g==";
+        };
+        _HIGBzSct = {
+            "id" = "HIGBzSct";
+            "file" = "exlinecopperequipment-3.2.11-fabric+1.19.4.jar";
+            "hash" = "sha512-Vk6gg8XqByEotoP8n49wm22q6enMxMSLcwVkyMsQbwyeTuUbjxVz6WGNj7nRzjSz6eRDn1ffqWSUox9hamBRkg==";
+        };
+        _1Q8tMgUq = {
+            "id" = "1Q8tMgUq";
+            "file" = "exlinecopperequipment-3.2.11-forge+1.20.1.jar";
+            "hash" = "sha512-DVQZ36aZX7e2IudvHWvBaHCSisUqoNYk+o3eXeKAaSBPlAlHpKcuBHGiJ9cr4f/Gr1siEYItTs9tYnRp9lMZXg==";
+        };
+        _yYfUhMUw = {
+            "id" = "yYfUhMUw";
+            "file" = "exlinecopperequipment-3.2.11-fabric+1.20.1.jar";
+            "hash" = "sha512-fD1gVQ/qFTgOvDEY7Xn5tbdl7jWz+OYKN6decEHyiG3MRX/qW6Nd69Etv0EkJjbXW0sfBD5Fks3kZeiu6Czt6A==";
+        };
     in {
         "g3VbPByL" = _g3VbPByL;
         "aKgFgqUU" = _aKgFgqUU;
@@ -158,8 +198,16 @@ let
         "uEMVcn4x" = _uEMVcn4x;
         "mNPRVEBa" = _mNPRVEBa;
         "qaMrF0Tm" = _qaMrF0Tm;
-        "fabric-1.19.4" = _g3VbPByL;
-        "fabric-1.20.1" = _EDMduoYK;
+        "b38wpAwI" = _b38wpAwI;
+        "9Ox6IUtr" = _9Ox6IUtr;
+        "IPP392vK" = _IPP392vK;
+        "qXHC5nS8" = _qXHC5nS8;
+        "a3c2HDfx" = _a3c2HDfx;
+        "HIGBzSct" = _HIGBzSct;
+        "1Q8tMgUq" = _1Q8tMgUq;
+        "yYfUhMUw" = _yYfUhMUw;
+        "fabric-1.19.4" = _HIGBzSct;
+        "fabric-1.20.1" = _yYfUhMUw;
         "fabric-1.20.2" = _EDMduoYK;
         "fabric-1.20.4" = _EDMduoYK;
         "fabric-1.20" = _EDMduoYK;
@@ -173,16 +221,20 @@ let
         "fabric-1.21.4" = _An2pjkym;
         "fabric-1.21.5" = _mNPRVEBa;
         "fabric-1.21.8" = _qaMrF0Tm;
+        "fabric-1.17.1" = _9Ox6IUtr;
+        "fabric-1.18.2" = _IPP392vK;
         "quilt-1.19.4" = _g3VbPByL;
         "quilt-1.20.1" = _aKgFgqUU;
         "quilt-1.20" = _69cu8Ytp;
-        "forge-1.20.1" = _ALAAt9ca;
+        "forge-1.20.1" = _1Q8tMgUq;
         "forge-1.20" = _RqzzFoMB;
         "forge-1.19" = _MAHVuU9N;
         "forge-1.19.1" = _MAHVuU9N;
         "forge-1.19.2" = _MAHVuU9N;
         "forge-1.19.3" = _IgXUhYZ3;
-        "forge-1.19.4" = _K52JcyoA;
+        "forge-1.19.4" = _a3c2HDfx;
+        "forge-1.17.1" = _b38wpAwI;
+        "forge-1.18.2" = _qXHC5nS8;
         "neoforge-1.20.2" = _Fq12R71W;
         "neoforge-1.20.4" = _Fq12R71W;
         "pkg-2.1.4" = _g3VbPByL;
@@ -205,7 +257,8 @@ let
         "pkg-3.2.4" = _uEMVcn4x;
         "pkg-3.2.5" = _mNPRVEBa;
         "pkg-3.2.8" = _qaMrF0Tm;
-        "default" = _qaMrF0Tm;
+        "pkg-3.2.11" = _yYfUhMUw;
+        "default" = _yYfUhMUw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "exlines-copper-equipment";

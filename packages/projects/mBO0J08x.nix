@@ -71,6 +71,16 @@ let
             "file" = "ModularPowersuits-1.20.1-3.0.6.jar";
             "hash" = "sha512-epOvPk51xKuwic1f19WjXUaL8/BJK20Fh3G3KWuxd0PrIfVDg05ubGOMgytDzVum+l1JAO5vUgX6wV8q3tmd+g==";
         };
+        _kIIeuVwp = {
+            "id" = "kIIeuVwp";
+            "file" = "ModularPowersuits-1.20.1-3.0.7.jar";
+            "hash" = "sha512-WrSkdILwUE0oLzwxNIBP8rqcL5chIGMdb26EGjdYLzCkBuGsi3FebJtdhg1Rg4Ll3dgyj1c8V5BannEVvfrtmQ==";
+        };
+        _JtFJveJw = {
+            "id" = "JtFJveJw";
+            "file" = "ModularPowersuits-1.20.1-3.0.7.jar";
+            "hash" = "sha512-9VC2Z7qqubacBv+YKDbPjYeAbCiRjzAWhrpDFTA9S6jGnM6UCFzhypL4JPzyxpW1YIHjXoQkuXmanmvVhq/1Hw==";
+        };
     in {
         "2r3cnsJc" = _2r3cnsJc;
         "uxUTRzbu" = _uxUTRzbu;
@@ -86,9 +96,11 @@ let
         "UGzBkvKW" = _UGzBkvKW;
         "TBjXsjZf" = _TBjXsjZf;
         "Vix17vI5" = _Vix17vI5;
+        "kIIeuVwp" = _kIIeuVwp;
+        "JtFJveJw" = _JtFJveJw;
         "forge-1.19.3" = _2r3cnsJc;
         "forge-1.19.2" = _ArUkjXhp;
-        "forge-1.20.1" = _Vix17vI5;
+        "forge-1.20.1" = _JtFJveJw;
         "neoforge-1.21.1" = _V4josiPx;
         "neoforge-1.21.11" = _AVwyvRsP;
         "pkg-2.3.3" = _2r3cnsJc;
@@ -104,7 +116,8 @@ let
         "pkg-3.0.4" = _UGzBkvKW;
         "pkg-3.0.5" = _TBjXsjZf;
         "pkg-3.0.6" = _Vix17vI5;
-        "default" = _Vix17vI5;
+        "pkg-3.0.7" = _JtFJveJw;
+        "default" = _JtFJveJw;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "modularpowersuits";

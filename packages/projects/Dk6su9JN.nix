@@ -246,6 +246,16 @@ let
             "file" = "cutthrough-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-8KEWipZ1/OQOJNe9qDCPm1QZgvhEiGPnbLmUHku/5JVyMuOUqSiwoOMtAwuGN91UK3yA3NRwSuK+SBqWB4Nl8A==";
         };
+        _thg424RT = {
+            "id" = "thg424RT";
+            "file" = "cutthrough-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-IEHf+D/KjzIx6LWmQnaW4NoWXm/bIk8sDUeLdmJkJNgjAabVJWRzzitKIAUs0+KMRwCWOWoF82QQJiew4raYlw==";
+        };
+        _poDojsvj = {
+            "id" = "poDojsvj";
+            "file" = "cutthrough-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-0dGpdkEGUopPtcnAj3OtLFTXfUELl+o+dDECwhLXUG6s3uBdF5p2QTEFgtdld7l7f21Rh9+hxGBJkTeKCCTpeg==";
+        };
     in {
         "guNVFke3" = _guNVFke3;
         "OrWYga5H" = _OrWYga5H;
@@ -296,6 +306,8 @@ let
         "PCWjwufI" = _PCWjwufI;
         "owHB8h38" = _owHB8h38;
         "Q1D5DgkM" = _Q1D5DgkM;
+        "thg424RT" = _thg424RT;
+        "poDojsvj" = _poDojsvj;
         "forge-1.20.1" = _ZD7nA4WX;
         "forge-1.18.2" = _eIhIUCoF;
         "forge-1.20.4" = _dEfb5pkS;
@@ -318,7 +330,8 @@ let
         "fabric-26.1.2" = _Qw6C9roA;
         "fabric-26.2" = _WhJ0S6SM;
         "fabric-26.3" = _PCWjwufI;
-        "fabric-26.4" = _owHB8h38;
+        "fabric-26.4" = _poDojsvj;
+        "fabric-26.4.1" = _poDojsvj;
         "neoforge-1.20.4" = _jupNc7AD;
         "neoforge-1.21" = _dm010oLX;
         "neoforge-1.21.1" = _5P5tLHSh;
@@ -336,7 +349,8 @@ let
         "neoforge-26.1.2" = _CyWu1ySk;
         "neoforge-26.2" = _2YUWgV1G;
         "neoforge-26.3" = _cuq9AanR;
-        "neoforge-26.4" = _Q1D5DgkM;
+        "neoforge-26.4" = _thg424RT;
+        "neoforge-26.4.1" = _thg424RT;
         "pkg-v8.0.0-1.20.1-Forge" = _guNVFke3;
         "pkg-v8.0.0-1.20.1-Fabric" = _OrWYga5H;
         "pkg-v8.0.1-1.20.1-Fabric" = _mZ4IUZan;
@@ -379,7 +393,8 @@ let
         "pkg-26.2.0" = _2YUWgV1G;
         "pkg-26.3.0" = _PCWjwufI;
         "pkg-26.4.0" = _Q1D5DgkM;
-        "default" = _Q1D5DgkM;
+        "pkg-26.4.1" = _poDojsvj;
+        "default" = _poDojsvj;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cut-through";

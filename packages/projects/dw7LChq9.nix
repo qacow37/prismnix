@@ -1551,6 +1551,16 @@ let
             "file" = "PatPat-1.3.2+26.3+neoforge.jar";
             "hash" = "sha512-hy6YcbIDMocVAnftz3m30v9U9L5stFXZJopB0LDPwOLnbhUkMsdGFxPT9XE8WrONSkUoSZCT39U/rPaiEM2zwA==";
         };
+        _cFubOcXN = {
+            "id" = "cFubOcXN";
+            "file" = "PatPat-1.3.3+26.4+fabric.jar";
+            "hash" = "sha512-e9XL5aMbqnt808efNZGUw9ihUMuLZXyrp3HVf4Xh9LHtLjAKPFAKyTeIRjrS3tG6wRE6T1zpCnqucRt8nEY1uQ==";
+        };
+        _SOqFi4mJ = {
+            "id" = "SOqFi4mJ";
+            "file" = "PatPat-1.3.3+26.4+neoforge.jar";
+            "hash" = "sha512-9UuBvOC8BL5WYawsvsc2oQ5104b8yONlcelPvKI2b5waBxIOvLmCRMFLD+5b4kVUzSNLnNqTvziP7x+wDxk1XQ==";
+        };
     in {
         "uubMfc6s" = _uubMfc6s;
         "2o81yS48" = _2o81yS48;
@@ -1862,6 +1872,8 @@ let
         "WVRk2pJA" = _WVRk2pJA;
         "ocYDiOAg" = _ocYDiOAg;
         "ZJRTKW7Z" = _ZJRTKW7Z;
+        "cFubOcXN" = _cFubOcXN;
+        "SOqFi4mJ" = _SOqFi4mJ;
         "bukkit-1.16.5" = _5GCMlK4e;
         "bukkit-1.17" = _5GCMlK4e;
         "bukkit-1.17.1" = _5GCMlK4e;
@@ -2014,6 +2026,8 @@ let
         "fabric-26.1.2" = _6x7D8Zul;
         "fabric-26.2" = _VIFZrWcO;
         "fabric-26.3" = _WVRk2pJA;
+        "fabric-26.4.1" = _cFubOcXN;
+        "fabric-26.4" = _cFubOcXN;
         "quilt-1.21.11" = _xFScpfft;
         "folia-1.16.5" = _5GCMlK4e;
         "folia-1.17" = _5GCMlK4e;
@@ -2100,6 +2114,8 @@ let
         "neoforge-26.1.1" = _IIqMBj5o;
         "neoforge-26.1.2" = _IIqMBj5o;
         "neoforge-26.3" = _ZJRTKW7Z;
+        "neoforge-26.4.1" = _SOqFi4mJ;
+        "neoforge-26.4" = _SOqFi4mJ;
         "forge-1.20.1" = _ukIOwIhP;
         "forge-1.18.2" = _yH77qYx9;
         "forge-1.19.2" = _ireCQbW0;
@@ -2415,7 +2431,9 @@ let
         "pkg-1.3.2+26.3+fabric" = _WVRk2pJA;
         "pkg-1.3.2+26.2+neoforge" = _ocYDiOAg;
         "pkg-1.3.2+26.3+neoforge" = _ZJRTKW7Z;
-        "default" = _ZJRTKW7Z;
+        "pkg-1.3.3+26.4+fabric" = _cFubOcXN;
+        "pkg-1.3.3+26.4+neoforge" = _SOqFi4mJ;
+        "default" = _SOqFi4mJ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "patpat";

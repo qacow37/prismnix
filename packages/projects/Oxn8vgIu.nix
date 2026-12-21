@@ -71,6 +71,11 @@ let
             "file" = "coordinate-manager-1.1.10.jar";
             "hash" = "sha512-7SKFxtRyGOvTQGQFefs9m8uSx48AvmHvp9b5N/pfJgNYD61869R4tEQzpk2p1b2R8WFCebQCGptLHgxXb4+C0g==";
         };
+        _ywYNCJCF = {
+            "id" = "ywYNCJCF";
+            "file" = "coordinate-manager-1.2.0-beta.1+26.4.jar";
+            "hash" = "sha512-s2o08FR4YnUe5CAb1P3OcbC97YDH1sMZ3k965Bi1mrsvm9FM8u2yhJt6cfXzxdxunkM7IXIRi2Gfhi2XA6Ml0w==";
+        };
     in {
         "UuKMzMJA" = _UuKMzMJA;
         "ZmeywZg8" = _ZmeywZg8;
@@ -86,6 +91,7 @@ let
         "D5lVlefl" = _D5lVlefl;
         "BzlS92FQ" = _BzlS92FQ;
         "J2jUTnAv" = _J2jUTnAv;
+        "ywYNCJCF" = _ywYNCJCF;
         "fabric-1.21.4" = _UuKMzMJA;
         "fabric-1.21.5" = _mRxru8xS;
         "fabric-1.21.6" = _v917Qh6w;
@@ -99,7 +105,8 @@ let
         "fabric-26.1.2" = _GtgRupXB;
         "fabric-26.2" = _D5lVlefl;
         "fabric-26.3" = _BzlS92FQ;
-        "fabric-26.4" = _J2jUTnAv;
+        "fabric-26.4" = _ywYNCJCF;
+        "fabric-26.4.1" = _ywYNCJCF;
         "pkg-1.0.0" = _UuKMzMJA;
         "pkg-1.0.1" = _ZmeywZg8;
         "pkg-1.0.2" = _mRxru8xS;
@@ -114,7 +121,8 @@ let
         "pkg-1.1.8" = _D5lVlefl;
         "pkg-1.1.9" = _BzlS92FQ;
         "pkg-1.1.10" = _J2jUTnAv;
-        "default" = _J2jUTnAv;
+        "pkg-1.2.0-beta.1+26.4" = _ywYNCJCF;
+        "default" = _ywYNCJCF;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "coordinate-manager";

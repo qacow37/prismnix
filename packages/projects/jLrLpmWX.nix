@@ -526,6 +526,26 @@ let
             "file" = "crystal_tools-26.4.0.0-beta2.jar";
             "hash" = "sha512-+nDO5POYi2REttNRD7gjIQ8FU6yNsQzbKz1G9pgc5/wVC/M8w8wZVNEzaRVrqd+oqo8xSuTlX5U296LWd4rF4g==";
         };
+        _u1NgKdEy = {
+            "id" = "u1NgKdEy";
+            "file" = "crystal_tools-26.1.1.3.jar";
+            "hash" = "sha512-Mgh72OlrC7KsqkR9Cm0QxX/51238IDkfB0xYV1O76dDaz27oN3cG2IVBCKtTTZSx0quoXzszFX4ZqNyJw9vOXA==";
+        };
+        _UdPB0lmC = {
+            "id" = "UdPB0lmC";
+            "file" = "crystal_tools-26.2.0.4.jar";
+            "hash" = "sha512-OiBvv9dWgqiLsAqb3Cfve/IX5WBNwgj3aOPtem3UNC00fBisdjZREMH3zaCi+QajLNgpXaFsgIsV546xhIScmw==";
+        };
+        _4SH6XwbZ = {
+            "id" = "4SH6XwbZ";
+            "file" = "crystal_tools-26.3.0.1.jar";
+            "hash" = "sha512-LbColvWJG9CxkT+WaWWxXM2QGShJ6QjLhi2PGfzc5CsWHq7wsefHF5rsFctUChVwzyhRv/FT1f36BVDWLxVPSw==";
+        };
+        _e0XwvjgZ = {
+            "id" = "e0XwvjgZ";
+            "file" = "crystal_tools-26.4.0.0.jar";
+            "hash" = "sha512-3B12i0aGZOxvLwjlHDXdCpHqHSM1vrSL35ZqWZZwtJRzPu9Wy3MoCwsSRI4TeLzH6SWP5YaFENjXI8R0UdWmnw==";
+        };
     in {
         "GlwyaThi" = _GlwyaThi;
         "ASv9gg34" = _ASv9gg34;
@@ -632,6 +652,10 @@ let
         "vh0g9Syb" = _vh0g9Syb;
         "b5qXSqmj" = _b5qXSqmj;
         "4k47rwfC" = _4k47rwfC;
+        "u1NgKdEy" = _u1NgKdEy;
+        "UdPB0lmC" = _UdPB0lmC;
+        "4SH6XwbZ" = _4SH6XwbZ;
+        "e0XwvjgZ" = _e0XwvjgZ;
         "forge-1.19.2" = _IVJgC0uJ;
         "forge-1.20.1" = _nGXMjrON;
         "forge-1.20" = _40Ir0NjF;
@@ -650,13 +674,13 @@ let
         "neoforge-1.21.9" = _GH9YHXVm;
         "neoforge-1.21.10" = _9HwKu8bv;
         "neoforge-1.21.11" = _Z83DOQDP;
-        "neoforge-26.1" = _Qw10JG1h;
-        "neoforge-26.1.1" = _Qw10JG1h;
-        "neoforge-26.1.2" = _Qw10JG1h;
-        "neoforge-26.2" = _7KgCIllb;
-        "neoforge-26.3" = _vh0g9Syb;
-        "neoforge-26.4.1" = _4k47rwfC;
-        "neoforge-26.4" = _4k47rwfC;
+        "neoforge-26.1" = _u1NgKdEy;
+        "neoforge-26.1.1" = _u1NgKdEy;
+        "neoforge-26.1.2" = _u1NgKdEy;
+        "neoforge-26.2" = _UdPB0lmC;
+        "neoforge-26.3" = _4SH6XwbZ;
+        "neoforge-26.4.1" = _e0XwvjgZ;
+        "neoforge-26.4" = _e0XwvjgZ;
         "pkg-1.4.1" = _GlwyaThi;
         "pkg-1.4.2-beta" = _ASv9gg34;
         "pkg-1.4.2" = _eGIyyIY4;
@@ -762,7 +786,11 @@ let
         "pkg-26.3.0.0" = _vh0g9Syb;
         "pkg-26.4.0.0-beta1" = _b5qXSqmj;
         "pkg-26.4.0.0-beta2" = _4k47rwfC;
-        "default" = _4k47rwfC;
+        "pkg-26.1.1.3" = _u1NgKdEy;
+        "pkg-26.2.0.4" = _UdPB0lmC;
+        "pkg-26.3.0.1" = _4SH6XwbZ;
+        "pkg-26.4.0.0" = _e0XwvjgZ;
+        "default" = _e0XwvjgZ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "crystal-tools";

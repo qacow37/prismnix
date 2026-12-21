@@ -106,6 +106,11 @@ let
             "file" = "sableragdolllib-1.6-beta.jar";
             "hash" = "sha512-ZhN5tO7u0XrCkGjUzaPkN6FNekCzA93ug+TIJcn/23aZLPpAfpMBEfUc7JrOxOx7LhxUnNLryt06ppIHm2Uhdw==";
         };
+        _JNUyqFEx = {
+            "id" = "JNUyqFEx";
+            "file" = "sableragdolllib-1.7.jar";
+            "hash" = "sha512-OAcEgWULajpGBi+hDfUXb33cwZgtYd2sam0ObGRljZ6eR0S/6e4W9v8tFhnB0ySadZ8PXYoPox/BPBGD/w6oVQ==";
+        };
     in {
         "bqXLZy9Q" = _bqXLZy9Q;
         "8VnOYmNt" = _8VnOYmNt;
@@ -128,7 +133,8 @@ let
         "aasIU0BV" = _aasIU0BV;
         "i9aPwOeG" = _i9aPwOeG;
         "pRVWhM2N" = _pRVWhM2N;
-        "neoforge-1.21.1" = _pRVWhM2N;
+        "JNUyqFEx" = _JNUyqFEx;
+        "neoforge-1.21.1" = _JNUyqFEx;
         "pkg-0.1-alpha" = _bqXLZy9Q;
         "pkg-0.2-alpha" = _8VnOYmNt;
         "pkg-0.3-alpha" = _zMMsdyrE;
@@ -149,7 +155,8 @@ let
         "pkg-1.4-beta" = _aasIU0BV;
         "pkg-1.5-beta" = _i9aPwOeG;
         "pkg-1.6-beta" = _pRVWhM2N;
-        "default" = _pRVWhM2N;
+        "pkg-1.7" = _JNUyqFEx;
+        "default" = _JNUyqFEx;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sableragdolllib";

@@ -166,6 +166,36 @@ let
             "file" = "zachsliminal-1.6.8-fabric-26.3.jar";
             "hash" = "sha512-7lV70kP2J3uTOekIh6jk+GuZ8xc8mC5Dddx4aZJd49TcjZRKLiTQ0AJ60XwGnQB609/A9MWVLM2xPvfbffeAQQ==";
         };
+        _7ik1kVae = {
+            "id" = "7ik1kVae";
+            "file" = "zachsliminal-1.7.0-fabric-1.21.11.jar";
+            "hash" = "sha512-FsSyswA2F51VBjKZnBnQQL1cpNiEGyhHwVv07NEtZR96IAM6UOSmLKGr4a3aL64j72IupQeI/sRCsWyfvoBOiA==";
+        };
+        _2PetYqEy = {
+            "id" = "2PetYqEy";
+            "file" = "zachsliminal-1.7.0-256x-fabric-1.21.11.jar";
+            "hash" = "sha512-1x0+WuH5vaLCYUxIelpFVhcEbMlLqNhC38aNT3nvaSD7bT8LEtchX7INE/X/c0tTChRTdRl+Pr8t3+1iqq9oOA==";
+        };
+        _A4r2Wbo4 = {
+            "id" = "A4r2Wbo4";
+            "file" = "zachsliminal-1.7.0-128x-fabric-1.21.11.jar";
+            "hash" = "sha512-9MLbusVMNAkUnBY39DDX0UYm0NCNyGlpvamGKuoKLeVKhIXxuTNfyWIdFBi5Nl3147KQKdmf+GR80axk+KVXsw==";
+        };
+        _tpBMo3YG = {
+            "id" = "tpBMo3YG";
+            "file" = "zachsliminal-1.7.0-fabric-26.1.2.jar";
+            "hash" = "sha512-Jf6rn51RsZL3YFzzzVClTxLCOfcz6cZ9PPXwg2E1aNG894lKaBxJ3X+mJn9CmdYns0y4RLCd5t7A8C4bUODxZA==";
+        };
+        _ry2vfjsT = {
+            "id" = "ry2vfjsT";
+            "file" = "zachsliminal-1.7.0-fabric-26.2.jar";
+            "hash" = "sha512-wfz+3NntmkfLA0siF2Pf6tPlx06OSoIIEa77PC+CmPQfUxriDHMx58dqKzTKBazZViy4DSrFFVgIzaO40Hw1Vw==";
+        };
+        _hNDSb5ph = {
+            "id" = "hNDSb5ph";
+            "file" = "zachsliminal-1.7.0-fabric-26.3.jar";
+            "hash" = "sha512-knV+xyWDhLgCEZOZAybC/HY0h0KXkeLEmJeTBWjprYRsmaAdmItgH6S1NneC16JvcrXU9pT78So/giuhCfqi9w==";
+        };
     in {
         "9ILBZ1Fb" = _9ILBZ1Fb;
         "oX1vtA2B" = _oX1vtA2B;
@@ -200,11 +230,17 @@ let
         "AoboRet7" = _AoboRet7;
         "SMH1UVyv" = _SMH1UVyv;
         "e4qohF34" = _e4qohF34;
+        "7ik1kVae" = _7ik1kVae;
+        "2PetYqEy" = _2PetYqEy;
+        "A4r2Wbo4" = _A4r2Wbo4;
+        "tpBMo3YG" = _tpBMo3YG;
+        "ry2vfjsT" = _ry2vfjsT;
+        "hNDSb5ph" = _hNDSb5ph;
         "fabric-1.21.8" = _HrvNVy54;
-        "fabric-1.21.11" = _v6r1BhCz;
-        "fabric-26.1.2" = _AoboRet7;
-        "fabric-26.2" = _SMH1UVyv;
-        "fabric-26.3" = _e4qohF34;
+        "fabric-1.21.11" = _A4r2Wbo4;
+        "fabric-26.1.2" = _tpBMo3YG;
+        "fabric-26.2" = _ry2vfjsT;
+        "fabric-26.3" = _hNDSb5ph;
         "forge-1.20.1" = _FPmo8ep3;
         "pkg-1.0.1" = _wc2l27nC;
         "pkg-1.0.0" = _AxFdE2AV;
@@ -230,7 +266,11 @@ let
         "pkg-256x1.6.8" = _TzXxs4vD;
         "pkg-128x1.6.8" = _v6r1BhCz;
         "pkg-1.6.8" = _e4qohF34;
-        "default" = _e4qohF34;
+        "pkg-512x1.7.0" = _7ik1kVae;
+        "pkg-256x1.7.0" = _2PetYqEy;
+        "pkg-128x1.7.0" = _A4r2Wbo4;
+        "pkg-1.7.0" = _hNDSb5ph;
+        "default" = _hNDSb5ph;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zachs-liminalbackrooms-blocks";

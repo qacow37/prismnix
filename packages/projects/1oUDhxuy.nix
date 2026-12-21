@@ -2556,6 +2556,21 @@ let
             "file" = "MoogsStructureLib-forge-26.4-4.1.1.jar";
             "hash" = "sha512-8xdjvNEhatXBUB7FhRuyUkNA+TVY90EF4DZnspkvYho9iFWuKiyYxedlNA7XYZaefg3Rn+5UaHsdgwPCMb2BSA==";
         };
+        _cWmjQqno = {
+            "id" = "cWmjQqno";
+            "file" = "MoogsStructureLib-neoforge-26.4-4.1.2.jar";
+            "hash" = "sha512-HABpxCa6TTlFlSH8VIkbyvnKVa/ZR2/YhMZHDh1MhiBYahT0sDx6XZuIzse6MpIkM9kd5Yc79rJF/hdu1ggssA==";
+        };
+        _ihlvUitE = {
+            "id" = "ihlvUitE";
+            "file" = "MoogsStructureLib-forge-1.20-4.1.2.jar";
+            "hash" = "sha512-uu5s3eluZjeLxBMLeeI7TScgLoFBbd0lHIfw+MAC3CcUn6KRpCSqxbSDDdA7b2Qa1sxHSuGDoB1diymcSWQWxw==";
+        };
+        _Ht1PvRPo = {
+            "id" = "Ht1PvRPo";
+            "file" = "MoogsStructureLib-forge-26.4-4.1.2.jar";
+            "hash" = "sha512-3F6muixwm+lQgakr6iMOXkHWOGYjxfDtmEHMiGLHdgHgIvgERROAXvnUagH0Jx2/p35xujfNk7JgFqSDQpNNhg==";
+        };
     in {
         "PjFb1Ge6" = _PjFb1Ge6;
         "8eOYYQ3G" = _8eOYYQ3G;
@@ -3068,6 +3083,9 @@ let
         "d5VAZEKI" = _d5VAZEKI;
         "H1h1u1yV" = _H1h1u1yV;
         "ZjMN8aIe" = _ZjMN8aIe;
+        "cWmjQqno" = _cWmjQqno;
+        "ihlvUitE" = _ihlvUitE;
+        "Ht1PvRPo" = _Ht1PvRPo;
         "fabric-1.20" = _56TlEBkJ;
         "fabric-1.20.1" = _56TlEBkJ;
         "fabric-1.20.2" = _56TlEBkJ;
@@ -3093,11 +3111,11 @@ let
         "fabric-26.2" = _p0LK7R0q;
         "fabric-26.3" = _FTWnGmVI;
         "fabric-26.4" = _1yvaBW8b;
-        "forge-1.20" = _GHmWIkZq;
-        "forge-1.20.1" = _GHmWIkZq;
-        "forge-1.20.2" = _GHmWIkZq;
-        "forge-1.20.3" = _GHmWIkZq;
-        "forge-1.20.4" = _GHmWIkZq;
+        "forge-1.20" = _ihlvUitE;
+        "forge-1.20.1" = _ihlvUitE;
+        "forge-1.20.2" = _ihlvUitE;
+        "forge-1.20.3" = _ihlvUitE;
+        "forge-1.20.4" = _ihlvUitE;
         "forge-1.21" = _cuPAlQvB;
         "forge-1.21.1" = _cuPAlQvB;
         "forge-1.21.2" = _xoEF5pND;
@@ -3115,7 +3133,8 @@ let
         "forge-26.1.1" = _ZmmtP9rT;
         "forge-26.1.2" = _ZmmtP9rT;
         "forge-26.3" = _H1h1u1yV;
-        "forge-26.4" = _ZjMN8aIe;
+        "forge-26.4" = _Ht1PvRPo;
+        "forge-26.4.1" = _Ht1PvRPo;
         "neoforge-1.21" = _lS90J0dm;
         "neoforge-1.21.1" = _lS90J0dm;
         "neoforge-1.21.5" = _hexqvOy5;
@@ -3135,7 +3154,8 @@ let
         "neoforge-26.1.2" = _6IQ4hfWs;
         "neoforge-26.2" = _UYv62y2c;
         "neoforge-26.3" = _wekJxQnW;
-        "neoforge-26.4" = _flqDXUSp;
+        "neoforge-26.4" = _cWmjQqno;
+        "neoforge-26.4.1" = _cWmjQqno;
         "pkg-1.0.0-1.20-fabric" = _PjFb1Ge6;
         "pkg-1.0.0-1.20-forge" = _8eOYYQ3G;
         "pkg-1.0.0" = _Ja3HpuMN;
@@ -3312,7 +3332,10 @@ let
         "pkg-4.1.1-forge-26.2" = _d5VAZEKI;
         "pkg-4.1.1-forge-26.3" = _H1h1u1yV;
         "pkg-4.1.1-forge-26.4" = _ZjMN8aIe;
-        "default" = _ZjMN8aIe;
+        "pkg-4.1.2-neoforge-26.4" = _cWmjQqno;
+        "pkg-4.1.2-forge-1.20" = _ihlvUitE;
+        "pkg-4.1.2-forge-26.4" = _Ht1PvRPo;
+        "default" = _Ht1PvRPo;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "moogs-structure-lib";

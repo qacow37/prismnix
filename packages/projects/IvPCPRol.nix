@@ -196,6 +196,16 @@ let
             "file" = "Trails&Tales+-V1.3-Forge-26.3.jar";
             "hash" = "sha512-e95qIvCQXISAvldvujtScPFYN831YiUcq+BFoQSgGT/vbGBFPJexWsBNsas8D/e0pmfp4lgh87NojKmDJ9Pjgw==";
         };
+        _zGq0Wyxf = {
+            "id" = "zGq0Wyxf";
+            "file" = "Trails&Tales+-V1.0-Neoforge-26.4.jar";
+            "hash" = "sha512-HqPfrO80MWlqE1MGLC94V1brD5DDAh3UEAzN36qelejydY7mIGvBXf+twZbKn3EQ4D+shsCkWNrGrKyZKIvVYA==";
+        };
+        _QEn2ZcqI = {
+            "id" = "QEn2ZcqI";
+            "file" = "Trails&Tales+-V1.0-Forge-26.4.jar";
+            "hash" = "sha512-dmPzs012q2ZfDD5ISRtwh9MkaYpD+EAkWPGlyhu//YZwEiuGP/cWsQLA6ph241oTbHnhwT4TJmnS5iGOTB8yDw==";
+        };
     in {
         "KE7rlnxK" = _KE7rlnxK;
         "qEy7SV9e" = _qEy7SV9e;
@@ -236,6 +246,8 @@ let
         "yY3QLFwk" = _yY3QLFwk;
         "vyZtd7Ks" = _vyZtd7Ks;
         "Qmtf24SK" = _Qmtf24SK;
+        "zGq0Wyxf" = _zGq0Wyxf;
+        "QEn2ZcqI" = _QEn2ZcqI;
         "forge-1.20" = _KE7rlnxK;
         "forge-1.20.1" = _qEy7SV9e;
         "forge-1.21.1" = _FM4CNHLw;
@@ -252,6 +264,7 @@ let
         "forge-26.1.2" = _mpJeEOxf;
         "forge-26.2" = _FpDzhrHR;
         "forge-26.3" = _Qmtf24SK;
+        "forge-26.4" = _QEn2ZcqI;
         "neoforge-1.21.1" = _WOvaOhzl;
         "neoforge-1.21.4" = _EIybIGbp;
         "neoforge-1.21.5" = _uFbvqZQg;
@@ -266,6 +279,7 @@ let
         "neoforge-26.1.2" = _v4fxWtA5;
         "neoforge-26.2" = _uaWTS4PD;
         "neoforge-26.3" = _vyZtd7Ks;
+        "neoforge-26.4" = _zGq0Wyxf;
         "pkg-1.20-1.0" = _KE7rlnxK;
         "pkg-1.20.1-1.0.0" = _qEy7SV9e;
         "pkg-1.0.0" = _z8H8miOC;
@@ -279,7 +293,9 @@ let
         "pkg-V1.2-Forge-26.3" = _yY3QLFwk;
         "pkg-V1.3-Neoforge-26.3" = _vyZtd7Ks;
         "pkg-V1.3-Forge-26.3" = _Qmtf24SK;
-        "default" = _Qmtf24SK;
+        "pkg-V1.0-Neoforge-26.4" = _zGq0Wyxf;
+        "pkg-V1.0-Forge-26.4" = _QEn2ZcqI;
+        "default" = _QEn2ZcqI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "trails-and-tales-plus";

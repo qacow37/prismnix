@@ -181,6 +181,16 @@ let
             "file" = "linkedchests-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-9psK/pmh5V54teeUpjouLi1Mm0f6D/mxp6eP3R9V4VfQphEpJ6CZ4aK9PfmUe+UxB0NrIe750poNBRs0pKbGIQ==";
         };
+        _NLOw9mZO = {
+            "id" = "NLOw9mZO";
+            "file" = "linkedchests-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-z1bjZI1B29Nk1nQAWWWGNZN4+RX13RArK+xzR7Sw6AoAJOdXEVX9FBgd87KKYbHllNJMxfQZaoSxIi3rE0fm8g==";
+        };
+        _3ZCA3M3G = {
+            "id" = "3ZCA3M3G";
+            "file" = "linkedchests-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-BOvReTW8oZgvVH6t09nGrjQSj4WsDNT7Wwl6DCVPVe1VEInAoo+zzrQu0pTJ/r66F+XHb8jo0uMlLchaqTR5WQ==";
+        };
     in {
         "hYiFHtv0" = _hYiFHtv0;
         "GIiRpEEp" = _GIiRpEEp;
@@ -218,6 +228,8 @@ let
         "w2esbf38" = _w2esbf38;
         "iUJWcPil" = _iUJWcPil;
         "u5CLXCf1" = _u5CLXCf1;
+        "NLOw9mZO" = _NLOw9mZO;
+        "3ZCA3M3G" = _3ZCA3M3G;
         "fabric-1.21.1" = _hYiFHtv0;
         "fabric-1.21.3" = _27boELzJ;
         "fabric-1.21.4" = _D5fjjkmF;
@@ -233,7 +245,8 @@ let
         "fabric-26.1.2" = _4XAQyN57;
         "fabric-26.2" = _5oJWzvLd;
         "fabric-26.3" = _w2esbf38;
-        "fabric-26.4" = _u5CLXCf1;
+        "fabric-26.4" = _3ZCA3M3G;
+        "fabric-26.4.1" = _3ZCA3M3G;
         "neoforge-1.21.1" = _GIiRpEEp;
         "neoforge-1.21.3" = _jwB4aUUG;
         "neoforge-1.21.4" = _CALR2NPH;
@@ -249,7 +262,8 @@ let
         "neoforge-26.1.2" = _31Vhr8s5;
         "neoforge-26.2" = _Hq87TFnO;
         "neoforge-26.3" = _KAFtyoB7;
-        "neoforge-26.4" = _iUJWcPil;
+        "neoforge-26.4" = _NLOw9mZO;
+        "neoforge-26.4.1" = _NLOw9mZO;
         "pkg-v21.1.0-1.21.1-Fabric" = _hYiFHtv0;
         "pkg-v21.1.0-1.21.1-NeoForge" = _GIiRpEEp;
         "pkg-v21.3.0-1.21.3-Fabric" = _27boELzJ;
@@ -277,7 +291,8 @@ let
         "pkg-26.1.1" = _4XAQyN57;
         "pkg-26.3.0" = _w2esbf38;
         "pkg-26.4.0" = _u5CLXCf1;
-        "default" = _u5CLXCf1;
+        "pkg-26.4.1" = _3ZCA3M3G;
+        "default" = _3ZCA3M3G;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "new-linked-chests";

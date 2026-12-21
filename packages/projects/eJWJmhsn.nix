@@ -106,6 +106,11 @@ let
             "file" = "cheststealer-fabric-1.21.5-1.1.0.jar";
             "hash" = "sha512-JfwUMH8sh25w5DHkWnZtj3shfO0h1UFumcS91Wh1ku970QaodDKzDWTSO8F8Ifz71GuDODGV7G9yvhswilpYYw==";
         };
+        _vwYz5c6d = {
+            "id" = "vwYz5c6d";
+            "file" = "cheststealer-26.3-fabric-1.1.0.jar";
+            "hash" = "sha512-M08q+c7BOXZSNfUrl22PoSFsOJSxMXhE7+C8jh8kmszePKuxFae5AWKjzn3tQCQ+8KzNqH+cv1lbOUosRPnY8A==";
+        };
     in {
         "sZWaFEgK" = _sZWaFEgK;
         "D5HeaMxU" = _D5HeaMxU;
@@ -128,6 +133,7 @@ let
         "keDNQfVW" = _keDNQfVW;
         "FFXqN6zX" = _FFXqN6zX;
         "TzN8Fcxt" = _TzN8Fcxt;
+        "vwYz5c6d" = _vwYz5c6d;
         "fabric-1.21" = _sZ6og3e0;
         "fabric-1.21.1" = _sZ6og3e0;
         "fabric-1.21.2" = _keDNQfVW;
@@ -154,13 +160,14 @@ let
         "fabric-26.1.1" = _nNlKkH2t;
         "fabric-26.1.2" = _nNlKkH2t;
         "fabric-26.2" = _FFXqN6zX;
+        "fabric-26.3" = _vwYz5c6d;
         "forge-1.20.1" = _1FtNNJte;
         "pkg-1.0.0" = _1FtNNJte;
         "pkg-1.0.1" = _kOYOOyVM;
         "pkg-1.0.2" = _du0wNImC;
-        "pkg-1.1.0" = _TzN8Fcxt;
+        "pkg-1.1.0" = _vwYz5c6d;
         "pkg-1.1.0-hotfix" = _nNlKkH2t;
-        "default" = _TzN8Fcxt;
+        "default" = _vwYz5c6d;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "cheststealer";

@@ -421,6 +421,11 @@ let
             "file" = "enhancedai-4.3.9.0.jar";
             "hash" = "sha512-B86NMa3y9IJvrk8Oc1Yt6seE40VpOWAz3LYZre9kZhcFPwaBPZKRdKVOl9LQM90FWmAjYJSG9U+pnndApcnbjg==";
         };
+        _weAqEPWr = {
+            "id" = "weAqEPWr";
+            "file" = "enhancedai-4.3.9.1.jar";
+            "hash" = "sha512-GjYxbMsoxsz9TH/kiygErMAmRagkwSgES802RhWFMd17QEVIPsO8L9eIC7GYMRqF9FwHpthi0y3pr/bm7WdMUQ==";
+        };
     in {
         "zRP6PBHS" = _zRP6PBHS;
         "yoUplQnB" = _yoUplQnB;
@@ -506,13 +511,14 @@ let
         "ytKu6es4" = _ytKu6es4;
         "E9VLNOJ7" = _E9VLNOJ7;
         "nxkFS0zd" = _nxkFS0zd;
+        "weAqEPWr" = _weAqEPWr;
         "forge-1.18.2" = _zRP6PBHS;
         "forge-1.19.2" = _yoUplQnB;
         "forge-1.20.1" = _FNZd08F4;
         "forge-1.20" = _X6qXUJQf;
         "neoforge-1.20" = _X6qXUJQf;
         "neoforge-1.20.1" = _IkY3PBuf;
-        "neoforge-1.21.1" = _nxkFS0zd;
+        "neoforge-1.21.1" = _weAqEPWr;
         "pkg-1.6.10" = _zRP6PBHS;
         "pkg-1.8.5" = _yoUplQnB;
         "pkg-2.0.5" = _Swy0t5Wq;
@@ -596,7 +602,8 @@ let
         "pkg-4.3.7.1" = _ytKu6es4;
         "pkg-4.3.8.1" = _E9VLNOJ7;
         "pkg-4.3.9.0" = _nxkFS0zd;
-        "default" = _nxkFS0zd;
+        "pkg-4.3.9.1" = _weAqEPWr;
+        "default" = _weAqEPWr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "enhanced-ai";

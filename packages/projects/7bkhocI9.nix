@@ -96,6 +96,21 @@ let
             "file" = "createaddition-1.7.2.5+fly-mc26.3.jar";
             "hash" = "sha512-LY/jOTOkSILvSSmlJNiarW+cgkt2fES5kzmSVc9ZcQ7UruOqUSPTldq5ev+2OPrKL60vyi5Y8j1WvDyh7V3yRA==";
         };
+        _yvncdLBY = {
+            "id" = "yvncdLBY";
+            "file" = "createaddition-1.7.2.6+fly-mc26.2.jar";
+            "hash" = "sha512-MIbg9tFG6tPiddGVsIrccVF3aGQN+PZRKX9MWAf7NQlJBmyxWQLWl0p5dXu8uQl/XC9poxkh/3uUHu6WB22PUw==";
+        };
+        _2zhasAco = {
+            "id" = "2zhasAco";
+            "file" = "createaddition-1.7.2.6+fly-mc26.1.jar";
+            "hash" = "sha512-qfraN2/2Zn4j2fIVZKN30BTKTOChnYeTQZxvO5v+XQTo01ERFkp4SvU5sKrL887u0YsC8pfuCCJUjFmVg0rtEA==";
+        };
+        _ZIlmHUKC = {
+            "id" = "ZIlmHUKC";
+            "file" = "createaddition-1.7.2.6+fly-mc26.3.jar";
+            "hash" = "sha512-OOjnqwBKYK+7+QdxVjEKa6De4J9GnFwnEP8gbNgG6X7/E9nKZ4GIUkDaubI3+rgT5Ke8h+GrdjKIFvI2pDwfSg==";
+        };
     in {
         "wLOPUALR" = _wLOPUALR;
         "Lr2RpG1Z" = _Lr2RpG1Z;
@@ -116,11 +131,14 @@ let
         "xLMKnvGr" = _xLMKnvGr;
         "g8MpVBGM" = _g8MpVBGM;
         "JImiOWKg" = _JImiOWKg;
-        "fabric-26.2" = _geABFylI;
-        "fabric-26.1.2" = _xLMKnvGr;
-        "fabric-26.1" = _xLMKnvGr;
-        "fabric-26.1.1" = _xLMKnvGr;
-        "fabric-26.3" = _JImiOWKg;
+        "yvncdLBY" = _yvncdLBY;
+        "2zhasAco" = _2zhasAco;
+        "ZIlmHUKC" = _ZIlmHUKC;
+        "fabric-26.2" = _yvncdLBY;
+        "fabric-26.1.2" = _2zhasAco;
+        "fabric-26.1" = _2zhasAco;
+        "fabric-26.1.1" = _2zhasAco;
+        "fabric-26.3" = _ZIlmHUKC;
         "pkg-1.7.0-fly.26.2-beta.4" = _wLOPUALR;
         "pkg-1.7.0-fly.26.2-beta.5" = _Lr2RpG1Z;
         "pkg-1.7.0-fly.26.2-beta.6" = _LKMk3yzF;
@@ -140,7 +158,10 @@ let
         "pkg-1.7.2.4+fly-mc26.1" = _xLMKnvGr;
         "pkg-1.7.2.4+fly-mc26.3" = _g8MpVBGM;
         "pkg-1.7.2.5+fly-mc26.3" = _JImiOWKg;
-        "default" = _JImiOWKg;
+        "pkg-1.7.2.6+fly-mc26.2" = _yvncdLBY;
+        "pkg-1.7.2.6+fly-mc26.1" = _2zhasAco;
+        "pkg-1.7.2.6+fly-mc26.3" = _ZIlmHUKC;
+        "default" = _ZIlmHUKC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-crafts-additions-unofficial-port";

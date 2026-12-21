@@ -221,6 +221,11 @@ let
             "file" = "swordblockingmechanics-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-Pzpl/oM39gqV9RNhICZtb7T+GiB7Vc9L+CjcIy8vJ3Tw3KDVXphOASu2BWhwAFTWH9rmWGlUhZ19Gv5wO/+J2A==";
         };
+        _SBVXDyRi = {
+            "id" = "SBVXDyRi";
+            "file" = "swordblockingmechanics-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-oAob8iDnUtoDrQ5j02FN1lwhHgEVXeTFJ2+llJv+qsWrbMm7qKN0YHjddKc4N8w91e+yB189xfoCQ2xf5xLvQA==";
+        };
     in {
         "gFW27ydR" = _gFW27ydR;
         "iupZeO0F" = _iupZeO0F;
@@ -266,6 +271,7 @@ let
         "lRYJ6dNL" = _lRYJ6dNL;
         "9cRY9tbZ" = _9cRY9tbZ;
         "q7J1CD4I" = _q7J1CD4I;
+        "SBVXDyRi" = _SBVXDyRi;
         "forge-1.20.1" = _yd8QMVU1;
         "forge-1.18.2" = _acpkAqa5;
         "forge-1.20.4" = _FOPniu9M;
@@ -302,7 +308,8 @@ let
         "neoforge-26.1.2" = _IhOnJvWN;
         "neoforge-26.2" = _DU253UUI;
         "neoforge-26.3" = _lRYJ6dNL;
-        "neoforge-26.4" = _q7J1CD4I;
+        "neoforge-26.4" = _SBVXDyRi;
+        "neoforge-26.4.1" = _SBVXDyRi;
         "pkg-v8.0.0-1.20.1-Forge" = _gFW27ydR;
         "pkg-v8.0.0-1.20.1-Fabric" = _iupZeO0F;
         "pkg-v3.0.1-1.18.2-Forge" = _acpkAqa5;
@@ -340,7 +347,8 @@ let
         "pkg-26.2.0" = _DU253UUI;
         "pkg-26.3.0" = _lRYJ6dNL;
         "pkg-26.4.0" = _q7J1CD4I;
-        "default" = _q7J1CD4I;
+        "pkg-26.4.1" = _SBVXDyRi;
+        "default" = _SBVXDyRi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sword-blocking-mechanics";

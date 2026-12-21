@@ -156,6 +156,11 @@ let
             "file" = "§cspook's tweaks§a v2.0.0§8.zip";
             "hash" = "sha512-iRZc92tj4EEUZewHZ1WBOTMqd7TVZDtOaPnXvNVR0lFu8ECQP4ZJiR8v6mIBWoGbGBm5pDv7PLqLFzdkmXFp+A==";
         };
+        _smemHGTU = {
+            "id" = "smemHGTU";
+            "file" = "§cspook's tweaks§a v2.1.0§8.zip";
+            "hash" = "sha512-sKTHfU7a6Z6+RQrv5v4Af/VtauRZjvKEWkaesTNOOwTF62ni6ARIQQgImrdkiA1M3sOxyee2B1KZeV/hm85FcA==";
+        };
     in {
         "JYgw9220" = _JYgw9220;
         "o1z5OcoO" = _o1z5OcoO;
@@ -188,6 +193,7 @@ let
         "q8gkmzmV" = _q8gkmzmV;
         "udD1F2LR" = _udD1F2LR;
         "MsP6kXL1" = _MsP6kXL1;
+        "smemHGTU" = _smemHGTU;
         "minecraft-1.20" = _JYgw9220;
         "minecraft-1.20.1" = _JYgw9220;
         "minecraft-1.20.2" = _JYgw9220;
@@ -246,6 +252,9 @@ let
         "minecraft-26.1" = _MsP6kXL1;
         "minecraft-26.1.1" = _MsP6kXL1;
         "minecraft-26.1.2" = _MsP6kXL1;
+        "minecraft-26.4.1" = _smemHGTU;
+        "minecraft-26.4" = _smemHGTU;
+        "minecraft-26.3" = _smemHGTU;
         "pkg-v0.1.0" = _JYgw9220;
         "pkg-v0.2.0" = _o1z5OcoO;
         "pkg-v0.3.0" = _5YOTPmVc;
@@ -277,7 +286,8 @@ let
         "pkg-v1.7.2" = _q8gkmzmV;
         "pkg-v1.7.3" = _udD1F2LR;
         "pkg-v2.0.0" = _MsP6kXL1;
-        "default" = _MsP6kXL1;
+        "pkg-v2.1.0" = _smemHGTU;
+        "default" = _smemHGTU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spooks-tweaks";

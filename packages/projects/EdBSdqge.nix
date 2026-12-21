@@ -241,6 +241,16 @@ let
             "file" = "spyglass_astronomy-1.0.28-mc26.3.jar";
             "hash" = "sha512-/ScFvYEDRvDohQHwJp+UJNBm8NmiJ+gmGjHql4P6egypxjTgdwh/WChS6HAU/8RqrCVj29rZr0rT0sAXL3Ocrg==";
         };
+        _74A9GoLb = {
+            "id" = "74A9GoLb";
+            "file" = "spyglass_astronomy-1.1.0-mc26.4.jar";
+            "hash" = "sha512-mhrCr46TCu9gbMIXVtLE+KJBUbippFBHLGGBcd6y3INLsZoK4oE1IzwfI2o5ligLtadR4Q+naYvmcRXcvGd/DQ==";
+        };
+        _USTDblDR = {
+            "id" = "USTDblDR";
+            "file" = "spyglass_astronomy-1.1.0-mc26.3.jar";
+            "hash" = "sha512-tKXbGoXL3Akht+pU3w5LhSCt5Ab/lyq0OsKXBdDpAwrxPqz3sQt2ixMd2rBrozfvgkBnSvvqBc/946KS8YT1iw==";
+        };
     in {
         "nI4qp7Mu" = _nI4qp7Mu;
         "xOfNbmQ6" = _xOfNbmQ6;
@@ -290,6 +300,8 @@ let
         "ecgGUD5e" = _ecgGUD5e;
         "5BayiovW" = _5BayiovW;
         "1ZEbnM0H" = _1ZEbnM0H;
+        "74A9GoLb" = _74A9GoLb;
+        "USTDblDR" = _USTDblDR;
         "fabric-1.19" = _nI4qp7Mu;
         "fabric-1.19.1" = _xOfNbmQ6;
         "fabric-1.19.2" = _xOfNbmQ6;
@@ -318,7 +330,9 @@ let
         "fabric-26.1.1" = _DQeZSpcn;
         "fabric-26.1.2" = _5BayiovW;
         "fabric-26.2" = _uUo6ka9E;
-        "fabric-26.3" = _1ZEbnM0H;
+        "fabric-26.3" = _USTDblDR;
+        "fabric-26.4.1" = _74A9GoLb;
+        "fabric-26.4" = _74A9GoLb;
         "pkg-1.0.0" = _nI4qp7Mu;
         "pkg-1.0.1" = _1WFJg9bP;
         "pkg-1.0.2" = _BrAcU4L5;
@@ -362,7 +376,9 @@ let
         "pkg-1.0.27-mc26.3" = _ecgGUD5e;
         "pkg-1.0.28-mc26.1.2" = _5BayiovW;
         "pkg-1.0.28-mc26.3" = _1ZEbnM0H;
-        "default" = _1ZEbnM0H;
+        "pkg-1.1.0-mc26.4" = _74A9GoLb;
+        "pkg-1.1.0-mc26.3" = _USTDblDR;
+        "default" = _USTDblDR;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "spyglass-astronomy";

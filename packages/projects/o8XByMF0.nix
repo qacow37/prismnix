@@ -61,6 +61,16 @@ let
             "file" = "jurassicrevived-neoforge-0.215.0+mc1.21.1.jar";
             "hash" = "sha512-VGOukz59bcbXFErcLgAH14OoKOQIVwD6MA8p8+pt841LCv5HKT22feJMIVkZYamFMcbYZFhmf+aPHuIqVNmsIA==";
         };
+        _rUO3WKQ6 = {
+            "id" = "rUO3WKQ6";
+            "file" = "jurassicrevived-1.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-hF3z88eRQElH3YhFjKDC/TumeqJufAjw636tu1Ew0gPoG1qZQa4MRdASkVr6nxGA92Lis9wNWeNTtV02r0H8gQ==";
+        };
+        _m2psJ3Km = {
+            "id" = "m2psJ3Km";
+            "file" = "jurassicrevived-1.0-forge-1.20.1.jar";
+            "hash" = "sha512-lYbMZbHtXjaJEieP/RrSuwzLPn7dA7Eb3N7POBQr5jzRZFuW8+dTiyP+VATVkKxz7beU0z51AayfiU1zmWFivQ==";
+        };
     in {
         "Xj6S2ikW" = _Xj6S2ikW;
         "zD7ieV7N" = _zD7ieV7N;
@@ -74,8 +84,10 @@ let
         "Bq1heY8p" = _Bq1heY8p;
         "qirYV7ps" = _qirYV7ps;
         "Yj7phseP" = _Yj7phseP;
-        "forge-1.20.1" = _Bq1heY8p;
-        "neoforge-1.21.1" = _Yj7phseP;
+        "rUO3WKQ6" = _rUO3WKQ6;
+        "m2psJ3Km" = _m2psJ3Km;
+        "forge-1.20.1" = _m2psJ3Km;
+        "neoforge-1.21.1" = _rUO3WKQ6;
         "fabric-1.20.1" = _kdq6iP7k;
         "fabric-1.21.1" = _qirYV7ps;
         "pkg-1.20.1-0.101.0" = _Xj6S2ikW;
@@ -84,7 +96,8 @@ let
         "pkg-1.21.1-0.102.0" = _gDP9dqU0;
         "pkg-0.203.0" = _aIPV3B5G;
         "pkg-0.215.0" = _Yj7phseP;
-        "default" = _Yj7phseP;
+        "pkg-1.0" = _m2psJ3Km;
+        "default" = _m2psJ3Km;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "jurassic-revived";

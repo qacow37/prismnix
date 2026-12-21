@@ -786,6 +786,16 @@ let
             "file" = "commoncapabilities-26.4.1-neoforge-2.11.8-421.jar";
             "hash" = "sha512-3rsrJ256Nhiep01LBY88cfk7kG/mBvayssiFrmBnNq0BYwADI5m+rCAla5veGTtIdr5yXL8dXkF/nvAKgwHQAA==";
         };
+        _6RsWhmJD = {
+            "id" = "6RsWhmJD";
+            "file" = "commoncapabilities-1.21.1-neoforge-2.12.0.jar";
+            "hash" = "sha512-SAzeiZ+6aoXIWKoNIdyl2R/80momY5PkWoRLQaj8u/o6zC3jvtxf2IYK92fiwTCjQt1VSCnOWbk0G+BNxbij7g==";
+        };
+        _38EGBEBI = {
+            "id" = "38EGBEBI";
+            "file" = "commoncapabilities-26.1.2-neoforge-2.11.8-432.jar";
+            "hash" = "sha512-l/p+ZFaar6QmEa+TeR1FU8iiSQFtOEhBQOhRZ4U4GhD5PAj4rLVleNGPjY3ZSdUmkYklL/wuUaj3xPjRGXj3aA==";
+        };
     in {
         "v12QARWs" = _v12QARWs;
         "3OcGLGGI" = _3OcGLGGI;
@@ -944,6 +954,8 @@ let
         "xZsvDgIn" = _xZsvDgIn;
         "aEwUdeul" = _aEwUdeul;
         "Q643EYFt" = _Q643EYFt;
+        "6RsWhmJD" = _6RsWhmJD;
+        "38EGBEBI" = _38EGBEBI;
         "forge-1.18.2" = _1NcPejMt;
         "forge-1.19" = _TagTGPCV;
         "forge-1.19.2" = _kCgwp7ya;
@@ -952,7 +964,7 @@ let
         "forge-1.20.1" = _xyk3SeaC;
         "neoforge-1.20.4" = _z2WKyDOa;
         "neoforge-1.21" = _AimwbX9h;
-        "neoforge-1.21.1" = _R9PufPlP;
+        "neoforge-1.21.1" = _6RsWhmJD;
         "neoforge-1.21.4" = _QeytZt0z;
         "neoforge-1.21.6" = _GJHDLY0V;
         "neoforge-1.21.7" = _ZiojoRLA;
@@ -960,7 +972,7 @@ let
         "neoforge-1.21.10" = _KXRNleRP;
         "neoforge-1.21.11" = _FUjBfgN2;
         "neoforge-26.1.1" = _fgDoWs8y;
-        "neoforge-26.1.2" = _4Cmr8fXx;
+        "neoforge-26.1.2" = _38EGBEBI;
         "neoforge-26.2" = _KOcIalPo;
         "neoforge-26.3" = _nvwvh9mL;
         "neoforge-26.4" = _aEwUdeul;
@@ -1122,7 +1134,9 @@ let
         "pkg-26.4-2.11.8-407" = _xZsvDgIn;
         "pkg-26.4-2.11.8-410" = _aEwUdeul;
         "pkg-26.4.1-2.11.8-421" = _Q643EYFt;
-        "default" = _Q643EYFt;
+        "pkg-1.21.1-2.12.0" = _6RsWhmJD;
+        "pkg-26.1.2-2.11.8-432" = _38EGBEBI;
+        "default" = _38EGBEBI;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "common-capabilities";

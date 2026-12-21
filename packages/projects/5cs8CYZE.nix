@@ -1681,6 +1681,21 @@ let
             "file" = "battleroyale-0.5.7.2-neoforge-26.4.jar";
             "hash" = "sha512-+J+FUNPIBFNCPcHQ64l1bq1SpA2zbV/CcE8c42KnmksYHII81ixt/r3iGmLG3xZ2MjB0v4Ai+WoxHWaGjwgs9w==";
         };
+        _JumKKia5 = {
+            "id" = "JumKKia5";
+            "file" = "battleroyale-0.5.7.3-neoforge-26.2.jar";
+            "hash" = "sha512-f9zD/5Bqg5T3sU53YwTeMnxwo5EecYG2SyWQk+F1W1osaAtRu9G4t39ZFXGjadQFxG4m4ZIQ7OAKsb/mfuhrIQ==";
+        };
+        _v9DCv53N = {
+            "id" = "v9DCv53N";
+            "file" = "battleroyale-0.5.7.3-neoforge-26.3.jar";
+            "hash" = "sha512-gxS4qwhnSHwh19PXxmjtMZhndpNkNJ5dFDYTZB1E3wX2DOc7lZXfih/w/dUXRDNzOLlxfMRHWJLabWuaHRI3HA==";
+        };
+        _TuwZ1BAS = {
+            "id" = "TuwZ1BAS";
+            "file" = "battleroyale-0.5.7.3-neoforge-26.4.jar";
+            "hash" = "sha512-4BuBi60MZRESOaAXvu0gUiASS7naOPcamrGZBjeRoMEmUvfF8NBsM3kLO7sye05lwFZ/+wC2nMImNPPgp20N3w==";
+        };
     in {
         "Wbaj92iS" = _Wbaj92iS;
         "of4jYx0I" = _of4jYx0I;
@@ -2018,6 +2033,9 @@ let
         "iC59z3DM" = _iC59z3DM;
         "Vzi992eK" = _Vzi992eK;
         "N9egZCfJ" = _N9egZCfJ;
+        "JumKKia5" = _JumKKia5;
+        "v9DCv53N" = _v9DCv53N;
+        "TuwZ1BAS" = _TuwZ1BAS;
         "forge-1.20" = _hBBO4YIn;
         "forge-1.20.1" = _RVpLRIaS;
         "forge-1.20.2" = _msXmbmwm;
@@ -2033,9 +2051,10 @@ let
         "neoforge-26.1" = _LDHEv6jj;
         "neoforge-26.1.1" = _LDHEv6jj;
         "neoforge-26.1.2" = _BfUoLx53;
-        "neoforge-26.2" = _1lIDrr1j;
-        "neoforge-26.3" = _iC59z3DM;
-        "neoforge-26.4" = _N9egZCfJ;
+        "neoforge-26.2" = _JumKKia5;
+        "neoforge-26.3" = _v9DCv53N;
+        "neoforge-26.4" = _TuwZ1BAS;
+        "neoforge-26.4.1" = _TuwZ1BAS;
         "fabric-1.20.1" = _F1hcjyjx;
         "pkg-0.1.1" = _Wbaj92iS;
         "pkg-0.1.3" = _of4jYx0I;
@@ -2133,7 +2152,8 @@ let
         "pkg-0.5.7" = _iC59z3DM;
         "pkg-0.5.7.1" = _Vzi992eK;
         "pkg-0.5.7.2" = _N9egZCfJ;
-        "default" = _N9egZCfJ;
+        "pkg-0.5.7.3" = _TuwZ1BAS;
+        "default" = _TuwZ1BAS;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "custom-battleroyale";

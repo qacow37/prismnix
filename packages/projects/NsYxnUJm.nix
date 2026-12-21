@@ -156,6 +156,11 @@ let
             "file" = "StellarityLite-3.0.5.12-26.3-experimental-v5.zip";
             "hash" = "sha512-wAVBoPB0d1wFumfPn/JU3JLDzlz4Hz9tQ2gZKgaBiOxVAfQBce5NqTAz120QikVwamISQx0jhNIsdrFbGokMUA==";
         };
+        _BoENKmvH = {
+            "id" = "BoENKmvH";
+            "file" = "stellarity-lite-3.0.5.13.jar";
+            "hash" = "sha512-SSWq5iS2/tmnWWko5XdkPWISsoTtbdLEdVosv/Up3swVQ7AQRpYMFgJYYRS7IBuHpCO+Lnq6Sn8LhU3TVOCEFw==";
+        };
     in {
         "KJ2EXHzQ" = _KJ2EXHzQ;
         "NTjpIPdB" = _NTjpIPdB;
@@ -188,6 +193,7 @@ let
         "R54I9JY3" = _R54I9JY3;
         "9nZyT3Y3" = _9nZyT3Y3;
         "RIJMRjwM" = _RIJMRjwM;
+        "BoENKmvH" = _BoENKmvH;
         "datapack-1.20.3" = _KJ2EXHzQ;
         "datapack-1.20.4" = _KJ2EXHzQ;
         "datapack-1.20" = _NTjpIPdB;
@@ -250,11 +256,12 @@ let
         "fabric-24w44a" = _ljSUjRyn;
         "fabric-24w45a" = _ljSUjRyn;
         "fabric-24w46a" = _ljSUjRyn;
-        "fabric-1.21.11" = _9nZyT3Y3;
-        "fabric-26.1" = _9nZyT3Y3;
-        "fabric-26.1.1" = _9nZyT3Y3;
-        "fabric-26.1.2" = _9nZyT3Y3;
-        "fabric-26.2" = _9nZyT3Y3;
+        "fabric-1.21.11" = _BoENKmvH;
+        "fabric-26.1" = _BoENKmvH;
+        "fabric-26.1.1" = _BoENKmvH;
+        "fabric-26.1.2" = _BoENKmvH;
+        "fabric-26.2" = _BoENKmvH;
+        "fabric-26.3" = _BoENKmvH;
         "forge-1.20" = _RhA8KiYU;
         "forge-1.20.1" = _RhA8KiYU;
         "forge-1.20.3" = _Dl0jrFU5;
@@ -283,11 +290,12 @@ let
         "forge-24w44a" = _ljSUjRyn;
         "forge-24w45a" = _ljSUjRyn;
         "forge-24w46a" = _ljSUjRyn;
-        "forge-1.21.11" = _9nZyT3Y3;
-        "forge-26.1" = _9nZyT3Y3;
-        "forge-26.1.1" = _9nZyT3Y3;
-        "forge-26.1.2" = _9nZyT3Y3;
-        "forge-26.2" = _9nZyT3Y3;
+        "forge-1.21.11" = _BoENKmvH;
+        "forge-26.1" = _BoENKmvH;
+        "forge-26.1.1" = _BoENKmvH;
+        "forge-26.1.2" = _BoENKmvH;
+        "forge-26.2" = _BoENKmvH;
+        "forge-26.3" = _BoENKmvH;
         "quilt-1.20" = _RhA8KiYU;
         "quilt-1.20.1" = _RhA8KiYU;
         "quilt-1.20.3" = _Dl0jrFU5;
@@ -316,11 +324,12 @@ let
         "quilt-24w44a" = _ljSUjRyn;
         "quilt-24w45a" = _ljSUjRyn;
         "quilt-24w46a" = _ljSUjRyn;
-        "quilt-1.21.11" = _9nZyT3Y3;
-        "quilt-26.1" = _9nZyT3Y3;
-        "quilt-26.1.1" = _9nZyT3Y3;
-        "quilt-26.1.2" = _9nZyT3Y3;
-        "quilt-26.2" = _9nZyT3Y3;
+        "quilt-1.21.11" = _BoENKmvH;
+        "quilt-26.1" = _BoENKmvH;
+        "quilt-26.1.1" = _BoENKmvH;
+        "quilt-26.1.2" = _BoENKmvH;
+        "quilt-26.2" = _BoENKmvH;
+        "quilt-26.3" = _BoENKmvH;
         "neoforge-1.21.4" = _ljSUjRyn;
         "neoforge-1.21" = _ljSUjRyn;
         "neoforge-1.21.1" = _ljSUjRyn;
@@ -345,11 +354,12 @@ let
         "neoforge-24w44a" = _ljSUjRyn;
         "neoforge-24w45a" = _ljSUjRyn;
         "neoforge-24w46a" = _ljSUjRyn;
-        "neoforge-1.21.11" = _9nZyT3Y3;
-        "neoforge-26.1" = _9nZyT3Y3;
-        "neoforge-26.1.1" = _9nZyT3Y3;
-        "neoforge-26.1.2" = _9nZyT3Y3;
-        "neoforge-26.2" = _9nZyT3Y3;
+        "neoforge-1.21.11" = _BoENKmvH;
+        "neoforge-26.1" = _BoENKmvH;
+        "neoforge-26.1.1" = _BoENKmvH;
+        "neoforge-26.1.2" = _BoENKmvH;
+        "neoforge-26.2" = _BoENKmvH;
+        "neoforge-26.3" = _BoENKmvH;
         "pkg-1.20.4" = _KJ2EXHzQ;
         "pkg-1.20.1" = _NTjpIPdB;
         "pkg-1.20.1+mod" = _RhA8KiYU;
@@ -380,7 +390,8 @@ let
         "pkg-3.0.5.12" = _R54I9JY3;
         "pkg-3.0.5.12+mod" = _9nZyT3Y3;
         "pkg-3.0.5.13" = _RIJMRjwM;
-        "default" = _RIJMRjwM;
+        "pkg-3.0.5.13+mod" = _BoENKmvH;
+        "default" = _BoENKmvH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stellarity-lite";

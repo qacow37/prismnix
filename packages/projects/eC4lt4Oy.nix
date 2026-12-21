@@ -416,6 +416,11 @@ let
             "file" = "lwjgl3ify-3.1.1.jar";
             "hash" = "sha512-n5qsLPvBGpcQ0jq7kd91Eal9WZp37VpxAuHJZWNUH3VnFn9fgFlPUT6ZwEKW4bN7DgqEHftI9ZyroxySTlrKOw==";
         };
+        _1MIid9aQ = {
+            "id" = "1MIid9aQ";
+            "file" = "lwjgl3ify-3.1.2.jar";
+            "hash" = "sha512-hsgS2iuRRsuBixhZPg2RtBd6PhTflXjer8xkx3bAkR/kKFcy9iN4sNE/lL3J4rmJtrIjAV+LLdb2Y+rN4hmrGw==";
+        };
     in {
         "WoudWjrD" = _WoudWjrD;
         "pSzRScA4" = _pSzRScA4;
@@ -500,7 +505,8 @@ let
         "OFfcU3Qo" = _OFfcU3Qo;
         "6zZkpySb" = _6zZkpySb;
         "QW9BoOQF" = _QW9BoOQF;
-        "forge-1.7.10" = _QW9BoOQF;
+        "1MIid9aQ" = _1MIid9aQ;
+        "forge-1.7.10" = _1MIid9aQ;
         "pkg-2.0.3" = _WoudWjrD;
         "pkg-2.0.4" = _pSzRScA4;
         "pkg-2.0.5" = _EWcB9XvA;
@@ -584,7 +590,8 @@ let
         "pkg-3.0.42" = _OFfcU3Qo;
         "pkg-3.1.0" = _6zZkpySb;
         "pkg-3.1.1" = _QW9BoOQF;
-        "default" = _QW9BoOQF;
+        "pkg-3.1.2" = _1MIid9aQ;
+        "default" = _1MIid9aQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "lwjgl3ify";

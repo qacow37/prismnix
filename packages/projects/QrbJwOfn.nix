@@ -81,6 +81,16 @@ let
             "file" = "ae2ltpp-forge-1.20.1-1.2.2-beta3.jar";
             "hash" = "sha512-xpTy6UAmGvEkIth343U8D0QRYGsHJsofOIds5GuQTZbJbDbe2KwDhAH6w5CSj0SXTotVOQSXb/PWx47dzVQA+Q==";
         };
+        _l7UDz3p2 = {
+            "id" = "l7UDz3p2";
+            "file" = "ae2ltpp-1.3.0-alpha+26.1.2.jar";
+            "hash" = "sha512-269ba0EDordHp19lQGiqPEDeh8VIfGy3mNtogKvif2eEKb+2cdEFZgOti1qaB2fmwPmSUxPDcto+7Tb1RoB4hw==";
+        };
+        _SCWx9upQ = {
+            "id" = "SCWx9upQ";
+            "file" = "ae2ltpp-forge-1.20.1-1.2.2.jar";
+            "hash" = "sha512-8ZMLHc6G7GiCVI0p4MyCb30e7SZGbWMf0g9/yRC8R3ZfS889MMS9quLR44Y6x1SPgPIMbIoYFIV6BrRI3qasfg==";
+        };
     in {
         "sHCYUdOr" = _sHCYUdOr;
         "iTehfd8X" = _iTehfd8X;
@@ -98,8 +108,11 @@ let
         "8Q5CInYx" = _8Q5CInYx;
         "8sYVXQuH" = _8sYVXQuH;
         "gGEBWmRX" = _gGEBWmRX;
+        "l7UDz3p2" = _l7UDz3p2;
+        "SCWx9upQ" = _SCWx9upQ;
         "neoforge-1.21.1" = _8sYVXQuH;
-        "forge-1.20.1" = _gGEBWmRX;
+        "neoforge-26.1.2" = _l7UDz3p2;
+        "forge-1.20.1" = _SCWx9upQ;
         "pkg-1.0.0" = _sHCYUdOr;
         "pkg-1.0.1" = _iTehfd8X;
         "pkg-1.1.1" = _lwX4Hpyv;
@@ -116,7 +129,9 @@ let
         "pkg-1.2.4-beta" = _8Q5CInYx;
         "pkg-1.2.4-beta2" = _8sYVXQuH;
         "pkg-1.2.2-beta3-forge.1.20.1" = _gGEBWmRX;
-        "default" = _gGEBWmRX;
+        "pkg-1.3.0-alpha+26.1.2" = _l7UDz3p2;
+        "pkg-1.2.2-forge.1.20.1" = _SCWx9upQ;
+        "default" = _SCWx9upQ;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ae2lt-packaged-pattern-provider";

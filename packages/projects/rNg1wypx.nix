@@ -221,6 +221,11 @@ let
             "file" = "pantrywork-0.13.0-forge-mc1201.jar";
             "hash" = "sha512-0fBdKRIGViRi/U1zGQMRAujoDdTNZvG1uBfYgg5Rnuo9m/5rtFLlTke51yryjZcL0yjN6TVqvRTHXJa9J5q5sg==";
         };
+        _olbBxBJf = {
+            "id" = "olbBxBJf";
+            "file" = "pantrywork-0.13.1-forge-mc1201.jar";
+            "hash" = "sha512-z9M/x2CdhwBny9asbq5h0uALQsUZwUcBAq024SYg72JjfIj2QPmjcwMSZbOt9hzuCrvIuafVlrlT1/4rFkuSjA==";
+        };
     in {
         "F9FSp4Rj" = _F9FSp4Rj;
         "sCFEz6LL" = _sCFEz6LL;
@@ -266,6 +271,7 @@ let
         "MTXa6LQN" = _MTXa6LQN;
         "PkJ7XHIl" = _PkJ7XHIl;
         "5oRR64z5" = _5oRR64z5;
+        "olbBxBJf" = _olbBxBJf;
         "neoforge-1.21.1" = _N38lROjS;
         "neoforge-26.1.2" = _PkJ7XHIl;
         "neoforge-26.2" = _PkJ7XHIl;
@@ -282,7 +288,7 @@ let
         "fabric-1.21.4" = _k2KFLFw1;
         "fabric-26.1.2" = _MTXa6LQN;
         "fabric-26.2" = _MTXa6LQN;
-        "forge-1.20.1" = _5oRR64z5;
+        "forge-1.20.1" = _olbBxBJf;
         "pkg-0.1.0" = _sCFEz6LL;
         "pkg-0.2.0+mc1.21.1" = _4yygEyyu;
         "pkg-0.2.0+mc1.21.x-fabric" = _sUEuUMNj;
@@ -326,7 +332,8 @@ let
         "pkg-0.13.0+mc26-fabric" = _MTXa6LQN;
         "pkg-0.13.0+mc26" = _PkJ7XHIl;
         "pkg-0.13.0+mc1.20.1-forge" = _5oRR64z5;
-        "default" = _5oRR64z5;
+        "pkg-0.13.1+mc1.20.1-forge" = _olbBxBJf;
+        "default" = _olbBxBJf;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "pantrywork";

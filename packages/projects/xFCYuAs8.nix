@@ -416,6 +416,16 @@ let
             "file" = "eg_particle_interactions-0.10.5+26.3-neoforge.jar";
             "hash" = "sha512-HAu+TxOvjP5aavKawdUwIumYKFyb+h/OJyHdwrxOdJ70jt5wJFtYoB6TT5rykYSMUnx9++KAkreEFjvtGG5zsg==";
         };
+        _MOvHYSNt = {
+            "id" = "MOvHYSNt";
+            "file" = "eg_particle_interactions-0.11.0+26.4-fabric.jar";
+            "hash" = "sha512-/ELlGAtn9uiK8ByWDP0wJzt6irOFsUGHyJb+zuHMH2XJehL3gJzBoXponZnJe3hK17RBkWXRXpHPIFM6duP1pw==";
+        };
+        _hIRidybh = {
+            "id" = "hIRidybh";
+            "file" = "eg_particle_interactions-0.11.0+26.4-neoforge.jar";
+            "hash" = "sha512-rWFQ9D2P6uerTQSPQhVDxhu9VOU4e7w51AGSDpUdCiN3HD7uNJ85IC84ZrlWDrTCkEnqB6y25mezaCBcU4bS/g==";
+        };
     in {
         "37Dtm30W" = _37Dtm30W;
         "8hQzt6lr" = _8hQzt6lr;
@@ -500,6 +510,8 @@ let
         "i7jOadv4" = _i7jOadv4;
         "wdwSEgcr" = _wdwSEgcr;
         "t1pfitvn" = _t1pfitvn;
+        "MOvHYSNt" = _MOvHYSNt;
+        "hIRidybh" = _hIRidybh;
         "neoforge-1.21" = _Js4y2r4d;
         "neoforge-1.21.1" = _Js4y2r4d;
         "neoforge-1.21.2" = _npB6Lsyx;
@@ -515,6 +527,8 @@ let
         "neoforge-26.1.2" = _ZcC4zXfk;
         "neoforge-26.2" = _ZcRyDX6w;
         "neoforge-26.3" = _t1pfitvn;
+        "neoforge-26.4" = _hIRidybh;
+        "neoforge-26.4.1" = _hIRidybh;
         "fabric-1.21" = _ACBroOz6;
         "fabric-1.21.1" = _d60OZdqy;
         "fabric-1.21.2" = _pWyYwTwu;
@@ -536,6 +550,8 @@ let
         "fabric-26.1.2" = _Iz5iGHbj;
         "fabric-26.2" = _dxxV3WRa;
         "fabric-26.3" = _wdwSEgcr;
+        "fabric-26.4" = _MOvHYSNt;
+        "fabric-26.4.1" = _MOvHYSNt;
         "quilt-1.21" = _DuNqZkaX;
         "quilt-1.21.1" = _DuNqZkaX;
         "quilt-1.21.2" = _pWyYwTwu;
@@ -596,7 +612,9 @@ let
         "pkg-0.10.4+26.3-fabric" = _i7jOadv4;
         "pkg-0.10.5+26.3-fabric" = _wdwSEgcr;
         "pkg-0.10.5+26.3-neoforge" = _t1pfitvn;
-        "default" = _t1pfitvn;
+        "pkg-0.11.0+26.4-fabric" = _MOvHYSNt;
+        "pkg-0.11.0+26.4-neoforge" = _hIRidybh;
+        "default" = _hIRidybh;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "particle-interactions";

@@ -16,15 +16,22 @@ let
             "file" = "wonderlandextras-2.0.0.jar";
             "hash" = "sha512-tHTXN3GSLPOTHVHWqxVlqKfcUmEclzmRufikJQhfekAvQWGiN1XEJ4h+Avy5B3aPTPnMYY9vwssasJkVEVKd5Q==";
         };
+        _ChBYCkz8 = {
+            "id" = "ChBYCkz8";
+            "file" = "wonderlandextras-2.1.0.jar";
+            "hash" = "sha512-n50jxZdkinDrh1Mi8QzX4FrS4BSWOdULLCegRX7glLu6SRaiZt6kuamLCiiQYKJqS2LjwnUJuWA/aT3lpLuC+g==";
+        };
     in {
         "QfogfjpK" = _QfogfjpK;
         "tfRDpk6W" = _tfRDpk6W;
         "7G3hK7rU" = _7G3hK7rU;
-        "forge-1.20.1" = _7G3hK7rU;
+        "ChBYCkz8" = _ChBYCkz8;
+        "forge-1.20.1" = _ChBYCkz8;
         "pkg-1.0.0" = _QfogfjpK;
         "pkg-1.1.0" = _tfRDpk6W;
         "pkg-2.0.0" = _7G3hK7rU;
-        "default" = _7G3hK7rU;
+        "pkg-2.1.0" = _ChBYCkz8;
+        "default" = _ChBYCkz8;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "wonderland-extras";

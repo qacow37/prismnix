@@ -876,6 +876,16 @@ let
             "file" = "Reactions-neoforge-0.9.4+26.4.jar";
             "hash" = "sha512-Qz0u5Xmc18c5r3BadQWYOYXynke20VbMu9eGoGemZMaCWYiuXtlWFQPEQc0b9myH3cmo9xH/Ox0fsaqnf6zCaA==";
         };
+        _bCvw5Yy2 = {
+            "id" = "bCvw5Yy2";
+            "file" = "Reactions-fabric-0.9.4+26.4.jar";
+            "hash" = "sha512-4RNmaaYJLuPFfz7E44uetEVNapVjxlGR4l5ZNeZfPQmgn4C8146Xp5S5xpjqiZaxYaTg0xnQ5fUOHtK2zWZmAg==";
+        };
+        _3tjvSvPr = {
+            "id" = "3tjvSvPr";
+            "file" = "Reactions-neoforge-0.9.4+26.4.jar";
+            "hash" = "sha512-RItfik5ulBO96rZpaMFBwfAF0a+vttqDmyv2BfjRWECM6ix4HXB0S4eXpwmUAZioA2mVNE/6/DHMUGVY8FFH7w==";
+        };
     in {
         "plaOeH7S" = _plaOeH7S;
         "9KA5jwTv" = _9KA5jwTv;
@@ -1052,6 +1062,8 @@ let
         "BXE7xnBF" = _BXE7xnBF;
         "vFkLpzT5" = _vFkLpzT5;
         "LZ0H5teM" = _LZ0H5teM;
+        "bCvw5Yy2" = _bCvw5Yy2;
+        "3tjvSvPr" = _3tjvSvPr;
         "fabric-1.21.11" = _flVfjLw2;
         "fabric-1.21.4" = _qc3ulRtT;
         "fabric-1.21.1" = _GdEIlatV;
@@ -1061,7 +1073,8 @@ let
         "fabric-26.1.2" = _CZ2lJTux;
         "fabric-26.2" = _PZYGYicY;
         "fabric-26.3" = _CdydLaP1;
-        "fabric-26.4" = _vFkLpzT5;
+        "fabric-26.4" = _bCvw5Yy2;
+        "fabric-26.4.1" = _bCvw5Yy2;
         "neoforge-1.21.11" = _XvtoK5Bn;
         "neoforge-1.21.4" = _ex242sBe;
         "neoforge-1.21.1" = _ziDJP7HJ;
@@ -1070,7 +1083,8 @@ let
         "neoforge-26.1.2" = _ADylAfxN;
         "neoforge-26.2" = _V0oepgAg;
         "neoforge-26.3" = _BXE7xnBF;
-        "neoforge-26.4" = _LZ0H5teM;
+        "neoforge-26.4" = _3tjvSvPr;
+        "neoforge-26.4.1" = _3tjvSvPr;
         "pkg-0.1.0" = _f6wDIr01;
         "pkg-0.2.0" = _aFDT7GMm;
         "pkg-0.3.0" = _QxSsLJ35;
@@ -1093,8 +1107,8 @@ let
         "pkg-0.9.3-server" = _U6TItvBk;
         "pkg-0.9.3" = _icyEvm96;
         "pkg-0.9.4-server" = _TLuTHKM7;
-        "pkg-0.9.4" = _LZ0H5teM;
-        "default" = _LZ0H5teM;
+        "pkg-0.9.4" = _3tjvSvPr;
+        "default" = _3tjvSvPr;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "playereactions";

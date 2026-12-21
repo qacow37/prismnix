@@ -1836,6 +1836,11 @@ let
             "file" = "appliedenergistics2-26.4.1-alpha.jar";
             "hash" = "sha512-wOy/7VPYD92DFU49fn8kEGYvE6UHN6mDqGvj9vSLcOXWWq4MHe3qE1qPfrHWF2S8/WqKpHlS09enSsQj4Yl+nQ==";
         };
+        _7Si4j5q4 = {
+            "id" = "7Si4j5q4";
+            "file" = "appliedenergistics2-26.1.16-beta.jar";
+            "hash" = "sha512-0R+cfaDJYnIMoEooo53wcBM9WgNNluwFNlfb84ZlHYfz12oFgig1oXC0RDJOrAn92LbabNnamzAxGDb5DGXV8w==";
+        };
     in {
         "OqkivEmV" = _OqkivEmV;
         "DZZbZnbH" = _DZZbZnbH;
@@ -2204,6 +2209,7 @@ let
         "xByGLM4z" = _xByGLM4z;
         "tKmqRaSn" = _tKmqRaSn;
         "4pgZQmq7" = _4pgZQmq7;
+        "7Si4j5q4" = _7Si4j5q4;
         "forge-1.18.1" = _LmtoNQhm;
         "forge-1.18.2" = _qBbqV301;
         "forge-1.19" = _aR5tGCcS;
@@ -2227,7 +2233,7 @@ let
         "neoforge-1.21" = _8hwSVt90;
         "neoforge-1.21.1" = _7Ac6mXbf;
         "neoforge-26.1-snapshot-1" = _85JEIVdn;
-        "neoforge-26.1.2" = _tKmqRaSn;
+        "neoforge-26.1.2" = _7Si4j5q4;
         "neoforge-26.2" = _XC5aMAdH;
         "neoforge-26.3" = _xByGLM4z;
         "neoforge-26.4.1" = _4pgZQmq7;
@@ -2565,7 +2571,8 @@ let
         "pkg-26.3.3-alpha" = _xByGLM4z;
         "pkg-26.1.15-beta" = _tKmqRaSn;
         "pkg-26.4.1-alpha" = _4pgZQmq7;
-        "default" = _4pgZQmq7;
+        "pkg-26.1.16-beta" = _7Si4j5q4;
+        "default" = _7Si4j5q4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ae2";

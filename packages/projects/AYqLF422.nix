@@ -171,6 +171,16 @@ let
             "file" = "hand26.4.jar";
             "hash" = "sha512-RylKvB4g2xUWTo8KOH6vEqN4larnHAqVwi2vktx9jairZ8w2z7yN4u5mZR77HoWTUZmRUU41dZbY96aDS+ht1A==";
         };
+        _EeTdV0Kh = {
+            "id" = "EeTdV0Kh";
+            "file" = "hand26.4.1.jar";
+            "hash" = "sha512-DoKFCwNZYx0KEloi0qGRwbICzjw0q32u3kS2bR5UKIl8+8cil/TQwwTnXQXnmWg5Rx1j3g5SNh4h992eyPVUTA==";
+        };
+        _TLrLcIVt = {
+            "id" = "TLrLcIVt";
+            "file" = "zhuravelviewhand26.4.1.jar";
+            "hash" = "sha512-zDAYjNb3zg5QRcrdderQvd/aI1klieszlAzl4YJ4rdfYyooLrPsV3MDNZRdq3T4Ir/HFbkavgiPlLYHOQFyiyg==";
+        };
     in {
         "vtp8HJHM" = _vtp8HJHM;
         "XGeXFNDA" = _XGeXFNDA;
@@ -206,6 +216,8 @@ let
         "KwArUhL3" = _KwArUhL3;
         "pZyMsqRr" = _pZyMsqRr;
         "RS6ODII6" = _RS6ODII6;
+        "EeTdV0Kh" = _EeTdV0Kh;
+        "TLrLcIVt" = _TLrLcIVt;
         "fabric-1.21.11" = _vtp8HJHM;
         "fabric-26.1" = _XGeXFNDA;
         "fabric-26.1.1" = _OoLXQIIz;
@@ -230,6 +242,7 @@ let
         "fabric-1.21.9" = _TZwbJMoL;
         "fabric-1.21.10" = _OYXJAhgk;
         "fabric-26.4" = _pZyMsqRr;
+        "fabric-26.4.1" = _TLrLcIVt;
         "neoforge-1.21.11" = _qXsXFBTm;
         "neoforge-26.3" = _4i8b1t1r;
         "neoforge-26.2" = _cHibrRD1;
@@ -239,9 +252,11 @@ let
         "neoforge-1.21.1" = _mnW2Lzoc;
         "neoforge-1.20.1" = _YSUNS2R2;
         "neoforge-26.4" = _RS6ODII6;
+        "neoforge-26.4.1" = _EeTdV0Kh;
         "forge-26.3" = _KwArUhL3;
-        "pkg-1.0" = _RS6ODII6;
-        "default" = _RS6ODII6;
+        "pkg-1.0" = _TLrLcIVt;
+        "pkg-1.0.1" = _EeTdV0Kh;
+        "default" = _TLrLcIVt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "zhuravel-handview";

@@ -121,6 +121,21 @@ let
             "file" = "craftandfind-1.4.0-forge-1.20.1.jar";
             "hash" = "sha512-mHNWahhk6IV1rAbLv3WRJ3O3z/HCyNahD75fBC/Jj4XYEsuA7qsuAlvdwL4xlnLG7mlSovji4+fVl3/ClVuH7Q==";
         };
+        _S8GwVXIh = {
+            "id" = "S8GwVXIh";
+            "file" = "craftandfind-1.5.0-fabric-1.21.1.jar";
+            "hash" = "sha512-oKiEoMILHgOG98kuBzWqcZS/3jSk39Yr+oPA39CXR0PlAtnzycmAU4abv+CHXYFdbjK7RcfrUQ3dKwF4UXQm+w==";
+        };
+        _mK8dmd8C = {
+            "id" = "mK8dmd8C";
+            "file" = "craftandfind-1.5.0-neoforge-1.21.1.jar";
+            "hash" = "sha512-BWVrP4oyyxHSfkXMvuJDGZZfiAEiOi75yMnDXqdU3EvA1ipXOM9jmmtk86UEu24Uit+QOpqtehnNX+uk6OiRUw==";
+        };
+        _13bZSQvE = {
+            "id" = "13bZSQvE";
+            "file" = "craftandfind-1.5.0-forge-1.20.1.jar";
+            "hash" = "sha512-OnnzCQT+JLIV5tbgqijFMr5nzutp7XPLzclG36wWu0YPkhJ/Jv+YK55vNqTy6N8I1fWzeNVL1L6pKjWw0fLeiQ==";
+        };
     in {
         "NBmBLMIz" = _NBmBLMIz;
         "i0xdNkrU" = _i0xdNkrU;
@@ -146,9 +161,12 @@ let
         "WoflUVkR" = _WoflUVkR;
         "ESQZ7Vrx" = _ESQZ7Vrx;
         "1ywKn5O6" = _1ywKn5O6;
-        "forge-1.20.1" = _1ywKn5O6;
-        "neoforge-1.21.1" = _ESQZ7Vrx;
-        "fabric-1.21.1" = _WoflUVkR;
+        "S8GwVXIh" = _S8GwVXIh;
+        "mK8dmd8C" = _mK8dmd8C;
+        "13bZSQvE" = _13bZSQvE;
+        "forge-1.20.1" = _13bZSQvE;
+        "neoforge-1.21.1" = _mK8dmd8C;
+        "fabric-1.21.1" = _S8GwVXIh;
         "pkg-1.0.0-forge-1.20.1" = _NBmBLMIz;
         "pkg-1.0.0-neoforge-1.21.1" = _i0xdNkrU;
         "pkg-1.0.0-fabric-1.21.1" = _icUxXHMe;
@@ -173,7 +191,10 @@ let
         "pkg-1.4.0-fabric-1.21.1" = _WoflUVkR;
         "pkg-1.4.0-neoforge-1.21.1" = _ESQZ7Vrx;
         "pkg-1.4.0-forge-1.20.1" = _1ywKn5O6;
-        "default" = _1ywKn5O6;
+        "pkg-1.5.0-fabric-1.21.1" = _S8GwVXIh;
+        "pkg-1.5.0-neoforge-1.21.1" = _mK8dmd8C;
+        "pkg-1.5.0-forge-1.20.1" = _13bZSQvE;
+        "default" = _13bZSQvE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craft-find";

@@ -126,6 +126,11 @@ let
             "file" = "SkyBlock Enchanted Books.zip";
             "hash" = "sha512-Q7scFjtnLNGveVRkL654OUs4W7drMR2WFodb7GMqZIaSPgfrnftYCdt4p18tgQ/hsdmum6H+SnjSLPWZIQ8eqg==";
         };
+        _Nw4iWfgi = {
+            "id" = "Nw4iWfgi";
+            "file" = "SkyBlock Enchanted Books.zip";
+            "hash" = "sha512-3EFaxaW5hL09kroJWgUcCsuvwj4wThAmpOkrIXyfLcjCr4ElpDHtHV/fF0HDmhpENAwwtUn95Pjvp4vRzedQDw==";
+        };
     in {
         "PKKfmwSq" = _PKKfmwSq;
         "FSVl1mdu" = _FSVl1mdu;
@@ -152,6 +157,7 @@ let
         "WlW962C6" = _WlW962C6;
         "oU6JSS7i" = _oU6JSS7i;
         "wzAE0jIs" = _wzAE0jIs;
+        "Nw4iWfgi" = _Nw4iWfgi;
         "minecraft-1.8.9" = _J3LCuP2G;
         "minecraft-1.21" = _6YYp7Jhz;
         "minecraft-1.21.5" = _wzAE0jIs;
@@ -161,10 +167,13 @@ let
         "minecraft-1.21.9" = _wzAE0jIs;
         "minecraft-1.21.10" = _wzAE0jIs;
         "minecraft-1.21.11" = _wzAE0jIs;
-        "minecraft-26.1" = _wzAE0jIs;
-        "minecraft-26.1.1" = _wzAE0jIs;
-        "minecraft-26.1.2" = _wzAE0jIs;
-        "minecraft-26.2" = _wzAE0jIs;
+        "minecraft-26.1" = _Nw4iWfgi;
+        "minecraft-26.1.1" = _Nw4iWfgi;
+        "minecraft-26.1.2" = _Nw4iWfgi;
+        "minecraft-26.2" = _Nw4iWfgi;
+        "minecraft-26.4.1" = _Nw4iWfgi;
+        "minecraft-26.4" = _Nw4iWfgi;
+        "minecraft-26.3" = _Nw4iWfgi;
         "pkg-v1.0" = _PKKfmwSq;
         "pkg-v1.1" = _FSVl1mdu;
         "pkg-v2.0" = _BMx6PCwN;
@@ -190,7 +199,8 @@ let
         "pkg-v4.6" = _WlW962C6;
         "pkg-v4.7" = _oU6JSS7i;
         "pkg-v4.8" = _wzAE0jIs;
-        "default" = _wzAE0jIs;
+        "pkg-v4.9" = _Nw4iWfgi;
+        "default" = _Nw4iWfgi;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "hypixel-skyblock-enchanted-books";

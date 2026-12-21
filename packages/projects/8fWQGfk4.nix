@@ -161,6 +161,16 @@ let
             "file" = "immortality-mod-1.4.jar";
             "hash" = "sha512-AyFV/8GDWv5/ZHnmE0xXOQqrTUgqqkQnubffoDx5lH5d9TmHCwFHuF0u+VyfaTr9xe5RisGtkVzYc+2ea7cZuA==";
         };
+        _3dQuwW7G = {
+            "id" = "3dQuwW7G";
+            "file" = "immortality-mod-FABRIC-26.4.1-1.2.jar";
+            "hash" = "sha512-5AkoDtbtVA2kFT7tM9m33MzMGRoa/kljrzYjuwsdjOVdz71V5MnD9a4wKmLEDuXcl1M0e2a+ZlT5en0KulG0LQ==";
+        };
+        _PEAoXVws = {
+            "id" = "PEAoXVws";
+            "file" = "immortality-mod-NEOFORGE-26.4.1-1.4.jar";
+            "hash" = "sha512-NOGkQMJ7719zylLUIAs/QLdgwQOE1QbUHFZboGcOJfLZpB/sskpYF0S3pyctlCpfnFm2wkJAdXfRwXBtGPFL+g==";
+        };
     in {
         "xDqyFzat" = _xDqyFzat;
         "rweIWocF" = _rweIWocF;
@@ -194,6 +204,8 @@ let
         "ZpaRwVA0" = _ZpaRwVA0;
         "HTPCcCln" = _HTPCcCln;
         "1SqlfOMA" = _1SqlfOMA;
+        "3dQuwW7G" = _3dQuwW7G;
+        "PEAoXVws" = _PEAoXVws;
         "forge-1.20.1" = _VaapbWUB;
         "forge-1.19.2" = _FM1Lw0n7;
         "forge-1.18.2" = _73lhMMom;
@@ -204,6 +216,7 @@ let
         "neoforge-1.21.5" = _FYW13e4D;
         "neoforge-1.21.8" = _BPbmFB1g;
         "neoforge-26.3" = _1SqlfOMA;
+        "neoforge-26.4.1" = _PEAoXVws;
         "fabric-1.21.5" = _VNGpC1QH;
         "fabric-1.20.1" = _1SHqdfo4;
         "fabric-1.21.10" = _JAxrz0Y6;
@@ -213,15 +226,16 @@ let
         "fabric-26.1.2" = _T8G7rPeH;
         "fabric-26.2" = _ZpaRwVA0;
         "fabric-26.3" = _HTPCcCln;
+        "fabric-26.4.1" = _3dQuwW7G;
         "pkg-1.2.4" = _WKJiFUST;
         "pkg-1.3" = _BPbmFB1g;
         "pkg-1.0.0" = _SpcELdoZ;
         "pkg-1.0.1" = _sOqNPaWi;
-        "pkg-1.4" = _1SqlfOMA;
+        "pkg-1.4" = _PEAoXVws;
         "pkg-1.1" = _GrIG81EP;
         "pkg-1.1.1" = _Ftuy0NrQ;
-        "pkg-1.2" = _HTPCcCln;
-        "default" = _1SqlfOMA;
+        "pkg-1.2" = _3dQuwW7G;
+        "default" = _PEAoXVws;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "immortality-mod";

@@ -341,6 +341,16 @@ let
             "file" = "electricmace-neoforge-26.2-1.10.3.jar";
             "hash" = "sha512-Zko0WPyVwArYupVmotlcXVvY1He21huY9sEj2o+xf8J4qU0eszytYUwebAKu5zm4kKHT68IIgMa7iQo0ojpoEA==";
         };
+        _PpNP2Ivh = {
+            "id" = "PpNP2Ivh";
+            "file" = "electricmace-fabric-26.4-1.11.jar";
+            "hash" = "sha512-g3qre25kgZqoXysehsoKlLtdfOeYrZfVa/7Q6WTcXnaaVTiZILgdyZIKELS0vnkpCKmRqXaTuDB/VWOXKSktuA==";
+        };
+        _OYj6u9AC = {
+            "id" = "OYj6u9AC";
+            "file" = "electricmace-neoforge-26.4-1.11.jar";
+            "hash" = "sha512-3Xy/TTzOEj3dBecRWf/8OuWO96wffrCN8pdt7ZMX3vspuHFmVQzLZASnqFOAPBxiCYFJVj4AQz5sAvHM5QHHTQ==";
+        };
     in {
         "rIht4JMS" = _rIht4JMS;
         "rOBDFrbA" = _rOBDFrbA;
@@ -410,6 +420,8 @@ let
         "uKeQq42z" = _uKeQq42z;
         "catzgn6s" = _catzgn6s;
         "SnKryTJS" = _SnKryTJS;
+        "PpNP2Ivh" = _PpNP2Ivh;
+        "OYj6u9AC" = _OYj6u9AC;
         "fabric-24w11a" = _rIht4JMS;
         "fabric-24w12a" = _rIht4JMS;
         "fabric-24w13a" = _rOBDFrbA;
@@ -430,6 +442,8 @@ let
         "fabric-26.1.1" = _91CqaiMU;
         "fabric-26.1.2" = _91CqaiMU;
         "fabric-26.2" = _catzgn6s;
+        "fabric-26.4.1" = _PpNP2Ivh;
+        "fabric-26.4" = _PpNP2Ivh;
         "quilt-1.21" = _pmDZ9zDd;
         "quilt-1.21.1" = _pmDZ9zDd;
         "quilt-1.21.2" = _eLyuhNzQ;
@@ -446,6 +460,8 @@ let
         "quilt-26.1.1" = _91CqaiMU;
         "quilt-26.1.2" = _91CqaiMU;
         "quilt-26.2" = _catzgn6s;
+        "quilt-26.4.1" = _PpNP2Ivh;
+        "quilt-26.4" = _PpNP2Ivh;
         "neoforge-1.21" = _YSivaC6u;
         "neoforge-1.21.1" = _YSivaC6u;
         "neoforge-1.21.2" = _ylKXDacn;
@@ -463,6 +479,8 @@ let
         "neoforge-26.1.2" = _wOhf8s5w;
         "neoforge-26.2" = _SnKryTJS;
         "neoforge-26.3" = _SnKryTJS;
+        "neoforge-26.4.1" = _OYj6u9AC;
+        "neoforge-26.4" = _OYj6u9AC;
         "pkg-0.1" = _rIht4JMS;
         "pkg-0.2" = _rOBDFrbA;
         "pkg-0.3" = _2idw4fFr;
@@ -488,7 +506,8 @@ let
         "pkg-1.8.4" = _CUtHygBG;
         "pkg-1.7.3" = _lWlNUuBN;
         "pkg-1.10.3" = _SnKryTJS;
-        "default" = _SnKryTJS;
+        "pkg-1.11" = _OYj6u9AC;
+        "default" = _OYj6u9AC;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "electric-mace";

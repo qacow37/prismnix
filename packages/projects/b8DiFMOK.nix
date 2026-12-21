@@ -701,6 +701,11 @@ let
             "file" = "Satsu_iron_man_addon-3.14.0.jar";
             "hash" = "sha512-m/DBEm0wwepo0f1weRfmVoAmvYkHi/UXPw9fp6Frmf8+PZoSjep8KW6hZDgGU/Pio0YyVDAlncrbUfGbiQqI6A==";
         };
+        _roLX8TX9 = {
+            "id" = "roLX8TX9";
+            "file" = "Satsu_iron_man_addon-3.14.1.jar";
+            "hash" = "sha512-4a0DjQll1O9dPd7kSvhsrCrhfqUc5QgxVGSEbEv7chfBImjoHiG/petpGLc4A+IgTb+xw6Ee7uTsBFtt5zXi0A==";
+        };
     in {
         "x4Pwhgad" = _x4Pwhgad;
         "iWS5WdPk" = _iWS5WdPk;
@@ -842,8 +847,9 @@ let
         "hnuDm2rw" = _hnuDm2rw;
         "caqmv4gy" = _caqmv4gy;
         "rcgUDRU4" = _rcgUDRU4;
+        "roLX8TX9" = _roLX8TX9;
         "fabric-1.20.1" = _6PqTi057;
-        "forge-1.20.1" = _rcgUDRU4;
+        "forge-1.20.1" = _roLX8TX9;
         "pkg-2.0.0" = _x4Pwhgad;
         "pkg-2.2.3" = _iWS5WdPk;
         "pkg-2.2.4" = _gS9d08ps;
@@ -940,7 +946,8 @@ let
         "pkg-3.13.1" = _hnuDm2rw;
         "pkg-3.13.2" = _caqmv4gy;
         "pkg-3.14.0" = _rcgUDRU4;
-        "default" = _rcgUDRU4;
+        "pkg-3.14.1" = _roLX8TX9;
+        "default" = _roLX8TX9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "satsu-iron-man-addon";

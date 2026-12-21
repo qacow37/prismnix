@@ -46,6 +46,11 @@ let
             "file" = "unlimited-combination-enchantment-1.4.0.jar";
             "hash" = "sha512-gJAxTt0jOzJjhKAR6RttnODDR+dgiXgsZ2pefoe7RhYP0Bt8TvMA/iKft7H6EuIAsVvH+9QOl/9a+N+UVH736A==";
         };
+        _dpPDnSJW = {
+            "id" = "dpPDnSJW";
+            "file" = "unlimited-combination-enchantment-1.5.0.jar";
+            "hash" = "sha512-x+W9jXLCPANotZUGR8NIqmnjaNzZPzxJA4xGEOFJjlkZLjbpSatKSsKJ3EyegKcpq2rm1Vy4hgDxoVc5i40RaQ==";
+        };
     in {
         "BtdYjZVK" = _BtdYjZVK;
         "utSgiek9" = _utSgiek9;
@@ -56,6 +61,7 @@ let
         "6CHyKLsl" = _6CHyKLsl;
         "dOPFp2qr" = _dOPFp2qr;
         "RmvcfbI2" = _RmvcfbI2;
+        "dpPDnSJW" = _dpPDnSJW;
         "fabric-1.21" = _BtdYjZVK;
         "fabric-1.21.1" = _BtdYjZVK;
         "fabric-1.21.2" = _BtdYjZVK;
@@ -85,6 +91,8 @@ let
         "fabric-26.1.2" = _6CHyKLsl;
         "fabric-26.2" = _dOPFp2qr;
         "fabric-26.3" = _RmvcfbI2;
+        "fabric-26.4.1" = _dpPDnSJW;
+        "fabric-26.4" = _dpPDnSJW;
         "pkg-1.0.0" = _BtdYjZVK;
         "pkg-1.1.0" = _utSgiek9;
         "pkg-0.8.0" = _pyICuqn0;
@@ -94,7 +102,8 @@ let
         "pkg-1.2.0" = _6CHyKLsl;
         "pkg-1.3.0" = _dOPFp2qr;
         "pkg-1.4.0" = _RmvcfbI2;
-        "default" = _RmvcfbI2;
+        "pkg-1.5.0" = _dpPDnSJW;
+        "default" = _dpPDnSJW;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "unlimited-combination-enchantment-(uce)";

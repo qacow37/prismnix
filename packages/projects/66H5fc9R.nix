@@ -161,6 +161,16 @@ let
             "file" = "dyedflames-v26.4.1-mc26.4.x+fabric.jar";
             "hash" = "sha512-OZLvFqx7fXCD+laQz2E4hceFaQ58LjEZ01MAQSwApLWc1k5DxwvL1nMEHmiXVi16dA0nWZbzmN5TN2KKOkAz8A==";
         };
+        _3EoNlaDf = {
+            "id" = "3EoNlaDf";
+            "file" = "dyedflames-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-h3ldy2EAIwB4jR4RYEMPMlyUgbZCrWtxld7vwMScqn23jMtUQxOUOVs5VQZIBUk+JQkQOy5RBl2nZI4q7qyBOw==";
+        };
+        _EpBwW3si = {
+            "id" = "EpBwW3si";
+            "file" = "dyedflames-v26.4.2-mc26.4.x+fabric.jar";
+            "hash" = "sha512-d2hzGb0GmX3RnPwDqZJ2drpJuiX3UFELug08Obq4jANIiC8Fh4LXjqj9ZoHRScdaTnTZhOlvLY0UOiiZp49iHw==";
+        };
     in {
         "4Fqx6ubW" = _4Fqx6ubW;
         "LIEmL7R2" = _LIEmL7R2;
@@ -194,6 +204,8 @@ let
         "wjzN0hty" = _wjzN0hty;
         "MkSps0jL" = _MkSps0jL;
         "vE9i0Nhy" = _vE9i0Nhy;
+        "3EoNlaDf" = _3EoNlaDf;
+        "EpBwW3si" = _EpBwW3si;
         "fabric-1.21.4" = _4Fqx6ubW;
         "fabric-1.21.5" = _qhsZGuci;
         "fabric-1.21.1" = _6Hojerfo;
@@ -207,7 +219,8 @@ let
         "fabric-26.1.2" = _UvwWE1Q2;
         "fabric-26.2" = _S9zWBTOW;
         "fabric-26.3" = _SwzR0jXI;
-        "fabric-26.4" = _vE9i0Nhy;
+        "fabric-26.4" = _EpBwW3si;
+        "fabric-26.4.1" = _EpBwW3si;
         "neoforge-1.21.4" = _LIEmL7R2;
         "neoforge-1.21.5" = _PIopsacc;
         "neoforge-1.21.1" = _HcqOZDaC;
@@ -221,7 +234,8 @@ let
         "neoforge-26.1.2" = _pSoY9whe;
         "neoforge-26.2" = _6rLJzbE6;
         "neoforge-26.3" = _sG4bXNnZ;
-        "neoforge-26.4" = _MkSps0jL;
+        "neoforge-26.4" = _3EoNlaDf;
+        "neoforge-26.4.1" = _3EoNlaDf;
         "pkg-v21.4.0-1.21.4-Fabric" = _4Fqx6ubW;
         "pkg-v21.4.0-1.21.4-NeoForge" = _LIEmL7R2;
         "pkg-v21.5.0-1.21.5-Fabric" = _qhsZGuci;
@@ -244,7 +258,8 @@ let
         "pkg-26.3.1" = _SwzR0jXI;
         "pkg-26.4.0" = _wjzN0hty;
         "pkg-26.4.1" = _vE9i0Nhy;
-        "default" = _vE9i0Nhy;
+        "pkg-26.4.2" = _EpBwW3si;
+        "default" = _EpBwW3si;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "dyed-flames";

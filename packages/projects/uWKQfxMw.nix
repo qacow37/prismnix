@@ -71,6 +71,36 @@ let
             "file" = "auto-totem-3.0.0+26.4.jar";
             "hash" = "sha512-q4v/VOi5iI/Bks2GtTM3BioQ+LavZmmM/bjmL9zGhrgqWXdiH7kussai6VIFHnx7fBV3csyxKbPleDD4myduog==";
         };
+        _A28kMZbW = {
+            "id" = "A28kMZbW";
+            "file" = "AutoTotem+ 1.21.9 3.2.0.jar";
+            "hash" = "sha512-fESq20QXYwzydeEchzUCDX+M6waYEWBRyT4ilgtIWxi+1DXvb6+vv92lfPV7qv0R4bPGR+qo240fFYUJsQH9xw==";
+        };
+        _puMLJeeI = {
+            "id" = "puMLJeeI";
+            "file" = "AutoTotem+ 1.21.11 3.2.0.jar";
+            "hash" = "sha512-q+a05jRJhzx6V3pc+DP4FFXe05XjQiTzw7tETuEOWulLmpSvxniLs9GIKBJiJbsNJ4dkG9JWA0Io48RBJOBukQ==";
+        };
+        _tLJvcLwP = {
+            "id" = "tLJvcLwP";
+            "file" = "AutoTotem+ 26.1 3.2.0.jar";
+            "hash" = "sha512-JOQvrKC3vHUJb/vzHs+vNqdbgE1U239oIda4MRZ2RT1IaQDzswUnk4iGwZQfwgr5g550Zwsty7zWN1symBIjkg==";
+        };
+        _IBrZeGlp = {
+            "id" = "IBrZeGlp";
+            "file" = "AutoTotem+ 26.2 3.2.0.jar";
+            "hash" = "sha512-S+trfl4wQz1ChwpwEEP4XXuQogDnRk89EAp08d6CTK6U0XfkPW08WUQEy6sagHhyz5Yncgl9zgLIyyvaEePT3Q==";
+        };
+        _axlYEqhp = {
+            "id" = "axlYEqhp";
+            "file" = "AutoTotem+ 26.3 3.2.0.jar";
+            "hash" = "sha512-fbZTD4Y6PNZj02MlfkdxblE5VnSrtqFc6uDxurjwKAI+lh5WhZfi/d3Qe7inT72vlfCHg/nlu8wN+Xx2VWwESg==";
+        };
+        _a8D3bnK3 = {
+            "id" = "a8D3bnK3";
+            "file" = "AutoTotem+ 26.4 3.2.0.jar";
+            "hash" = "sha512-zUN3sYM9ha9Rchr0pLNWINHxr5d0UsIgdKF4gVPOR5SHhEEx0ANsNAP93cEVy6lhV7YbmsLHJiHIcobGBatNNA==";
+        };
     in {
         "FdrBPDff" = _FdrBPDff;
         "Xrx6ZE93" = _Xrx6ZE93;
@@ -86,24 +116,31 @@ let
         "4Gzl33QZ" = _4Gzl33QZ;
         "VhGE0Y6M" = _VhGE0Y6M;
         "fnaIC1D9" = _fnaIC1D9;
-        "fabric-1.21" = _f2B2TMKI;
-        "fabric-1.21.1" = _f2B2TMKI;
-        "fabric-1.21.2" = _f2B2TMKI;
-        "fabric-1.21.3" = _f2B2TMKI;
-        "fabric-1.21.4" = _f2B2TMKI;
-        "fabric-1.21.5" = _f2B2TMKI;
-        "fabric-1.21.6" = _f2B2TMKI;
-        "fabric-1.21.7" = _f2B2TMKI;
-        "fabric-1.21.8" = _f2B2TMKI;
-        "fabric-1.21.9" = _f2B2TMKI;
-        "fabric-1.21.10" = _v4tn2ayi;
-        "fabric-1.21.11" = _v4tn2ayi;
-        "fabric-26.1" = _IArmy7vz;
-        "fabric-26.1.1" = _IArmy7vz;
-        "fabric-26.1.2" = _IArmy7vz;
-        "fabric-26.2" = _4Gzl33QZ;
-        "fabric-26.3" = _VhGE0Y6M;
-        "fabric-26.4" = _fnaIC1D9;
+        "A28kMZbW" = _A28kMZbW;
+        "puMLJeeI" = _puMLJeeI;
+        "tLJvcLwP" = _tLJvcLwP;
+        "IBrZeGlp" = _IBrZeGlp;
+        "axlYEqhp" = _axlYEqhp;
+        "a8D3bnK3" = _a8D3bnK3;
+        "fabric-1.21" = _A28kMZbW;
+        "fabric-1.21.1" = _A28kMZbW;
+        "fabric-1.21.2" = _A28kMZbW;
+        "fabric-1.21.3" = _A28kMZbW;
+        "fabric-1.21.4" = _A28kMZbW;
+        "fabric-1.21.5" = _A28kMZbW;
+        "fabric-1.21.6" = _A28kMZbW;
+        "fabric-1.21.7" = _A28kMZbW;
+        "fabric-1.21.8" = _A28kMZbW;
+        "fabric-1.21.9" = _A28kMZbW;
+        "fabric-1.21.10" = _puMLJeeI;
+        "fabric-1.21.11" = _puMLJeeI;
+        "fabric-26.1" = _tLJvcLwP;
+        "fabric-26.1.1" = _tLJvcLwP;
+        "fabric-26.1.2" = _tLJvcLwP;
+        "fabric-26.2" = _IBrZeGlp;
+        "fabric-26.3" = _axlYEqhp;
+        "fabric-26.4" = _a8D3bnK3;
+        "fabric-26.4.1" = _a8D3bnK3;
         "pkg-1.3.3" = _FdrBPDff;
         "pkg-1.9.2" = _Xrx6ZE93;
         "pkg-00" = _v5YSEA7o;
@@ -118,7 +155,13 @@ let
         "pkg-3.0.0+26.2" = _4Gzl33QZ;
         "pkg-3.0.0+26.3" = _VhGE0Y6M;
         "pkg-3.0.0+26.4" = _fnaIC1D9;
-        "default" = _fnaIC1D9;
+        "pkg-3.2.0+1.21.0-9" = _A28kMZbW;
+        "pkg-3.2.0+1.21.10-11" = _puMLJeeI;
+        "pkg-3.2.0+26.1.x" = _tLJvcLwP;
+        "pkg-3.2.0+26.2" = _IBrZeGlp;
+        "pkg-3.2.0+26.3" = _axlYEqhp;
+        "pkg-3.2.0+26.4.x" = _a8D3bnK3;
+        "default" = _a8D3bnK3;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "autototem+";

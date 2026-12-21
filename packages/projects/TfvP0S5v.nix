@@ -296,6 +296,11 @@ let
             "file" = "ts_multitools-neoforge-mc26.4-1.3.0.jar";
             "hash" = "sha512-QsUuYPMTU0b0Z4qhTmmjfNXQeuqtRNzDc6D5BWQUAzqhRkdUPOFui4chorNjJqPIoFs/eJNkyfLkxaNGLtG/FQ==";
         };
+        _gGPv7CF9 = {
+            "id" = "gGPv7CF9";
+            "file" = "ts_multitools-neoforge-mc26.4-1.3.1.jar";
+            "hash" = "sha512-nhATInJ4q5LKWLle957hPwjKTJ6smr6JQZUP2JZo8SQdH/i3t1NSjXNOP4iuWZITrz4L9SBHt7uFCg/NSwQOHQ==";
+        };
     in {
         "Q7ZCbZOa" = _Q7ZCbZOa;
         "K81cpHdj" = _K81cpHdj;
@@ -356,6 +361,7 @@ let
         "XEQRO4xg" = _XEQRO4xg;
         "WXfnth5G" = _WXfnth5G;
         "p6QZpfqR" = _p6QZpfqR;
+        "gGPv7CF9" = _gGPv7CF9;
         "fabric-1.21.8" = _6yZRAQI5;
         "fabric-1.21.9" = _GL4T8ExD;
         "fabric-1.21.10" = _GL4T8ExD;
@@ -374,7 +380,8 @@ let
         "neoforge-26.2" = _gQYAvI9q;
         "neoforge-1.21.1" = _rGJtPo7i;
         "neoforge-26.3" = _XEQRO4xg;
-        "neoforge-26.4" = _p6QZpfqR;
+        "neoforge-26.4" = _gGPv7CF9;
+        "neoforge-26.4.1" = _gGPv7CF9;
         "forge-1.20.1" = _BmvuDrFR;
         "pkg-0.1.0" = _Q7ZCbZOa;
         "pkg-0.2.0" = _K81cpHdj;
@@ -433,7 +440,8 @@ let
         "pkg-1.3.0+26.3-neoforge" = _XEQRO4xg;
         "pkg-1.3.0+26.4-fabric" = _WXfnth5G;
         "pkg-1.3.0+26.4-neoforge" = _p6QZpfqR;
-        "default" = _p6QZpfqR;
+        "pkg-1.3.1+26.4-neoforge" = _gGPv7CF9;
+        "default" = _gGPv7CF9;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "ts-multitools";

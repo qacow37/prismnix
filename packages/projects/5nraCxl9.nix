@@ -576,6 +576,21 @@ let
             "file" = "slabbed-0.8.0-alpha+1.20.1-forge-all.jar";
             "hash" = "sha512-ZXTNm83OUnXrAUheNPIkooGYrX7wvlXOyp70QnEfzOqUbdFmR156r4KW3tVLxrVzxaxHCgBnpzZjCFTibKmmAA==";
         };
+        _Iz7MTdFy = {
+            "id" = "Iz7MTdFy";
+            "file" = "slabbed-0.9.0-alpha+26.2-26.3.jar";
+            "hash" = "sha512-bEjZetasoOd4JjZ9ZrdecBEhcTvKYVr0hkUjg3PizIwrAKwXtzl+mWdNOxWvqRWxPT0ekDML7ut0YfrZeHTNkg==";
+        };
+        _CKjxvVFN = {
+            "id" = "CKjxvVFN";
+            "file" = "slabbed-0.8.2-alpha+1.21.1-fabric.jar";
+            "hash" = "sha512-tPe2LiTbKrYsYQRYgdf9FlM1AuQNAm148RzVgK7lLusoXGy5MKHTAWZ1t8Qi5P7BBAsXsb1At6F08NG86A+Nag==";
+        };
+        _mNECWUnz = {
+            "id" = "mNECWUnz";
+            "file" = "slabbed-0.8.3-alpha+1.21.1-neoforge.jar";
+            "hash" = "sha512-E/Uq8dDEwPKIz5G1KEdQFftwJunsL7w6enZP126Wr7xAh0emFGjRl0Tu3eOa5G4IYdQBIpkcpvIvn3MnppJzSg==";
+        };
     in {
         "9Gv3y8K1" = _9Gv3y8K1;
         "1nyAujDn" = _1nyAujDn;
@@ -692,12 +707,15 @@ let
         "b9IVxtG3" = _b9IVxtG3;
         "RZ8RA80N" = _RZ8RA80N;
         "YwnEi45P" = _YwnEi45P;
+        "Iz7MTdFy" = _Iz7MTdFy;
+        "CKjxvVFN" = _CKjxvVFN;
+        "mNECWUnz" = _mNECWUnz;
         "fabric-1.21.11" = _OexIeFs6;
-        "fabric-1.21.1" = _RZ8RA80N;
+        "fabric-1.21.1" = _CKjxvVFN;
         "fabric-26.1.2" = _yw01q24S;
-        "fabric-26.2" = _7Mm1igRr;
+        "fabric-26.2" = _Iz7MTdFy;
         "fabric-26.1" = _yw01q24S;
-        "fabric-26.3" = _7Mm1igRr;
+        "fabric-26.3" = _Iz7MTdFy;
         "fabric-1.20.1" = _roBcU4uO;
         "fabric-1.20.3" = _O0N5zfLP;
         "fabric-1.20.4" = _O0N5zfLP;
@@ -710,7 +728,7 @@ let
         "fabric-1.21.8" = _edxhmQLO;
         "fabric-1.21.9" = _OexIeFs6;
         "fabric-1.21.10" = _OexIeFs6;
-        "neoforge-1.21.1" = _b9IVxtG3;
+        "neoforge-1.21.1" = _mNECWUnz;
         "neoforge-26.2" = _CpODly8d;
         "neoforge-26.3" = _ivRGTTPJ;
         "forge-1.20.1" = _YwnEi45P;
@@ -829,7 +847,10 @@ let
         "pkg-0.8.0-alpha+1.21.1-neoforge" = _b9IVxtG3;
         "pkg-0.8.1-alpha+1.21.1-fabric" = _RZ8RA80N;
         "pkg-0.8.0-alpha+1.20.1-forge" = _YwnEi45P;
-        "default" = _YwnEi45P;
+        "pkg-0.9.0-alpha+26.2-26.3" = _Iz7MTdFy;
+        "pkg-0.8.2-alpha+1.21.1-fabric" = _CKjxvVFN;
+        "pkg-0.8.3-alpha+1.21.1-neoforge" = _mNECWUnz;
+        "default" = _mNECWUnz;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "slabbed";

@@ -21,11 +21,17 @@ let
             "file" = "mace-cooldown-fabric-26.3.jar";
             "hash" = "sha512-gFXkBm9tS7wE9HCOjvN1nNqzG90zPu3sUfUkbNcFe8tLZtDJZg9OptFFOqfpVkP/ZTbtX/OWEdMSLL4q3ESkXw==";
         };
+        _qrTsFcXH = {
+            "id" = "qrTsFcXH";
+            "file" = "fabric-26.4.jar";
+            "hash" = "sha512-TPf4V/GuMkHQnbkqOoKjYqz1UEo3RGLjtEqJOSVvTWjPO3ptrp0MopCcv/tUdCoZ9D9S/5IUJhZHyHP84dedwg==";
+        };
     in {
         "ArrXxjl9" = _ArrXxjl9;
         "bacqcdFI" = _bacqcdFI;
         "yFTzQK2u" = _yFTzQK2u;
         "X3g4cqTH" = _X3g4cqTH;
+        "qrTsFcXH" = _qrTsFcXH;
         "fabric-1.21" = _ArrXxjl9;
         "fabric-1.21.1" = _ArrXxjl9;
         "fabric-1.21.2" = _ArrXxjl9;
@@ -41,11 +47,13 @@ let
         "fabric-26.2" = _bacqcdFI;
         "fabric-26.1.2" = _yFTzQK2u;
         "fabric-26.3" = _X3g4cqTH;
+        "fabric-26.4" = _qrTsFcXH;
         "pkg-1.0.0" = _ArrXxjl9;
         "pkg-26.2" = _bacqcdFI;
         "pkg-26.1.2" = _yFTzQK2u;
         "pkg-26.3" = _X3g4cqTH;
-        "default" = _X3g4cqTH;
+        "pkg-1.0.0+26.4." = _qrTsFcXH;
+        "default" = _qrTsFcXH;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mace-cooldown-mod";

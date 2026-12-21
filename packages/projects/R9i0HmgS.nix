@@ -56,6 +56,11 @@ let
             "file" = "Seasons-1.4.3-6954622.jar";
             "hash" = "sha512-KusCloP2HDtKIr60V/2etGFtD6bZLlFqQ96bF7V9oloEkJzbL/JCC2CWFbwtK/rL3R46Pt7oPyQvGBpGZ1rRfA==";
         };
+        _ZzfgD8ie = {
+            "id" = "ZzfgD8ie";
+            "file" = "Seasons-1.4.4-d0715e4.jar";
+            "hash" = "sha512-DUf+ny489jwHSy7Q3Fh/Sk4JXZBGjpbzjXsIHxmAXYnfXDT2lK0VBSNyEUOdS9a8sxjAdz6wz0Tf2B2i477pJg==";
+        };
     in {
         "DtjsHKoY" = _DtjsHKoY;
         "wFd3UD4o" = _wFd3UD4o;
@@ -68,6 +73,7 @@ let
         "kEs0PtDo" = _kEs0PtDo;
         "bmpYujAk" = _bmpYujAk;
         "KY5cZi0J" = _KY5cZi0J;
+        "ZzfgD8ie" = _ZzfgD8ie;
         "paper-1.21.4" = _XT6SNxA1;
         "paper-1.21.3" = _XT6SNxA1;
         "paper-1.21.5" = _XT6SNxA1;
@@ -76,6 +82,7 @@ let
         "paper-26.1.2" = _pqEabjm8;
         "paper-26.2" = _kEs0PtDo;
         "paper-26.3" = _KY5cZi0J;
+        "paper-26.4" = _ZzfgD8ie;
         "purpur-1.21.4" = _XT6SNxA1;
         "purpur-1.21.3" = _XT6SNxA1;
         "purpur-1.21.5" = _XT6SNxA1;
@@ -84,6 +91,7 @@ let
         "purpur-26.1.2" = _pqEabjm8;
         "purpur-26.2" = _kEs0PtDo;
         "purpur-26.3" = _KY5cZi0J;
+        "purpur-26.4" = _ZzfgD8ie;
         "spigot-1.21.4" = _XT6SNxA1;
         "spigot-1.21.3" = _XT6SNxA1;
         "spigot-1.21.5" = _XT6SNxA1;
@@ -92,6 +100,7 @@ let
         "spigot-26.1.2" = _pqEabjm8;
         "spigot-26.2" = _kEs0PtDo;
         "spigot-26.3" = _KY5cZi0J;
+        "spigot-26.4" = _ZzfgD8ie;
         "pkg-1.0.3" = _DtjsHKoY;
         "pkg-1.0.4" = _wFd3UD4o;
         "pkg-1.0.5" = _htxIVY41;
@@ -103,7 +112,8 @@ let
         "pkg-1.4.1" = _kEs0PtDo;
         "pkg-1.4.2-bb9c5f1" = _bmpYujAk;
         "pkg-1.4.3-6954622" = _KY5cZi0J;
-        "default" = _KY5cZi0J;
+        "pkg-1.4.4-d0715e4" = _ZzfgD8ie;
+        "default" = _ZzfgD8ie;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "seasonsplus";

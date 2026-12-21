@@ -321,6 +321,16 @@ let
             "file" = "leavesbegone-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-Y4BVCFecXxkAy3HWoLQiURGM/PCzsXzkCs6uZofYruxfGV1fTgizdcWjAC4Q5+TlCayZJFZ8JrCPKvY6KD/vHQ==";
         };
+        _YKVjXoOZ = {
+            "id" = "YKVjXoOZ";
+            "file" = "leavesbegone-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-gLDwkUASipi7M1yfUnWNNjgkOC4qLUNQVulI1T6+bNWtsXzHQzu188fmNrcd/ISYjD3AGblBOpCdGJKPVACJUw==";
+        };
+        _j8FK2j1R = {
+            "id" = "j8FK2j1R";
+            "file" = "leavesbegone-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-rzYpqQqR/abEz6xnnZ6PmXWngGpR6vIY0GsibWFd1IFn2p6Um+qXvyQSemMvdrcuKWEtwe0JMXI4iNAe+KljRA==";
+        };
     in {
         "7n0w2F56" = _7n0w2F56;
         "jgrPz2x9" = _jgrPz2x9;
@@ -386,6 +396,8 @@ let
         "UgF18r16" = _UgF18r16;
         "Ug9i6j7r" = _Ug9i6j7r;
         "MJTdjpbz" = _MJTdjpbz;
+        "YKVjXoOZ" = _YKVjXoOZ;
+        "j8FK2j1R" = _j8FK2j1R;
         "fabric-1.19.2" = _z8KS4NPS;
         "fabric-1.19.3" = _yycbOJ6B;
         "fabric-1.19.4" = _KPUKs0oK;
@@ -409,7 +421,8 @@ let
         "fabric-26.1.2" = _PyXgFChf;
         "fabric-26.2" = _5vBSTK0b;
         "fabric-26.3" = _Ttuy044k;
-        "fabric-26.4" = _MJTdjpbz;
+        "fabric-26.4" = _j8FK2j1R;
+        "fabric-26.4.1" = _j8FK2j1R;
         "forge-1.19.2" = _6LsBcPWG;
         "forge-1.19.3" = _p0AHyxv9;
         "forge-1.19.4" = _xsldiOeQ;
@@ -434,7 +447,8 @@ let
         "neoforge-26.1.2" = _BRLWoXVC;
         "neoforge-26.2" = _c0s9NQ2t;
         "neoforge-26.3" = _UgF18r16;
-        "neoforge-26.4" = _Ug9i6j7r;
+        "neoforge-26.4" = _YKVjXoOZ;
+        "neoforge-26.4.1" = _YKVjXoOZ;
         "pkg-v4.0.0-1.19.2-Fabric" = _7n0w2F56;
         "pkg-v4.0.0-1.19.2-Forge" = _jgrPz2x9;
         "pkg-v4.0.1-1.19.2-Fabric" = _z8KS4NPS;
@@ -492,7 +506,8 @@ let
         "pkg-26.2.0" = _c0s9NQ2t;
         "pkg-26.3.0" = _UgF18r16;
         "pkg-26.4.0" = _MJTdjpbz;
-        "default" = _MJTdjpbz;
+        "pkg-26.4.1" = _j8FK2j1R;
+        "default" = _j8FK2j1R;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "leaves-be-gone";

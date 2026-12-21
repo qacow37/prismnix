@@ -76,6 +76,11 @@ let
             "file" = "mocreatures-1.20.1-1.0.0.jar";
             "hash" = "sha512-deldN1Lwbpw+oxn4EORUgSprJkAzQsmsu5QXEo3vnOxAgCOMzhgssTLU46tFgeysqcP7k2qDHDq2AimBpq4OBQ==";
         };
+        _Fq0m105y = {
+            "id" = "Fq0m105y";
+            "file" = "mocreatures-1.20.1-1.0.1.jar";
+            "hash" = "sha512-2fRoU+ot68/x5I+JC9pDcLjvEI1EiD9cC27K5Sflt1IG/qMtEHK8Fj27KH/b/e/DXWJqAxRyWeDoCQ5zXJli5A==";
+        };
     in {
         "9s2FfkTn" = _9s2FfkTn;
         "oVfvG63T" = _oVfvG63T;
@@ -92,8 +97,9 @@ let
         "b95JrDa9" = _b95JrDa9;
         "YOOfZg8O" = _YOOfZg8O;
         "iooDD8bj" = _iooDD8bj;
+        "Fq0m105y" = _Fq0m105y;
         "forge-1.16.5" = _JGAIPvbV;
-        "forge-1.20.1" = _iooDD8bj;
+        "forge-1.20.1" = _Fq0m105y;
         "pkg-1.16.5-1.0.0.beta2" = _9s2FfkTn;
         "pkg-1.16.5-1.0.0.beta3" = _oVfvG63T;
         "pkg-1.16.5-1.0.0.beta4.HOTFIX" = _ZhIZEWKm;
@@ -109,7 +115,8 @@ let
         "pkg-1.20.1-1.0.0.beta3-spawnfix" = _b95JrDa9;
         "pkg-1.20.1-1.0.0.beta3-mohistfix" = _YOOfZg8O;
         "pkg-1.20.1-1.0.0" = _iooDD8bj;
-        "default" = _iooDD8bj;
+        "pkg-1.20.1-1.0.1" = _Fq0m105y;
+        "default" = _Fq0m105y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "mo-creatures-nostalgia-edition";

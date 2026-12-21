@@ -111,6 +111,11 @@ let
             "file" = "superb-steeds-neoforge-26.2-r2.jar";
             "hash" = "sha512-9EJotzkkjQynzNGgzP6oFsZAyE+aUZZWhLVjfIF7AJG7+Er0nwGcUcXdivYeAuc2bOGdpkkqu0Dc7rNW8LACFA==";
         };
+        _g7JWFTQ4 = {
+            "id" = "g7JWFTQ4";
+            "file" = "superb-steeds-fabric-26.4-r1.jar";
+            "hash" = "sha512-yDwahXRfpntLSWiK1IX7tdM+GGUfto/OfBSIR+bmF66miwUTyfvVWV4TRrJYDc2b0fC4s2V4Au8jje/HlDbFeQ==";
+        };
     in {
         "jvLe6y4v" = _jvLe6y4v;
         "aMYcnhjO" = _aMYcnhjO;
@@ -134,6 +139,7 @@ let
         "9GLebK9m" = _9GLebK9m;
         "P4XKy0He" = _P4XKy0He;
         "y5qhmrf3" = _y5qhmrf3;
+        "g7JWFTQ4" = _g7JWFTQ4;
         "fabric-1.20.1" = _Lac9HjXE;
         "fabric-1.20.6" = _Ghzp8nCP;
         "fabric-1.21" = _8EFsDd8Y;
@@ -153,6 +159,8 @@ let
         "fabric-26.1.2" = _bKGXydR8;
         "fabric-26.2" = _9GLebK9m;
         "fabric-26.3" = _P4XKy0He;
+        "fabric-26.4" = _g7JWFTQ4;
+        "fabric-26.4.1" = _g7JWFTQ4;
         "quilt-1.20.1" = _Lac9HjXE;
         "quilt-1.20.6" = _Ghzp8nCP;
         "quilt-1.21" = _8EFsDd8Y;
@@ -195,7 +203,8 @@ let
         "pkg-26.1-r2" = _lk5CqsVG;
         "pkg-26.2-r2" = _y5qhmrf3;
         "pkg-26.3-r1" = _P4XKy0He;
-        "default" = _y5qhmrf3;
+        "pkg-26.4-r1" = _g7JWFTQ4;
+        "default" = _g7JWFTQ4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "superb-steeds";

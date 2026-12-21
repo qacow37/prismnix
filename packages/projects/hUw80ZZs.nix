@@ -1721,6 +1721,41 @@ let
             "file" = "butterflies-7.10.12.jar";
             "hash" = "sha512-chRsoBvWB0E7sPVLuNqC6vHcW6d+FXIIfYX0RY1S3H/j7tt2TBZjzzgpP4RJJd0Qrocn2Y3YwqBu8DxORV2w6w==";
         };
+        _JGvgZ93n = {
+            "id" = "JGvgZ93n";
+            "file" = "butterflies-7.13.0.jar";
+            "hash" = "sha512-7Hp88MyM5eohdkwXse8sXxSjn7TYq7zHK/JoeCfeBOlbFgLcyAlG0Be7GAB0+aOEJVhaLV+5J58fzNqKqci0rg==";
+        };
+        _JppJwxkw = {
+            "id" = "JppJwxkw";
+            "file" = "butterflies-7.13.0.jar";
+            "hash" = "sha512-CCZp0py6jpUcADwEUNdoyAkhvACESEe6AOWnYT15RbuIKv0r0TC0/ME2g3vK+DyTvXj8s8FY4K6GHMnjaWcvDg==";
+        };
+        _etu2u5rO = {
+            "id" = "etu2u5rO";
+            "file" = "butterflies-7.13.0.jar";
+            "hash" = "sha512-17qibvXP5z4f4KXhUnEzp5TkmMWg2SksujObMSwBf+zEzJQBQN6khC++9LyqgGH4v1QkNIg96Jx1DawxWTOPvw==";
+        };
+        _8MP8SPUu = {
+            "id" = "8MP8SPUu";
+            "file" = "butterflies-7.13.0.jar";
+            "hash" = "sha512-P4lgOWQNaOnVd9z1N2z9EtN7V8QrPIGuBGMGIcOIJaiWXFV2UXsY3/geX5fWilTVGBd6UcXf3vl3OiRQX/JeyQ==";
+        };
+        _gpzhvkuS = {
+            "id" = "gpzhvkuS";
+            "file" = "butterflies-7.13.0.jar";
+            "hash" = "sha512-jz5DWQ+GXF3+Ds6f0zMavhEVWRn+BqNYSP5URb4wSBBPj6NrdThaIpsdur2j6NmyPd+jh16aFNcrC4GcBR8xcQ==";
+        };
+        _RcAbe0hX = {
+            "id" = "RcAbe0hX";
+            "file" = "butterflies-7.13.0.jar";
+            "hash" = "sha512-TQHXeMRQP+nN5nDT/kaRrJrX2d/XyaPCmLIvfGsLSPJADXEA/0rrM0cn3a28VHTEPFWS1y2hijos8RiLW0GRLQ==";
+        };
+        _hgez084D = {
+            "id" = "hgez084D";
+            "file" = "butterflies-7.13.0.jar";
+            "hash" = "sha512-nDg3ghPyp0hy3XxwI1cf3OczqAsWz6hPfC0kr10zug3c3Vyis5xSiDsBQWcXQBiG07n8hpz8RYCEBaCtGa8Uiw==";
+        };
     in {
         "oFx4P6V0" = _oFx4P6V0;
         "eDMr0C7M" = _eDMr0C7M;
@@ -2066,14 +2101,21 @@ let
         "ICemXVZy" = _ICemXVZy;
         "sSFyEg7R" = _sSFyEg7R;
         "xOxShDQy" = _xOxShDQy;
-        "forge-1.20.1" = _CUBcUcOg;
-        "forge-1.20.2" = _MRQNsuJV;
-        "forge-1.19.2" = _GmdWmrOL;
+        "JGvgZ93n" = _JGvgZ93n;
+        "JppJwxkw" = _JppJwxkw;
+        "etu2u5rO" = _etu2u5rO;
+        "8MP8SPUu" = _8MP8SPUu;
+        "gpzhvkuS" = _gpzhvkuS;
+        "RcAbe0hX" = _RcAbe0hX;
+        "hgez084D" = _hgez084D;
+        "forge-1.20.1" = _JGvgZ93n;
+        "forge-1.20.2" = _8MP8SPUu;
+        "forge-1.19.2" = _JppJwxkw;
         "forge-1.20.4" = _HrYqIHrj;
-        "forge-1.18.2" = _SB4sTkoB;
-        "neoforge-1.20.4" = _ICemXVZy;
-        "neoforge-1.21.1" = _sSFyEg7R;
-        "neoforge-1.21.4" = _xOxShDQy;
+        "forge-1.18.2" = _etu2u5rO;
+        "neoforge-1.20.4" = _gpzhvkuS;
+        "neoforge-1.21.1" = _RcAbe0hX;
+        "neoforge-1.21.4" = _hgez084D;
         "pkg-1.0.1" = _oFx4P6V0;
         "pkg-1.0.2" = _eDMr0C7M;
         "pkg-1.0.3" = _WMGOZmf6;
@@ -2157,7 +2199,8 @@ let
         "pkg-7.10.9" = _TcBqY1wL;
         "pkg-7.10.11" = _JqMjo3EC;
         "pkg-7.10.12" = _xOxShDQy;
-        "default" = _xOxShDQy;
+        "pkg-7.13.0" = _hgez084D;
+        "default" = _hgez084D;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "boks-butterflies";

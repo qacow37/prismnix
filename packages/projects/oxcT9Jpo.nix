@@ -276,6 +276,26 @@ let
             "file" = "gravelmon-neoforge-4.0.0-Alpha.15.jar";
             "hash" = "sha512-Qj2c7KYszCuNf1N4wtCkseQcCo/l0KpBL66HQ7Ab4pgeBlpDAQBu1JI6+HtYlPlMR8UBP12VMEZnG9z3ugQO8g==";
         };
+        _TYwkXit7 = {
+            "id" = "TYwkXit7";
+            "file" = "gravelmon-fabric-4.0.0-Beta.1.jar";
+            "hash" = "sha512-I4ezk9UgFJQjxhC+jVoVlF64hDQ3BHFsSJuV5FwCIPygnFH/K3fTU15f9S/zetVj/r+GR0SGwvG3T+conFDc2A==";
+        };
+        _NjuImjlZ = {
+            "id" = "NjuImjlZ";
+            "file" = "gravelmon-neoforge-4.0.0-Beta.1.jar";
+            "hash" = "sha512-bCKXRJUXuCT2hYhZO4Xo1xg2H8oN+/tGsy/I0c168zhH9wNnQNNeeYUJoqPVNrvhJZK5oDtDDEdv2TuhcfcrGw==";
+        };
+        _hs8YAqbF = {
+            "id" = "hs8YAqbF";
+            "file" = "gravelmon-fabric-4.0.0-Beta.2.jar";
+            "hash" = "sha512-sdRZu3Ssao/sAKA8KVVI5aldzgQAokQi8wU1bRwoJAX8ri3w+zIJTddNZWeWYuhCAvdwYsbVDuwpPVnXaHch2Q==";
+        };
+        _OVZ37P4q = {
+            "id" = "OVZ37P4q";
+            "file" = "gravelmon-neoforge-4.0.0-Beta.2.jar";
+            "hash" = "sha512-0zAmDv5DKOvZ8O0PmTm8fVrQHouUnng52SOv1IcRYEJJ8HaamInySK4bFwWShktRx80kchhhcKvf2xTdaMLR5g==";
+        };
     in {
         "BnffWKdG" = _BnffWKdG;
         "mtl71EV6" = _mtl71EV6;
@@ -332,13 +352,17 @@ let
         "aOHiUAUN" = _aOHiUAUN;
         "8lN81RfK" = _8lN81RfK;
         "4ATZHRCu" = _4ATZHRCu;
+        "TYwkXit7" = _TYwkXit7;
+        "NjuImjlZ" = _NjuImjlZ;
+        "hs8YAqbF" = _hs8YAqbF;
+        "OVZ37P4q" = _OVZ37P4q;
         "fabric-1.20.1" = _EaHNJeS7;
         "fabric-1.20.2" = _g9Blt68n;
         "fabric-1.20.3" = _g9Blt68n;
         "fabric-1.20.4" = _g9Blt68n;
-        "fabric-1.21.1" = _8lN81RfK;
+        "fabric-1.21.1" = _hs8YAqbF;
         "forge-1.20.1" = _Al8GmaIg;
-        "neoforge-1.21.1" = _4ATZHRCu;
+        "neoforge-1.21.1" = _OVZ37P4q;
         "pkg-2.0.0" = _mtl71EV6;
         "pkg-2.0.1" = _1RePSRxR;
         "pkg-2.0.3" = _uA4jYsOW;
@@ -367,7 +391,9 @@ let
         "pkg-4.0.0-Alpha.13" = _qzkAyLlA;
         "pkg-4.0.0-Alpha.14" = _aOHiUAUN;
         "pkg-4.0.0-Alpha.15" = _4ATZHRCu;
-        "default" = _4ATZHRCu;
+        "pkg-4.0.0-Beta.1" = _NjuImjlZ;
+        "pkg-4.0.0-Beta.2" = _OVZ37P4q;
+        "default" = _OVZ37P4q;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "gravelmon";

@@ -61,6 +61,16 @@ let
             "file" = "happy_ghast_inventory-1.1.1-neoforge.jar";
             "hash" = "sha512-s4pnQ34Yx1Lhu/Nw1mQn4fhbMowyD8+SLwm9rGJL8OEHnWbeMGBLSYWcpb2H7azcsmzvPK+eDEMse9TfY5F+Hw==";
         };
+        _BLHSYJAe = {
+            "id" = "BLHSYJAe";
+            "file" = "happy_ghast_inventory-1.1.2-26.4+.jar";
+            "hash" = "sha512-Cv48YrHzF/T90cyE1voNsfl+uAc9TWYOfPwacygTm20Fxt9QryUMJPccdZjLViD6zNHPweSj3VM28TmzJgtVYQ==";
+        };
+        _iUlBmVMt = {
+            "id" = "iUlBmVMt";
+            "file" = "happy_ghast_inventory-1.1.2-neoforge.jar";
+            "hash" = "sha512-dW1dByER56Uojl5AT97kOKAiKIO4Eb5iUkW1ywSMN61NlHpMo66+cb+viMZ0jZLYiM4eNuiZk5y2jNpsf6e+1Q==";
+        };
     in {
         "onZ5ITTX" = _onZ5ITTX;
         "bE9F5LQh" = _bE9F5LQh;
@@ -74,12 +84,16 @@ let
         "bQ6ZayQt" = _bQ6ZayQt;
         "x5xkKHma" = _x5xkKHma;
         "VOeSzjVn" = _VOeSzjVn;
+        "BLHSYJAe" = _BLHSYJAe;
+        "iUlBmVMt" = _iUlBmVMt;
         "fabric-1.21.11" = _onZ5ITTX;
         "fabric-26.1" = _bE9F5LQh;
         "fabric-26.1.1" = _bE9F5LQh;
         "fabric-26.1.2" = _bE9F5LQh;
         "fabric-26.2" = _a1xgSwVl;
         "fabric-26.3" = _x5xkKHma;
+        "fabric-26.4" = _BLHSYJAe;
+        "fabric-26.4.1" = _BLHSYJAe;
         "forge-26.1" = _DEIKgXJM;
         "forge-26.1.1" = _DEIKgXJM;
         "forge-26.1.2" = _DEIKgXJM;
@@ -88,13 +102,16 @@ let
         "neoforge-26.1.2" = _J89nvgeR;
         "neoforge-26.2" = _bQ6ZayQt;
         "neoforge-26.3" = _VOeSzjVn;
+        "neoforge-26.4.1" = _iUlBmVMt;
+        "neoforge-26.4" = _iUlBmVMt;
         "pkg-1.0.0" = _A9qdbQzX;
         "pkg-1.0.1" = _VSaJ827A;
         "pkg-1.0.2" = _J89nvgeR;
         "pkg-1.0.4" = _ArU56v1n;
         "pkg-1.1.0" = _bQ6ZayQt;
         "pkg-1.1.1" = _VOeSzjVn;
-        "default" = _VOeSzjVn;
+        "pkg-1.1.2" = _iUlBmVMt;
+        "default" = _iUlBmVMt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "happy-ghast-inventory";

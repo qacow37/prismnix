@@ -66,6 +66,31 @@ let
             "file" = "flashbacksettings-fabric-26.3-1.2.1+26.3.jar";
             "hash" = "sha512-cuoqhBN2jUAJcZwkmJ3lfVWhTLwZ0jm2lNKHMgvHW/nqvs4gJ5w/h923x7+RPZKHkUogzAO84IyIVNtDbY34dQ==";
         };
+        _hi4mDYy7 = {
+            "id" = "hi4mDYy7";
+            "file" = "flashbacksettings-fabric-1.21.11-1.2.2+1.21.11.jar";
+            "hash" = "sha512-AK9pGZeJ5rL3RTFYSVBuRaJSkR7OzCzXIN5YnUAYu2r9ij38OJX5llIxYk/UYIIUB3TG+iTFG6OeYta5G2B2EQ==";
+        };
+        _Xg1jfEY7 = {
+            "id" = "Xg1jfEY7";
+            "file" = "flashbacksettings-fabric-26.1.2-1.2.2+26.1.2.jar";
+            "hash" = "sha512-E+MXIiWlrUOb8cN8FWelCtv9nSvVucbnzhU6msVzfseFsSH6pbKO10et6Pv0PmwKsAIfQdsYQHLHGz5EPubtzQ==";
+        };
+        _bztvwrui = {
+            "id" = "bztvwrui";
+            "file" = "flashbacksettings-fabric-26.2-1.2.2+26.2.jar";
+            "hash" = "sha512-K7n6ImVQ0IN66voAquq5V3KAHia8q+DMfoKYE+QOfPSyDInjFapSXOz0k5Astyekl3HU39oV+Id8LDeUtPSSsA==";
+        };
+        _ySQGWnBO = {
+            "id" = "ySQGWnBO";
+            "file" = "flashbacksettings-fabric-26.3-1.2.2+26.3.jar";
+            "hash" = "sha512-CKQcq/RVNiE0B5OvTgn8ypQnA0rRtnYdboo9Wa8xoFBPauG35QfD/B6X9ROWHsHwRs1OZSmat2D28f37Vepbyg==";
+        };
+        _PNWs1jey = {
+            "id" = "PNWs1jey";
+            "file" = "flashbacksettings-fabric-26.4-1.2.2+26.4.jar";
+            "hash" = "sha512-LZYaDGEMVmeV2jFLYEq/ajaWUXwmH4JtLyhHAuMGuh+clp6lw14nzh999IaGmo01hd5vvXHZIvsKPz/cswWSpg==";
+        };
     in {
         "Iz1rfGAJ" = _Iz1rfGAJ;
         "mjFytSF5" = _mjFytSF5;
@@ -80,7 +105,12 @@ let
         "rXlQcx1b" = _rXlQcx1b;
         "Qa7AMV6Y" = _Qa7AMV6Y;
         "ujdbhk3N" = _ujdbhk3N;
-        "fabric-1.21.11" = _SH58L1tn;
+        "hi4mDYy7" = _hi4mDYy7;
+        "Xg1jfEY7" = _Xg1jfEY7;
+        "bztvwrui" = _bztvwrui;
+        "ySQGWnBO" = _ySQGWnBO;
+        "PNWs1jey" = _PNWs1jey;
+        "fabric-1.21.11" = _hi4mDYy7;
         "fabric-1.21" = _SH58L1tn;
         "fabric-1.21.1" = _SH58L1tn;
         "fabric-1.21.4" = _SH58L1tn;
@@ -92,9 +122,10 @@ let
         "fabric-1.21.10" = _SH58L1tn;
         "fabric-26.1" = _rXlQcx1b;
         "fabric-26.1.1" = _rXlQcx1b;
-        "fabric-26.1.2" = _rXlQcx1b;
-        "fabric-26.2" = _Qa7AMV6Y;
-        "fabric-26.3" = _ujdbhk3N;
+        "fabric-26.1.2" = _Xg1jfEY7;
+        "fabric-26.2" = _bztvwrui;
+        "fabric-26.3" = _ySQGWnBO;
+        "fabric-26.4" = _PNWs1jey;
         "pkg-1.0.0+fabric-1.21.11" = _Iz1rfGAJ;
         "pkg-1.0.0+fabric" = _mjFytSF5;
         "pkg-1.0.0+fabric-26.1" = _6Id3qy5g;
@@ -108,7 +139,12 @@ let
         "pkg-1.2.1+fabric-26.1" = _rXlQcx1b;
         "pkg-1.2.1+fabric-26.2" = _Qa7AMV6Y;
         "pkg-1.2.1+fabric-26.3" = _ujdbhk3N;
-        "default" = _ujdbhk3N;
+        "pkg-1.2.2+fabric-1.21.11" = _hi4mDYy7;
+        "pkg-1.2.2+fabric-26.1.2" = _Xg1jfEY7;
+        "pkg-1.2.2+fabric-26.2" = _bztvwrui;
+        "pkg-1.2.2+fabric-26.3" = _ySQGWnBO;
+        "pkg-1.2.2+fabric-26.4" = _PNWs1jey;
+        "default" = _PNWs1jey;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "flashbacksettings";

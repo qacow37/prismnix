@@ -86,6 +86,11 @@ let
             "file" = "Shader Panorama of 1.20：Trails & Tales 26.3.zip";
             "hash" = "sha512-IwYjmO0eiIW9ZT7xN7oXibDArOsnKEKYY6JE/OGRD6QbZ0TNNVHZ5YiFOGTlWswSmfPET6EgPp2nSaUi5nQ4Sw==";
         };
+        _1O5WR5Ll = {
+            "id" = "1O5WR5Ll";
+            "file" = "Shader Panorama of 1.20：Trails & Tales.zip";
+            "hash" = "sha512-LFg6JKMoCTQygyL2+h+jictHV08dzPJqYSZCrnNsMOl3pZlgnCjJwMXWTb5s9IHY5Jkr2btid4GKeiVixmgzmA==";
+        };
     in {
         "GHs8AGmW" = _GHs8AGmW;
         "DOkw0StB" = _DOkw0StB;
@@ -104,6 +109,7 @@ let
         "7vg78lbL" = _7vg78lbL;
         "Zvx162AT" = _Zvx162AT;
         "2P5zeXBD" = _2P5zeXBD;
+        "1O5WR5Ll" = _1O5WR5Ll;
         "minecraft-1.20" = _GHs8AGmW;
         "minecraft-1.20.1" = _GHs8AGmW;
         "minecraft-1.20.2" = _DOkw0StB;
@@ -128,6 +134,7 @@ let
         "minecraft-26.1.2" = _7vg78lbL;
         "minecraft-26.2" = _Zvx162AT;
         "minecraft-26.3" = _2P5zeXBD;
+        "minecraft-26.4" = _1O5WR5Ll;
         "pkg-v1-1.20-1.20.1" = _GHs8AGmW;
         "pkg-v1-1.20.2" = _DOkw0StB;
         "pkg-v1-1.20.3-1.20.4" = _By282nNx;
@@ -145,7 +152,8 @@ let
         "pkg-26.1.2" = _7vg78lbL;
         "pkg-26.2" = _Zvx162AT;
         "pkg-26.3" = _2P5zeXBD;
-        "default" = _2P5zeXBD;
+        "pkg-26.4" = _1O5WR5Ll;
+        "default" = _1O5WR5Ll;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "shader-panorama-of-1.20-trails-tales";

@@ -436,6 +436,16 @@ let
             "file" = "visualworkbench-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-Rb7R+6R497cfClG5kIBIzPAGjlrgM/OatT0ATMxAh2lzmvaQoxZO8HGE/sooLLjFMTCT1AzjYB7z67U/LURQiA==";
         };
+        _OymlNmOt = {
+            "id" = "OymlNmOt";
+            "file" = "visualworkbench-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-tK0oJ43xAX75p1/w/cIKqtuNdVz6xSqPVAxdivDo2D9b5y7NC1Ej3rkT1PopmW59z1BZJl4JOy+Qre+zkWslfw==";
+        };
+        _I2DHyzWt = {
+            "id" = "I2DHyzWt";
+            "file" = "visualworkbench-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-fP3DlwY7Xusx+k6XToj75+G0210nWQHXKmUEVwyHhzadrYZsdjSuz24lDsi5+l4zn/nuoUKzszKh66r8YAndPw==";
+        };
     in {
         "zvuYDbCv" = _zvuYDbCv;
         "SEQAgUZC" = _SEQAgUZC;
@@ -524,6 +534,8 @@ let
         "rcsB2H1O" = _rcsB2H1O;
         "ikjynZ9e" = _ikjynZ9e;
         "TMbe20A2" = _TMbe20A2;
+        "OymlNmOt" = _OymlNmOt;
+        "I2DHyzWt" = _I2DHyzWt;
         "forge-1.19" = _zvuYDbCv;
         "forge-1.19.1" = _1u457HoS;
         "forge-1.19.2" = _1u457HoS;
@@ -556,7 +568,8 @@ let
         "fabric-26.1.2" = _SI9NMZCE;
         "fabric-26.2" = _m2UkOgBN;
         "fabric-26.3" = _rcsB2H1O;
-        "fabric-26.4" = _TMbe20A2;
+        "fabric-26.4" = _I2DHyzWt;
+        "fabric-26.4.1" = _I2DHyzWt;
         "neoforge-1.20.4" = _fndrNbOK;
         "neoforge-1.21" = _4yCmKA9D;
         "neoforge-1.21.1" = _3646RfLS;
@@ -574,7 +587,8 @@ let
         "neoforge-26.1.2" = _cIEtLn9n;
         "neoforge-26.2" = _zoLCpqp3;
         "neoforge-26.3" = _tnYzaEz0;
-        "neoforge-26.4" = _ikjynZ9e;
+        "neoforge-26.4" = _OymlNmOt;
+        "neoforge-26.4.1" = _OymlNmOt;
         "pkg-v4.0.0-1.19-Forge" = _zvuYDbCv;
         "pkg-v4.0.0-1.19-Fabric" = _SEQAgUZC;
         "pkg-v4.1.0-1.19.1-Forge" = _NpKQH5Pq;
@@ -652,7 +666,8 @@ let
         "pkg-21.1.2" = _HyTKHqxd;
         "pkg-26.3.0" = _rcsB2H1O;
         "pkg-26.4.0" = _TMbe20A2;
-        "default" = _TMbe20A2;
+        "pkg-26.4.1" = _I2DHyzWt;
+        "default" = _I2DHyzWt;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "visual-workbench";

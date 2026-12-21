@@ -91,6 +91,16 @@ let
             "file" = "golem_spawn_fix-fabric-26.3-1.0.2.jar";
             "hash" = "sha512-SYOGnHDxgI3gAXPW7h1bbgSE22EQ3Nq+jxsP8RGYnkxcv6zhAGi0ZVm1OmQEDJqAxIijKB7gl5dOc4f4ygNmzg==";
         };
+        _pPK70D0U = {
+            "id" = "pPK70D0U";
+            "file" = "golem_spawn_fix-neoforge-26.4.1-1.0.2.jar";
+            "hash" = "sha512-Wd8b1V3/yQEeYGqPZzO4yYQpjdO7r+sEjtfHyM45t8GjzQGfxrCCwu5gBCINGDFSFZ7ugbGLAtldIQM9d8nsdQ==";
+        };
+        _Gc4acA6y = {
+            "id" = "Gc4acA6y";
+            "file" = "golem-spawn-fix-FABRIC-26.4.1-1.0.2.jar";
+            "hash" = "sha512-0mBlrUqIBzd9xKbANH90gK7IcilwXTQFe8kbWWu6GWnBmcbWr8IfTdGf6J6P2fw9Mi/9UfXQZQasr9e7N41uOg==";
+        };
     in {
         "OuLW8hUv" = _OuLW8hUv;
         "yfgZJ4iY" = _yfgZJ4iY;
@@ -110,6 +120,8 @@ let
         "IJBwGISl" = _IJBwGISl;
         "MyeBxvps" = _MyeBxvps;
         "Mdu2Rjxj" = _Mdu2Rjxj;
+        "pPK70D0U" = _pPK70D0U;
+        "Gc4acA6y" = _Gc4acA6y;
         "forge-1.20.1" = _Cja5QNv2;
         "neoforge-1.21.1" = _kBKmnGE2;
         "neoforge-1.21.4" = _mIzMvzp5;
@@ -117,15 +129,17 @@ let
         "neoforge-1.21.8" = _XiptCQIx;
         "neoforge-26.1.2" = _IJBwGISl;
         "neoforge-26.3" = _MyeBxvps;
+        "neoforge-26.4.1" = _pPK70D0U;
         "fabric-1.20.1" = _ln1nTwaR;
         "fabric-1.21.1" = _R9jFnhjg;
         "fabric-1.21.11" = _4qvrS1XG;
         "fabric-26.1.2" = _4icDS8f6;
         "fabric-26.3" = _Mdu2Rjxj;
+        "fabric-26.4.1" = _Gc4acA6y;
         "pkg-1.0.0" = _4icDS8f6;
         "pkg-1.0.1" = _9CfCMhYs;
-        "pkg-1.0.2" = _Mdu2Rjxj;
-        "default" = _Mdu2Rjxj;
+        "pkg-1.0.2" = _Gc4acA6y;
+        "default" = _Gc4acA6y;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "golem-spawn-fix";

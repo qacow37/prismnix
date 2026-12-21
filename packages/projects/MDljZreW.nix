@@ -81,6 +81,16 @@ let
             "file" = "reachbehind-v26.4.0-mc26.4.x+fabric.jar";
             "hash" = "sha512-AOERd7L/jo5MGw+9+OUBScEin4T+dVfqufO5XZIeQmyjNm7W14STSRr93/LgekCE0GblURqdVcFJIx7xOJ2KIw==";
         };
+        _s0sJ38hP = {
+            "id" = "s0sJ38hP";
+            "file" = "reachbehind-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-2lSkbuRqz5sdkPJ9hY09YBH9ydwjzcsMeOw0DvFlZR+yE4SdVsWtp+L5ne8lS+w+uOXx9fUfK3/CqPHKv7NoUg==";
+        };
+        _WXbNT3Vp = {
+            "id" = "WXbNT3Vp";
+            "file" = "reachbehind-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-fLwW8u0gXdkF/ABO7NIIgTaMEyAzfrQzAIB8kw7VXbR4RdPAQ07dAlbxb4FXUGsInfAFksFc9qxKqmxv5J7w2g==";
+        };
     in {
         "ZJV8RtzI" = _ZJV8RtzI;
         "pRl2Sc4A" = _pRl2Sc4A;
@@ -98,6 +108,8 @@ let
         "bXmtRkSU" = _bXmtRkSU;
         "SCZDDqXM" = _SCZDDqXM;
         "6HIv6Tb1" = _6HIv6Tb1;
+        "s0sJ38hP" = _s0sJ38hP;
+        "WXbNT3Vp" = _WXbNT3Vp;
         "fabric-26.1" = _1n4IGS2X;
         "fabric-26.1.1" = _1n4IGS2X;
         "fabric-26.1.2" = _1n4IGS2X;
@@ -105,7 +117,8 @@ let
         "fabric-1.21.1" = _Ej1TTIaV;
         "fabric-26.2" = _HUGCrpc6;
         "fabric-26.3" = _bXmtRkSU;
-        "fabric-26.4" = _6HIv6Tb1;
+        "fabric-26.4" = _WXbNT3Vp;
+        "fabric-26.4.1" = _WXbNT3Vp;
         "neoforge-26.1" = _FT91icX8;
         "neoforge-26.1.1" = _FT91icX8;
         "neoforge-26.1.2" = _FT91icX8;
@@ -113,7 +126,8 @@ let
         "neoforge-1.21.1" = _Gqwyhx4G;
         "neoforge-26.2" = _yy8RXzw2;
         "neoforge-26.3" = _VUy5rYnv;
-        "neoforge-26.4" = _SCZDDqXM;
+        "neoforge-26.4" = _s0sJ38hP;
+        "neoforge-26.4.1" = _s0sJ38hP;
         "pkg-26.1.0" = _pRl2Sc4A;
         "pkg-21.11.0" = _7TGmRtN7;
         "pkg-21.1.0" = _Ej1TTIaV;
@@ -122,7 +136,8 @@ let
         "pkg-26.2.1" = _HUGCrpc6;
         "pkg-26.3.0" = _bXmtRkSU;
         "pkg-26.4.0" = _6HIv6Tb1;
-        "default" = _6HIv6Tb1;
+        "pkg-26.4.1" = _WXbNT3Vp;
+        "default" = _WXbNT3Vp;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "reach-behind";

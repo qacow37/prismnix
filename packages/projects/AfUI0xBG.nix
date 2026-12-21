@@ -76,6 +76,21 @@ let
             "file" = "CreateDieselGenerators-1.3.15.5+fly-mc26.3.jar";
             "hash" = "sha512-bJHgRDSVuaywZ4Sea3MbbWfOhXy4E5OBqlkOpwzVP8Pl/3Bq+aK9fwRkrNIUsivtUXQPvbD1vIchr8urGMxiiA==";
         };
+        _CZ9jIXSM = {
+            "id" = "CZ9jIXSM";
+            "file" = "CreateDieselGenerators-1.3.16+fly-mc26.2.jar";
+            "hash" = "sha512-ThJxHY4gWhM0CCsR6rXpQy7k+46JpONZCKt21qUyxaVv8Ht68STIole1ASs6iGdlr+Y3zCn1JACYiwYUSXxzkQ==";
+        };
+        _eOJDmThI = {
+            "id" = "eOJDmThI";
+            "file" = "CreateDieselGenerators-1.3.16+fly-mc26.1.jar";
+            "hash" = "sha512-M1bXyUKndzlI3QXRRnlMzw3DLuKvunbB16nU2rZ+BXa7o07fcADjsVVXd/uBWqggrmrUBWcGTWcapgFXw/bFBg==";
+        };
+        _OrTY71Ql = {
+            "id" = "OrTY71Ql";
+            "file" = "CreateDieselGenerators-1.3.16+fly-mc26.3.jar";
+            "hash" = "sha512-L8+6fyQTU+zRnPIdtAD2D0xL99Ph+A8g0mZdEWyiYPrah4PXTHP50d4P7edw2LXIivwR1cMswqgBMjcVVSe+8A==";
+        };
     in {
         "QJbpOQ5G" = _QJbpOQ5G;
         "aSAD6lMy" = _aSAD6lMy;
@@ -92,11 +107,14 @@ let
         "kFitHgJI" = _kFitHgJI;
         "5KjqXhbu" = _5KjqXhbu;
         "tEK0mWd5" = _tEK0mWd5;
-        "fabric-26.1.2" = _kFitHgJI;
-        "fabric-26.2" = _dMVHm0hp;
-        "fabric-26.1" = _kFitHgJI;
-        "fabric-26.1.1" = _kFitHgJI;
-        "fabric-26.3" = _tEK0mWd5;
+        "CZ9jIXSM" = _CZ9jIXSM;
+        "eOJDmThI" = _eOJDmThI;
+        "OrTY71Ql" = _OrTY71Ql;
+        "fabric-26.1.2" = _eOJDmThI;
+        "fabric-26.2" = _CZ9jIXSM;
+        "fabric-26.1" = _eOJDmThI;
+        "fabric-26.1.1" = _eOJDmThI;
+        "fabric-26.3" = _OrTY71Ql;
         "pkg-1.3.15-fly.26.1.2-beta.3" = _QJbpOQ5G;
         "pkg-1.3.15-fly.26.2-beta.8" = _aSAD6lMy;
         "pkg-1.3.15-fly.26.2-beta.10" = _WEZolF5w;
@@ -112,7 +130,10 @@ let
         "pkg-1.3.15.4+fly-mc26.1" = _kFitHgJI;
         "pkg-1.3.15.4+fly-mc26.3" = _5KjqXhbu;
         "pkg-1.3.15.5+fly-mc26.3" = _tEK0mWd5;
-        "default" = _tEK0mWd5;
+        "pkg-1.3.16+fly-mc26.2" = _CZ9jIXSM;
+        "pkg-1.3.16+fly-mc26.1" = _eOJDmThI;
+        "pkg-1.3.16+fly-mc26.3" = _OrTY71Ql;
+        "default" = _OrTY71Ql;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "create-fly-diesel-generators-unofficial-port";

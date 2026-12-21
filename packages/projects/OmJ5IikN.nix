@@ -11,9 +11,15 @@ let
             "file" = "CraftGlow Round Barrel.zip";
             "hash" = "sha512-LEkEHFy7nT4/r3xCPEHm71AOIxL5umym6I7fTOmsEhSrCKHf/k8bwSW8kNBtEUeGjm6HX3B46eebXNDgkhKAow==";
         };
+        _YvRdW1jK = {
+            "id" = "YvRdW1jK";
+            "file" = "CraftGlow Round Barrel.zip";
+            "hash" = "sha512-LEkEHFy7nT4/r3xCPEHm71AOIxL5umym6I7fTOmsEhSrCKHf/k8bwSW8kNBtEUeGjm6HX3B46eebXNDgkhKAow==";
+        };
     in {
         "zkUgsaaU" = _zkUgsaaU;
         "YjCHa6FO" = _YjCHa6FO;
+        "YvRdW1jK" = _YvRdW1jK;
         "minecraft-1.20.2" = _zkUgsaaU;
         "minecraft-1.20.3" = _zkUgsaaU;
         "minecraft-1.20.4" = _zkUgsaaU;
@@ -35,8 +41,9 @@ let
         "minecraft-26.1.1" = _YjCHa6FO;
         "minecraft-26.1.2" = _YjCHa6FO;
         "minecraft-26.2" = _YjCHa6FO;
-        "pkg-1" = _YjCHa6FO;
-        "default" = _YjCHa6FO;
+        "minecraft-26.4.1" = _YvRdW1jK;
+        "pkg-1" = _YvRdW1jK;
+        "default" = _YvRdW1jK;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "craftglow-round-barrel";

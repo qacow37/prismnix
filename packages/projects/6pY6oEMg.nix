@@ -546,6 +546,16 @@ let
             "file" = "metalbundles-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-hZmgRGALZw56urOvnBQBfDKD0t3WJznWsWfLKH9EGnoQNdmIdqkEnJ0a8xUmXxDu/xoqpTejpk7HjblYg9TIKA==";
         };
+        _C2SUzGCu = {
+            "id" = "C2SUzGCu";
+            "file" = "metalbundles-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-feR8XwLoyRDgJkSvsMTS59pyLW8wB1uvd2GRwyGZ9krQuGXWNfs+fv5IeBp2hEec357neYmJ08Hu7CXEfLYryA==";
+        };
+        _m1HQVYxA = {
+            "id" = "m1HQVYxA";
+            "file" = "metalbundles-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-jL8mkgqP9f+gTL0uVOpJCppkUFwDumojOGoifKbck1aXInTJY00B28JKYwytY+J4O//xKXVMMXmppFEzYOxIjA==";
+        };
     in {
         "tJ3pnZYn" = _tJ3pnZYn;
         "WhxRr4ae" = _WhxRr4ae;
@@ -656,6 +666,8 @@ let
         "bPyJUgAd" = _bPyJUgAd;
         "E9roi49C" = _E9roi49C;
         "NGt28VyD" = _NGt28VyD;
+        "C2SUzGCu" = _C2SUzGCu;
+        "m1HQVYxA" = _m1HQVYxA;
         "forge-1.20.1" = _FmgBJqgF;
         "forge-1.20" = _kGfsoEI3;
         "forge-1.19.3" = _mVzXuWOo;
@@ -682,7 +694,8 @@ let
         "fabric-26.1.2" = _bPyJUgAd;
         "fabric-26.2" = _1WP2HWTT;
         "fabric-26.3" = _njqGBMCu;
-        "fabric-26.4" = _E9roi49C;
+        "fabric-26.4" = _m1HQVYxA;
+        "fabric-26.4.1" = _m1HQVYxA;
         "neoforge-1.20.4" = _D6iFiQ9R;
         "neoforge-1.21" = _AFiNBBHf;
         "neoforge-1.21.1" = _mgj2i08c;
@@ -700,7 +713,8 @@ let
         "neoforge-26.1.2" = _HkRS0vbb;
         "neoforge-26.2" = _FxQdQNUP;
         "neoforge-26.3" = _2fUllKko;
-        "neoforge-26.4" = _NGt28VyD;
+        "neoforge-26.4" = _C2SUzGCu;
+        "neoforge-26.4.1" = _C2SUzGCu;
         "pkg-v8.0.0-1.20.1-Forge" = _tJ3pnZYn;
         "pkg-v8.0.0-1.20.1-Fabric" = _WhxRr4ae;
         "pkg-v7.0.0-1.20-Forge" = _kGfsoEI3;
@@ -788,7 +802,8 @@ let
         "pkg-26.3.5" = _njqGBMCu;
         "pkg-26.1.9" = _bPyJUgAd;
         "pkg-26.4.0" = _NGt28VyD;
-        "default" = _NGt28VyD;
+        "pkg-26.4.1" = _m1HQVYxA;
+        "default" = _m1HQVYxA;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "metal-bundles";

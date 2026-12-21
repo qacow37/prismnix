@@ -101,6 +101,11 @@ let
             "file" = "stonecuttingupgrade-v26.4.1-mc26.4.x+neoforge.jar";
             "hash" = "sha512-FVlbEdOOV6uuTy5YpPwac1GKCi/1hVvPTXPKPnAxqr0blBpoWGzfYnyiC0gJGb9OqENyv7CNCHne3rGl7gi08A==";
         };
+        _3FNLnv6i = {
+            "id" = "3FNLnv6i";
+            "file" = "stonecuttingupgrade-v26.4.2-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-SN4Lqr6LuaFR4+Q798w4IglS6yVOg9pv3M5T/PV0a+a93aRV4i8Mzy5g/Ro1zPVrI8p0rYpThmCQWcl8SarEDg==";
+        };
     in {
         "7D8L3BP9" = _7D8L3BP9;
         "qup2px4D" = _qup2px4D;
@@ -122,6 +127,7 @@ let
         "uL38EJdA" = _uL38EJdA;
         "dCFeAm7C" = _dCFeAm7C;
         "8VQy2X2q" = _8VQy2X2q;
+        "3FNLnv6i" = _3FNLnv6i;
         "neoforge-1.21.11" = _rqTsXnxY;
         "neoforge-26.1" = _RAVuh7wv;
         "neoforge-26.1.1" = _RAVuh7wv;
@@ -129,7 +135,8 @@ let
         "neoforge-26.2" = _OosIyG2K;
         "neoforge-1.21.1" = _4bT8M2ti;
         "neoforge-26.3" = _OsWDyYuU;
-        "neoforge-26.4" = _8VQy2X2q;
+        "neoforge-26.4" = _3FNLnv6i;
+        "neoforge-26.4.1" = _3FNLnv6i;
         "fabric-1.21.11" = _Q3gsNwn9;
         "fabric-26.1" = _hvhTRRqT;
         "fabric-26.1.1" = _hvhTRRqT;
@@ -148,7 +155,8 @@ let
         "pkg-26.3.1" = _OsWDyYuU;
         "pkg-26.4.0" = _uL38EJdA;
         "pkg-26.4.1" = _8VQy2X2q;
-        "default" = _8VQy2X2q;
+        "pkg-26.4.2" = _3FNLnv6i;
+        "default" = _3FNLnv6i;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "stonecutting-upgrade";

@@ -336,6 +336,16 @@ let
             "file" = "peterwolfs-realistic-tree-felling-1.3.0+1.20.1.jar";
             "hash" = "sha512-6BMiAAnPCSMu/mq3kU7JvWc0Wuml8y+v0lj2MwaL7n8Nyj5qHeBMO5WgcdBGMczPQ0Oy9hWRsB4HmZqOan+0TA==";
         };
+        _JZF9FphV = {
+            "id" = "JZF9FphV";
+            "file" = "peterwolfs-realistic-tree-felling-1.3.1+26.4.1.jar";
+            "hash" = "sha512-LzzaS0mU/WFHGPD884UNh7pU2HwcKWw1owZQ3oNoekpTZGDOfBEBkr9KQSzrgZFxWDUZPBiCnqgvTLK7s9VIrQ==";
+        };
+        _jh2WewZE = {
+            "id" = "jh2WewZE";
+            "file" = "peterwolfs-realistic-tree-felling-1.3.0.jar";
+            "hash" = "sha512-Qk/xJ//xq8IN8GJDngRknSRDjxQVl33TDSML0g0iY+oHPlp878IQgIwi4D+VaGwgZxyOYcHtQgb9oZkMgB+V6A==";
+        };
     in {
         "YJymsIqe" = _YJymsIqe;
         "b8UlCU1h" = _b8UlCU1h;
@@ -404,11 +414,14 @@ let
         "Heujbeow" = _Heujbeow;
         "jqRDmNYA" = _jqRDmNYA;
         "ZcbEPnkB" = _ZcbEPnkB;
+        "JZF9FphV" = _JZF9FphV;
+        "jh2WewZE" = _jh2WewZE;
         "fabric-26.2" = _Heujbeow;
         "fabric-1.21.11" = _3y0pY2ji;
-        "fabric-26.3" = _jqRDmNYA;
+        "fabric-26.3" = _jh2WewZE;
         "fabric-1.21.1" = _zh6gmVUg;
         "fabric-1.20.1" = _Eo1PLvQJ;
+        "fabric-26.4.1" = _JZF9FphV;
         "neoforge-26.2" = _r7okF0gd;
         "neoforge-26.3" = _QYeztcX5;
         "neoforge-1.21.11" = _YTJCi27A;
@@ -444,7 +457,9 @@ let
         "pkg-1.1.9+1.20.1" = _qGPsrXvi;
         "pkg-1.1.11" = _jqRDmNYA;
         "pkg-1.3.0+1.20.1" = _ZcbEPnkB;
-        "default" = _ZcbEPnkB;
+        "pkg-1.3.1+26.4.1" = _JZF9FphV;
+        "pkg-1.3.0" = _jh2WewZE;
+        "default" = _jh2WewZE;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "peterwolfs-realistic-tree-felling";

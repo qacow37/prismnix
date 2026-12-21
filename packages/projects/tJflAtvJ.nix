@@ -131,6 +131,16 @@ let
             "file" = "simple-armor-hud-26.3-1.10.0.jar";
             "hash" = "sha512-wYwJTxY7GDVcpyXcrRDA+Lpj09OW7mmv+N7jom8EBGrVdSzqrfO115Fgwp+t+rbuFp8aB/+hZ97gH6UWhrcxlQ==";
         };
+        _Zew0HTaL = {
+            "id" = "Zew0HTaL";
+            "file" = "simple-armor-hud-26.4.1-1.10.1.jar";
+            "hash" = "sha512-1lEjayDtpiVxzYp4+kcxtczkgDd5UsssHyzv2KKhbasvci7be9A5Pj+ntfnKwqhIxh//FqgrqFRoJZTiDK9xYw==";
+        };
+        _2qIYl28E = {
+            "id" = "2qIYl28E";
+            "file" = "simple-armor-hud-1.21.1-1.10.1.jar";
+            "hash" = "sha512-NKR+a1KaNe9YlUgS8Mgyhmucly1Rv6N5VKGzmAbhHAtJk2UNE6a9xsydxiiqqSXhTsY6nkbjEPULOT2KwTmzOg==";
+        };
     in {
         "L5KH45lm" = _L5KH45lm;
         "vrRpPtzm" = _vrRpPtzm;
@@ -158,6 +168,8 @@ let
         "U4diXqQG" = _U4diXqQG;
         "2ykDDaNM" = _2ykDDaNM;
         "RNWNxB9a" = _RNWNxB9a;
+        "Zew0HTaL" = _Zew0HTaL;
+        "2qIYl28E" = _2qIYl28E;
         "fabric-1.19.4" = _vrRpPtzm;
         "fabric-1.20-rc1" = _pSdkZeTW;
         "fabric-1.20" = _qZuBkKeD;
@@ -166,7 +178,7 @@ let
         "fabric-1.20.4" = _isjYNkMv;
         "fabric-1.20.6" = _waeAwooq;
         "fabric-1.21" = _DNqmRdIA;
-        "fabric-1.21.1" = _DNqmRdIA;
+        "fabric-1.21.1" = _2qIYl28E;
         "fabric-1.21.2" = _DNqmRdIA;
         "fabric-1.21.3" = _zjEvdvTm;
         "fabric-1.21.4" = _iFEF2fWm;
@@ -181,6 +193,8 @@ let
         "fabric-26.1.2" = _U4diXqQG;
         "fabric-26.2" = _2ykDDaNM;
         "fabric-26.3" = _RNWNxB9a;
+        "fabric-26.4.1" = _Zew0HTaL;
+        "fabric-26.4" = _Zew0HTaL;
         "pkg-1.2.3-1.19.4" = _L5KH45lm;
         "pkg-1.3.0-1.19.4" = _vrRpPtzm;
         "pkg-1.3.0-1.20-rc1" = _pSdkZeTW;
@@ -207,7 +221,9 @@ let
         "pkg-1.9.1-26.1" = _U4diXqQG;
         "pkg-1.10.0-26.2" = _2ykDDaNM;
         "pkg-1.10.0-26.3" = _RNWNxB9a;
-        "default" = _RNWNxB9a;
+        "pkg-1.10.1-26.4" = _Zew0HTaL;
+        "pkg-1.10.1-1.21.1" = _2qIYl28E;
+        "default" = _2qIYl28E;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "simple-armor-hud";

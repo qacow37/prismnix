@@ -2166,6 +2166,16 @@ let
             "file" = "[AFTP] 26w14a.zip";
             "hash" = "sha512-ySM+GGTdfQ4ucJfUpndk0SvbRoiq53aWlhvvYSHh0kiS4Wpk1gpQTFsr37nH+l7Jdy9z6vvi/1xuTszJqGNojA==";
         };
+        _QQ92aPHN = {
+            "id" = "QQ92aPHN";
+            "file" = "[AFTP] 15w14a.zip";
+            "hash" = "sha512-oxyrPSX7KQZ22F4sEAotsnOlyVRdgHPiu51n4SFc9Q7TvOPcgitv5mAlcR2LGIzhCpkRrDBggcFhBnRH7BTalQ==";
+        };
+        _Aj4m41fM = {
+            "id" = "Aj4m41fM";
+            "file" = "[AFTP] 20w14infinite.zip";
+            "hash" = "sha512-utb98Y0Ys0Sy3K8jcsQMpfjRztJEAXkgy4QsqVymsNmy4ooebRzy4r/pMKzPJLTQE5xtczUzhb6TflCwoNAZaQ==";
+        };
     in {
         "FZkw2bhG" = _FZkw2bhG;
         "wH1jwt1B" = _wH1jwt1B;
@@ -2600,13 +2610,15 @@ let
         "lVFjhN6d" = _lVFjhN6d;
         "VRoNo5av" = _VRoNo5av;
         "dOqLCgPN" = _dOqLCgPN;
+        "QQ92aPHN" = _QQ92aPHN;
+        "Aj4m41fM" = _Aj4m41fM;
         "minecraft-25w14craftmine" = _VRoNo5av;
         "minecraft-1.RV-Pre1" = _i3kPBKYU;
         "minecraft-23w13a_or_b" = _iSBmKYQr;
         "minecraft-24w14potato" = _lVFjhN6d;
         "minecraft-22w13oneblockatatime" = _Iavz24OD;
-        "minecraft-15w14a" = _Mxnr80DJ;
-        "minecraft-20w14infinite" = _EM7Py5uM;
+        "minecraft-15w14a" = _QQ92aPHN;
+        "minecraft-20w14infinite" = _Aj4m41fM;
         "minecraft-3D-Shareware-v1.34" = _Scnjup1w;
         "minecraft-26w14a" = _dOqLCgPN;
         "pkg-250616+25w14craftmine" = _FZkw2bhG;
@@ -3042,7 +3054,9 @@ let
         "pkg-261214+24w14potato" = _lVFjhN6d;
         "pkg-261214+25w14craftmine" = _VRoNo5av;
         "pkg-261214+26w14a" = _dOqLCgPN;
-        "default" = _dOqLCgPN;
+        "pkg-261220+15w14a" = _QQ92aPHN;
+        "pkg-261220+20w14infinite" = _Aj4m41fM;
+        "default" = _Aj4m41fM;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "april-fools-translation";

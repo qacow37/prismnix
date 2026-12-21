@@ -321,6 +321,16 @@ let
             "file" = "horseexpert-v26.4.0-mc26.4.x+neoforge.jar";
             "hash" = "sha512-UNB+P5TDUn7eeIxP4aTnnJsDrkafGkWy+J3Tf2YOlALaPso2q86B0pRIJdg+KuJqFiHZR0fv0xlwPb4WdWhgYQ==";
         };
+        _Zztx6Lnt = {
+            "id" = "Zztx6Lnt";
+            "file" = "horseexpert-v26.4.1-mc26.4.x+neoforge.jar";
+            "hash" = "sha512-2kB+l6rmEvuKARbuxYwQXWM+Wg0wVf2FnPC3RxIKkWsU7xq2XjMbzWFRw3MVLIRp6FryGiY2HGwfSJzBPLexxw==";
+        };
+        _ukIAZMW4 = {
+            "id" = "ukIAZMW4";
+            "file" = "horseexpert-v26.4.1-mc26.4.x+fabric.jar";
+            "hash" = "sha512-U3q7A5jdot865A9VSf/NCTU8tgSEUa2/WD87JU579W43lufR4y5PFjgqHBF4AuvWKw0WudRJ1Q6jOgZSDp2e0g==";
+        };
     in {
         "1JZURTOT" = _1JZURTOT;
         "6LiAa02N" = _6LiAa02N;
@@ -386,6 +396,8 @@ let
         "qUjLS9C5" = _qUjLS9C5;
         "ZeGwylXK" = _ZeGwylXK;
         "PnQlcSIJ" = _PnQlcSIJ;
+        "Zztx6Lnt" = _Zztx6Lnt;
+        "ukIAZMW4" = _ukIAZMW4;
         "fabric-1.19.2" = _1JZURTOT;
         "fabric-1.19.3" = _5nNa2qVh;
         "fabric-1.19.4" = _38WzqOQU;
@@ -408,7 +420,8 @@ let
         "fabric-26.1.2" = _NWjNdNuL;
         "fabric-26.2" = _u9La5hoN;
         "fabric-26.3" = _qUjLS9C5;
-        "fabric-26.4" = _ZeGwylXK;
+        "fabric-26.4" = _ukIAZMW4;
+        "fabric-26.4.1" = _ukIAZMW4;
         "forge-1.19.2" = _6LiAa02N;
         "forge-1.19.3" = _nqETQaM5;
         "forge-1.19.4" = _N1MIWniU;
@@ -432,7 +445,8 @@ let
         "neoforge-26.1.2" = _AjAhERTC;
         "neoforge-26.2" = _pFupkodT;
         "neoforge-26.3" = _2jPxIyXa;
-        "neoforge-26.4" = _PnQlcSIJ;
+        "neoforge-26.4" = _Zztx6Lnt;
+        "neoforge-26.4.1" = _Zztx6Lnt;
         "pkg-v4.0.0-1.19.2-Fabric" = _1JZURTOT;
         "pkg-v4.0.0-1.19.2-Forge" = _6LiAa02N;
         "pkg-v5.0.0-1.19.3-Fabric" = _scHEAM8J;
@@ -486,7 +500,8 @@ let
         "pkg-26.3.0" = _lO3bL0FP;
         "pkg-26.3.1" = _qUjLS9C5;
         "pkg-26.4.0" = _PnQlcSIJ;
-        "default" = _PnQlcSIJ;
+        "pkg-26.4.1" = _ukIAZMW4;
+        "default" = _ukIAZMW4;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "horse-expert";

@@ -86,6 +86,11 @@ let
             "file" = "sage_brush-1.21.1-2.3.1.jar";
             "hash" = "sha512-Lak5OBq+FjUDCf+v0QpodzKa3YCJrTxGIkRH9laOLUc/F5Si2NS0BPezPvmRzNNPk2V6DrLURkVqVdI8krVTjA==";
         };
+        _dhnsFSDU = {
+            "id" = "dhnsFSDU";
+            "file" = "sage_brush-1.21.1-2.4.0.jar";
+            "hash" = "sha512-GU8xG/zFoxkOw4GgB7km2ig3Q30SLXL4VbJm5Z0/6/WTWectR+VKhvyGpnlWZ4//TfxR7CeLcmif3/tt+xjqzA==";
+        };
     in {
         "4NYbACkS" = _4NYbACkS;
         "4xhAJlUO" = _4xhAJlUO;
@@ -104,10 +109,11 @@ let
         "cydtoVSt" = _cydtoVSt;
         "VrN7UPr6" = _VrN7UPr6;
         "En52Apbx" = _En52Apbx;
+        "dhnsFSDU" = _dhnsFSDU;
         "forge-1.20.1" = _qcHVqMoI;
         "forge-1.19.2" = _t5IouDXO;
         "neoforge-1.20.1" = _E9jFI8Sd;
-        "neoforge-1.21.1" = _En52Apbx;
+        "neoforge-1.21.1" = _dhnsFSDU;
         "pkg-1.0.0" = _4NYbACkS;
         "pkg-1.0.1" = _4xhAJlUO;
         "pkg-0.1.0" = _1EVA0DBB;
@@ -125,7 +131,8 @@ let
         "pkg-2.2.5" = _cydtoVSt;
         "pkg-2.3.0" = _VrN7UPr6;
         "pkg-2.3.1" = _En52Apbx;
-        "default" = _En52Apbx;
+        "pkg-2.4.0" = _dhnsFSDU;
+        "default" = _dhnsFSDU;
     });
     fn = lib.prismnix.pkgs.mkVersionedModrinthPkgFn {
         name = "sage-brush";
