@@ -137,6 +137,7 @@ dependencies = [
 name = "prismnix-cli"
 version = "0.1.0"
 dependencies = [
+ "itoa",
  "jiff",
  "serde",
  "serde_json",
