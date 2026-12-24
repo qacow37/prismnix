@@ -1,270 +1,160 @@
 use std::io;
-use std::fs::File;
+use std::fs;
 use std::path::PathBuf;
 
-fn is_valid_end_marker(s: &str) -> bool {
-    s.bytes().all(|b| matches!(b,
-        b'_'
-        | b'a'..=b'z'
-        | b'A'..=b'Z'
-        | b'0'..=b'9'
-    ))
-}
-
-/// Split file writer.
-///
-/// A writer implementing [`io::Write`], allowing
-/// to write the content into file chunks.
-/// Each chunk has the same size except the last chunk.
-/// Every chunk gets its index as its extension starting
-/// with 0.
+/// Writer implementing [`io::Write`], writing
+/// indexed chunks into a directory.
 #[derive(Debug)]
-pub struct SplitFileWriter<'a> {
+pub struct SplitWriter {
     path: PathBuf,
-    file: File,
+    idx: usize,
+    chunk: usize,
     written: usize,
-    chunk_size: usize,
-    count: u64,
-    end_marker: Option<&'a str>,
+    file: fs::File,
 }
 
-impl<'a> SplitFileWriter<'a> {
-    /// Create a new [`SplitFileWriter`] with
-    /// a default chunk size of 1MB.
+impl SplitWriter {
+    /// Create a new [`SplitWriter`], writing
+    /// the chunks into the directory at the
+    /// given path.
     ///
-    /// # Errors
-    ///
-    /// Fails if creation of the first underlying
-    /// [`File`] at the given path with
-    /// the extension ".0" fails.
-    pub fn create<P>(path: P) -> io::Result<Self>
+    /// Will delete and recreate that directory
+    /// at the given path if an directory already
+    /// exists.
+    pub fn new<P>(path: P) -> io::Result<Self>
     where
         P: Into<PathBuf>,
     {
         Self::with_chunk_size(
-            1048576,
+            1024*1024, // 1MB default
             path,
         )
     }
 
-    /// Create a new [`SplitFileWriter`] with
-    /// a given chunk size.
+    /// Create a new [`SplitWriter`], writing
+    /// the chunks into the directory at the
+    /// given path. Each chunk will at max the
+    /// give chunk size.
     ///
-    /// # Errors
-    ///
-    /// Fails if creation of the first underlying
-    /// [`File`] at the given path with
-    /// the extension ".0" fails.
-    pub fn with_chunk_size<P>(chunk: usize, path: P) -> io::Result<Self>
+    /// Will delete and recreate that directory
+    /// at the given path if an directory already
+    /// exists.
+    pub fn with_chunk_size<P>(size: usize, path: P) -> io::Result<Self>
     where
         P: Into<PathBuf>,
     {
-        let mut p: PathBuf = path.into();
-        p.add_extension("0");
-        Ok(Self {
-            file: File::create(&p)?,
-            written: 0,
-            count: 1,
-            chunk_size: chunk,
-            end_marker: None,
-            path: p,
-        })
-    }
+        // Recreate directory if necessary
+        let mut path = path.into();
+        if path.exists() {
+            fs::remove_dir_all(
+                &path
+            )?;
+        }
+        fs::create_dir(&path)?;
 
-    /// Create a new [`SplitFileWriter`] with an end marker
-    /// and a given chunk size.
-    ///
-    /// # Panics
-    ///
-    /// Panics if an invalid end marker is passed.
-    /// A valid end marker is only allowed to contains
-    /// ascii alphanumeric characters and '_'.
-    ///
-    /// # Errors
-    ///
-    /// Fails if creation of the first underlying
-    /// [`File`] at the given path with
-    /// the extension ".0" fails.
-    pub fn with_end_marker<P>(end_marker: &'a str, chunk: usize, path: P) -> io::Result<Self>
-    where
-        P: Into<PathBuf>,
-    {
-        assert!(is_valid_end_marker(end_marker), "invalid end marker");
-        let mut p: PathBuf = path.into();
-        p.add_extension("0");
+        // Push first file onto path
+        path.push("0");
         Ok(Self {
-            file: File::create(&p)?,
+            file: fs::File::create(&path)?,
+            path: path,
+            idx: 0,
             written: 0,
-            count: 1,
-            chunk_size: chunk,
-            end_marker: Some(end_marker),
-            path: p,
+            chunk: size,
         })
     }
 }
 
-impl<'a> io::Write for SplitFileWriter<'a> {
+impl io::Write for SplitWriter {
     fn write(&mut self, buf: &[u8]) -> io::Result<usize> {
-        let leftc = self.chunk_size - self.written;
-        let nextc = buf.len().saturating_sub(leftc);
-        let thisc = buf.len() - nextc;
+        // Remaining bytes in current chunk
+        let rem = self.chunk - self.written;
+        let split = rem.min(buf.len());
 
-        // Write all bytes still fitting into
-        // current chunk
-        self.file.write_all(&buf[..thisc])?;
-        self.written += thisc;
+        // Split the buffer and write
+        // the first half into the current chunk.
+        let (c, n) = buf.split_at(split);
+        self.file.write_all(c)?;
+        self.written += c.len();
 
-        // nextc is not 0 if it was not able to
-        // write all bytes into current chunk.
-        if nextc != 0 {
-            // Move path to next chunk
-            let mut extbuf = itoa::Buffer::new();
-            let ext = extbuf.format(self.count);
-            self.path.set_extension(ext);
+        // The second half is not empty, if the first
+        // write was not able to write the whole buffer
+        // into the current chunk.
+        if !n.is_empty() {
+            // Move to next file in directory
+            let mut namebuf = itoa::Buffer::new();
+            let name = namebuf.format(self.idx + 1);
+            self.path.set_file_name(name);
 
-            // Write remaining bytes
-            self.file = File::create(&self.path)?;
-            self.count += 1;
-            self.file.write_all(&buf[thisc..])?;
-            self.written = buf.len() - thisc;
+            // Open new chunk and write
+            self.file = fs::File::create(&self.path)?;
+            self.idx += 1;
+            self.written = 0;
+            self.file.write_all(n)?;
         }
-        // If it did not fail earlier, we did
-        // write all bytes.
         Ok(buf.len())
     }
 
     fn flush(&mut self) -> io::Result<()> {
-        // NO-OP, do it anyway
         self.file.flush()
     }
 }
 
-impl<'a> Drop for SplitFileWriter<'a> {
-    fn drop(&mut self) {
-        // Create end marker
-        if let Some(marker) = self.end_marker {
-            let mut extbuf = itoa::Buffer::new();
-            let ext = extbuf.format(self.count);
-            self.path.set_extension(ext);
-            self.path.add_extension(marker);
-            File::create(&self.path).unwrap();
-        }
-    }
-}
-
-/// Split file reader.
-///
-/// A reader implementing [`io::Read`], allowing
-/// to read the content from file chunks.
-/// Each chunk can have a variable size.
-/// It starts from the first chunk with the extension ".0".
-/// Everytime the reader hits an `EOF` in the currently
-/// opened file, the reader will close it and open the next
-/// file until it finds no new file.
+/// Reader implementing [`io::Read`], reading
+/// indexed chunks from a directory.
 #[derive(Debug)]
-pub struct SplitFileReader<'a> {
+pub struct SplitReader {
     path: PathBuf,
-    file: Option<File>,
-    count: u64,
-    end_marker: Option<&'a str>,
+    idx: usize,
+    file: Option<fs::File>,
 }
 
-impl<'a> SplitFileReader<'a> {
-    /// Create a new [`SplitFileReader`].
-    ///
-    /// # Errors
-    ///
-    /// Fails if opening of the first underlying
-    /// [`File`] at the given path with
-    /// the extension ".0" fails.
-    pub fn open<P>(path: P) -> io::Result<Self>
+impl SplitReader {
+    /// Create a new [`SplitReader`] reading indexed
+    /// chunks from the directory at the given path.
+    pub fn new<P>(path: P) -> io::Result<Self>
     where
         P: Into<PathBuf>,
     {
-        let mut p: PathBuf = path.into();
-        p.add_extension("0");
+        let mut path = path.into();
+        path.push("0");
         Ok(Self {
-            file: Some(File::open(&p)?),
-            end_marker: None,
-            count: 1,
-            path: p,
+            file: Some(fs::File::open(&path)?),
+            path: path,
+            idx: 0,
         })
-    }
-
-    /// Create a new [`SplitFileReader`] with an end marker.
-    ///
-    /// # Panics
-    ///
-    /// Panics if an invalid end marker is passed.
-    /// A valid end marker is only allowed to contains
-    /// ascii alphanumeric characters and '_'.
-    ///
-    /// # Errors
-    ///
-    /// Fails if opening of the first underlying
-    /// [`File`] at the given path with
-    /// the extension ".0" fails.
-    pub fn with_end_marker<P>(end_marker: &'a str, path: P) -> io::Result<Self>
-    where
-        P: Into<PathBuf>,
-    {
-        assert!(is_valid_end_marker(end_marker), "invalid end marker");
-        let mut p: PathBuf = path.into();
-        p.add_extension("0");
-        Ok(Self {
-            file: Some(File::open(&p)?),
-            end_marker: Some(end_marker),
-            count: 1,
-            path: p,
-        })
-    }
-
-    /// Return if the [`SplitFileReader`] is at
-    /// the end file.
-    ///
-    /// The reader is at the end file if:
-    /// - there is no remaining chunk file to read from
-    /// - the next file has the set end marker extension
-    pub fn is_at_end_file(&mut self) -> bool {
-        if let Some(marker) = self.end_marker {
-            self.path.add_extension(marker);
-            let r = self.path.is_file();
-            self.path.set_extension("");
-            r || !self.path.is_file()
-        }
-        else {!self.path.is_file()}
     }
 }
 
-impl<'a> io::Read for SplitFileReader<'a> {
+impl io::Read for SplitReader {
     fn read(&mut self, buf: &mut [u8]) -> io::Result<usize> {
-        // If no file set, return EOF
+        // If file is None we are already at EOF
         if let Some(file) = &mut self.file {
+            // Read as much as possible into the buffer
+            // from current chunk
             let mut read = file.read(buf)?;
 
-            // At end of current file
+            // If we did not read as much as fits into the buffer
+            // we are at EOF of the current chunk.
             if read < buf.len() {
-                // Close old file
+                // Close current file, mark reader as EOF
                 self.file = None;
 
-                // Move path to next file
-                let mut extbuf = itoa::Buffer::new();
-                let ext = extbuf.format(self.count);
-                self.path.set_extension(ext);
+                // Move to next file in directory
+                let mut namebuf = itoa::Buffer::new();
+                let name = namebuf.format(self.idx + 1);
+                self.path.set_file_name(name);
 
-                // Check for end marker and if next file exists
-                if !self.is_at_end_file() {
-                    // Reopen file and read from
-                    // the it remaining bytes.
-                    let mut file = File::open(&self.path)?;
-                    self.count += 1;
-                    let rem = &mut buf[read..];
-                    read += file.read(rem)?;
+                // If the next chunk exists, open
+                // it and unmark reader as EOF
+                if self.path.is_file() {
+                    let mut file = fs::File::open(&self.path)?;
+                    self.idx += 1;
+                    read += file.read(&mut buf[read..])?;
                     self.file = Some(file);
                 }
             }
             Ok(read)
         }
-        else {Ok(0)}
+        else {Ok(0)} // EOF
     }
 }
