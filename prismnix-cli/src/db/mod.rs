@@ -1,5 +1,6 @@
 mod schema;
 
+pub mod modrinth;
 pub use schema::{
     Id,
     IdParseError,
