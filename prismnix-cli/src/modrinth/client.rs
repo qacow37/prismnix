@@ -1,28 +1,61 @@
+use itertools::Itertools;
 use serde::{Serialize, Deserialize};
 use reqwest::blocking::Client;
 use reqwest::header;
+use std::sync::{Arc, Mutex};
 use std::time;
 use crate::db;
 
-pub trait Request: Serialize {
-    const URL: &str;
-    type Response: for<'a> Deserialize<'a>;
-}
-
 #[derive(Debug)]
-pub struct ModrinthDesc<'a> {
-    client_user_agent: Option<&'a str>,
-    client_from: Option<&'a str>,
-    per_minute: u32,
+struct RateLimiterCtx {
+    interval: time::Duration,
+    last: Option<time::Instant>,
 }
 
-impl<'a> Default for ModrinthDesc<'a> {
-    fn default() -> Self {
+#[derive(Debug, Clone)]
+pub struct RateLimiter {
+    ctx: Arc<Mutex<RateLimiterCtx>>,
+}
+
+impl RateLimiter {
+    pub fn from_interval(interval: time::Duration) -> Self {
         Self {
-            client_user_agent: None,
-            client_from: None,
-            per_minute: 60,
+            ctx: Arc::new(Mutex::new(
+                RateLimiterCtx {
+                    interval,
+                    last: None,
+                }
+            )),
         }
+    }
+
+    pub fn per_min(count: u32) -> Self {
+        Self::from_interval(time::Duration
+            ::from_mins(1)
+            / count
+        )
+    }
+    pub fn per_sec(count: u32) -> Self {
+        Self::from_interval(time::Duration
+            ::from_secs(1)
+            / count
+        )
+    }
+
+    pub fn wait_and_reset(&self) {
+        use time::Instant;
+        let mut ctx = self.ctx
+            .lock()
+            .unwrap_or_else(|e| e.into_inner());
+        self.ctx.clear_poison();
+
+        if let Some(last) = ctx.last {
+            let now = Instant::now();
+            let elapsed = now.duration_since(last);
+            let to_wait = ctx.interval.saturating_sub(elapsed);
+            std::thread::sleep(to_wait);
+        }
+        ctx.last = Some(Instant::now());
     }
 }
 
@@ -35,63 +68,169 @@ pub enum CreateModrinthError {
     InvalidHeader(#[from] header::InvalidHeaderValue),
 }
 
-#[derive(Debug)]
+#[derive(Debug, Clone)]
 pub struct Modrinth {
     client: Client,
-    interval: time::Duration,
-    last_time: time::Instant,
+    limiter: RateLimiter,
 }
 
 impl Modrinth {
-    pub fn new(desc: &ModrinthDesc) -> Result<Self, CreateModrinthError> {
-        let mut headers = header::HeaderMap::new();
-        if let Some(val) = desc.client_user_agent {
-            headers.insert(
-                header::USER_AGENT,
-                header::HeaderValue::from_str(val)?,
-            );
-        }
-        if let Some(val) = desc.client_from {
-            headers.insert(
-                header::FROM,
-                header::HeaderValue::from_str(val)?,
-            );
-        }
-
-        let client = Client::builder()
-            .https_only(true)
-            .default_headers(headers)
-            .build()?;
-
-        let onemin = time::Duration::from_mins(1);
-        let interval = onemin / desc.per_minute;
-        let last_time = time::Instant::now();
-
+    pub fn new<F>(limiter: F, agent: &str) -> Result<Self, CreateModrinthError>
+    where
+        F: FnOnce() -> RateLimiter,
+    {
         Ok(Self {
-            client,
-            interval,
-            last_time,
+            client: Client::builder()
+                .https_only(true)
+                .user_agent(agent)
+                .build()?,
+            limiter: limiter(),
         })
     }
 
-    pub fn send<R>(&mut self, request: &R) -> reqwest::Result<R::Response>
-    where
-        R: Request,
-    {
-        // Wait for target requests per minute
-        let now = time::Instant::now();
-        let elapsed = now.duration_since(self.last_time);
-        let until = self.interval.saturating_sub(elapsed);
-        std::thread::sleep(until);
-        self.last_time = time::Instant::now();
+    pub fn search(&self, r: &SearchReq) -> reqwest::Result<SearchResp> {
+        #[derive(Deserialize)]
+        #[repr(transparent)]
+        pub struct Hit {
+            project_id: db::Id,
+        }
+        #[derive(Deserialize)]
+        pub struct Resp {
+            hits: Vec<Hit>,
+            limit: u32,
+            offset: u32,
+        }
 
-        // Send request
-        let resp: R::Response = self.client
-            .get(R::URL)
-            .query(request)
+        self.limiter.wait_and_reset();
+        let resp: Resp = self.client
+            .get("https://api.modrinth.com/v2/search")
+            .query(r)
             .send()?
             .json()?;
-        Ok(resp)
+
+        Ok(SearchResp {
+            hits: unsafe {
+                let (ptr,len,cap) = resp.hits.into_raw_parts();
+                Vec::from_raw_parts(
+                    ptr.cast(),
+                    len,
+                    cap,
+                )
+            },
+            limit: resp.limit,
+            offset: resp.offset,
+        })
+    }
+
+    pub fn get_projects<I>(&self, ids: I) -> reqwest::Result<impl Iterator<Item=ProjectResp>>
+    where
+        I: IntoIterator<Item=db::Id>,
+    {
+        #[derive(Serialize)]
+        struct Req {
+            ids: String,
+        }
+        #[derive(Deserialize)]
+        struct License {
+            id: String,
+            name: String,
+            url: Option<String>,
+        }
+        #[derive(Deserialize)]
+        struct Resp {
+            id: db::Id,
+            slug: String,
+            project_type: db::ProjectType,
+            versions: Vec<db::Id>,
+            license: License,
+        }
+
+        self.limiter.wait_and_reset();
+        let resp: Vec<Resp> = self.client
+            .get("https://api.modrinth.com/v2/projects")
+            .query(&Req {
+                ids: format!("[{}]", ids
+                    .into_iter()
+                    .map(|i| format!("\"{i}\""))
+                    .join(" ")
+                ),
+            })
+            .send()?
+            .json()?;
+
+        Ok(resp.into_iter().map(|resp| {
+            ProjectResp {
+                id: resp.id,
+                slug: resp.slug,
+                ty: resp.project_type,
+                versions: resp.versions,
+                license: LicenseResp {
+                    id: resp.license.id,
+                    name: resp.license.name,
+                    url: resp.license.url,
+                },
+            }
+        }))
+    }
+    pub fn get_versions<I>(&self, ids: I) -> reqwest::Result<impl Iterator<Item=VersionResp>>
+    where
+        I: IntoIterator<Item=db::Id>,
+    {
+        #[derive(Serialize)]
+        struct Req {
+            ids: String,
+        }
+        #[derive(Deserialize)]
+        struct Hashes {
+            sha512: String,
+        }
+        #[derive(Deserialize)]
+        struct File {
+            hashes: Hashes,
+            filename: String,
+            primary: bool,
+        }
+        #[derive(Deserialize)]
+        struct Resp {
+            id: db::Id,
+            project_id: db::Id,
+            version_number: String,
+            version_type: db::VersionType,
+            game_versions: Vec<String>,
+            loaders: Vec<String>,
+            files: Vec<File>,
+        }
+
+        self.limiter.wait_and_reset();
+        let resp: Vec<Resp> = self.client
+            .get("https://api.modrinth.com/v2/versions")
+            .query(&Req {
+                ids: format!("[{}]", ids
+                    .into_iter()
+                    .map(|i| format!("\"{i}\""))
+                    .join(" ")
+                ),
+            })
+            .send()?
+            .json()?;
+
+        Ok(resp.into_iter().map(|resp| {
+            VersionResp {
+                id: resp.id,
+                ty: resp.version_type,
+                project: resp.project_id,
+                name: resp.version_number,
+                game_versions: resp.game_versions,
+                loaders: resp.loaders,
+                file: resp.files.into_iter()
+                    .find_or_first(|f| f.primary)
+                    .map(|f| FileResp {
+                        sha512: f.hashes.sha512,
+                        filename: f.filename,
+                    })
+                    .unwrap(),
+            }
+        }))
     }
 }
 
@@ -107,84 +246,42 @@ pub struct SearchReq<'a> {
     pub limit: u32,
 }
 
-#[derive(Debug, Deserialize)]
+#[derive(Debug)]
 pub struct SearchResp {
     pub limit: u32,
     pub offset: u32,
-    pub hits: Vec<SearchHit>,
+    pub hits: Vec<db::Id>,
 }
 
-#[derive(Debug, Deserialize)]
-pub struct SearchHit {
-    pub project_id: db::Id,
-}
-
-impl<'a> Request for SearchReq<'a> {
-    const URL: &str = "https://api.modrinth.com/v2/search";
-    type Response = SearchResp;
-}
-
-
-
-#[derive(Debug, Serialize)]
-pub struct GetProjectsReq<'a> {
-    pub ids: &'a str,
-}
-
-#[derive(Debug, Deserialize)]
+#[derive(Debug)]
 pub struct ProjectResp {
     pub id: db::Id,
     pub slug: String,
-    pub project_type: db::ProjectType,
+    pub ty: db::ProjectType,
     pub versions: Vec<db::Id>,
     pub license: LicenseResp,
 }
 
-#[derive(Debug, Deserialize)]
+#[derive(Debug)]
 pub struct LicenseResp {
     pub id: String,
     pub name: String,
     pub url: Option<String>,
 }
 
-impl<'a> Request for GetProjectsReq<'a> {
-    const URL: &str = "https://api.modrinth.com/v2/projects";
-    type Response = Vec<ProjectResp>;
-}
-
-
-
-#[derive(Debug, Serialize)]
-pub struct GetVersionsReq<'a> {
-    pub ids: &'a str,
-}
-
-#[derive(Debug, Deserialize)]
+#[derive(Debug)]
 pub struct VersionResp {
     pub id: db::Id,
-    pub project_id: db::Id,
+    pub ty: db::VersionType,
+    pub project: db::Id,
     pub name: String,
-    pub version_number: String,
     pub game_versions: Vec<String>,
     pub loaders: Vec<String>,
-    pub version_type: db::VersionType,
-    pub files: Vec<FileResp>,
+    pub file: FileResp,
 }
 
-#[derive(Debug, Deserialize)]
+#[derive(Debug)]
 pub struct FileResp {
-    pub hashes: FileHashesResp,
-    pub url: String,
-    pub filename: String,
-    pub primary: bool,
-}
-
-#[derive(Debug, Deserialize)]
-pub struct FileHashesResp {
     pub sha512: String,
-}
-
-impl<'a> Request for GetVersionsReq<'a> {
-    const URL: &str = "https://api.modrinth.com/v2/versions";
-    type Response = Vec<VersionResp>;
+    pub filename: String,
 }

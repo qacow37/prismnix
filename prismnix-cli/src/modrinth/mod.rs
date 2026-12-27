@@ -1,22 +1,20 @@
-mod search;
 mod client;
+mod iter;
 
 pub use client::{
-    Request,
-    ModrinthDesc,
+    RateLimiter,
     CreateModrinthError,
     Modrinth,
-
     SearchReq,
     SearchResp,
-
-    GetProjectsReq,
     ProjectResp,
     LicenseResp,
-
-    GetVersionsReq,
     VersionResp,
     FileResp,
-    FileHashesResp,
 };
-pub use search::Search;
+pub use iter::{
+    Search,
+    SearchIter,
+    ProjectIter,
+    VersionIter,
+};
